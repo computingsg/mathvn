@@ -85,7 +85,7 @@ function inp(i, blanks, size) {
 }
 
 // Thinking-skill labels (KBAT and 21st-century skills), shown as a small chip on a question that sets `think`.
-// The English text is the key for t(), so the chip shows in BM in BM mode.
+// The English text is the key for t(), so the chip shows in BM in Vietnamese mode.
 export const THINK = {
   error: ['🔍', 'Spot the error'], explain: ['💬', 'Explain your thinking'], compare: ['⚖️', 'Compare methods'],
   data: ['📊', 'Read the data'], team: ['🤝', 'Work it out together'], world: ['🌏', 'Around the world'],

@@ -1,4 +1,4 @@
-// P1 Unit 5 · Shape Sense — original content, Malaysian context.
+// P1 Unit 5 · Shape Sense — original content, Vietnamese context.
 // Topics: points, lines, faces and solids; solid shapes; counting cubes; flat shapes; cutting and joining shapes;
 // Maths in Life: why wheels are round; the strong triangle.
 import { svg, T, INK } from './draw.js';
@@ -93,8 +93,8 @@ const t11 = {
   skills: ['Point, line, face, solid', 'Faces, edges and corners', 'Flat and curved faces'],
   img: { src: 'img/p1/t11-banner.webp', alt: 'In the art room, one child draws wavy lines, one paints colour squares and two build a cardboard box.' },
   explore: {
-    setup: 'Dayang touches her pencil on paper and makes a dot. Then she drags it to draw a line. Arjun says, "If we keep moving things, we can build a whole solid!" What does he mean?',
-    img: { src: 'img/p1/t11-explore.webp', alt: 'Dayang draws shapes with a ruler while Arjun holds up a small wooden cube and smiles.' },
+    setup: 'Mỷ touches her pencil on paper and makes a dot. Then she drags it to draw a line. Y Đăm says, "If we keep moving things, we can build a whole solid!" What does he mean?',
+    img: { src: 'img/p1/t11-explore.webp', alt: 'Mỷ draws shapes with a ruler while Y Đăm holds up a small wooden cube and smiles.' },
     art: () => pointToSolid(),
     steps: [
       { who: 'chloe', mood: 'think', text: 'A dot is a <b>point</b>. When I drag it, I get a <b>line</b>.' },
@@ -121,26 +121,25 @@ const t11 = {
       template: '{0} edges', blanks: [{ answer: 12 }], hint: '4 edges round the top, 4 round the bottom, and some going up.', solution: ['4 on top + 4 at the bottom + 4 going up.', 'That is <b>12</b> edges.'] },
     { id: 'e', level: 2, type: 'mcq', prompt: 'Which solid has <b>no</b> flat faces at all?', art: solids(['cube', 'cylinder', 'sphere', 'cone'], { names: true }),
       options: ['cube', 'cylinder', 'sphere', 'cone'], answer: 2, hint: 'Which one is round all over?', solution: ['A cube has 6 flat faces, a cylinder 2 and a cone 1.', 'A <b>sphere</b> (a ball) is curved all over.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'A Milo tin is shaped like a cylinder. How many <b>flat</b> faces does it have?', art: solids(['cylinder']),
+    { id: 'f', level: 2, type: 'blanks', prompt: 'A tin of condensed milk is shaped like a cylinder. How many <b>flat</b> faces does it have?', art: solids(['cylinder']),
       template: '{0} flat faces', blanks: [{ answer: 2 }], hint: 'The top and the bottom. The side is curved.', solution: ['The lid and the bottom are flat. The side is curved.', 'So it has <b>2</b> flat faces.'] },
-    { id: 'g', level: 3, type: 'mcq', prompt: 'Aisyah spins a rectangle card very fast around one of its sides. What solid shape does it seem to make?',
+    { id: 'g', level: 3, type: 'mcq', prompt: 'Mai spins a rectangle card very fast around one of its sides. What solid shape does it seem to make?',
       options: ['a cube', 'a cylinder', 'a cone'], answer: 1, hint: 'The far side of the card goes round in a circle.', solution: ['The far edge sweeps round in a circle, at the same height all the way.', 'It looks like a <b>cylinder</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'A tissue box is a cuboid. How many faces, edges and corners does it have?', art: solids(['cuboid']),
       template: '{0} faces, {1} edges, {2} corners', blanks: [{ answer: 6 }, { answer: 12 }, { answer: 8 }], hint: 'A cuboid is like a stretched cube.', solution: ['A cuboid has the same parts as a cube, just with different lengths.', '<b>6</b> faces, <b>12</b> edges and <b>8</b> corners.'] },
   ],
-  adult: '<b>KSSR link:</b> Within KSSR Mathematics Year 1 (Space: 3D and 2D shapes). The point-line-face-solid idea and counting edges and corners are Enrichment (KBAT); faces, edges and vertices are named formally from Year 2.<br><b>Common mistakes:</b> counting only the faces you can see in a picture; mixing up edges and corners.<br><b>Tip:</b> put a sticker on each corner of a real box and count; run a finger along each edge.',
+  adult: '<b>GDPT 2018 link:</b> Recognising cubes and cuboids (khối lập phương, khối hộp chữ nhật) is Grade 1 in the GDPT 2018 programme; cylinders and spheres are Grade 2. Counting faces, edges and vertices is formally Grade 5, and the cone is not named in the primary programme, so the point-line-face-solid idea and the counting questions (b, c, d, h) are Enrichment.<br><b>Common mistakes:</b> counting only the faces you can see in a picture; mixing up edges and corners.<br><b>Tip:</b> put a sticker on each corner of a real box and count; run a finger along each edge.',
 };
 
 // ---------- t12 · Solid shapes ----------
 const t12 = {
   id: 'p1t12',
   title: 'Solid Shapes',
-  intro: 'Solid shapes are all around us. A dice is a <b>cube</b>. A tissue box is a <b>cuboid</b>. A Milo tin is a <b>cylinder</b>. A ball is a <b>sphere</b>. An ice-cream cone is a <b>cone</b>. Shapes with curved faces can <b>roll</b>; shapes with flat faces can <b>stack</b>.',
+  intro: 'Solid shapes are all around us. A dice is a <b>cube</b>. A tissue box is a <b>cuboid</b>. A milk tin is a <b>cylinder</b>. A ball is a <b>sphere</b>. An ice-cream cone is a <b>cone</b>. Shapes with curved faces can <b>roll</b>; shapes with flat faces can <b>stack</b>.',
   skills: ['Name the solids', 'Roll or stack?', 'Spot solids around you'],
   img: { src: 'img/p1/t12-banner.webp', alt: 'A family shops in a supermarket aisle: Mum and Dad push a trolley and a boy points at the oranges, near cans, juice cartons and party hats.' },
   explore: {
-    setup: 'Back home from the supermarket, Wei Ming unpacks the shopping while Aisyah watches: a box of orange juice, a can of soup, an orange and a party hat. Which ones will <b>roll</b> off the table? Which ones can he <b>stack</b>?',
-    img: { src: 'img/p1/t12-explore.webp', alt: 'In the kitchen, Wei Ming unpacks a juice box, a can and a party hat from a shopping bag. An orange lies on the table and Aisyah watches.' },
+    setup: 'Back home from the supermarket, Minh unpacks the shopping while Mai watches: a box of orange juice, a can of soup, an orange and a party hat. Which ones will <b>roll</b> off the table? Which ones can he <b>stack</b>?',
     art: () => solids(['cuboid', 'cylinder', 'sphere', 'cone'], { names: true, label: 'A cuboid, a cylinder, a sphere and a cone' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'The juice box is a <b>cuboid</b>, the soup can is a <b>cylinder</b>, the orange is a <b>sphere</b> and the party hat is a <b>cone</b>.' },
@@ -167,14 +166,14 @@ const t12 = {
       template: '{0}', blanks: [{ answer: 3 }], hint: 'Look for a curved face.', solution: ['The sphere, the cylinder and the cone have curved faces.', '<b>3</b> of them can roll.'] },
     { id: 'e', level: 2, type: 'mcq', prompt: 'Which solid has exactly <b>one</b> flat face?', options: ['cylinder', 'cone', 'cuboid', 'sphere'], answer: 1,
       hint: 'Think of an ice-cream cone turned upside down.', solution: ['A cylinder has 2 flat faces, a cuboid 6, a sphere 0.', 'A <b>cone</b> has 1 flat face.'] },
-    { id: 'f', level: 2, type: 'mcq', prompt: 'Dayang wants to build the <b>tallest steady tower</b>. Which blocks are best?', options: ['spheres', 'cones', 'cubes'], answer: 2,
+    { id: 'f', level: 2, type: 'mcq', prompt: 'Mỷ wants to build the <b>tallest steady tower</b>. Which blocks are best?', options: ['spheres', 'cones', 'cubes'], answer: 2,
       hint: 'Which ones sit flat on top of each other?', solution: ['Spheres roll off and cones end in a point.', '<b>Cubes</b> stack flat and steady.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Arjun builds a robot from <b>2</b> cuboids, <b>3</b> cylinders, <b>1</b> sphere and <b>2</b> cones. How many solids have a <b>curved</b> face?',
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Y Đăm builds a robot from <b>2</b> cuboids, <b>3</b> cylinders, <b>1</b> sphere and <b>2</b> cones. How many solids have a <b>curved</b> face?',
       template: '{0}', blanks: [{ answer: 6 }], hint: 'Cylinders, spheres and cones have curved faces.', solution: ['3 cylinders + 1 sphere + 2 cones.', 'That is <b>6</b> solids with a curved face.'] },
     { id: 'h', level: 3, type: 'mcq', prompt: 'You look at a solid from the side and see a <b>triangle</b>. From the top you see a <b>circle</b>. What is it?',
       options: ['a cylinder', 'a cone', 'a sphere', 'a cube'], answer: 1, hint: 'Which solid comes to a point?', solution: ['From the side, a cone looks like a triangle. From the top, you see its round base.', 'It is <b>a cone</b>.'] },
   ],
-  adult: '<b>KSSR link:</b> Within KSSR Mathematics Year 1 (Space: naming 3D shapes such as cube, cuboid, cylinder, cone and sphere). Views from the side and top (h) are Enrichment (KBAT).<br><b>Common mistakes:</b> calling a cube a "square" and a sphere a "circle"; forgetting that a cylinder can stand still on its flat face.<br><b>Tip:</b> go on a shape hunt in the kitchen: cans, boxes, oranges and funnels.',
+  adult: '<b>GDPT 2018 link:</b> Cube and cuboid are Grade 1 in the GDPT 2018 programme; cylinder and sphere are Grade 2; the cone is not named in primary school. Roll or stack is a hands-on Grade 1 activity. Views from the side and top (h) are Enrichment.<br><b>Common mistakes:</b> calling a cube a "square" and a sphere a "circle"; forgetting that a cylinder can stand still on its flat face.<br><b>Tip:</b> go on a shape hunt in the kitchen: cans, boxes, oranges and funnels.',
 };
 
 // ---------- t13 · Counting cubes ----------
@@ -185,8 +184,8 @@ const t13 = {
   skills: ['Count tower by tower', 'Count layer by layer', 'Find the hidden cubes'],
   img: { src: 'img/p1/t13-banner.webp', alt: 'Four children build with wooden cubes on a playmat: a tall tower, some steps and a pile of blocks.' },
   explore: {
-    setup: 'Arjun builds stairs with cubes for his toy cars. When he finishes playing, he will pack every cube back into the box. How many cubes did he use? (No cubes are hidden behind.)',
-    img: { src: 'img/p1/t13-explore.webp', alt: 'Arjun builds a stepped wall of wooden blocks for his toy cars while Dayang watches with her chin in her hand.' },
+    setup: 'Y Đăm builds stairs with cubes for his toy cars. When he finishes playing, he will pack every cube back into the box. How many cubes did he use? (No cubes are hidden behind.)',
+    img: { src: 'img/p1/t13-explore.webp', alt: 'Y Đăm builds a stepped wall of wooden blocks for his toy cars while Mỷ watches with her chin in her hand.' },
     art: () => isoCubes(wall([3, 2, 1]), { label: 'A staircase of cubes in one row: towers 3, 2 and 1 high', maxw: 200 }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'I can see lots of faces. Do I count the faces?' },
@@ -217,10 +216,10 @@ const t13 = {
       template: '{0} cubes', blanks: [{ answer: 8 }], hint: 'The bottom layer is 2 by 2.', solution: ['Each layer has 2 × 2 = 4 cubes. There are 2 layers.', '4 + 4 = <b>8</b> cubes.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'How many cubes? (No cubes are hidden behind.)', art: isoCubes(towers([[3, 3, 3], [2, 2, 2], [1, 1, 1]]), { label: 'A staircase on a 3 by 3 base: back row 3 high, middle row 2 high, front row 1 high', maxw: 250 }),
       template: '{0} cubes', blanks: [{ answer: 18 }], hint: 'Each row has 3 towers of the same height.', solution: ['Back: 3 + 3 + 3 = 9. Middle: 2 + 2 + 2 = 6. Front: 1 + 1 + 1 = 3.', '9 + 6 + 3 = <b>18</b> cubes.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Dayang builds a staircase that goes up to <b>5</b> steps, in one row: towers of 1, 2, 3, 4 and 5 cubes. How many cubes does she need?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Mỷ builds a staircase that goes up to <b>5</b> steps, in one row: towers of 1, 2, 3, 4 and 5 cubes. How many cubes does she need?',
       template: '{0} cubes', blanks: [{ answer: 15 }], hint: 'Pair 1 + 4 and 2 + 3.', solution: ['1 + 2 + 3 + 4 + 5 = (1 + 4) + (2 + 3) + 5.', '5 + 5 + 5 = <b>15</b> cubes.'] },
   ],
-  adult: '<b>KSSR link:</b> counting cubes in a picture builds on KSSR Year 1 counting and 3D shapes; it prepares pupils for volume of cubes and cuboids (KSSR Year 4). Mostly Enrichment (KBAT) at Year 1. Pictures say when no cubes are hidden behind.<br><b>Common mistakes:</b> counting visible faces instead of cubes; forgetting cubes that hold up the cubes you can see.<br><b>Tip:</b> build each stack with Lego or sugar cubes, then take it apart to check the count.',
+  adult: '<b>GDPT 2018 link:</b> counting cubes in a picture builds on Grade 1 counting and the cube (GDPT 2018 Grade 1); it prepares pupils for the volume of cubes and cuboids (Grade 5). Mostly Enrichment at Grade 1, though Vietnamese Grade 1 textbooks do ask pupils to count cubes in simple stacks. Pictures say when no cubes are hidden behind.<br><b>Common mistakes:</b> counting visible faces instead of cubes; forgetting cubes that hold up the cubes you can see.<br><b>Tip:</b> build each stack with Lego or sugar cubes, then take it apart to check the count.',
 };
 
 // ---------- t14 · Flat shapes ----------
@@ -231,12 +230,11 @@ const t14 = {
   skills: ['Sides and corners', 'Square or rectangle?', 'Faces of solids'],
   img: { src: 'img/p1/t14-banner.webp', alt: 'Children in the art room print rings, squares and stars on a long sheet of paper with paint, tins and blocks.' },
   explore: {
-    setup: 'In art class, Aisyah dips the ends of different blocks into paint and stamps them on paper. The cube makes one shape, the Milo tin another, and the cuboid another. What shapes appear?',
-    img: { src: 'img/p1/t14-explore.webp', alt: 'Aisyah presses a tin into paint to print rings on paper, with wooden stamping blocks and paint trays beside her.' },
+    setup: 'In art class, Mai dips the ends of different blocks into paint and stamps them on paper. The cube makes one shape, the milk tin another, and the cuboid another. What shapes appear?',
     art: () => flats(['square', 'circle', 'rectangle', 'triangle'], { label: 'A square, a circle, a rectangle and a triangle' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'The cube stamps a shape with 4 equal sides: a <b>square</b>.' },
-      { who: 'leo', mood: 'teach', text: 'The Milo tin\'s flat end stamps a <b>circle</b>: no corners at all.' },
+      { who: 'leo', mood: 'teach', text: 'The milk tin\'s flat end stamps a <b>circle</b>: no corners at all.' },
       { who: 'weiming', text: 'The long side of the cuboid stamps a <b>rectangle</b>: 2 long sides and 2 short sides.' },
       { who: 'leo', mood: 'teach', text: 'What about the triangle? A cone stamps a circle, but a slice of cake stamps a <b>triangle</b>: 3 sides, 3 corners.' },
       { who: 'aisyah', mood: 'happy', text: 'Every flat face of a solid is a flat shape!' },
@@ -255,18 +253,18 @@ const t14 = {
       options: ['square', 'triangle', 'circle', 'rectangle'], answer: 2, hint: 'Which shape is round?', solution: ['A <b>circle</b> has no corners.'] },
     { id: 'c', level: 1, type: 'blanks', prompt: 'How many corners do a square and a triangle have <b>altogether</b>?',
       template: '{0} corners', blanks: [{ answer: 7 }], hint: '4 + 3.', solution: ['Square: 4 corners. Triangle: 3 corners.', '4 + 3 = <b>7</b> corners.'] },
-    { id: 'd', level: 2, type: 'mcq', prompt: 'Dayang stamps the end of a <b>Milo tin</b>. Which shape does she get?', options: ['a square', 'a circle', 'a triangle'], answer: 1,
+    { id: 'd', level: 2, type: 'mcq', prompt: 'Mỷ stamps the end of a <b>milk tin</b>. Which shape does she get?', options: ['a square', 'a circle', 'a triangle'], answer: 1,
       hint: 'The end of a tin is round.', solution: ['The flat end of a cylinder is <b>a circle</b>.'] },
     { id: 'e', level: 2, type: 'mcq', prompt: 'Which is <b>true</b>?', options: ['Every rectangle is a square.', 'Every square is a rectangle.', 'A circle has 1 corner.'], answer: 1,
       hint: 'A rectangle needs 4 square corners and opposite sides equal. Does a square have that?', solution: ['A square has 4 square corners and opposite sides equal, so it is a special rectangle.', 'So <b>every square is a rectangle</b>, but not every rectangle is a square.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Wei Ming uses straws to make <b>2</b> triangles and <b>1</b> square, not sharing any straws. How many straws does he use?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Minh uses straws to make <b>2</b> triangles and <b>1</b> square, not sharing any straws. How many straws does he use?',
       template: '{0} straws', blanks: [{ answer: 10 }], hint: 'Each side is one straw.', solution: ['2 triangles: 3 + 3 = 6 straws. 1 square: 4 straws.', '6 + 4 = <b>10</b> straws.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'A box is a cuboid. Arjun traces <b>every</b> face of it on paper. How many shapes does he draw?', art: solids(['cuboid']),
+    { id: 'g', level: 3, type: 'blanks', prompt: 'A box is a cuboid. Y Đăm traces <b>every</b> face of it on paper. How many shapes does he draw?', art: solids(['cuboid']),
       template: '{0} shapes', blanks: [{ answer: 6 }], hint: 'How many faces does a cuboid have?', solution: ['A cuboid has 6 faces, and each face is a rectangle (or square).', 'He draws <b>6</b> shapes.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Aisyah cuts <b>one</b> corner off a square piece of paper with one straight cut. How many corners does the new shape have?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Mai cuts <b>one</b> corner off a square piece of paper with one straight cut. How many corners does the new shape have?',
       template: '{0} corners', blanks: [{ answer: 5 }], hint: 'One corner goes away, but the cut makes two new corners.', solution: ['The square had 4 corners. One is cut off: 3 left.', 'The cut makes 2 new corners: 3 + 2 = <b>5</b> corners.'] },
   ],
-  adult: '<b>KSSR link:</b> Within KSSR Mathematics Year 1 (Space: naming square, rectangle, triangle and circle; 2D faces of 3D shapes).<br><b>Common mistakes:</b> thinking a square is not a rectangle; thinking a tilted square is a different shape (a "diamond").<br><b>Tip:</b> trace the faces of boxes and cans in the kitchen, and sort the tracings.',
+  adult: '<b>GDPT 2018 link:</b> Within the GDPT 2018 Grade 1 programme (square, circle, triangle and rectangle). "Every square is a rectangle" (e) and cutting a corner off (h) are Enrichment.<br><b>Common mistakes:</b> thinking a square is not a rectangle; thinking a tilted square is a different shape (a "diamond").<br><b>Tip:</b> trace the faces of boxes and cans in the kitchen, and sort the tracings.',
 };
 
 // ---------- t15 · Cutting and joining shapes ----------
@@ -278,8 +276,8 @@ const t15 = {
   skills: ['Cut a shape into parts', 'Join parts into a new shape', 'Count the pieces'],
   img: { src: 'img/p1/t15-banner.webp', alt: 'Three children make paper crafts at a round table: a frog, a boat and a star are folded from coloured squares.' },
   explore: {
-    setup: 'Dayang has a square piece of origami paper. She cuts it in half from corner to corner. What shapes does she get? What new shapes can she make by joining them again?',
-    img: { src: 'img/p1/t15-explore.webp', alt: 'Dayang cuts an orange square of paper from corner to corner while Arjun holds up a blue triangle and a yellow triangle.' },
+    setup: 'Mỷ has a square piece of origami paper. She cuts it in half from corner to corner. What shapes does she get? What new shapes can she make by joining them again?',
+    img: { src: 'img/p1/t15-explore.webp', alt: 'Mỷ cuts an orange square of paper from corner to corner while Y Đăm holds up a blue triangle and a yellow triangle.' },
     art: () => gridShape([], 6, 2, { s: 44, half: [tri(0, 0, 'tl'), tri(0, 0, 'br'), tri(2, 0, 'tr'), tri(3, 0, 'tl'), tri(5, 0, 'bl'), tri(5, 1, 'tl')], label: 'A square cut into two triangles, then the same two triangles joined in two other ways to make a bigger triangle' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Corner to corner… I get 2 <b>triangles</b>, the same size!' },
@@ -308,13 +306,13 @@ const t15 = {
       template: '{0} triangles', blanks: [{ answer: 4 }], hint: 'The two cuts cross in the middle.', solution: ['The two cuts cross at the centre and make 4 pieces.', 'Each piece is a triangle: <b>4</b> triangles.'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'How many small squares make this rectangle?', art: gridShape([[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1]], 3, 2, { label: 'A rectangle made of 2 rows of 3 small squares' }),
       template: '{0} squares', blanks: [{ answer: 6 }], hint: '2 rows of 3.', solution: ['3 + 3 = <b>6</b> squares.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Aisyah has <b>4</b> small squares. She puts them together to make <b>one big square</b>. How many squares can she count in her picture, big and small?',
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Mai has <b>4</b> small squares. She puts them together to make <b>one big square</b>. How many squares can she count in her picture, big and small?',
       art: gridShape([[0, 0], [1, 0], [0, 1], [1, 1]], 2, 2, { label: 'A big square made of 4 small squares' }),
       template: '{0} squares', blanks: [{ answer: 5 }], hint: 'Count the 4 small ones, then the big one.', solution: ['4 small squares + 1 big square.', 'That is <b>5</b> squares.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Wei Ming cuts a rectangle into <b>2</b> pieces with one straight cut. Then he cuts <b>each</b> piece into 2 again. How many pieces does he have?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Minh cuts a rectangle into <b>2</b> pieces with one straight cut. Then he cuts <b>each</b> piece into 2 again. How many pieces does he have?',
       template: '{0} pieces', blanks: [{ answer: 4 }], hint: 'First 2 pieces, then each one becomes 2.', solution: ['After the first cut: 2 pieces.', 'Each piece becomes 2: 2 + 2 = <b>4</b> pieces.'] },
   ],
-  adult: '<b>KSSR link:</b> KSSR Mathematics Year 1 (Space: 2D shapes). Forming figures from triangles, semicircles and quarter circles goes beyond the Year 1 list and is Enrichment (KBAT).<br><b>Common mistakes:</b> forgetting the big shape when counting all the squares; thinking a cut makes a shape smaller in area when the pieces are just rearranged.<br><b>Tip:</b> cut squares of coloured paper and let your child build new shapes; a tangram set is great for this.',
+  adult: '<b>GDPT 2018 link:</b> Grade 1 of the GDPT 2018 programme includes fitting and putting shapes together (lắp ghép, xếp hình). Half and quarter circles go beyond the Grade 1 list and are Enrichment.<br><b>Common mistakes:</b> forgetting the big shape when counting all the squares; thinking a cut makes a shape smaller in area when the pieces are just rearranged.<br><b>Tip:</b> cut squares of coloured paper and let your child build new shapes; a tangram set is great for this.',
 };
 
 // ---------- L2 · Why are wheels round? ----------
@@ -323,10 +321,10 @@ const L2 = {
   title: 'Maths in Life: Why Are Wheels Round?',
   intro: 'Every point on the edge of a circle is the <b>same distance</b> from its centre. So when a round wheel rolls, its centre (where the axle is) stays at the <b>same height</b>, and the ride is smooth. A square wheel\'s centre would bump up and down at every corner!',
   skills: ['The centre of a circle', 'Same distance all round', 'Shapes that roll'],
-  img: { src: 'img/p1/l2-banner.webp', alt: 'Children ride bikes and scooters along a riverside cycling path where otters swim and kingfishers perch.' },
+  img: { src: 'img/p1/l2-banner.webp', alt: 'Children ride bikes and scooters along a riverside cycling path near their apartment blocks, where otters swim and kingfishers perch.' },
   explore: {
-    setup: 'Arjun draws a bicycle with <b>square</b> wheels for fun. "Why not?" he asks. "A square has 4 equal sides!" Why are real wheels round?',
-    img: { src: 'img/p1/l2-explore.webp', alt: 'Arjun holds up his drawing of a bicycle with square wheels and Dayang laughs beside him. A real bicycle with round wheels stands nearby.' },
+    setup: 'Y Đăm draws a bicycle with <b>square</b> wheels for fun. "Why not?" he asks. "A square has 4 equal sides!" Why are real wheels round?',
+    img: { src: 'img/p1/l2-explore.webp', alt: 'Y Đăm holds up his drawing of a bicycle with square wheels and Mỷ laughs beside him. A real bicycle with round wheels stands nearby.' },
     art: () => wheels(),
     steps: [
       { who: 'arjun', mood: 'think', text: 'Square wheels would look cool. What\'s the problem?' },
@@ -357,10 +355,10 @@ const L2 = {
       template: '{0} cm', blanks: [{ answer: 60 }], hint: 'That is two spokes in a straight line.', solution: ['Edge to centre: 30 cm. Centre to the other edge: 30 cm.', '30 + 30 = <b>60 cm</b>.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'A toy car wheel turns round <b>once</b> and the car moves <b>9 cm</b>. How far does the car move when the wheel turns round <b>4</b> times?',
       template: '{0} cm', blanks: [{ answer: 36 }], hint: '9 + 9 + 9 + 9.', solution: ['Each turn moves the car 9 cm.', '9 + 9 + 9 + 9 = <b>36 cm</b>.'] },
-    { id: 'h', level: 3, type: 'mcq', prompt: 'Which of these could <b>not</b> be used as a smooth wheel?', options: ['a coin', 'a CD', 'a dice', 'a round lid'], answer: 2,
-      hint: 'Which one has corners?', solution: ['A coin, a CD and a round lid are circles.', '<b>A dice</b> is a cube with corners: it would bump.'] },
+    { id: 'h', level: 3, type: 'mcq', prompt: 'Which of these could <b>not</b> be used as a smooth wheel?', options: ['a button', 'a CD', 'a dice', 'a round lid'], answer: 2,
+      hint: 'Which one has corners?', solution: ['A button, a CD and a round lid are circles.', '<b>A dice</b> is a cube with corners: it would bump.'] },
   ],
-  adult: '<b>About this page:</b> a circle is the set of points the same distance from its centre, so a round wheel keeps its axle at a constant height. The manhole question (e) is a classic: a circle has the same width in every direction.<br><b>KSSR link:</b> KSSR Mathematics Year 1 (Space: circles as 2D shapes). Words such as "radius" and "diameter" come later (KSSR Year 6); the reasoning here is Enrichment (KBAT).<br><b>Tip:</b> roll a coin and a square block across the table and watch their centres.',
+  adult: '<b>About this page:</b> a circle is the set of points the same distance from its centre, so a round wheel keeps its axle at a constant height. The manhole question (e) is a classic: a circle has the same width in every direction.<br><b>GDPT 2018 link:</b> the circle is a Grade 1 shape; centre, radius and diameter come in Grade 3 of the GDPT 2018 programme, so the reasoning here is Enrichment.<br><b>Tip:</b> roll a round lid and a square block across the table and watch their centres.',
 };
 
 // ---------- L3 · The strong triangle ----------
@@ -369,15 +367,14 @@ const L3 = {
   title: 'Maths in Life: The Strong Triangle',
   intro: 'Make a square frame from 4 sticks and push a corner: it <b>leans over</b>. Make a triangle from 3 sticks and push: it <b>stays firm</b>. Once its 3 sides are fixed, a triangle cannot change shape. That is why bridges, cranes and roofs are full of triangles.',
   skills: ['Triangles stay firm', 'A brace makes triangles', 'Count triangles in frames'],
-  img: { src: 'img/p1/l3-banner.webp', alt: 'A steel arch bridge criss-crossed with triangles spans a river, with a crane and colourful shophouses beyond.' },
+  art: () => truss(6),
   explore: {
-    setup: 'Wei Ming and Aisyah build frames with ice-cream sticks and split pins. Wei Ming\'s square frame wobbles and leans over. Aisyah\'s triangle frame stays firm. How can Wei Ming fix his square?',
-    img: { src: 'img/p1/l3-explore.webp', alt: 'Wei Ming frowns at his wobbly square frame of ice-cream sticks while Aisyah smiles and holds up a firm triangle frame.' },
+    setup: 'Minh and Mai build frames with ice-cream sticks and split pins. Minh\'s square frame wobbles and leans over. Mai\'s triangle frame stays firm. How can Minh fix his square?',
     art: () => frames(),
     steps: [
       { who: 'weiming', mood: 'think', text: 'My square keeps squashing into a slanted shape. The sticks didn\'t change, so why does it move?' },
       { who: 'leo', mood: 'teach', text: 'With 4 sticks, the corners can still turn. With only 3 sticks, there is just <b>one</b> shape the triangle can make.' },
-      { who: 'aisyah', text: 'So Wei Ming should add a stick from one corner to the opposite corner!' },
+      { who: 'aisyah', text: 'So Minh should add a stick from one corner to the opposite corner!' },
       { who: 'leo', mood: 'teach', text: 'That stick is called a <b>brace</b>. It splits the square into <b>2 triangles</b>, and now it is firm.' },
       { who: 'weiming', mood: 'happy', text: 'That\'s why the gates and roofs have those slanted bars!' },
     ],
@@ -390,7 +387,7 @@ const L3 = {
   ],
   practice: [
     { id: 'a', level: 1, type: 'mcq', prompt: 'Which frame stays firm when you push it?', options: ['a square frame', 'a triangle frame'], answer: 1,
-      hint: 'Which one did Aisyah build?', solution: ['<b>A triangle frame</b> cannot change shape.'] },
+      hint: 'Which one did Mai build?', solution: ['<b>A triangle frame</b> cannot change shape.'] },
     { id: 'b', level: 1, type: 'blanks', prompt: 'How many sticks do you need to make a triangle frame?', template: '{0} sticks', blanks: [{ answer: 3 }],
       hint: 'One stick for each side.', solution: ['A triangle has 3 sides: <b>3</b> sticks.'] },
     { id: 'c', level: 1, type: 'blanks', prompt: 'A square frame gets <b>one</b> brace from corner to corner. How many triangles does it make?', art: frames({ brace: true }),
@@ -399,14 +396,14 @@ const L3 = {
       hint: '4 sides and 1 brace.', solution: ['4 + 1 = <b>5</b> sticks.'] },
     { id: 'e', level: 2, type: 'blanks', prompt: 'A bridge frame is made of triangles in a row. How many triangles can you see? (Count only the small ones.)', art: truss(5),
       template: '{0} triangles', blanks: [{ answer: 5 }], hint: 'Count them one by one from the left.', solution: ['There are <b>5</b> small triangles in a row.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Aisyah makes <b>3</b> separate triangle frames. How many sticks does she use?', template: '{0} sticks', blanks: [{ answer: 9 }],
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Mai makes <b>3</b> separate triangle frames. How many sticks does she use?', template: '{0} sticks', blanks: [{ answer: 9 }],
       hint: '3 sticks for each triangle.', solution: ['3 + 3 + 3 = <b>9</b> sticks.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Wei Ming makes a row of <b>3</b> triangles that <b>share</b> sides, like the bridge. Each new triangle needs only <b>2</b> more sticks. How many sticks does he use?',
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Minh makes a row of <b>3</b> triangles that <b>share</b> sides, like the bridge. Each new triangle needs only <b>2</b> more sticks. How many sticks does he use?',
       art: truss(3), template: '{0} sticks', blanks: [{ answer: 7 }], hint: 'The first triangle needs 3 sticks.', solution: ['First triangle: 3 sticks. Each of the next 2 triangles: 2 sticks.', '3 + 2 + 2 = <b>7</b> sticks.'] },
     { id: 'h', level: 3, type: 'mcq', prompt: 'Which of these is <b>not</b> held firm by triangles?', options: ['a crane arm made of criss-cross bars', 'a roof frame', 'a folding chair with no cross-bar', 'a bicycle frame'], answer: 2,
       hint: 'Which one has no slanted bar?', solution: ['Cranes, roofs and bicycle frames are built from triangles.', '<b>A folding chair with no cross-bar</b> can fold flat because it has no triangle bracing.'] },
   ],
-  adult: '<b>About this page:</b> a triangle is rigid because three side lengths fix one shape; a quadrilateral with hinged corners is not. Engineers add diagonal braces to make triangles.<br><b>KSSR link:</b> KSSR Mathematics Year 1 (Space: triangles, squares, rectangles); rigidity is Enrichment (KBAT).<br><b>Tip:</b> build frames from straws and pipe cleaners or ice-cream sticks and split pins, and test them.',
+  adult: '<b>About this page:</b> a triangle is rigid because three side lengths fix one shape; a quadrilateral with hinged corners is not. Engineers add diagonal braces to make triangles.<br><b>GDPT 2018 link:</b> triangles, squares and rectangles are Grade 1 shapes in the GDPT 2018 programme; rigidity is Enrichment. Long Biên Bridge in Hà Nội and many Vietnamese railway bridges are good real examples of triangle frames.<br><b>Tip:</b> build frames from straws and pipe cleaners or ice-cream sticks and split pins, and test them.',
 };
 
 export default { p1t11: t11, p1t12: t12, p1t13: t13, p1t14: t14, p1t15: t15, p1L2: L2, p1L3: L3 };

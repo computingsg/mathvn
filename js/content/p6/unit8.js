@@ -1,4 +1,4 @@
-// P6 Unit 8 · Think About the Extremes — original content, Malaysian context.
+// P6 Unit 8 · Think About the Extremes — original content, Vietnamese context.
 // Topic: biggest and smallest (fixed sum → product largest when close; fixed product → sum smallest when close).
 import { svg, T, INK } from './draw.js';
 
@@ -20,10 +20,8 @@ const t21 = {
   title: 'Biggest and Smallest',
   intro: 'What is the biggest area you can fence with a fixed length? Which split of a number gives the largest product? Look at the <b>extremes</b>: when two numbers have a fixed <b>sum</b>, their product is biggest when they are <b>as close as possible</b>; when they have a fixed <b>product</b>, their sum is smallest when they are close and biggest when they are far apart.',
   skills: ['Fixed sum, biggest product', 'Fixed product, smallest sum', 'Arranging digits'],
-  img: { src: 'img/p6/t21-banner.webp', alt: 'At a community farm beside a block of flats in a taman, an uncle and three children peg out a square chicken run with posts and string while hens peck around them.' },
   explore: {
-    setup: 'Uncle Ravi has <b>36 m</b> of fencing for a rectangular chicken run at the community farm in their taman in Ipoh. The sides must be whole numbers of metres. Which rectangle gives the chickens the <b>most</b> space?',
-    img: { src: 'img/p6/t21-explore.webp', alt: 'Arjun and Aisyah kneel on the grass tying ropes to wooden pegs, laying out one long thin rectangle and one square, while chickens watch.' },
+    setup: 'Uncle Ba has <b>36 m</b> of fencing for a rectangular chicken run in his garden in a village in Bắc Ninh. The sides must be whole numbers of metres. Which rectangle gives the chickens the <b>most</b> space?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'The perimeter is 36 m, so length + width = 18 m. Let\'s try some.' },
       { who: 'aisyah', text: '17 × 1 = 17 m². 14 × 4 = 56 m². 12 × 6 = 72 m². 10 × 8 = 80 m². 9 × 9 = <b>81 m²</b>!',
@@ -78,7 +76,7 @@ const t21 = {
       hint: 'A part of 1 never helps. A part of 4 or more can be split into 2 + 2 or 2 + 3 without making the product smaller. So use lots of 3s.',
       solution: ['Try: 5 × 5 = 25; 2 × 2 × 2 × 2 × 2 = 32; 3 × 3 × 4 = 36; 3 × 3 × 2 × 2 = 36.', 'Largest product: <b>36</b> (using 3 + 3 + 4 or 3 + 3 + 2 + 2)'] },
   ],
-  adult: '<b>KSSR link:</b> <b>Enrichment (KBAT)</b>: beyond the KSSR Year 6 content, using Year 4–6 factors, perimeter and area, volume of cuboids and average (purata). The "close numbers" principle is an early taste of optimisation (formally, the AM–GM inequality, met in STPM or competition maths). Question e uses worst-case thinking (kes terburuk), which is not in KSSR.<br><b>Common mistakes:</b> checking only a few cases instead of seeing the pattern; in digit problems, forgetting to keep the two numbers close after placing the big digits; in "be sure" questions, using the lucky case instead of the unluckiest one.<br><b>Tip:</b> make a table and let pupils see the products rise and then fall as the numbers move apart.',
+  adult: '<b>GDPT 2018 link:</b> <b>Enrichment</b>: beyond the GDPT 2018 Grade 6 content, using factors (Grade 6), perimeter and area of rectangles, volume of cuboids (Grade 5) and averages (trung bình cộng, Grade 4). The "close numbers" principle is an early taste of optimisation (formally, the AM–GM inequality, known in Vietnam as the Cauchy inequality, bất đẳng thức Cô-si, met in lower secondary enrichment and upper secondary). Question e uses worst-case thinking (trường hợp xấu nhất), which is not in the programme.<br><b>Common mistakes:</b> checking only a few cases instead of seeing the pattern; in digit problems, forgetting to keep the two numbers close after placing the big digits; in "be sure" questions, using the lucky case instead of the unluckiest one.<br><b>Tip:</b> make a table and let pupils see the products rise and then fall as the numbers move apart.',
 };
 
 export default { p6t21: t21 };

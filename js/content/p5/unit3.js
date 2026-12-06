@@ -1,4 +1,4 @@
-// P5 Unit 3 · Seeing Shapes — original content, Malaysian context. All diagrams are drawn to scale from the numbers.
+// P5 Unit 3 · Seeing Shapes — original content, Vietnamese context. All diagrams are drawn to scale from the numbers.
 import * as A from '../../art.js';
 import { fig, isoCubes, cubeSurface, box, T, INK, svg } from './draw.js';
 const { kid, leo } = A;
@@ -28,8 +28,8 @@ const t09 = {
   intro: 'Strange shapes are easy when you <b>cut</b> them into pieces you know, or <b>fill</b> them up into a bigger shape and take away the extra. Become a shape surgeon!',
   skills: ['Cutting', 'Filling up', 'Composite figures'],
   explore: {
-    img: { src: 'img/p5/t09-explore.webp', alt: 'A grandfather and two children building a rectangular planter in a triangular corner of a community garden' },
-    setup: 'At the community garden, Uncle Lim has a plot shaped like a <b>right-angled triangle</b>. He builds a rectangular planter in the right-angled corner so that its far corner just touches the slanted fence. The fence leaves a gap of <b>3 m</b> above the planter and <b>5 m</b> beside it. What is the area of the planter?',
+    img: { src: 'img/p5/t09-explore.webp', alt: 'A grandfather and two children building a rectangular planter in a triangular corner of a community garden beside apartment blocks' },
+    setup: 'At the community garden of their apartment block in Hà Nội, Grandpa Tư has a plot shaped like a <b>right-angled triangle</b>. He builds a rectangular planter in the right-angled corner so that its far corner just touches the slanted fence. The fence leaves a gap of <b>3 m</b> above the planter and <b>5 m</b> beside it. What is the area of the planter?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'We don\'t know the length or the width of the planter at all! How can we find its area?', art: () => triRect(3, 5) },
       { who: 'leo', text: 'Let\'s <b>fill up</b> the triangle into a rectangle by drawing a copy of it on the other side of the fence. The slanted fence is now a <b>diagonal</b>, and a diagonal cuts a rectangle into two equal halves.', art: () => triRect(3, 5, { showOther: true }) },
@@ -45,7 +45,7 @@ const t09 = {
     { title: 'Look for hidden lengths', text: 'A 45° angle in a right-angled triangle means the two shorter sides are equal. Opposite sides of a rectangle are equal.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'The floor plan of Mei Ling\'s apartment living and dining area is shown below. All corners are right angles. What is its area?',
+    { id: 'a', level: 1, type: 'blanks', prompt: 'The floor plan of Linh\'s apartment living and dining area is shown below. All corners are right angles. What is its area?',
       art: fig({ scale: 22, label: 'L-shaped floor plan' }).poly([[0, 0], [10, 0], [10, 5], [6, 5], [6, 8], [0, 8]], { fill: SKY }).len([10, 0], [0, 0], '10 m').len([0, 0], [0, 8], '8 m', { off: 16 }).len([10, 5], [10, 0], '5 m', { off: 14 }).len([6, 5], [10, 5], '4 m', { off: 14 }).render(),
       template: '{0} m²', blanks: [{ answer: 68 }],
       hint: 'Fill it up into a 10 m by 8 m rectangle, then take away the missing corner. How long are the sides of the missing corner?',
@@ -55,17 +55,17 @@ const t09 = {
       template: '{0} m²', blanks: [{ answer: 54 }],
       hint: 'After moving the triangle, the shape is a rectangle. What are its length and width?',
       solution: ['Moving the triangle makes a rectangle 9 m long and 6 m wide.', 'Area = 9 × 6 = <b>54 m²</b>.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'The side of a concrete staircase at the taman playground looks like this. Each step is <b>2 m</b> deep and <b>2 m</b> high. What is the area of the shaded side?',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'The side of a concrete staircase at the apartment block\'s playground looks like this. Each step is <b>2 m</b> deep and <b>2 m</b> high. What is the area of the shaded side?',
       art: fig({ scale: 22, label: 'Three steps, each 2 m by 2 m' }).poly([[0, 0], [6, 0], [6, 6], [4, 6], [4, 4], [2, 4], [2, 2], [0, 2]], { fill: '#ffe3b3' }).len([6, 0], [0, 0], '6 m').len([6, 0], [6, 6], '6 m', { off: -18 }).render(),
       template: '{0} m²', blanks: [{ answer: 24 }],
       hint: 'Cut it into three tall strips, each 2 m wide. Or fill it up into a 6 m by 6 m square and take away the missing steps.',
       solution: ['Cut into strips 2 m wide: heights 2 m, 4 m and 6 m.', '2 × 2 + 2 × 4 + 2 × 6 = 4 + 8 + 12 = <b>24 m²</b>.', '(Fill check: 6 × 6 = 36, missing pieces 2 × 2 + 2 × 4 = 12, so 36 − 12 = 24 ✓)'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Like Uncle Lim\'s planter: a rectangle sits in the corner of a right-angled triangle, with its far corner on the slanted side. The gaps are <b>4 m</b> and <b>6 m</b>. What is the area of the rectangle?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Like Grandpa Tư\'s planter: a rectangle sits in the corner of a right-angled triangle, with its far corner on the slanted side. The gaps are <b>4 m</b> and <b>6 m</b>. What is the area of the rectangle?',
       art: triRect(4, 6, { s: 15 }),
       template: '{0} m²', blanks: [{ answer: 24 }],
       hint: 'Fill up the triangle into a rectangle. Which other rectangle has the same area as the shaded one?',
       solution: ['Filling up the triangle makes the slanted side a diagonal of a big rectangle.', 'The shaded rectangle has the same area as the rectangle in the opposite corner, which is 4 m by 6 m.', 'Area = 4 × 6 = <b>24 m²</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Hafiz makes a <b>wau</b> (a Malay kite). Its body is a kite shape whose two diagonals are <b>60 cm</b> and <b>40 cm</b> long and cross at right angles. What is its area?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Hùng makes a kite (<b>diều</b>) for the village kite festival. Its body is a kite shape whose two diagonals are <b>60 cm</b> and <b>40 cm</b> long and cross at right angles. What is its area?',
       art: fig({ scale: 4, label: 'Kite shape with diagonals 60 cm and 40 cm inside a rectangle' }).rect(0, 0, 40, 60, { fill: '#fff', dash: '6 5', sw: 2 }).poly([[20, 60], [40, 40], [20, 0], [0, 40]], { fill: '#ffc94a' }).line([20, 0], [20, 60], { sw: 1.8, dash: '4 4' }).line([0, 40], [40, 40], { sw: 1.8, dash: '4 4' }).len([0, 0], [0, 60], '60 cm', { off: 20 }).len([40, 0], [0, 0], '40 cm').render(),
       template: '{0} cm²', blanks: [{ answer: 1200 }],
       hint: 'Draw a rectangle around the kite. Each of the four small rectangles is cut in half by the kite.',
@@ -95,7 +95,7 @@ const t09 = {
       hint: 'Cut each big triangle into small equal triangles. In picture ①, the big triangle is 4 small triangles and the square is 2 of them. In picture ②, the big triangle is 9 small triangles and the square is 4 of them.',
       solution: ['Picture ①: the square is 2 of the 4 equal small triangles, so the big triangle = 36 × 2 = 72 cm².', 'Picture ②: the big triangle can be cut into 9 equal small triangles, and the square is 4 of them.', 'Each small triangle = 72 ÷ 9 = 8 cm², so square ② = 4 × 8 = <b>32 cm²</b>.'] },
   ],
-  adult: '<b>KSSR link:</b> within KSSR Mathematics Years 4 and 5 (Measurement and Geometry: perimeter and area of squares, rectangles, triangles and composite 2D shapes). Moving pieces to keep area unchanged and the "corner rectangle" fact are <b>Enrichment (KBAT)</b>. Every diagram here is drawn to scale.<br><b>Common mistakes:</b> forgetting to subtract (fill method), using a slanted side as the height of a triangle, missing the hidden equal sides that a 45° angle gives.<br><b>Tip:</b> ask "cut or fill: which needs fewer pieces?" before calculating. Grid problems like question h are a great way to see why the fill method works.',
+  adult: '<b>GDPT 2018 link:</b> within the GDPT 2018 programme, Geometry and measurement (area of rectangles and squares in Grade 3; area of triangles and trapeziums in Grade 5; composite shapes). Moving pieces to keep the area unchanged and the "corner rectangle" fact are <b>Enrichment</b>, typical of Vietnamese "Toán nâng cao" books. Every diagram here is drawn to scale.<br><b>Common mistakes:</b> forgetting to subtract (fill method), using a slanted side as the height of a triangle, missing the hidden equal sides that a 45° angle gives.<br><b>Tip:</b> ask "cut or fill: which needs fewer pieces?" before calculating. Grid problems like question h are a great way to see why the fill method works.',
 };
 
 /* ===================== Topic 10: Same Area, New Shape ===================== */
@@ -120,10 +120,8 @@ const t10 = {
   title: 'Same Area, New Shape',
   intro: 'Slide the tip of a triangle along a line parallel to its base and its area <b>never changes</b>! Use this magic to find areas that look impossible.',
   skills: ['Same base, same height', 'Parallel lines', 'Half of a rectangle'],
-  img: { src: 'img/p5/t10-banner.webp', alt: 'The ground floor of a block of flats decorated with strings of colourful triangular bunting' },
   explore: {
-    img: { src: 'img/p5/t10-explore.webp', alt: 'Two pupils holding up triangular flags they made for Deepavali in a classroom' },
-    setup: 'For Deepavali, Priya\'s class is making triangular bunting. Every flag must be sewn onto the same string, so every flag\'s base lies along the bottom line, and every tip just touches the same <b>dotted line</b>, which is parallel to it.',
+    setup: 'For the Mid-Autumn Festival (Tết Trung Thu), H\'Linh\'s class is making triangular bunting. Every flag must be sewn onto the same string, so every flag\'s base lies along the bottom line, and every tip just touches the same <b>dotted line</b>, which is parallel to it.',
     steps: [
       { who: 'arjun', mood: 'think', text: 'Flag A is a fat triangle and flag B leans over a lot. Surely B uses more cloth?', art: () => parallelFlags() },
       { who: 'leo', text: 'Area of a triangle = base × height ÷ 2. A and B have the <b>same base (4 cm)</b>, and since both tips are on the dotted line, which is <b>parallel</b> to the base, they have the <b>same height (3 cm)</b>. So A and B have exactly the same area: 4 × 3 ÷ 2 = 6 cm².' },
@@ -160,7 +158,7 @@ const t10 = {
       template: '{0} cm²', blanks: [{ answer: 32 }],
       hint: 'Slide the tip of the triangle along the diagonal of the small square, which is parallel to the triangle\'s long side.',
       solution: ['The small square\'s diagonal is parallel to the big square\'s diagonal, which is the triangle\'s long side.', 'Slide the tip down to the bottom corner: the triangle becomes half the big square.', 'Area = 8 × 8 ÷ 2 = <b>32 cm²</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Jun Hao wants a triangular flag with the same area as one whose base is <b>30 cm</b> and height is <b>40 cm</b>. His new flag has a base of <b>24 cm</b>. How tall must it be?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Tuấn wants a triangular flag with the same area as one whose base is <b>30 cm</b> and height is <b>40 cm</b>. His new flag has a base of <b>24 cm</b>. How tall must it be?',
       template: '{0} cm', blanks: [{ answer: 50 }],
       hint: 'Find the area of the first flag. Then base × height ÷ 2 must give the same area.',
       solution: ['Area = 30 × 40 ÷ 2 = 600 cm².', '24 × height ÷ 2 = 600, so 24 × height = 1200.', 'Height = <b>50 cm</b>.'] },
@@ -185,7 +183,7 @@ const t10 = {
       hint: 'Compare triangles ABC and DBC: same base BC, and A and D are on a line parallel to BC. Then take away the shared part OBC.',
       solution: ['Triangles ABC and DBC have the same base BC and the same height (AD ∥ BC), so they have equal areas.', 'Both contain triangle OBC. Take it away from each: ABO and DCO are left.', 'So DCO = ABO = <b>9 cm²</b>. (These two equal side triangles are called the "butterfly wings" of a trapezium.)'] },
   ],
-  adult: '<b>KSSR link:</b> the area of a triangle (base × height ÷ 2) is within KSSR Mathematics Years 4 and 5 (Measurement and Geometry: perimeter and area). Using parallel lines to move a vertex while keeping area is <b>Enrichment (KBAT)</b> (it becomes a key idea in secondary-school geometry).<br><b>Common mistakes:</b> measuring a slanted side as the height; thinking a "leaning" triangle is bigger; forgetting that two heights can add up to a known width (question g).<br><b>Tip:</b> use a ruler on paper and slide its tip along a parallel line. Children can trace triangles and cut them to see that the areas match.',
+  adult: '<b>GDPT 2018 link:</b> the area of a triangle (base × height ÷ 2) and of a trapezium is within the GDPT 2018 Grade 5 programme (Geometry and measurement); parallel lines come in Grade 4. Using parallel lines to move a vertex while keeping the area is <b>Enrichment</b> (a classic of Vietnamese olympiad practice, and a key idea in lower-secondary geometry).<br><b>Common mistakes:</b> measuring a slanted side as the height; thinking a "leaning" triangle is bigger; forgetting that two heights can add up to a known width (question g).<br><b>Tip:</b> use a ruler on paper and slide its tip along a parallel line. Children can trace triangles and cut them to see that the areas match.',
 };
 
 /* ===================== Topic 11: Surface Area Shortcuts ===================== */
@@ -199,8 +197,7 @@ const t11 = {
   intro: 'How much paint does a stack of cubes need? Instead of counting every little square, look at it from the <b>front</b>, the <b>top</b> and the <b>side</b>!',
   skills: ['Surface area', 'Three views', 'Hidden faces'],
   explore: {
-    img: { src: 'img/p5/t11-explore.webp', alt: 'Pupils building towers from wooden cubes and painting the outside faces' },
-    setup: 'For the school art corner, Aisyah glues <b>6 cubes</b> (each 1 cm) into a staircase standing on the table. She wants to paint <b>every outside face</b>, including the bottom. How many square centimetres must she paint?',
+    setup: 'For the school art corner, Mai glues <b>6 cubes</b> (each 1 cm) into a staircase standing on the table. She wants to paint <b>every outside face</b>, including the bottom. How many square centimetres must she paint?',
     steps: [
       { who: 'aisyah', mood: 'think', text: '6 cubes have 6 × 6 = 36 faces, but where cubes touch, the faces are hidden. Counting them one by one is confusing!', art: () => isoCubes(stair3, { label: 'Staircase of 6 cubes' }) },
       { who: 'leo', text: 'Look from <b>three directions</b>. From the <b>front</b> you see 6 squares (the staircase shape). From the <b>top</b> you see 3 squares. From the <b>side</b> you see 3 squares.' },
@@ -230,7 +227,7 @@ const t11 = {
       options: ['It gets bigger.', 'It gets smaller.', 'It stays the same.'], answer: 2,
       hint: 'Count the faces that disappear and the new faces that appear inside the notch.',
       solution: 'Three 2 × 2 faces are removed from the outside, but three new 2 × 2 faces appear inside the notch. The surface area <b>stays the same</b> (216 cm²).' },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Aisyah\'s staircase is made of 6 cubes, but now each cube has <b>2 cm</b> edges. What is its surface area?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Mai\'s staircase is made of 6 cubes, but now each cube has <b>2 cm</b> edges. What is its surface area?',
       art: isoCubes(stair3, { label: 'Staircase of 6 cubes' }),
       template: '{0} cm²', blanks: [{ answer: 96 }],
       hint: 'It still has 24 square faces showing. What is the area of each face now?',
@@ -258,7 +255,7 @@ const t11 = {
       hint: 'Removing a face-centre cube loses 1 square but opens a hole. Once the centre cube is also gone, the holes join up into a tunnel.',
       solution: ['Start: 6 × 9 = 54 squares.', 'Each face loses its centre square: 54 − 6 = 48.', 'Inside, the 12 cubes along the middle of the edges each show new faces into the tunnel: each edge-middle cube now shows 2 extra faces, so 12 × 2 = 24.', 'Total = 48 + 24 = <b>72 cm²</b>.'] },
   ],
-  adult: '<b>KSSR link:</b> volume of cubes and cuboids is in KSSR Years 4 and 5 and nets of 3D shapes in Year 6; <b>surface area</b> is not in primary KSSR (it is taught in Form 2), so this topic is <b>Enrichment (KBAT)</b>. Every stack is drawn from the same data the answers are checked against.<br><b>Common mistakes:</b> forgetting the bottom; using the three-views shortcut on shapes with dents; forgetting that a hole adds inside walls.<br><b>Tip:</b> build the stacks with real cubes (Lego or multilink) and stick paper squares on the faces to count them.',
+  adult: '<b>GDPT 2018 link:</b> the surface area (diện tích xung quanh and diện tích toàn phần) and volume of cubes and cuboids are within the GDPT 2018 Grade 5 programme. The three-views shortcut, notches, pits and holes go beyond it, so those questions are <b>Enrichment</b>. Every stack is drawn from the same data the answers are checked against.<br><b>Common mistakes:</b> forgetting the bottom; using the three-views shortcut on shapes with dents; forgetting that a hole adds inside walls.<br><b>Tip:</b> build the stacks with real cubes (Lego or multilink) and stick paper squares on the faces to count them.',
 };
 
 /* ===================== Maths in Life 1: Packing with the Least Material ===================== */
@@ -267,10 +264,9 @@ const L1 = {
   title: 'Maths in Life: Packing with the Least Material',
   intro: 'Delivery riders, shops and families all wrap parcels. Stack the boxes the smart way and you save paper, tape and money, and help the environment too!',
   skills: ['Surface area', 'Comparing arrangements', 'Real-life saving'],
-  img: { src: 'img/p5/l1-banner.webp', alt: 'A delivery rider stacking parcels on a trolley at the lift lobby of a block of flats with two children helping' },
   explore: {
-    img: { src: 'img/p5/l1-explore.webp', alt: 'A boy and his mother wrapping three stacked gift boxes in brown paper' },
-    setup: 'Ravi is sending three identical gift boxes to his cousins in Kuching. Each box is <b>8 cm × 5 cm × 2 cm</b>. He will stack them into one block and wrap it in brown paper. Which way uses the <b>least</b> paper?',
+    img: { src: 'img/p5/l1-explore.webp', alt: 'A boy and his mother wrapping three stacked gift boxes in brown paper at home' },
+    setup: 'Y Khoa is sending three identical gift boxes to his cousins in Đà Nẵng. Each box is <b>8 cm × 5 cm × 2 cm</b>. He will stack them into one block and wrap it in brown paper. Which way uses the <b>least</b> paper?',
     steps: [
       { who: 'arjun', text: 'There are three ways to stack them: on the 8 × 5 faces, on the 8 × 2 faces, or on the 5 × 2 faces.', art: () => `<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:end">${box(8, 5, 6, { s: 9, label: '8 by 5 by 6 block', maxw: 200 })}${box(8, 15, 2, { s: 9, label: '8 by 15 by 2 block', maxw: 230 })}${box(24, 5, 2, { s: 7, label: '24 by 5 by 2 block', maxw: 260 })}</div>` },
       { who: 'leo', text: 'Work out each block\'s surface area = 2 × (l × w + w × h + l × h):',
@@ -283,10 +279,10 @@ const L1 = {
     { title: 'Hide the big faces', text: 'Every pair of faces that touch disappears from the outside. Make the biggest faces touch.' },
     { title: 'Aim for a cube', text: 'For the same volume, the block closest to a cube has the smallest surface area.' },
     { title: 'Check every way', text: 'With only a few boxes, list every arrangement and work out each surface area. Then choose.' },
-    { title: 'Less paper, less waste', text: 'Smart packing saves material and money, and cuts down on waste: good for keeping Malaysia clean and green.' },
+    { title: 'Less paper, less waste', text: 'Smart packing saves material and money, and cuts down on waste: good for keeping Vietnam clean and green.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'Two boxes of pineapple tarts, each <b>6 cm × 4 cm × 2 cm</b>, are stacked into one parcel using the least paper. What is the surface area of the parcel?',
+    { id: 'a', level: 1, type: 'blanks', prompt: 'Two boxes of mooncakes (bánh trung thu), each <b>6 cm × 4 cm × 2 cm</b>, are stacked into one parcel using the least paper. What is the surface area of the parcel?',
       template: '{0} cm²', blanks: [{ answer: 128 }],
       hint: 'Stack them on their biggest faces (6 × 4). The parcel becomes 6 × 4 × 4.',
       solution: ['Biggest faces together: the parcel is 6 × 4 × 4.', '2 × (24 + 16 + 24) = <b>128 cm²</b>.', '(Other ways: 12 × 4 × 2 gives 160 cm², 6 × 8 × 2 gives 152 cm².)'] },
@@ -294,7 +290,7 @@ const L1 = {
       options: ['The smallest faces', 'The biggest faces', 'It does not matter'], answer: 1,
       hint: 'Faces that touch are hidden. Do you want to hide a lot of area or a little?',
       solution: 'Touching faces are hidden, so hide as much area as possible: put the <b>biggest faces</b> together.' },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Ravi wraps the three 8 × 5 × 2 boxes <b>separately</b> instead. How much more paper (surface area) does that need than the best stack (236 cm²)?',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Y Khoa wraps the three 8 × 5 × 2 boxes <b>separately</b> instead. How much more paper (surface area) does that need than the best stack (236 cm²)?',
       template: '{0} cm² more', blanks: [{ answer: 160 }],
       hint: 'Find the surface area of one box, then multiply by 3.',
       solution: ['One box: 2 × (40 + 10 + 16) = 132 cm².', 'Three boxes: 396 cm².', '396 − 236 = <b>160 cm²</b> more.'] },
@@ -306,7 +302,7 @@ const L1 = {
       template: '{0} cm²', blanks: [{ answer: 198 }],
       hint: '6 cubes can be 1 × 1 × 6 or 1 × 2 × 3 (in cubes). Remember each cube is 3 cm long.',
       solution: ['1 × 1 × 6 cubes: 3 × 3 × 18 cm → 2 × (9 + 54 + 54) = 234 cm².', '1 × 2 × 3 cubes: 3 × 6 × 9 cm → 2 × (18 + 54 + 27) = <b>198 cm²</b>.'] },
-    { id: 'f', level: 3, type: 'blanks', prompt: 'A shop packs <b>8</b> boxes of kuih, each <b>6 cm × 4 cm × 2 cm</b>, into one cuboid carton (all boxes facing the same way). What is the <b>least</b> possible surface area of the carton?',
+    { id: 'f', level: 3, type: 'blanks', prompt: 'A bakery in Sóc Trăng packs <b>8</b> boxes of bánh pía, each <b>6 cm × 4 cm × 2 cm</b>, into one cuboid carton (all boxes facing the same way). What is the <b>least</b> possible surface area of the carton?',
       template: '{0} cm²', blanks: [{ answer: 320 }],
       hint: 'Aim for a block close to a cube. Stacking 4 boxes on their 6 × 4 faces gives 6 × 4 × 8. What happens if you put two of those stacks side by side?',
       solution: ['The total volume is 8 × 48 = 384 cm³, so a "cube-like" block has sides near 7 cm.', 'Stack 4 boxes on their big faces: 6 × 4 × 8. Put two stacks side by side along the 4 cm side: 6 × 8 × 8.', 'Surface = 2 × (48 + 64 + 48) = <b>320 cm²</b>.', 'Other blocks are bigger, e.g. 12 × 8 × 4 gives 352 cm² and 6 × 16 × 4 gives 368 cm².'] },
@@ -315,7 +311,7 @@ const L1 = {
       hint: 'A row of 4 is long and thin. Try a 2-by-2 arrangement: stack 2 boxes on their biggest faces, then put two stacks side by side along the shortest side.',
       solution: ['Stack 2 boxes on their 10 × 6 faces: 10 × 6 × 8. Put two stacks side by side along the 6 cm side: 10 × 12 × 8.', 'Surface = 2 × (120 + 96 + 80) = <b>592 cm²</b>.', 'Compare: a single stack of 4 (10 × 6 × 16) gives 2 × (60 + 96 + 160) = 632 cm², and other arrangements are bigger still.'] },
   ],
-  adult: '<b>About this page:</b> a real-life use of surface area. Couriers and e-commerce warehouses choose box sizes to reduce material; the "aim for a cube" idea is the same reason many cartons are nearly cube-shaped. <b>KSSR link:</b> cuboids and volume (KSSR Year 5, Measurement and Geometry); surface area is not in primary KSSR (Form 2), so this is <b>Enrichment (KBAT)</b>.<br><b>Discussion:</b> bring three cereal or tissue boxes and test the arrangements with wrapping paper or newspaper.',
+  adult: '<b>About this page:</b> a real-life use of surface area. Couriers and e-commerce warehouses choose box sizes to reduce material; the "aim for a cube" idea is the same reason many cartons are nearly cube-shaped. <b>GDPT 2018 link:</b> surface area of cuboids and cubes is within the GDPT 2018 Grade 5 programme (Geometry and measurement); comparing every arrangement to find the least surface area is <b>Enrichment</b>.<br><b>Discussion:</b> bring three cereal or tissue boxes and test the arrangements with wrapping paper or newspaper.',
 };
 
 export default { p5t09: t09, p5t10: t10, p5t11: t11, p5L1: L1 };

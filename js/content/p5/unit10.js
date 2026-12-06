@@ -1,4 +1,4 @@
-// P5 Unit 10 · Multiplication Principle (colouring maps) — original content, Malaysian context.
+// P5 Unit 10 · Multiplication Principle (colouring maps) — original content, Vietnamese context.
 import { fig, T, INK, svg } from './draw.js';
 
 const PALE = '#fffaf0';
@@ -49,7 +49,7 @@ const t24 = {
   img: { src: 'img/p5/t24-banner.webp', alt: 'Pupils colouring a large map with crayons at a table' },
   explore: {
     img: { src: 'img/p5/t24-explore.webp', alt: 'Pupils and their teacher by four flower beds, each with flowers of a different colour' },
-    setup: 'The Green Club (Kelab Pencinta Alam) is planting the school garden in a gotong-royong morning. It has four beds, A, B, C and D. Beds that share a border must have <b>different</b> flower colours. There are <b>4</b> colours to choose from. In how many ways can the club choose the colours?',
+    setup: 'The school\'s Green Club is planting the school garden on a Young Pioneers\' volunteer morning. It has four beds, A, B, C and D. Beds that share a border must have <b>different</b> flower colours. There are <b>4</b> colours to choose from. In how many ways can the club choose the colours?',
     art: garden,
     steps: [
       { who: 'chloe', mood: 'think', text: 'Which bed should I start with?' },
@@ -78,7 +78,7 @@ const t24 = {
       art: stripes(4), template: '{0} ways', blanks: [{ answer: 24 }],
       hint: 'The first locker has 3 choices. Each next one only has to differ from the one before.',
       solution: '3 × 2 × 2 × 2 = <b>24</b> ways.' },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Priya paints the 4 sides of a picture frame. Sides that meet at a corner must be different colours. She has <b>4</b> colours. How many ways?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'H\'Hen paints the 4 sides of a picture frame. Sides that meet at a corner must be different colours. She has <b>4</b> colours. How many ways?',
       art: frame(), template: '{0} ways', blanks: [{ answer: 84 }],
       hint: 'Top and bottom don\'t touch. Split into two cases: top and bottom the SAME colour, or DIFFERENT.',
       solution: ['Top: 4 choices.', 'Case 1, bottom = top: 1 way. Then left and right each avoid one colour: 3 × 3 = 9. Total 4 × 1 × 9 = 36.', 'Case 2, bottom ≠ top: 3 ways. Then left and right each avoid two colours: 2 × 2 = 4. Total 4 × 3 × 4 = 48.', '36 + 48 = <b>84</b> ways.'] },
@@ -98,12 +98,12 @@ const t24 = {
       art: blocks([[0, 0, 1, 1, 'A'], [1, 0, 1, 1, 'B'], [1, 1, 1, 1, 'C'], [0, 1, 1, 1, 'D']], { label: 'A 2 by 2 box of compartments', maxw: 150 }), template: '{0} ways', blanks: [{ answer: 12 }],
       hint: 'Opposite corners don\'t touch. Exactly one pair of opposite corners must share a colour.',
       solution: ['If both pairs of opposite corners match, only 2 colours are used. Not allowed.', 'So one diagonal pair matches (2 choices of which pair) and gets one of 3 colours; the other two compartments get the 2 remaining colours in 2 orders.', '2 × 3 × 2 = <b>12</b> ways.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'A simple map of a new township in Kuantan shows five zones: West, North, North-East, East and Central. With <b>4</b> colours and touching regions different, how many ways can it be coloured?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'A simple map of a new urban area in Đà Nẵng shows five zones: West, North, North-East, East and Central. With <b>4</b> colours and touching regions different, how many ways can it be coloured?',
       art: sgMap(), template: '{0} ways', blanks: [{ answer: 96 }],
       hint: 'Central touches all four others. Colour it first, then go W, N, NE, E.',
       solution: ['C: 4. W (touches C): 3. N (touches C and W): 2. NE (touches C and N): 2. E (touches C and NE): 2.', '4 × 3 × 2 × 2 × 2 = <b>96</b> ways.'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): beyond the KSSR Year 5 content. The multiplication principle (counting choices step by step) is not taught formally in primary KSSR; it uses only Year 5 multiplication skills. Map colouring builds careful, step-by-step reasoning.<br><b>Common mistakes:</b> multiplying when a region might match an earlier non-neighbour (you must split into cases); forgetting the last region in a ring touches the first.<br><b>Fun fact:</b> mathematicians proved that <b>4 colours are always enough</b> for any flat map (the Four Colour Theorem, 1976, one of the first proofs to need a computer).',
+  adult: '<b>GDPT 2018 link:</b> Enrichment: beyond the GDPT 2018 Grade 5 programme. The multiplication principle (quy tắc nhân, counting choices step by step) is not taught formally in primary school; counting rules come in upper secondary (Grade 10). It uses only the multiplication skills of Grades 3 to 5. Map colouring builds careful, step-by-step reasoning.<br><b>Common mistakes:</b> multiplying when a region might match an earlier non-neighbour (you must split into cases); forgetting the last region in a ring touches the first.<br><b>Fun fact:</b> mathematicians proved that <b>4 colours are always enough</b> for any flat map (the Four Colour Theorem, 1976, one of the first proofs to need a computer).',
 };
 
 export default { p5t24: t24 };

@@ -67,7 +67,7 @@ assert sure_number(explore_bag, lambda s: s['S'] >= 2) == 9
 assert min_fullest(13, 12) == 2 and min_fullest(12, 4) == 3
 
 # ---------- practice ----------
-# a: 9 curry puffs in 4 boxes. Check which sentences hold for EVERY packing.
+# a: 9 bánh gối in 4 boxes. Check which sentences hold for EVERY packing.
 D = list(distributions(9, 4))
 statements = [
     lambda d: min(d) >= 2,          # every box has at least 2
@@ -99,12 +99,12 @@ scores = {sum(t) for t in product([1, 2, 3], repeat=3)}
 assert scores == set(range(3, 10))
 computed['t26/e'] = [len(scores), min_fullest(30, len(scores))]
 
-# f: smallest number of $2 notes in 12 ang baos so that EVERY packing has an ang bao with >= $10 (5 notes)
-assert 10 // 2 == 5
+# f: smallest number of 20,000-đồng notes in 12 lì xì envelopes so that EVERY packing has an envelope with >= 100,000 đồng (5 notes)
+assert 100000 // 20000 == 5
 f = next(n for n in range(1, 500) if not can_fill(n, 12, 4))
-# cross-check with a smaller full enumeration of the same idea: 3 ang baos, 5 notes needed -> 13
+# cross-check with a smaller full enumeration of the same idea: 3 envelopes, 5 notes needed -> 13
 assert next(n for n in range(1, 40) if all(max(x) >= 5 for x in distributions(n, 3))) == 13 == 3 * 4 + 1
-computed['t26/f'] = [5, f, f * 2]
+computed['t26/f'] = [100000 // 20000, f, f * 20000]   # amount in đồng
 
 # g: 8 orange, 6 lemon, 5 strawberry
 g_bag = {'O': 8, 'L': 6, 'S': 5}

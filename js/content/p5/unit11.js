@@ -1,4 +1,4 @@
-// P5 Unit 11 · Overlapping (inclusion and exclusion) — original content, Malaysian context.
+// P5 Unit 11 · Overlapping (inclusion and exclusion) — original content, Vietnamese context.
 import { fig, T, INK, svg } from './draw.js';
 
 const A_ = 'rgba(127,212,207,0.55)', B_ = 'rgba(255,143,177,0.55)', C_ = 'rgba(255,201,74,0.55)';
@@ -34,7 +34,7 @@ const t25 = {
   img: { src: 'img/p5/t25-banner.webp', alt: 'See-through coloured paper shapes overlapping on a table, with a ruler and scissors' },
   explore: {
     img: { src: 'img/p5/t25-explore.webp', alt: 'A boy placing overlapping paper cards while a girl measures with a ruler' },
-    setup: 'Arjun puts two cards on the table: one is <b>8 cm by 5 cm</b>, the other is a <b>6 cm by 6 cm</b> square. They overlap in a <b>3 cm by 2 cm</b> rectangle. How much of the table do the cards cover?',
+    setup: 'Y Đăm puts two cards on the table: one is <b>8 cm by 5 cm</b>, the other is a <b>6 cm by 6 cm</b> square. They overlap in a <b>3 cm by 2 cm</b> rectangle. How much of the table do the cards cover?',
     art: () => cards([[0, 0, 8, 5, A_, ''], [5, 3, 6, 6, B_, '']]),
     steps: [
       { who: 'arjun', mood: 'think', text: '8 × 5 = 40 and 6 × 6 = 36, so 76 cm²?' },
@@ -59,7 +59,7 @@ const t25 = {
       template: '{0} m²', blanks: [{ answer: 64 }],
       hint: 'The overlap must be taken away from BOTH shapes.',
       solution: ['Overlap: 2 × 2 = 4 m².', '(42 − 4) + (30 − 4) = 42 + 30 − 2 × 4 = <b>64 m²</b>.'] },
-    { id: 'c', level: 2, type: 'blanks', prompt: 'A school\'s marigold bed covers <b>50 m²</b> and its orchid bed covers <b>40 m²</b>. Where they overlap, both flowers grow together. The two beds cover <b>75 m²</b> of ground altogether. How big is the overlap?',
+    { id: 'c', level: 2, type: 'blanks', prompt: 'At a school in Đà Lạt, the marigold bed covers <b>50 m²</b> and its orchid bed covers <b>40 m²</b>. Where they overlap, both flowers grow together. The two beds cover <b>75 m²</b> of ground altogether. How big is the overlap?',
       template: '{0} m²', blanks: [{ answer: 15 }],
       hint: 'Covered = first + second − overlap.',
       solution: '50 + 40 − overlap = 75, so overlap = <b>15 m²</b>.' },
@@ -88,7 +88,7 @@ const t25 = {
       hint: 'A + B + C − (the three pair overlaps) + (the triple overlap).',
       solution: ['16 + 16 + 36 = 68.', '68 − (4 + 6 + 2) = 56.', 'The triple spot was added 3 times and taken away 3 times, so add it back: 56 + 1 = <b>57 cm²</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics Years 4 to 6 (Space: perimeter and area of squares, rectangles, triangles and composite shapes). Inclusion–exclusion itself is Enrichment (KBAT), and leads to sets and Venn diagrams in Form 1.<br><b>Common mistakes:</b> forgetting the overlap is counted twice; for "parts that don\'t overlap", taking the overlap away only once; with three shapes, forgetting to add the triple overlap back.<br><b>Tip:</b> cut overlapping paper shapes and let your child count squares on grid paper to see why the overlap is counted twice.',
+  adult: '<b>GDPT 2018 link:</b> uses area from the GDPT 2018 programme: rectangles and squares (Grade 3), triangles and trapeziums (Grade 5), and composite shapes. Inclusion–exclusion itself is Enrichment; it leads to sets (Grade 6) and to union and intersection of sets with Venn diagrams (sơ đồ Ven) in upper secondary (Grade 10).<br><b>Common mistakes:</b> forgetting the overlap is counted twice; for "parts that don\'t overlap", taking the overlap away only once; with three shapes, forgetting to add the triple overlap back.<br><b>Tip:</b> cut overlapping paper shapes and let your child count squares on grid paper to see why the overlap is counted twice.',
 };
 
 /* ===================== Maths in Life 3: How Many Kinds of Train Tickets? ===================== */
@@ -105,14 +105,13 @@ const l3 = {
   skills: ['Counting pairs', 'Overlapping trips', 'Real-life systems'],
   img: { src: 'img/p5/l3-banner.webp', alt: 'A train running along the coast past a city skyline' },
   explore: {
-    img: { src: 'img/p5/l3-explore.webp', alt: 'A family buying tickets from a friendly staff member at a station counter, with a train-line map behind' },
     setup: 'The (make-believe) <b>Coastal Scenic Train</b> runs one way from <b>A</b> Harbour to <b>D</b> Forest, stopping at <b>B</b> Bay and <b>C</b> Garden. A ticket shows where you get on and where you get off. How many kinds of ticket are there?',
     art: () => line(STNS),
     steps: [
       { who: 'weiming', text: 'From A there are 3 tickets: A→B, A→C, A→D. From B: B→C, B→D. From C: C→D. That is 3 + 2 + 1 = <b>6</b> kinds.' },
       { who: 'leo', text: 'Another way: choose 2 of the 4 stations. The earlier one is where you get on. 4 × 3 ÷ 2 = <b>6</b> pairs.' },
-      { who: 'aisyah', mood: 'think', text: 'Puan Rani buys A→B and Mr Koh buys B→D. Can they have the <b>same seat</b>?' },
-      { who: 'chloe', text: 'Yes! Their trips don\'t overlap: Puan Rani gets off at B just as Mr Koh gets on. But a ticket A→C overlaps both of them.' },
+      { who: 'aisyah', mood: 'think', text: 'Mrs Hoa buys A→B and Mr Tuấn buys B→D. Can they have the <b>same seat</b>?' },
+      { who: 'chloe', text: 'Yes! Their trips don\'t overlap: Mrs Hoa gets off at B just as Mr Tuấn gets on. But a ticket A→C overlaps both of them.' },
       { who: 'leo', mood: 'think', text: 'Real booking systems check which trips <b>overlap</b>. A seat is free for your trip only if nobody\'s trip on that seat overlaps yours. That\'s inclusion and exclusion at work!' },
     ],
   },
@@ -156,7 +155,7 @@ const l3 = {
       hint: 'n × (n − 1) ÷ 2 = 45. Try some numbers.',
       solution: ['n × (n − 1) = 90 = 10 × 9.', 'The line has <b>10</b> stations.'] },
   ],
-  adult: '<b>About this page:</b> the train is make-believe, but real seat-booking systems (for KTM ETS trains, express buses and flights) really do track which parts of a journey each seat is booked for, so one seat can be sold several times on one trip.<br><b>Syllabus link:</b> systematic listing and counting; the pairs formula n(n − 1) ÷ 2 is Enrichment (KBAT), beyond the KSSR Year 5 content (combinations come in secondary school).<br><b>Common mistakes:</b> counting A→B and B→A as one kind on a two-way line; thinking a seat is taken for the whole journey.',
+  adult: '<b>About this page:</b> the train is make-believe, but real seat-booking systems (for the North–South Thống Nhất trains, long-distance coaches and flights) really do track which parts of a journey each seat is booked for, so one seat can be sold several times on one trip.<br><b>Syllabus link:</b> systematic listing and counting; the pairs formula n(n − 1) ÷ 2 is Enrichment, beyond the GDPT 2018 Grade 5 programme (combinations come in upper secondary, Grade 10).<br><b>Common mistakes:</b> counting A→B and B→A as one kind on a two-way line; thinking a seat is taken for the whole journey.',
 };
 
 export default { p5t25: t25, p5L3: l3 };

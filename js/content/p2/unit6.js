@@ -1,4 +1,4 @@
-// P2 (Year 2) Unit 6 · Logical Thinking — original content, Malaysian context.
+// P2 (Grade 2) Unit 6 · Logical Thinking — original content, Vietnamese context.
 // Topics: missing digits in multiplication; missing digits in division; fill in the signs; number and shape patterns;
 // shapes that stand for numbers; Maths in Life: footprint detectives; the hundred birds rhyme.
 import { svg, T, INK } from './draw.js';
@@ -54,10 +54,10 @@ const t12 = {
   title: 'Missing Digits in Multiplication',
   intro: 'In a <b>digit puzzle</b>, some digits of a written sum are hidden. Find them one at a time. Start with the <b>ones</b>: the ones digit of the answer comes from the ones digits being multiplied. Then use the tens, and always <b>check</b> at the end.',
   skills: ['Start with the ones', 'Think about carrying', 'Check by multiplying'],
-  img: { src: 'img/p2/t12-banner.webp', alt: 'Two pupils do maths homework at a kitchen table with a plate of kuih lapis and onde-onde between them.' },
+  img: { src: 'img/p2/t12-banner.webp', alt: 'Two pupils do maths homework at a kitchen table with a plate of bánh da lợn (layered steamed cake) and bánh cam (sesame balls) between them.' },
   explore: {
-    setup: 'Wei Ming spilled kaya on his homework! In this multiplication, two digits are hidden. What are A and B?',
-    img: { src: 'img/p2/t12-explore.webp', alt: 'Wei Ming spreads his hands in dismay at green kaya smeared across his open exercise book, with kaya toast and a jar of kaya on a plate beside it.' },
+    setup: 'Minh spilled pandan jam on his homework! In this multiplication, two digits are hidden. What are A and B?',
+    img: { src: 'img/p2/t12-explore.webp', alt: 'Minh spreads his hands in dismay at green pandan jam smeared across his open exercise book, with toast and a jar of the jam on a plate beside it.' },
     art: () => column(['2A', '3', 'B9'], '×', { label: 'Column multiplication: 2 A times 3 equals B 9' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'A × 3 must end in 9. Which number times 3 ends in 9?' },
@@ -107,7 +107,7 @@ const t12 = {
       template: '{0}', blanks: [{ answer: 128 }], hint: 'Put the biggest digit as the number you multiply by? Try 32 × 4 and 42 × 3.',
       solution: ['42 × 3 = 126, 43 × 2 = 86, 32 × 4 = 128, 34 × 2 = 68, 23 × 4 = 92, 24 × 3 = 72.', 'The biggest is 32 × 4 = <b>128</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2</b> (Whole Numbers and Basic Operations: multiplication within 1 000), as KBAT enrichment: these puzzles use the 2, 3, 4 and 5 times tables and logical reasoning.<br><b>Common mistakes:</b> forgetting the carried digit; stopping at the first digit that fits without checking.<br><b>Tip:</b> write the times-table row next to the puzzle and look for the right ones digit.',
+  adult: '<b>Syllabus link:</b> Enrichment: the GDPT 2018 <b>Grade 2</b> programme has the 2 and 5 times tables; the 3 and 4 tables and multiplying a 2-digit number by a 1-digit number are <b>Grade 3</b>. Digit puzzles like these are classic Vietnamese enrichment (Toán nâng cao, Violympic) and train logical reasoning.<br><b>Common mistakes:</b> forgetting the carried digit; stopping at the first digit that fits without checking.<br><b>Tip:</b> write the times-table row next to the puzzle and look for the right ones digit.',
 };
 
 // ---------- t13 · Missing digits in division ----------
@@ -118,8 +118,7 @@ const t13 = {
   skills: ['Turn ÷ into ×', 'Try the times table', 'Check by dividing'],
   img: { src: 'img/p2/t13-banner.webp', alt: 'A teacher gestures at a blank whiteboard while her pupils sit at their desks, thinking hard.' },
   explore: {
-    setup: 'Aisyah\'s teacher, Cikgu Rohana, writes a puzzle on the board: <b>4A ÷ 3 = 1B</b>. A and B are digits. What could they be? There is more than one answer!',
-    img: { src: 'img/p2/t13-explore.webp', alt: 'Aisyah holds a marker and thinks while her teacher in a pink tudung points to the blank whiteboard.' },
+    setup: 'Mai\'s teacher, Ms Hạnh, writes a puzzle on the board: <b>4A ÷ 3 = 1B</b>. A and B are digits. What could they be? There is more than one answer!',
     steps: [
       { who: 'aisyah', mood: 'think', text: '4A is a number in the 40s. It must divide exactly by 3.' },
       { who: 'leo', mood: 'teach', text: 'Turn it round: <b>1B × 3 = 4A</b>. Which numbers from 10 to 19, times 3, land in the 40s?' },
@@ -152,10 +151,10 @@ const t13 = {
       template: '{0}', blanks: [{ answer: 92 }], hint: 'List 20 × 4, 21 × 4, 22 × 4, … and stop at 2 digits.', solution: ['20 × 4 = 80, 21 × 4 = 84, 22 × 4 = 88, 23 × 4 = 92, 24 × 4 = 96. 25 × 4 = 100 has 3 digits.', 'Only <b>92</b> ends in 2.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'Find the missing digits.',
       template: '□□ ÷ 5 = 9 &nbsp;&nbsp; □□ = {0}', blanks: [{ answer: 45 }], hint: '9 × 5.', solution: ['9 × 5 = <b>45</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Dayang thinks of a number. She divides it by <b>2</b>, then divides the answer by <b>5</b>, and gets <b>3</b>. What was her number?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Mỷ thinks of a number. She divides it by <b>2</b>, then divides the answer by <b>5</b>, and gets <b>3</b>. What was her number?',
       template: '{0}', blanks: [{ answer: 30 }], hint: 'Work backwards: 3 × 5, then × 2.', solution: ['3 × 5 = 15, then 15 × 2 = <b>30</b>.', 'Check: 30 ÷ 2 = 15, 15 ÷ 5 = 3 ✓'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2</b> (Whole Numbers and Basic Operations: multiplication and division within 1 000, and the link between × and ÷). Digit puzzles are KBAT enrichment.<br><b>Common mistakes:</b> multiplying when the missing number is the divisor (35 ÷ □ = 7); not checking every possible digit.<br><b>Tip:</b> turn every division puzzle into a multiplication first.',
+  adult: '<b>Syllabus link:</b> partly within the GDPT 2018 <b>Grade 2</b> programme (the meaning of × and ÷ and the link between them). Finding an unknown factor or dividend and dividing by 3 and 4 are <b>Grade 3</b> content; digit puzzles are enrichment.<br><b>Common mistakes:</b> multiplying when the missing number is the divisor (35 ÷ □ = 7); not checking every possible digit.<br><b>Tip:</b> turn every division puzzle into a multiplication first.',
 };
 
 // ---------- t14 · Fill in the signs ----------
@@ -166,8 +165,7 @@ const t14 = {
   skills: ['Look at the size of the answer', 'Try and adjust', 'Use the odd/even rule'],
   img: { src: 'img/p2/t14-banner.webp', alt: 'Four pupils sit cross-legged on a round rug playing a card game, with blank cards laid out between them.' },
   explore: {
-    setup: 'Arjun writes <b>1 2 3 4 5</b> on the whiteboard and asks: "Put + or − between the numbers to make <b>5</b>." How can it be done?',
-    img: { src: 'img/p2/t14-explore.webp', alt: 'Arjun stands at the whiteboard holding a marker and grins as Wei Ming, Aisyah and Dayang think hard at their table.' },
+    setup: 'Y Đăm writes <b>1 2 3 4 5</b> on the whiteboard and asks: "Put + or − between the numbers to make <b>5</b>." How can it be done?',
     steps: [
       { who: 'chloe', mood: 'think', text: 'If I put + everywhere: 1 + 2 + 3 + 4 + 5 = 15. That\'s 10 too much.' },
       { who: 'leo', mood: 'teach', text: 'Changing a + into a − takes that number away <b>twice</b> (once to remove it, once to subtract it). We need to lose 10, so change the sign in front of a number, or numbers, adding up to <b>5</b>.' },
@@ -210,7 +208,7 @@ const t14 = {
       options: ['2 ÷ 2 + 2 − 2', '2 × 2 ÷ 2 ÷ 2', '2 + 2 − 2 × 2', '2 − 2 ÷ 2 + 2'], answer: [0, 1],
       hint: 'Remember: × and ÷ come before + and −.', solution: ['2 ÷ 2 + 2 − 2 = 1 + 2 − 2 = 1 ✓', '2 × 2 ÷ 2 ÷ 2 = 4 ÷ 2 ÷ 2 = 1 ✓', '2 + 2 − 2 × 2 = 4 − 4 = 0', '2 − 2 ÷ 2 + 2 = 2 − 1 + 2 = 3'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2</b> (Whole Numbers and Basic Operations: the four operations, used flexibly). The "changing + to − takes away twice" idea is KBAT enrichment.<br><b>Common mistakes:</b> working left to right with × and ÷ in the wrong order; giving up instead of starting from "all +".<br><b>Tip:</b> work out the total with all + signs first, then decide which numbers to flip.',
+  adult: '<b>Syllabus link:</b> partly within the GDPT 2018 programme: + and − are <b>Grade 2</b>; expressions mixing ×, ÷, + and − (and the order of operations) are <b>Grade 3</b>. The "changing + to − takes away twice" idea is enrichment.<br><b>Common mistakes:</b> working left to right with × and ÷ in the wrong order; giving up instead of starting from "all +".<br><b>Tip:</b> work out the total with all + signs first, then decide which numbers to flip.',
 };
 
 // ---------- t15 · Number and shape patterns ----------
@@ -219,10 +217,10 @@ const t15 = {
   title: 'Number and Shape Patterns',
   intro: 'A <b>pattern</b> follows a rule. To find the rule, look at how each number <b>changes</b> from one step to the next: does it go up by the same amount, double, or go up by more each time? In a shape puzzle, look at how the numbers in each shape <b>relate</b> to one another.',
   skills: ['Find the step', 'Check the rule', 'Use it to find the missing number'],
-  img: { src: 'img/p2/t15-banner.webp', alt: 'Two children climb the staircase of a block of flats beside a wall mural of repeating coloured half-circles and triangles; the boy points at the pattern.' },
+  img: { src: 'img/p2/t15-banner.webp', alt: 'Two children climb the staircase of an apartment block beside a wall mural of repeating coloured half-circles and triangles; the boy points at the pattern.' },
   explore: {
-    setup: 'Dayang sees these numbers on the steps of a staircase mural at her block of flats in Kuching: <b>2, 5, 8, 11, 14, ?</b> What comes next? Then she sees another: <b>1, 2, 4, 7, 11, ?</b>',
-    img: { src: 'img/p2/t15-explore.webp', alt: 'Dayang stands on the staircase of a block of flats, finger on her chin, studying a wall mural of painted steps, arches and spotted balls.' },
+    setup: 'Mỷ sees these numbers on the steps of a staircase mural at her aunt\'s apartment block in Hà Nội: <b>2, 5, 8, 11, 14, ?</b> What comes next? Then she sees another: <b>1, 2, 4, 7, 11, ?</b>',
+    img: { src: 'img/p2/t15-explore.webp', alt: 'Mỷ stands on the staircase of an apartment block, finger on her chin, studying a wall mural of painted steps, arches and spotted balls.' },
     steps: [
       { who: 'chloe', mood: 'think', text: 'From 2 to 5 is +3. From 5 to 8 is +3. From 8 to 11 is +3!' },
       { who: 'leo', mood: 'teach', text: 'So the rule is <b>add 3</b>. 14 + 3 = <b>17</b>.' },
@@ -252,12 +250,12 @@ const t15 = {
       template: '{0}', blanks: [{ answer: 6 }], hint: '4 + 5 + □ = 15.', solution: ['15 − 4 − 5 = <b>6</b>.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'Two patterns are mixed together: <b>1, 20, 3, 18, 5, 16, 7, ?</b> What comes next?',
       template: '{0}', blanks: [{ answer: 14 }], hint: 'Look at every second number.', solution: ['1, 3, 5, 7 goes up by 2. 20, 18, 16 goes down by 2.', 'Next is 16 − 2 = <b>14</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Rimau makes a pattern of squares with matchsticks: 1 square needs 4 sticks, 2 squares in a row need 7, 3 squares need 10. How many sticks for <b>6</b> squares in a row?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Nghé makes a pattern of squares with matchsticks: 1 square needs 4 sticks, 2 squares in a row need 7, 3 squares need 10. How many sticks for <b>6</b> squares in a row?',
       template: '{0} sticks', blanks: [{ answer: 19 }], hint: 'Each new square adds 3 sticks.', solution: ['4, 7, 10, 13, 16, <b>19</b>.'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'In each box, the bottom number is the top-left number <b>times</b> the top-right number, <b>take away</b> 1. Top numbers 3 and 4 give 11; 2 and 5 give 9. What do <b>4</b> and <b>5</b> give?',
       template: '{0}', blanks: [{ answer: 19 }], hint: '4 × 5 − 1.', solution: ['Check the rule: 3 × 4 − 1 = 11 ✓, 2 × 5 − 1 = 9 ✓.', '4 × 5 − 1 = <b>19</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2</b> (Whole Numbers: number patterns); growing and mixed patterns are KBAT enrichment.<br><b>Common mistakes:</b> checking only the first step; missing that two patterns are mixed together.<br><b>Tip:</b> always write the differences between neighbouring numbers underneath.',
+  adult: '<b>Syllabus link:</b> within the GDPT 2018 <b>Grade 2</b> programme as practice of + and − within 100 and counting in steps; finding the rule of a sequence (dãy số, quy luật), and growing and mixed patterns, are enrichment.<br><b>Common mistakes:</b> checking only the first step; missing that two patterns are mixed together.<br><b>Tip:</b> always write the differences between neighbouring numbers underneath.',
 };
 
 // ---------- t16 · Shapes that stand for numbers ----------
@@ -268,7 +266,7 @@ const t16 = {
   skills: ['Start with the easiest line', 'Substitute the value', 'Swap a whole group'],
   img: { src: 'img/p2/t16-banner.webp', alt: 'Two children lie on a rug colouring a big activity book of stars, hearts, triangles and circles, with crayons spread beside them.' },
   explore: {
-    setup: 'Wei Ming finds this puzzle in a magazine. What number is each shape?',
+    setup: 'Minh finds this puzzle in a magazine. What number is each shape?',
     art: () => shapeSum([[[S('star'), S('star'), S('star'), S('star'), S('star')], 25], [[S('star'), S('tri', '×')], 15], [[S('star'), S('ci'), S('tri')], 15]], { label: 'Five stars add up to 25. A star times a triangle is 15. A star plus a circle plus a triangle is 15.' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Where do I start? The first line only has stars.' },
@@ -313,10 +311,10 @@ const t16 = {
       art: shapeSum([[[S('tri'), S('tri'), S('tri')], 18], [[S('tri'), S('ci', '×')], 30], [[S('ci'), S('heart', '÷')], 1]], { label: 'Three triangles make 18. A triangle times a circle is 30. A circle divided by a heart is 1.' }),
       template: 'triangle = {0}, circle = {1}, heart = {2}', blanks: [{ answer: 6, label: 'triangle' }, { answer: 5, label: 'circle' }, { answer: 5, label: 'heart' }],
       hint: 'Triangle first. A number divided by itself is 1.', solution: ['Triangle = 18 ÷ 3 = <b>6</b>.', '6 × circle = 30, so circle = <b>5</b>.', 'Circle ÷ heart = 1, so heart = circle = <b>5</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: '<b>2</b> durians cost the same as <b>6</b> mangoes. <b>1</b> mango costs <b>RM3</b>. How much do <b>3</b> durians cost?',
-      template: 'RM{0}', blanks: [{ answer: 27 }], hint: '1 durian costs the same as 3 mangoes.', solution: ['1 durian = 3 mangoes = 3 × RM3 = RM9.', '3 durians = 3 × RM9 = <b>RM27</b>.'] },
+    { id: 'i', level: 3, type: 'blanks', prompt: 'At a fruit stall in Cần Thơ, <b>2</b> durians cost the same as <b>6</b> mangoes. <b>1</b> mango costs <b>30 thousand đồng</b>. How much do <b>3</b> durians cost?',
+      template: '{0} thousand đồng', blanks: [{ answer: 270 }], hint: '1 durian costs the same as 3 mangoes.', solution: ['1 durian = 3 mangoes = 3 × 30 = 90 thousand đồng.', '3 durians = 3 × 90 = <b>270 thousand đồng</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): not in KSSR Year 2. Shapes standing for numbers is an early form of algebra: KSSR asks pupils to find unknowns from Year 4, and letters for numbers come in Form 1 (Algebraic Expressions). Substituting a whole group is the "whole-group substitution" idea.<br><b>Common mistakes:</b> giving the same shape two different values; starting with a line that has too many unknowns.<br><b>Tip:</b> cover each shape you have solved with a sticky note showing its value.',
+  adult: '<b>Syllabus link:</b> Enrichment: not in the GDPT 2018 Grade 2 programme. Shapes standing for numbers is an early form of algebra: pupils find an unknown in a calculation (tìm thành phần chưa biết) from Grade 2–3, and letters for numbers (algebraic expressions) come in <b>Grade 7</b>. Substituting a whole group is the "whole-group substitution" idea.<br><b>Common mistakes:</b> giving the same shape two different values; starting with a line that has too many unknowns.<br><b>Tip:</b> cover each shape you have solved with a sticky note showing its value.',
 };
 
 // ---------- L3 · Maths in Life: footprint detectives ----------
@@ -327,14 +325,13 @@ const L3 = {
   skills: ['Height ≈ foot × 7', 'Estimate and check', 'Work backwards'],
   img: { src: 'img/p2/l3-banner.webp', alt: 'Three young detectives with magnifying glasses study a trail of paw prints in the sand on a beach, with a bucket of shells and a hermit crab nearby.' },
   explore: {
-    setup: 'On a class trip to the beach at Port Dickson, Aisyah\'s group plays a detective game. A trail of footprints in the sand leads to a hidden treasure box. Each footprint is <b>23 cm</b> long. About how tall is the person who hid the box?',
-    img: { src: 'img/p2/l3-explore.webp', alt: 'On a sandy beach, Aisyah points ahead as she and two boys follow a trail of shoe prints towards an old treasure chest under the coconut palms.' },
+    setup: 'On a class trip to the beach at Vũng Tàu, Mai\'s group plays a detective game. A trail of footprints in the sand leads to a hidden treasure box. Each footprint is <b>23 cm</b> long. About how tall is the person who hid the box?',
     art: () => footprint(23, { label: 'A footprint marked 23 cm long' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'How can a footprint tell us someone\'s height?' },
       { who: 'leo', mood: 'teach', text: 'Grown-ups and children have a similar shape. Most people\'s height is about <b>7 times</b> their foot length.' },
       { who: 'weiming', text: '23 × 7: 20 × 7 = 140 and 3 × 7 = 21. So about <b>161 cm</b>.' },
-      { who: 'chloe', text: 'That\'s about as tall as our teacher, Cikgu Lim! Her foot is about 23 cm too.' },
+      { who: 'chloe', text: 'That\'s about as tall as our teacher, Ms Hạnh! Her foot is about 23 cm too.' },
       { who: 'leo', mood: 'happy', text: 'Remember, it\'s an <b>estimate</b>. Real people can be a little taller or shorter.' },
     ],
   },
@@ -347,10 +344,10 @@ const L3 = {
   practice: [
     { id: 'a', level: 1, type: 'blanks', prompt: 'A footprint is <b>20 cm</b> long. About how tall is the person?',
       template: 'about {0} cm', blanks: [{ answer: 140 }], hint: '20 × 7.', solution: ['20 × 7 = <b>140 cm</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Arjun\'s foot is <b>18 cm</b> long. About how tall is he?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Y Đăm\'s foot is <b>18 cm</b> long. About how tall is he?',
       template: 'about {0} cm', blanks: [{ answer: 126 }], hint: '10 × 7 + 8 × 7.', solution: ['70 + 56 = <b>126 cm</b>.'] },
     { id: 'c', level: 1, type: 'mcq', prompt: 'A footprint is <b>26 cm</b> long. Who probably made it?',
-      options: ['A 2-year-old child', 'A Year 2 pupil', 'A tall adult'], answer: 2,
+      options: ['A 2-year-old child', 'A Grade 2 pupil', 'A tall adult'], answer: 2,
       hint: '26 × 7 is about how much?', solution: ['26 × 7 = 182 cm, which is the height of a <b>tall adult</b>.'] },
     { id: 'd', level: 2, type: 'blanks', prompt: 'A man is about <b>175 cm</b> tall. About how long is his foot?',
       template: 'about {0} cm', blanks: [{ answer: 25 }], hint: 'Work backwards: 175 ÷ 7.', solution: ['175 ÷ 7 = <b>25 cm</b> (because 25 × 7 = 175).'] },
@@ -362,10 +359,10 @@ const L3 = {
       template: 'about {0} cm', blanks: [{ answer: 182 }], hint: 'First the foot length: (42 + 10) ÷ 2.', solution: ['Foot: (42 + 10) ÷ 2 = 26 cm.', 'Height: 26 × 7 = <b>182 cm</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'A footprint trail has <b>10</b> steps, and the distance from the first step to the last step is <b>540 cm</b>. How long is each stride (the distance between neighbouring footprints)?',
       template: '{0} cm', blanks: [{ answer: 60 }], hint: '10 footprints have 9 gaps between them.', solution: ['10 footprints, 9 gaps.', '540 ÷ 9 = <b>60 cm</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Dayang is <b>133 cm</b> tall. Her baby brother\'s foot is <b>12 cm</b> long. About how much taller is Dayang?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Mỷ is <b>133 cm</b> tall. Her baby brother\'s foot is <b>12 cm</b> long. About how much taller is Mỷ?',
       template: 'about {0} cm', blanks: [{ answer: 49 }], hint: 'Her brother is about 12 × 7 cm tall.', solution: ['Brother: 12 × 7 = 84 cm.', '133 − 84 = <b>49 cm</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> uses multiplication within 1 000 (KSSR <b>Year 2</b>; the 6 to 9 times tables are secured by Year 3) and measuring length in cm (KSSR Year 2 Measurement). The page also shows that maths gives <i>estimates</i> for real-life questions.<br><b>Where the idea comes from:</b> forensic scientists do use foot length to estimate height; the ratio is roughly 6.5 to 7 for adults.<br><b>Tip:</b> measure everyone\'s foot and height at home and see how close the rule is!',
+  adult: '<b>Syllabus link:</b> uses length in cm, dm and m (GDPT 2018 <b>Grade 2</b>) and multiplying a 2-digit number by a 1-digit number (the 6 to 9 times tables and this kind of multiplication are <b>Grade 3</b>), so it looks ahead. The page also shows that maths gives <i>estimates</i> for real-life questions.<br><b>Where the idea comes from:</b> forensic scientists do use foot length to estimate height; the ratio is roughly 6.5 to 7 for adults.<br><b>Tip:</b> measure everyone\'s foot and height at home and see how close the rule is!',
 };
 
 // ---------- L4 · Maths in Life: the hundred birds rhyme ----------
@@ -376,8 +373,8 @@ const L4 = {
   skills: ['Spot the hidden sums', 'Use times tables', 'Add up the parts'],
   img: { src: 'img/p2/l4-banner.webp', alt: 'A lush bird park with hornbills, macaws, parrots and cockatoos in the trees and three flamingos wading in a pool below a waterfall.' },
   explore: {
-    setup: 'At the KL Bird Park, Wei Ming\'s class walks quietly so as not to frighten the birds. Their guide reads out a riddle: "<i>One bird, then one more, / three fours on the shore, / five sixes in the trees, / seven eights on the breeze.</i>" "There are exactly a hundred birds in this rhyme," she says. Can you find them?',
-    img: { src: 'img/p2/l4-explore.webp', alt: 'At the KL Bird Park a guide points up at macaws, toucans and hummingbirds in the trees as Wei Ming and his classmates look up excitedly from the boardwalk.' },
+    setup: 'In the bird garden at Saigon Zoo (Thảo Cầm Viên), Minh\'s class walks quietly so as not to frighten the birds. Their guide reads out a riddle: "<i>One bird, then one more, / three fours on the shore, / five sixes in the trees, / seven eights on the breeze.</i>" "There are exactly a hundred birds in this rhyme," she says. Can you find them?',
+    img: { src: 'img/p2/l4-explore.webp', alt: 'In a bird garden a guide points up at macaws, toucans and hummingbirds in the trees as Minh and his classmates look up excitedly from the boardwalk.' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'I only see small numbers: 1, 3, 4, 5, 6, 7, 8. How can that be a hundred?' },
       { who: 'leo', mood: 'teach', text: '"One bird, then one more" is <b>1 + 1 = 2</b>. "Three fours" means <b>3 × 4 = 12</b>.' },
@@ -412,7 +409,7 @@ const L4 = {
     { id: 'i', level: 3, type: 'blanks', prompt: 'In the old poem, someone misread "seven eights" as "seven <b>and</b> eight". How many birds would they count?',
       template: '{0}', blanks: [{ answer: 59 }], hint: '2 + 12 + 30 + (7 + 8).', solution: ['2 + 12 + 30 + 15 = <b>59</b>, not 100!'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2</b> (Whole Numbers and Basic Operations: multiplication as equal groups); the 6, 7 and 8 times tables are secured by Year 3.<br><b>Where the idea comes from:</b> the poem "On the Painting of a Hundred Birds Returning to Their Nests" is said to be by Lun Wenxu of the Ming dynasty. Its first lines hide 1 + 1 + 3 × 4 + 5 × 6 + 7 × 8 = 100. The rhyme on this page is new.<br><b>Tip:</b> ask your child to write their own hidden-number rhyme for a target like 50.',
+  adult: '<b>Syllabus link:</b> within the GDPT 2018 <b>Grade 2</b> programme (multiplication as equal groups); the 3, 4, 6, 7, 8 and 9 times tables are <b>Grade 3</b>, so some facts look ahead.<br><b>Where the idea comes from:</b> the poem "On the Painting of a Hundred Birds Returning to Their Nests" is said to be by Lun Wenxu of the Ming dynasty. Its first lines hide 1 + 1 + 3 × 4 + 5 × 6 + 7 × 8 = 100. The rhyme on this page is new.<br><b>Tip:</b> ask your child to write their own hidden-number rhyme for a target like 50.',
 };
 
 export default { p2t12: t12, p2t13: t13, p2t14: t14, p2t15: t15, p2t16: t16, p2L3: L3, p2L4: L4 };

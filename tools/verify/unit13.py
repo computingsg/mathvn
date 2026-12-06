@@ -17,13 +17,13 @@ computed, notes = {}, {}
 # ---------------- Explore: 9 buses (45 or 30 seats), 345 people, every seat taken ----------------
 ex = [(c, 9 - c) for c in range(10) if 45 * c + 30 * (9 - c) == 345]
 assert ex == [(5, 4)], ex
-assert 5 * 320 + 4 * 240 == 2560
+assert 5 * 3200000 + 4 * 2400000 == 25600000 and 5 * 3200000 == 16000000 and 4 * 2400000 == 9600000   # đồng
 assert 9 * 45 == 405 and 405 - 345 == 60 and 45 - 30 == 15 and 60 // 15 == 4
 assert [c * 45 + (9 - c) * 30 for c in (9, 8, 7, 6, 5)] == [405, 390, 375, 360, 345]
 
 # ---------------- a: 37 adult + 37 child tickets ----------------
-computed['CZ/a'] = [sum([18] * 37) + sum([12] * 37)]
-assert 37 * 18 == 666 and 37 * 12 == 444
+computed['CZ/a'] = [sum([180000] * 37) + sum([120000] * 37)]   # đồng
+assert 37 * 180000 == 6660000 and 37 * 120000 == 4440000 and 180000 + 120000 == 300000
 
 # ---------------- b: digits printed on pages 8..64 (count characters) ----------------
 computed['CZ/b'] = [sum(len(str(p)) for p in range(8, 65))]
@@ -70,7 +70,7 @@ ban = [s for s in itertools.product('RWBY', repeat=3) if s[0] != s[1] and s[1] !
 computed['CZ/e'] = [len(ban)]
 notes['CZ/e'] = f'(wrong idea all different: {sum(1 for s in ban if s[0] != s[2])})'
 
-# ---------------- f: simulate the kuih bangkit story for every starting number ----------------
+# ---------------- f: simulate the coconut candy story for every starting number ----------------
 def run(n):
     if n % 3: return None
     n -= n // 3 + 2

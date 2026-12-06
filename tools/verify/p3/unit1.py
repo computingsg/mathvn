@@ -16,7 +16,7 @@ chk('t01 e', min(d for d in range(10) if D(f'5.{d}2') > D('5.46')), 5)
 chk('t01 f', sorted(['4.09', '4.90', '4.19', '4.1'], key=D), ['4.09', '4.1', '4.19', '4.90'])
 vals = [D(f'{a}.{b}{c}') for a, b, c in permutations('371')]
 chk('t01 g', (max(vals), min(vals)), (D('7.31'), D('1.37')))
-# h: assign 4 values to Mary, Ken, Hafiz, Nurul satisfying clues
+# h: assign 4 values to Ánh, Páo, Huy, Ngọc satisfying clues
 w = ['3.8', '4.15', '3.94', '4.2']
 sols = set()
 for p in permutations(w):
@@ -29,9 +29,9 @@ chk('t02 b', [cmp(a, b) for a, b in [(Fr(3, 9), Fr(7, 9)), (Fr(1, 4), Fr(1, 9)),
 chk('t02 c', max([Fr(2, 9), Fr(2, 3), Fr(2, 5), Fr(2, 7)]), Fr(2, 3))
 chk('t02 d', max(k for k in range(0, 13) if Fr(k, 12) < Fr(7, 12)), 6)
 chk('t02 e', min(k for k in range(1, 50) if Fr(5, k) < Fr(5, 9)), 10)
-chk('t02 f', max([('Jun Jie', Fr(7, 10)), ('Siti', Fr(9, 10)), ('Ravi', Fr(6, 10))], key=lambda t: t[1])[0], 'Siti')
+chk('t02 f', max([('Khang', Fr(7, 10)), ('Lan', Fr(9, 10)), ('Danh Út', Fr(6, 10))], key=lambda t: t[1])[0], 'Lan')
 chk('t02 g', sorted([Fr(3, 8), Fr(3, 5), Fr(1, 8), Fr(7, 8)]), [Fr(1, 8), Fr(3, 8), Fr(3, 5), Fr(7, 8)])
-chk('t02 h', max([('Mei Ling', Fr(5, 6)), ('Hafiz', Fr(7, 8)), ('Ken', Fr(4, 5))], key=lambda t: t[1])[0], 'Hafiz')
+chk('t02 h', max([('Vy', Fr(5, 6)), ('Hùng', Fr(7, 8)), ('Thạch Sa Ri', Fr(4, 5))], key=lambda t: t[1])[0], 'Hùng')
 chk('t02 i', [cmp(a, b) for a, b in [(Fr(14, 15), Fr(16, 17)), (Fr(9, 10), Fr(99, 100)), (Fr(5, 6), Fr(6, 7))]], ['<', '<', '<'])
 chk('L1 explore', (int('1101', 2), bin(13)[2:]), (13, '1101'))
 chk('L1 a', int('1010', 2), 10)

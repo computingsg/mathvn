@@ -1,5 +1,5 @@
-// Year 3 course map. The topic list follows the structure of the source workbook (topics only);
-// all questions, stories and art in this site are original and set in Malaysia.
+// Grade 3 course map. The topic list follows the structure of the source workbook (topics only);
+// all questions, stories and art in this site are original and set in Vietnam.
 // Topic ids carry a "p3" prefix so they never clash with other levels (progress is stored by id).
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Build your number sense, sense of size, calculation power, shape sense, logical thinking and modelling skills.', color: '#0f9d94' },

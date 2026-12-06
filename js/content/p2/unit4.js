@@ -1,6 +1,6 @@
-// P2 (Year 2) Unit 4 · Calculation Power — original content, Malaysian context.
+// P2 (Grade 2) Unit 4 · Calculation Power — original content, Vietnamese context.
 // Topics: split and make tens/hundreds; how multiplication works (split the tens and ones);
-// how division works (split into easy parts); Maths Story: the magic square lantern; Maths in Life: did Uncle really earn RM15?
+// how division works (split into easy parts); Maths Story: the magic square lantern; Maths in Life: did Uncle really earn 15 thousand đồng?
 import { svg, T, INK } from './draw.js';
 
 // a number split into parts: top number, then branches to parts
@@ -39,7 +39,7 @@ function trades(rows, { label = '' } = {}) {
   rows.forEach(([kind, amt], i) => {
     const y = 6 + i * h, buy = kind === 'buy';
     g += `<rect x="8" y="${y}" width="90" height="${h - 6}" rx="8" fill="${buy ? '#ffe3ec' : '#e3fbf4'}" stroke="${INK}" stroke-width="1.6"/>` + T(53, y + 19, buy ? 'buys for' : 'sells for', { size: 13, fill: buy ? '#d8473a' : '#1a9e5a' });
-    g += T(130, y + 20, `RM${amt}`, { size: 17, font: 'Baloo 2, sans-serif', anchor: 'start' });
+    g += T(130, y + 20, `${amt},000đ`, { size: 17, font: 'Baloo 2, sans-serif', anchor: 'start' });
   });
   return svg(`0 0 ${W} ${rows.length * h + 8}`, g, label, 'style="max-width:260px"');
 }
@@ -53,7 +53,6 @@ const t06 = {
   img: { src: 'img/p2/t06-banner.webp', alt: 'In a bright school library a man carries in a box of new books to the librarian while pupils read on beanbags.' },
   explore: {
     setup: 'The school library has <b>438</b> books. A parent donates <b>98</b> more. How many books are there now? Can you do it in your head?',
-    img: { src: 'img/p2/t06-explore.webp', alt: 'Wei Ming unpacks a box of new picture books while Aisyah puts them on the library shelf.' },
     art: () => split(98, ['100', '− 2'], { label: '98 shown as 100 take away 2' }),
     steps: [
       { who: 'weiming', mood: 'think', text: '438 + 98… I need to carry twice. That\'s hard in my head.' },
@@ -88,9 +87,9 @@ const t06 = {
     { id: 'f', level: 2, type: 'blanks', prompt: 'Group the numbers to make tens.',
       template: '17 + 25 + 13 + 5 = {0}', blanks: [{ answer: 60 }],
       hint: '17 + 13 = 30 and 25 + 5 = 30.', solution: ['(17 + 13) + (25 + 5) = 30 + 30 = <b>60</b>.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Arjun has <b>RM500</b>. He buys a bicycle for <b>RM198</b> and a helmet for <b>RM49</b>. How much money is left?',
-      template: 'RM{0}', blanks: [{ answer: 253 }],
-      hint: 'RM198 is RM200 − RM2 and RM49 is RM50 − RM1.', solution: ['RM198 + RM49 = RM200 + RM50 − RM3 = RM247.', 'RM500 − RM247 = <b>RM253</b>.'] },
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Y Đăm has <b>500 thousand đồng</b> of lì xì money from Tết. He buys a school bag for <b>198 thousand đồng</b> and a bicycle helmet for <b>49 thousand đồng</b>. How much money is left?',
+      template: '{0} thousand đồng', blanks: [{ answer: 253 }],
+      hint: '198 thousand is 200 thousand − 2 thousand, and 49 thousand is 50 thousand − 1 thousand.', solution: ['198 + 49 = 200 + 50 − 3 = 247, so he spends 247 thousand đồng.', '500 − 247 = <b>253 thousand đồng</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'Add them all.',
       template: '9 + 99 + 999 = {0}', blanks: [{ answer: 1107 }],
       hint: 'Each number is 1 less than 10, 100 and 1000.', solution: ['10 + 100 + 1000 = 1110.', 'We added 3 too many: 1110 − 3 = <b>1107</b>.'] },
@@ -98,7 +97,7 @@ const t06 = {
       template: '600 − 297 − 103 = {0}', blanks: [{ answer: 200 }],
       hint: 'Taking away 297 and then 103 is the same as taking away 297 + 103.', solution: ['297 + 103 = 400.', '600 − 400 = <b>200</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2</b> (Whole Numbers and Basic Operations: addition and subtraction within 1 000, including mental calculation). "Round and adjust" means adding or subtracting a nearby ten or hundred, then fixing the difference.<br><b>Common mistakes:</b> fixing in the wrong direction (+ 98 → + 100 + 2 instead of − 2).<br><b>Tip:</b> ask "did I add too much or too little?" before fixing.',
+  adult: '<b>Syllabus link:</b> within the GDPT 2018 <b>Grade 2</b> programme (Numbers and operations: addition and subtraction within 1 000, with regrouping, including mental calculation). Money is in thousands of đồng, as on Vietnamese banknotes (Grade 2). "Round and adjust" means adding or subtracting a nearby ten or hundred, then fixing the difference.<br><b>Common mistakes:</b> fixing in the wrong direction (+ 98 → + 100 + 2 instead of − 2).<br><b>Tip:</b> ask "did I add too much or too little?" before fixing.',
 };
 
 // ---------- t07 · How multiplication works ----------
@@ -109,8 +108,7 @@ const t07 = {
   skills: ['Split into tens and ones', 'Multiply each part', 'Add the parts'],
   img: { src: 'img/p2/t07-banner.webp', alt: 'A teacher with a clipboard waves as pupils with backpacks queue and climb aboard yellow school buses at the school gate.' },
   explore: {
-    setup: 'Aisyah\'s class is going to Zoo Negara. <b>3</b> buses each carry <b>14</b> pupils. How many pupils are going? She only knows her tables up to 10 × 3.',
-    img: { src: 'img/p2/t07-explore.webp', alt: 'Aisyah, holding a clipboard, points along a line of eight pupils waiting beside the school buses.' },
+    setup: 'Mai\'s class is going to Saigon Zoo (Thảo Cầm Viên). <b>3</b> buses each carry <b>14</b> pupils. How many pupils are going? She only knows her tables up to 10 × 3.',
     art: () => areaSplit(10, 4, 3, { label: 'A rectangle 14 wide and 3 tall split into a 10 by 3 part making 30 and a 4 by 3 part making 12' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: '14 × 3 isn\'t in my tables. Do I have to add 14 + 14 + 14?' },
@@ -142,20 +140,20 @@ const t07 = {
     { id: 'e', level: 2, type: 'blanks', prompt: 'Find the missing number.',
       template: '16 × 2 = 10 × 2 + {0} × 2', blanks: [{ answer: 6 }],
       hint: '16 = 10 + ?', solution: ['16 = 10 + 6, so the missing number is <b>6</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Each box of curry puffs (karipap) costs <b>RM15</b>. Dayang buys <b>4</b> boxes. How much does she pay?',
-      template: 'RM{0}', blanks: [{ answer: 60 }],
-      hint: '10 × 4 and 5 × 4.', solution: ['RM40 + RM20 = <b>RM60</b>.'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Each bag of bánh bao (steamed buns) costs <b>15 thousand đồng</b>. Mỷ buys <b>4</b> bags. How much does she pay?',
+      template: '{0} thousand đồng', blanks: [{ answer: 60 }],
+      hint: '10 × 4 and 5 × 4.', solution: ['10 × 4 = 40 and 5 × 4 = 20.', '40 + 20 = <b>60 thousand đồng</b>.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'Split into hundreds, tens and ones.',
       template: '123 × 3 = {0}', blanks: [{ answer: 369 }],
       hint: '100 × 3 + 20 × 3 + 3 × 3.', solution: ['300 + 60 + 9 = <b>369</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Wei Ming says: "19 × 5 is 20 fives take away one five." Use his idea.',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Minh says: "19 × 5 is 20 fives take away one five." Use his idea.',
       template: '19 × 5 = {0}', blanks: [{ answer: 95 }],
       hint: '20 × 5 = 100.', solution: ['20 × 5 = 100, and one five less: 100 − 5 = <b>95</b>.'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'The hall has <b>4</b> sections. Each section has <b>12</b> rows of <b>5</b> chairs. How many chairs are there?',
       template: '{0} chairs', blanks: [{ answer: 240 }],
       hint: 'First find the chairs in one section: 12 × 5.', solution: ['One section: 12 × 5 = 50 + 10 = 60 chairs.', '4 sections: 60 × 4 = <b>240</b> chairs.'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2</b> (Whole Numbers and Basic Operations: multiplication within 1 000), and built on further in Year 3. The "split into tens and ones" idea is the reason the written method works.<br><b>Common mistakes:</b> multiplying only the ones (14 × 3 = 12); forgetting to add the parts.<br><b>Tip:</b> draw the rectangle. Each part of the rectangle is one easy multiplication.',
+  adult: '<b>Syllabus link:</b> partly within the GDPT 2018 <b>Grade 2</b> programme (the meaning of multiplication and the 2 and 5 times tables). Multiplying a 2- or 3-digit number by a 1-digit number is <b>Grade 3</b> content, so this page looks ahead. The "split into tens and ones" idea is the reason the written method works.<br><b>Common mistakes:</b> multiplying only the ones (14 × 3 = 12); forgetting to add the parts.<br><b>Tip:</b> draw the rectangle. Each part of the rectangle is one easy multiplication.',
 };
 
 // ---------- t08 · How division works ----------
@@ -167,7 +165,6 @@ const t08 = {
   img: { src: 'img/p2/t08-banner.webp', alt: 'Pupils in PE shirts skip with ropes on the school field while their PE teacher watches.' },
   explore: {
     setup: '<b>2</b> classes share <b>48</b> skipping ropes equally for PE. How many ropes does each class get?',
-    img: { src: 'img/p2/t08-explore.webp', alt: 'In the school hall a girl hands out skipping ropes from a big basket to classmates while others start skipping.' },
     art: () => split(48, ['40', '8'], { label: '48 split into 40 and 8' }),
     steps: [
       { who: 'chloe', mood: 'think', text: '48 ÷ 2 is bigger than my tables go. Hmm.' },
@@ -199,20 +196,20 @@ const t08 = {
     { id: 'e', level: 2, type: 'blanks', prompt: 'Find the missing number.',
       template: '{0} ÷ 5 = 12', blanks: [{ answer: 60 }],
       hint: 'Multiply back: 12 × 5.', solution: ['12 × 5 = 60, so the missing number is <b>60</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Grandma has <b>75</b> ang pau packets for Chinese New Year. She puts them into bundles of <b>5</b>. How many bundles does she make?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Grandma has <b>75</b> lì xì red envelopes for Tết. She puts them into bundles of <b>5</b>. How many bundles does she make?',
       template: '{0} bundles', blanks: [{ answer: 15 }],
       hint: '50 ÷ 5 + 25 ÷ 5.', solution: ['10 + 5 = <b>15</b> bundles.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'Split into hundreds, tens and ones.',
       template: '248 ÷ 2 = {0}', blanks: [{ answer: 124 }],
       hint: '200 ÷ 2 + 40 ÷ 2 + 8 ÷ 2.', solution: ['100 + 20 + 4 = <b>124</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: '<b>3</b> friends share <b>RM51</b> equally. How much does each friend get?',
-      template: 'RM{0}', blanks: [{ answer: 17 }],
-      hint: 'Try RM30 and RM21.', solution: ['RM30 ÷ 3 = RM10 and RM21 ÷ 3 = RM7.', 'RM10 + RM7 = <b>RM17</b>.'] },
+    { id: 'h', level: 3, type: 'blanks', prompt: '<b>3</b> friends share <b>51 thousand đồng</b> equally. How much does each friend get?',
+      template: '{0} thousand đồng', blanks: [{ answer: 17 }],
+      hint: 'Try 30 thousand and 21 thousand.', solution: ['30 ÷ 3 = 10 and 21 ÷ 3 = 7.', '10 + 7 = <b>17 thousand đồng</b>.'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'A number divided by 4 is <b>23</b>. What is the number divided by 2?',
       template: '{0}', blanks: [{ answer: 46 }],
       hint: 'First find the number: 23 × 4.', solution: ['The number is 23 × 4 = 92.', '92 ÷ 2 = <b>46</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2</b> (Whole Numbers and Basic Operations: division within 1 000), and built on further in Year 3. Splitting the dividend is the idea behind long division.<br><b>Common mistakes:</b> splitting into parts that do not divide exactly (50 and 6 for ÷ 4); forgetting to add the answers.<br><b>Tip:</b> always check by multiplying back.',
+  adult: '<b>Syllabus link:</b> partly within the GDPT 2018 <b>Grade 2</b> programme (the meaning of division and the 2 and 5 times tables). Dividing a 2- or 3-digit number by a 1-digit number is <b>Grade 3</b> content, so this page looks ahead. Splitting the dividend is the idea behind long division.<br><b>Common mistakes:</b> splitting into parts that do not divide exactly (50 and 6 for ÷ 4); forgetting to add the answers.<br><b>Tip:</b> always check by multiplying back.',
 };
 
 // ---------- S1 · Maths Story: the magic square lantern ----------
@@ -221,10 +218,10 @@ const S1 = {
   title: 'The Magic Square Lantern',
   intro: 'A <b>magic square</b> is a grid of numbers where every <b>row</b>, every <b>column</b> and both <b>diagonals</b> add up to the <b>same total</b>. People have loved them for more than 2000 years. In a 3 × 3 square using 1 to 9, the magic total is <b>15</b> and the middle number is <b>5</b>.',
   skills: ['Find the magic total', 'Fill in missing numbers', 'Check every line'],
-  img: { src: 'img/p2/s1-banner.webp', alt: 'A Mid-Autumn night street of shophouses hung with lanterns and a big glowing fish lantern; families stroll past a mooncake stall carrying rabbit and dragon lanterns.' },
+  img: { src: 'img/p2/s1-banner.webp', alt: 'A Mid-Autumn night street of old shophouses, like Hội An or Hàng Mã Street in Hà Nội, hung with lanterns and a big glowing carp lantern; families stroll past a mooncake stall carrying rabbit and dragon lanterns.' },
   explore: {
-    setup: 'At the Mid-Autumn Festival (Pesta Tanglung), Wei Ming\'s grandpa hangs a lantern with a number puzzle on it. "Put 1 to 9 in the grid so that every row, column and diagonal adds up to the same number." Some numbers are already there. What are A, B and C?',
-    img: { src: 'img/p2/s1-explore.webp', alt: 'On the corridor of a block of flats at night, Wei Ming\'s grandpa points up at a round paper lantern marked with a 3 by 3 grid of squares, with mooncakes and tea on a small table and a full moon above.' },
+    setup: 'At the Mid-Autumn Festival (Tết Trung Thu), Minh\'s grandpa hangs a lantern with a number puzzle on it. "Put 1 to 9 in the grid so that every row, column and diagonal adds up to the same number." Some numbers are already there. What are A, B and C?',
+    img: { src: 'img/p2/s1-explore.webp', alt: 'On the corridor of an apartment block at night, Minh\'s grandpa points up at a round paper lantern marked with a 3 by 3 grid of squares while Minh\'s little cousin looks up, with mooncakes and tea on a small table and a full moon above.' },
     art: () => magic([8, 'A', 6, 3, 5, 'B', 4, 'C', 2], { label: 'A 3 by 3 magic square: top row 8, A, 6; middle row 3, 5, B; bottom row 4, C, 2' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'First I need to know the magic total.' },
@@ -268,7 +265,7 @@ const S1 = {
     { id: 'g', level: 3, type: 'blanks', prompt: 'A magic square uses 1 to 9. The total of 1 + 2 + 3 + … + 9 is 45. Each row adds up to the same number. What is it?',
       template: '{0}', blanks: [{ answer: 15 }],
       hint: 'Three rows share 45 equally.', solution: ['45 ÷ 3 = <b>15</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Dayang adds <b>10</b> to every number in a 1-to-9 magic square. It is still magic! What is the new magic total?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Mỷ adds <b>10</b> to every number in a 1-to-9 magic square. It is still magic! What is the new magic total?',
       template: '{0}', blanks: [{ answer: 45 }],
       hint: 'Each line has 3 numbers, and each number got 10 bigger.', solution: ['Each line gets 3 × 10 = 30 bigger.', '15 + 30 = <b>45</b>.'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'Only three numbers are given, and every line adds up to <b>15</b>. Find A (top right).',
@@ -277,26 +274,24 @@ const S1 = {
       hint: 'First find the top middle number, using the middle column.',
       solution: ['Middle column: top middle + 5 + 3 = 15, so the top middle is 7.', 'Top row: 2 + 7 + A = 15, so A = <b>6</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): not a KSSR topic. It practises addition within 50 (KSSR Year 2) and checking.<br><b>Where the idea comes from:</b> the 3 × 3 magic square is called the <i>Lo Shu</i> in Chinese legend, said to have been seen on the back of a turtle.<br><b>Common mistakes:</b> checking only the rows; forgetting the diagonals.<br><b>Tip:</b> 1 to 9 can only be arranged in one magic square (and its turns and flips), with 5 always in the middle.',
+  adult: '<b>Syllabus link:</b> Enrichment: magic squares are not in the GDPT 2018 programme, but they are a favourite in Vietnamese enrichment books and maths contests. It practises addition within 100 (Grade 2) and checking.<br><b>Where the idea comes from:</b> the 3 × 3 magic square is the <i>Lo Shu</i> (Lạc Thư) of ancient Chinese legend, said to have been seen on the back of a turtle.<br><b>Common mistakes:</b> checking only the rows; forgetting the diagonals.<br><b>Tip:</b> 1 to 9 can only be arranged in one magic square (and its turns and flips), with 5 always in the middle.',
 };
 
-// ---------- L1 · Maths in Life: did Uncle really earn RM15? ----------
+// ---------- L1 · Maths in Life: did Uncle really earn 15 thousand đồng? ----------
 const L1 = {
   id: 'p2L1',
-  title: 'Did Uncle Really Earn RM15?',
+  title: 'Did Uncle Really Earn 15 Thousand Đồng?',
   intro: 'When someone buys and sells the same thing several times, it is easy to get muddled. The trick is to add up <b>all the money that came in</b> and take away <b>all the money that went out</b>. Then the answer is clear.',
   skills: ['Money in, money out', 'Count each trade', 'Check with a table'],
-  img: { src: 'img/p2/l1-banner.webp', alt: 'A busy weekend flea market under striped awnings: an old uncle shows a boy a wooden toy beside toy robots, and families browse old books, bowls and bicycles.' },
   explore: {
-    setup: 'At a weekend pasar karat (flea market) in Kuala Lumpur, Uncle Ravi <b>buys</b> an old toy robot for <b>RM30</b> and <b>sells</b> it for <b>RM35</b>. Then he wants it back, so he <b>buys</b> it again for <b>RM40</b> and finally <b>sells</b> it for <b>RM45</b>. Uncle says he earned RM15. Aunty says he only earned RM5. Who is right?',
-    img: { src: 'img/p2/l1-explore.webp', alt: 'At a flea-market stall Uncle Ravi proudly holds up an old toy robot while Aunty frowns over the notes in her hand and a boy looks up, puzzled.' },
-    art: () => trades([['buy', 30], ['sell', 35], ['buy', 40], ['sell', 45]], { label: 'Uncle buys for RM30, sells for RM35, buys for RM40, sells for RM45' }),
+    setup: 'At a weekend second-hand market (chợ đồ cũ) in Hà Nội, Uncle Ba <b>buys</b> an old toy robot for <b>30 thousand đồng</b> and <b>sells</b> it for <b>35 thousand đồng</b>. Then he wants it back, so he <b>buys</b> it again for <b>40 thousand đồng</b> and finally <b>sells</b> it for <b>45 thousand đồng</b>. Uncle Ba says he earned 15 thousand đồng. Auntie Hằng says he only earned 5 thousand đồng. Who is right?',
+    art: () => trades([['buy', 30], ['sell', 35], ['buy', 40], ['sell', 45]], { label: 'Uncle buys for 30 thousand, sells for 35 thousand, buys for 40 thousand, sells for 45 thousand' }),
     steps: [
-      { who: 'arjun', mood: 'think', text: 'Uncle thinks: RM45 − RM30 = RM15. Aunty thinks the first RM5 was lost when he paid RM40.' },
-      { who: 'leo', mood: 'teach', text: 'Let\'s count the money. Money <b>out</b>: RM30 + RM40 = <b>RM70</b>. Money <b>in</b>: RM35 + RM45 = <b>RM80</b>.' },
-      { who: 'aisyah', text: 'RM80 − RM70 = <b>RM10</b>. So they are both wrong!' },
-      { who: 'leo', mood: 'teach', text: 'Another way: the first trade earned RM35 − RM30 = RM5. The second trade earned RM45 − RM40 = RM5. Altogether <b>RM10</b>.' },
-      { who: 'chloe', mood: 'happy', text: 'Uncle forgot he paid RM40, not RM30, the second time. Aunty forgot the second RM5!' },
+      { who: 'arjun', mood: 'think', text: 'Uncle thinks: 45 − 30 = 15 thousand đồng. Auntie thinks the first 5 thousand was lost when he paid 40 thousand.' },
+      { who: 'leo', mood: 'teach', text: 'Let\'s count the money, in thousands of đồng. Money <b>out</b>: 30 + 40 = <b>70</b>. Money <b>in</b>: 35 + 45 = <b>80</b>.' },
+      { who: 'aisyah', text: '80 − 70 = <b>10 thousand đồng</b>. So they are both wrong!' },
+      { who: 'leo', mood: 'teach', text: 'Another way: the first trade earned 35 − 30 = 5 thousand. The second trade earned 45 − 40 = 5 thousand. Altogether <b>10 thousand đồng</b>.' },
+      { who: 'chloe', mood: 'happy', text: 'Uncle forgot he paid 40 thousand, not 30 thousand, the second time. Auntie forgot the second 5 thousand!' },
     ],
   },
   keys: [
@@ -306,28 +301,28 @@ const L1 = {
     { title: 'Write it down', text: 'A table of buys and sells stops you mixing things up.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'Dayang buys a storybook for <b>RM6</b> and sells it for <b>RM9</b>. How much does she earn?',
-      template: 'RM{0}', blanks: [{ answer: 3 }], hint: 'Selling price − buying price.', solution: ['RM9 − RM6 = <b>RM3</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'In the story, how much money did Uncle Ravi <b>pay out</b> altogether?',
-      template: 'RM{0}', blanks: [{ answer: 70 }], hint: 'He bought the robot twice.', solution: ['RM30 + RM40 = <b>RM70</b>.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'How much money did Uncle Ravi <b>take in</b> altogether?',
-      template: 'RM{0}', blanks: [{ answer: 80 }], hint: 'He sold the robot twice.', solution: ['RM35 + RM45 = <b>RM80</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Arjun buys a scooter for <b>RM20</b>, sells it for <b>RM25</b>, buys it back for <b>RM28</b> and sells it for <b>RM30</b>. How much does he earn altogether?',
-      art: trades([['buy', 20], ['sell', 25], ['buy', 28], ['sell', 30]], { label: 'Buys for RM20, sells for RM25, buys for RM28, sells for RM30' }),
-      template: 'RM{0}', blanks: [{ answer: 7 }], hint: 'Money in − money out.', solution: ['Money in: RM25 + RM30 = RM55. Money out: RM20 + RM28 = RM48.', 'RM55 − RM48 = <b>RM7</b>.'] },
-    { id: 'e', level: 2, type: 'mcq', prompt: 'Wei Ming buys a card for <b>RM5</b> and sells it for <b>RM8</b>. He buys it back for <b>RM10</b> and sells it for <b>RM9</b>. Did he earn or lose money, and how much?',
-      options: ['Earned RM2', 'Earned RM4', 'Lost RM1', 'Lost RM2'], answer: 0,
-      hint: 'First trade: RM8 − RM5. Second trade: RM9 − RM10.', solution: ['First trade: earned RM3.', 'Second trade: lost RM1.', 'Altogether: RM3 − RM1 = <b>earned RM2</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Aisyah sells cupcakes at a school fair (hari kantin). She pays <b>RM12</b> for the ingredients and sells <b>10</b> cupcakes at <b>RM2</b> each. How much does she earn?',
-      template: 'RM{0}', blanks: [{ answer: 8 }], hint: 'Money in: 10 × RM2.', solution: ['Money in: 10 × RM2 = RM20.', 'RM20 − RM12 = <b>RM8</b>.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Uncle Ravi buys a lamp for <b>RM40</b>. He sells it for <b>RM50</b>, buys it back for <b>RM45</b> and sells it again for <b>RM60</b>. How much does he earn?',
-      template: 'RM{0}', blanks: [{ answer: 25 }], hint: 'Two trades: RM50 − RM40 and RM60 − RM45.', solution: ['RM10 + RM15 = <b>RM25</b>.', 'Check: money in RM110, money out RM85, RM110 − RM85 = RM25 ✓'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Dayang bought a bicycle, sold it for <b>RM80</b> and earned <b>RM15</b>. How much did she pay for it?',
-      template: 'RM{0}', blanks: [{ answer: 65 }], hint: 'Buying price + earnings = selling price.', solution: ['RM80 − RM15 = <b>RM65</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'A stall owner buys <b>3</b> fans at <b>RM15</b> each. She sells <b>2</b> of them at <b>RM20</b> each, and the last one at <b>RM10</b>. How much does she earn?',
-      template: 'RM{0}', blanks: [{ answer: 5 }], hint: 'Money out: 3 × RM15.', solution: ['Money out: 3 × RM15 = RM45.', 'Money in: 2 × RM20 + RM10 = RM50.', 'RM50 − RM45 = <b>RM5</b>.'] },
+    { id: 'a', level: 1, type: 'blanks', prompt: 'Mỷ buys a storybook for <b>6 thousand đồng</b> and sells it for <b>9 thousand đồng</b>. How much does she earn?',
+      template: '{0} thousand đồng', blanks: [{ answer: 3 }], hint: 'Selling price − buying price.', solution: ['9 − 6 = <b>3 thousand đồng</b>.'] },
+    { id: 'b', level: 1, type: 'blanks', prompt: 'In the story, how much money did Uncle Ba <b>pay out</b> altogether?',
+      template: '{0} thousand đồng', blanks: [{ answer: 70 }], hint: 'He bought the robot twice.', solution: ['30 + 40 = <b>70 thousand đồng</b>.'] },
+    { id: 'c', level: 1, type: 'blanks', prompt: 'How much money did Uncle Ba <b>take in</b> altogether?',
+      template: '{0} thousand đồng', blanks: [{ answer: 80 }], hint: 'He sold the robot twice.', solution: ['35 + 45 = <b>80 thousand đồng</b>.'] },
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Y Đăm buys a toy car for <b>20 thousand đồng</b>, sells it for <b>25 thousand đồng</b>, buys it back for <b>28 thousand đồng</b> and sells it for <b>30 thousand đồng</b>. How much does he earn altogether?',
+      art: trades([['buy', 20], ['sell', 25], ['buy', 28], ['sell', 30]], { label: 'Buys for 20 thousand, sells for 25 thousand, buys for 28 thousand, sells for 30 thousand' }),
+      template: '{0} thousand đồng', blanks: [{ answer: 7 }], hint: 'Money in − money out.', solution: ['Money in: 25 + 30 = 55 thousand. Money out: 20 + 28 = 48 thousand.', '55 − 48 = <b>7 thousand đồng</b>.'] },
+    { id: 'e', level: 2, type: 'mcq', prompt: 'Minh buys a card for <b>5 thousand đồng</b> and sells it for <b>8 thousand đồng</b>. He buys it back for <b>10 thousand đồng</b> and sells it for <b>9 thousand đồng</b>. Did he earn or lose money, and how much?',
+      options: ['Earned 2 thousand đồng', 'Earned 4 thousand đồng', 'Lost 1 thousand đồng', 'Lost 2 thousand đồng'], answer: 0,
+      hint: 'First trade: 8 − 5. Second trade: 9 − 10.', solution: ['First trade: earned 3 thousand đồng.', 'Second trade: lost 1 thousand đồng.', 'Altogether: 3 − 1 = <b>earned 2 thousand đồng</b>.'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Mai sells sponge cakes (bánh bông lan) at the school fair for Children\'s Day (1 June). She pays <b>12 thousand đồng</b> for the ingredients and sells <b>10</b> cakes at <b>2 thousand đồng</b> each. How much does she earn?',
+      template: '{0} thousand đồng', blanks: [{ answer: 8 }], hint: 'Money in: 10 × 2 thousand.', solution: ['Money in: 10 × 2 = 20 thousand đồng.', '20 − 12 = <b>8 thousand đồng</b>.'] },
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Uncle Ba buys a lamp for <b>40 thousand đồng</b>. He sells it for <b>50 thousand đồng</b>, buys it back for <b>45 thousand đồng</b> and sells it again for <b>60 thousand đồng</b>. How much does he earn?',
+      template: '{0} thousand đồng', blanks: [{ answer: 25 }], hint: 'Two trades: 50 − 40 and 60 − 45 (thousand đồng).', solution: ['10 + 15 = <b>25 thousand đồng</b>.', 'Check: money in 110 thousand, money out 85 thousand, 110 − 85 = 25 ✓'] },
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Mỷ bought a big kite, sold it for <b>80 thousand đồng</b> and earned <b>15 thousand đồng</b>. How much did she pay for it?',
+      template: '{0} thousand đồng', blanks: [{ answer: 65 }], hint: 'Buying price + earnings = selling price.', solution: ['80 − 15 = <b>65 thousand đồng</b>.'] },
+    { id: 'i', level: 3, type: 'blanks', prompt: 'A stall owner buys <b>3</b> paper hand fans at <b>15 thousand đồng</b> each. She sells <b>2</b> of them at <b>20 thousand đồng</b> each, and the last one at <b>10 thousand đồng</b>. How much does she earn?',
+      template: '{0} thousand đồng', blanks: [{ answer: 5 }], hint: 'Money out: 3 × 15 thousand.', solution: ['Money out: 3 × 15 = 45 thousand đồng.', 'Money in: 2 × 20 + 10 = 50 thousand đồng.', '50 − 45 = <b>5 thousand đồng</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2</b> (Money: adding and subtracting money in ringgit and sen) and Year 3 money problems (saving and spending).<br><b>Where the idea comes from:</b> this is a classic "buy and sell twice" puzzle that has confused adults for generations.<br><b>Common mistakes:</b> subtracting the first buying price from the last selling price; thinking the second purchase "cancels" the first profit.<br><b>Tip:</b> act it out with play money: give each trade a turn and count the coins at the end.',
+  adult: '<b>Syllabus link:</b> within the GDPT 2018 <b>Grade 2</b> programme (Vietnamese banknotes; + and − within 1 000) and Grade 3 money problems. Amounts are in thousands of đồng (the small-number form used for Grade 2), so the sums stay within 1 000.<br><b>Where the idea comes from:</b> this is a classic "buy and sell twice" puzzle that has confused adults for generations.<br><b>Common mistakes:</b> subtracting the first buying price from the last selling price; thinking the second purchase "cancels" the first profit.<br><b>Tip:</b> act it out with play money: give each trade a turn and count the notes at the end.',
 };
 
 export default { p2t06: t06, p2t07: t07, p2t08: t08, p2S1: S1, p2L1: L1 };

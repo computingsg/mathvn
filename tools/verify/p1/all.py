@@ -109,6 +109,7 @@ chk('t09 b,c,e,f,g,h,i', [41 + 36, 52 + 7, 38 + 25, 46 + 27, 125 + 243, 168 + 21
 chk('t09 d', (34 % 10, 'under the 4'), (4, 'under the 4'))
 chk('t10 explore', 7 + 8 + 3 + 2, 20)
 chk('t10 a-i', [6 + 9 + 4, 9 + 7, 8 + 5, 13 + 8 + 7, sum(range(1, 10)), 19 + 6, 28 + 9, 2 + 4 + 6 + 8 + 12 + 14 + 16 + 18, 17 + 9 + 3], [19, 16, 13, 28, 45, 25, 37, 80, 29])
+# L1 amounts are in thousands of đồng (1,000 / 2,000 / 5,000 đồng notes), so the 1-2-5 search is unchanged.
 def fewest(amount, denoms=(1, 2, 5)):
     best = [0] + [99] * amount
     for a in range(1, amount + 1):

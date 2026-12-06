@@ -1,6 +1,7 @@
-// P3 Unit 3 · Calculation Power — original content, Malaysian context.
+// P3 Unit 3 · Calculation Power — original content, Vietnamese context.
 // Topics: grouping to add and subtract; grouping to multiply and divide; base numbers; Maths Story: Sudoku.
 import { svg, T, INK } from './draw.js';
+import { kid, cloud, tree } from '../../art.js';
 
 // grid puzzle: rows of strings, '.' = empty; mark: {r,c,label} letters for asked cells; box: [br, bc] sizes
 function sudoku(rows, { box = [2, 2], mark = [], s = 44, label = '' } = {}) {
@@ -17,6 +18,16 @@ function sudoku(rows, { box = [2, 2], mark = [], s = 44, label = '' } = {}) {
     g += `<line x1="${6 + i * s}" y1="6" x2="${6 + i * s}" y2="${6 + n * s}" stroke="${INK}" stroke-width="${thickC ? 3.5 : 1.2}"/>`;
   }
   return svg(`0 0 ${W} ${W}`, g, label || `A ${n} by ${n} number grid puzzle${mark.length ? ' with cells ' + mark.map(m => m.label).join(', ') + ' to find' : ''}`, `style="max-width:${Math.min(W, 300)}px"`);
+}
+// banner for t07: a child skipping rope next to a bar chart of daily counts around the base 150
+function skipBanner() {
+  const counts = [152, 148, 151, 149, 153, 147, 150], base = 170;
+  let g = `<rect width="360" height="220" fill="#dcefff"/>${cloud(250, 18, 0.8)}<rect y="170" width="360" height="50" fill="#bfe6b0"/>${tree(40, 176, 0.65)}`;
+  g += `<ellipse cx="118" cy="112" rx="46" ry="66" fill="none" stroke="#ff6b5b" stroke-width="3"/>` + kid('weiming', { x: 118, y: 58, s: 0.78, pose: 'cheer' });
+  g += `<rect x="190" y="52" width="158" height="128" rx="10" fill="#fff" stroke="${INK}" stroke-width="2.5"/>`;
+  counts.forEach((v, i) => { const h = 60 + (v - 150) * 8, x = 200 + i * 20; g += `<rect x="${x}" y="${base - h}" width="14" height="${h}" rx="3" fill="${v >= 150 ? '#0f9d94' : '#ffc94a'}" stroke="${INK}" stroke-width="1.5"/>`; });
+  g += `<line x1="196" y1="${base - 60}" x2="342" y2="${base - 60}" stroke="#ff6b5b" stroke-width="2.5" stroke-dasharray="6 4"/>` + T(270, 72, '150', { size: 15, fill: '#ff6b5b', font: 'Baloo 2, sans-serif' });
+  return svg('0 0 360 220', g, 'A child skipping rope beside a bar chart of seven daily skip counts, all close to a dashed base line at 150');
 }
 // "friend pairs": numbers with arcs joining pairs
 function pairArcs(nums, pairs, { label = '', ops = null } = {}) {
@@ -36,14 +47,14 @@ const t05 = {
   title: 'Group to Add and Subtract',
   intro: 'Long sums get easy when you look for <b>friendly numbers</b>: numbers that add up to a round ten or hundred. You can move a number around a sum, as long as it keeps its own <b>+</b> or <b>−</b> sign.',
   skills: ['Friendly numbers', 'Move a number with its sign', 'Pair up a pattern'],
-  img: { src: 'img/p3/t05-banner.webp', alt: 'A class charity sale in a covered school hall, with pupils running stalls of cookies, potted plants, crayons, drinks and books under coloured bunting' },
+  img: { src: 'img/p3/t05-banner.webp', alt: 'A class charity sale in a covered school hall in Đà Nẵng, with pupils running stalls of cookies, potted plants, crayons, drinks and books under coloured bunting' },
   explore: {
-    setup: 'At the class charity sale, Arjun adds up the money from five stalls: <b>RM37 + RM26 + RM63 + RM74 + RM45</b>. His calculator is flat. Can he do it in his head?',
+    setup: 'At the class charity sale for families hit by the floods in central Vietnam, Y Đăm adds up the money from five stalls, in thousand đồng: <b>37 + 26 + 63 + 74 + 45</b>. His calculator is flat. Can he do it in his head?',
     art: () => pairArcs([37, 26, 63, 74, 45], [[0, 2], [1, 3]], { ops: ['+', '+', '+', '+'], label: '37 + 26 + 63 + 74 + 45 with arcs joining 37 with 63 and 26 with 74' }),
     steps: [
       { who: 'arjun', mood: 'think', text: '37 + 26 = 63, then 63 + 63 = 126… This is slow.' },
       { who: 'leo', mood: 'teach', text: 'Look for <b>friendly numbers</b>. 37 and 63 make 100! 26 and 74 also make 100!' },
-      { who: 'aisyah', text: 'So (37 + 63) + (26 + 74) + 45 = 100 + 100 + 45 = <b>RM245</b>.' },
+      { who: 'aisyah', text: 'So (37 + 63) + (26 + 74) + 45 = 100 + 100 + 45, so <b>245 thousand đồng</b>.' },
       { who: 'weiming', mood: 'think', text: 'Can we do it with minus too? Like 85 − 27 + 15 − 13?' },
       { who: 'leo', mood: 'think', text: 'Yes, but each number keeps its own sign as it moves. (85 + 15) − (27 + 13) = 100 − 40 = <b>60</b>. Taking away 27 and then 13 is the same as taking away 40.' },
     ],
@@ -72,10 +83,10 @@ const t05 = {
       template: '{0}', blanks: [{ answer: 5 }],
       hint: 'Pair them: (15 − 14), (13 − 12), …',
       solution: ['Each pair (15 − 14), (13 − 12), (11 − 10), (9 − 8), (7 − 6) equals 1.', '5 pairs: <b>5</b>'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Class 3 Budi starts its charity sale with <b>RM452</b>. It sells stationery for <b>RM189</b>, spends <b>RM97</b> on materials, sells crafts for <b>RM211</b>, and spends <b>RM103</b> on decorations. How much does it have at the end?',
-      template: 'RM{0}', blanks: [{ answer: 652 }],
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Class 3A starts its charity sale with <b>452 thousand đồng</b>. It sells stationery for <b>189 thousand đồng</b>, spends <b>97 thousand đồng</b> on materials, sells crafts for <b>211 thousand đồng</b>, and spends <b>103 thousand đồng</b> on decorations. How much does it have at the end?',
+      template: '{0} thousand đồng', blanks: [{ answer: 652 }],
       hint: '452 + 189 + 211 − 97 − 103. Look for friendly pairs.',
-      solution: ['189 + 211 = 400, and 97 + 103 = 200', '452 + 400 − 200 = <b>RM652</b>'] },
+      solution: ['189 + 211 = 400, and 97 + 103 = 200', '452 + 400 − 200 = <b>652 thousand đồng</b>'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'A library corner lends and gets back books over a week.<br>Lent: 24, 32, 28, 35, 26<br>Returned: 16, 25, 14, 28, 22<br>How many <b>more</b> books were lent than returned?',
       template: '{0} books', blanks: [{ answer: 40 }],
       hint: 'Subtract day by day: 24 − 16, 32 − 25, …',
@@ -93,7 +104,7 @@ const t05 = {
       hint: 'Group in threes: (1 + 2 − 3), (4 + 5 − 6), …',
       solution: ['(1 + 2 − 3) = 0, (4 + 5 − 6) = 3, (7 + 8 − 9) = 6, (10 + 11 − 12) = 9', '0 + 3 + 6 + 9 = <b>18</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics Year 3 (Whole Numbers and Operations: addition and subtraction within 10 000). Regrouping and reordering (the commutative and associative properties, and a − b − c = a − (b + c)) are mental-calculation strategies, taken further here as KBAT.<br><b>Common mistakes:</b> moving a number without its minus sign; grouping 85 − 27 + 15 as 85 − (27 + 15).<br><b>Tip:</b> before calculating, ask "can any two numbers make a round number?"',
+  adult: '<b>Programme link:</b> within the GDPT 2018 Grade 3 programme (numbers to 100 000; addition and subtraction, mental calculation). Regrouping and reordering (the commutative and associative properties, and a − b − c = a − (b + c), named as rules in Grade 4) are mental-calculation strategies, taken further here as enrichment. Money is counted in thousands of đồng so the numbers stay small.<br><b>Common mistakes:</b> moving a number without its minus sign; grouping 85 − 27 + 15 as 85 − (27 + 15).<br><b>Tip:</b> before calculating, ask "can any two numbers make a round number?"',
 };
 
 // ---------- t06 · Group to multiply and divide ----------
@@ -102,10 +113,10 @@ const t06 = {
   title: 'Group to Multiply and Divide',
   intro: 'In multiplication, some numbers are best friends: <b>2 × 5 = 10</b>, <b>4 × 25 = 100</b>, <b>8 × 125 = 1000</b>. Find them, group them, and the rest is easy. You can also <b>split</b> a number to make a friend appear.',
   skills: ['Multiplying friends', 'Split to make a friend', 'Dividing in steps'],
-  img: { src: 'img/p3/t06-banner.webp', alt: 'Two schoolchildren with backpacks at a kedai runcit (sundry shop) counter watching the shopkeeper uncle stack trays of eggs, with tins and rice sacks around them' },
+  img: { src: 'img/p3/t06-banner.webp', alt: 'Two schoolchildren with backpacks at the counter of a corner grocery (tạp hóa), watching the shopkeeper grandpa stack trays of eggs, with tins and rice sacks around them' },
   explore: {
-    setup: 'Uncle Lim packs eggs for his kedai runcit (sundry shop) in Ipoh, and Wei Ming drops by after school to help him count. There are <b>25</b> trays, each with <b>4</b> rows of <b>17</b> eggs. How many eggs are there?',
-    img: { src: 'img/p3/t06-explore.webp', alt: 'A smiling shopkeeper uncle lifting a tray of eggs from a stack of egg trays as Wei Ming points at the rows of eggs' },
+    setup: 'Grandpa Tư packs eggs at his corner grocery (tạp hóa) in Minh\'s alley in Hà Nội, and Minh drops by after school to help him count. There are <b>25</b> trays, each with <b>4</b> rows of <b>17</b> eggs. How many eggs are there?',
+    img: { src: 'img/p3/t06-explore.webp', alt: 'A smiling shopkeeper grandpa lifting a tray of eggs from a stack of egg trays as Minh points at the rows of eggs' },
     steps: [
       { who: 'weiming', mood: 'think', text: '25 × 4 × 17… 25 × 4 first? Or 4 × 17?' },
       { who: 'leo', mood: 'teach', text: 'Look for friends! <b>25 × 4 = 100</b>. So 25 × 4 × 17 = 100 × 17 = <b>1700</b> eggs. Easy!' },
@@ -145,7 +156,7 @@ const t06 = {
       template: '{0}', blanks: [{ answer: 30 }],
       hint: '14 = 2 × 7. Divide by 2, then by 7.',
       solution: ['420 ÷ 2 = 210, then 210 ÷ 7 = <b>30</b>'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'A school orders <b>25</b> boxes of pencils. Each box has <b>16</b> packets, and each packet has <b>5</b> pencils. How many pencils are there?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'A school in Pleiku orders <b>25</b> boxes of pencils for the new school year. Each box has <b>16</b> packets, and each packet has <b>5</b> pencils. How many pencils are there?',
       template: '{0} pencils', blanks: [{ answer: 2000 }],
       hint: '16 = 4 × 4. Pair 25 with a 4, and 5 with … ?',
       solution: ['25 × 16 × 5 = 25 × 4 × 4 × 5 = (25 × 4) × (4 × 5) = 100 × 20 = <b>2000</b>'] },
@@ -158,7 +169,7 @@ const t06 = {
       hint: '32 = 8 × 4.',
       solution: ['125 × 25 × 8 × 4 = (125 × 8) × (25 × 4) = 1000 × 100 = <b>100 000</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics Year 3 (Whole Numbers and Operations: multiplication and division within 10 000); grouping to make friendly products is Enrichment (KBAT). These "friendly products" use the commutative and associative properties of multiplication and are a classic mental-maths extension.<br><b>Common mistakes:</b> moving a ÷ number as if it were ×; in 48 × 5 ÷ 8, dividing 5 by 8.<br><b>Tip:</b> learn the "big three" by heart: 2 × 5, 4 × 25, 8 × 125.',
+  adult: '<b>Programme link:</b> within the GDPT 2018 Grade 3 programme (multiplication and division, numbers to 100 000); grouping to make friendly products is enrichment, and multiplying by 25 or 125 goes beyond the Grade 3 times tables. These "friendly products" use the commutative and associative properties of multiplication and are a classic mental-maths extension.<br><b>Common mistakes:</b> moving a ÷ number as if it were ×; in 48 × 5 ÷ 8, dividing 5 by 8.<br><b>Tip:</b> learn the "big three" by heart: 2 × 5, 4 × 25, 8 × 125.',
 };
 
 // ---------- t07 · Pick a base number ----------
@@ -167,9 +178,9 @@ const t07 = {
   title: 'Pick a Base Number',
   intro: 'When numbers are all <b>close to one round number</b>, pick that number as a <b>base</b>. Add up the base many times, then fix the small differences above and below it.',
   skills: ['Choose a base', 'Ups and downs', 'Finding an average'],
-  img: { src: 'img/p3/t07-banner.webp', alt: 'Children skipping rope on the ground floor of a block of flats, with a boy in a red T-shirt jumping while friends turn the rope and cheer' },
+  art: skipBanner,
   explore: {
-    setup: 'Hafiz skips rope every day for a week. His counts are <b>152, 148, 151, 149, 153, 147</b> and <b>150</b>. He writes down every count honestly, even on the days he did fewer. How many skips is that altogether?',
+    setup: 'Khang practises skipping rope every day for a week, ready for the Phù Đổng sports festival. His counts are <b>152, 148, 151, 149, 153, 147</b> and <b>150</b>. He writes down every count honestly, even on the days he did fewer. How many skips is that altogether?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'Seven three-digit numbers. That\'s a lot of carrying!' },
       { who: 'leo', mood: 'teach', text: 'They are all <b>close to 150</b>. Use 150 as the base. 7 days × 150 = 1050.' },
@@ -201,11 +212,11 @@ const t07 = {
       template: '{0}', blanks: [{ answer: 1611 }],
       hint: 'Use 400 as the base.',
       solution: ['4 × 400 = 1600', 'Differences: −4 + 9 − 1 + 7 = 11', '1600 + 11 = <b>1611</b>'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'The masses of five durians are <b>1980 g, 2015 g, 1995 g, 2020 g</b> and <b>1990 g</b>. What is their total mass?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'At a fruit stall in Cần Thơ, the masses of five durians are <b>1980 g, 2015 g, 1995 g, 2020 g</b> and <b>1990 g</b>. What is their total mass?',
       template: '{0} g', blanks: [{ answer: 10000 }],
       hint: 'Use 2000 g as the base.',
       solution: ['5 × 2000 = 10 000', 'Differences: −20 + 15 − 5 + 20 − 10 = 0', 'Total: <b>10 000 g</b> (that\'s 10 kg)'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Class 3A\'s five test scores are <b>92, 88, 91, 89</b> and <b>95</b>. What is the average score?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'In a mental-maths quiz, the five teams of Class 3A score <b>92, 88, 91, 89</b> and <b>95</b> points. What is the average score?',
       template: '{0}', blanks: [{ answer: 91 }],
       hint: 'Use 90 as the base. Average = base + (ups and downs) ÷ 5.',
       solution: ['Differences from 90: +2 −2 +1 −1 +5 = +5', 'Average: 90 + 5 ÷ 5 = <b>91</b>'] },
@@ -222,18 +233,18 @@ const t07 = {
       hint: 'Use 500 as the base. There are 4 plus-numbers and 1 minus-number, so the bases give 4 × 500 − 500.',
       solution: ['Bases: 500 − 500 + 500 + 500 + 500 = 1500', 'Differences: +7 − (−5) + 6 − 11 + 5 = 7 + 5 + 6 − 11 + 5 = 12', 'Total: <b>1512</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics Year 3 (addition within 10 000); average (mean, purata) is <b>Year 5</b> in KSSR, so question f is a gentle preview (Enrichment, KBAT). Choosing a base number is a powerful estimation and mental-maths habit.<br><b>Common mistakes:</b> forgetting to count how many numbers there are; adding a "below" difference instead of taking it away; in question i, forgetting that −495 is 5 below 500, so it <i>adds</i> 5.<br><b>Tip:</b> write the ups and downs under each number before adding them.',
+  adult: '<b>Programme link:</b> within the GDPT 2018 Grade 3 programme (addition within 100 000); the average (trung bình cộng) is taught in <b>Grade 4</b>, so question f is a gentle preview (enrichment). Choosing a base number is a powerful estimation and mental-maths habit.<br><b>Common mistakes:</b> forgetting to count how many numbers there are; adding a "below" difference instead of taking it away; in question i, forgetting that −495 is 5 below 500, so it <i>adds</i> 5.<br><b>Tip:</b> write the ups and downs under each number before adding them.',
 };
 
 // ---------- S2 · The Sudoku corner ----------
 const S2 = {
   id: 'p3S2',
   title: 'The Sudoku Corner',
-  intro: 'In a <b>Sudoku</b>, each row, each column and each box must contain every number exactly once. There\'s no adding or taking away, just careful reasoning. Rimau shows the class two clever tricks.',
+  intro: 'In a <b>Sudoku</b>, each row, each column and each box must contain every number exactly once. There\'s no adding or taking away, just careful reasoning. Nghé shows the class two clever tricks.',
   skills: ['Only one gap left', 'Rule out a row, column or box', 'Careful reasoning'],
   img: { src: 'img/p3/s2-banner.webp', alt: 'Pupils in a school library filling in grid puzzles with pencils, with a large blank grid poster on the wall' },
   explore: {
-    setup: 'In the library, Wei Ming finds a 4 × 4 Sudoku in the class newsletter: every row, every column and each 2 × 2 box must have the numbers <b>1, 2, 3</b> and <b>4</b> exactly once. Where should he start?',
+    setup: 'In the library, Minh finds a 4 × 4 Sudoku in the class newsletter: every row, every column and each 2 × 2 box must have the numbers <b>1, 2, 3</b> and <b>4</b> exactly once. Where should he start?',
     art: () => sudoku(['1..3', '.2..', '43..', '...4'], { mark: [{ r: 0, c: 1, label: 'A' }, { r: 1, c: 3, label: 'B' }], label: 'A 4 by 4 Sudoku. Row 1: 1, A, blank, 3. Row 2: blank, 2, blank, B. Row 3: 4, 3, blank, blank. Row 4: blank, blank, blank, 4' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'There are so many gaps. Where do I start?' },
@@ -295,7 +306,7 @@ const S2 = {
       hint: 'Row 5 is missing 4 and 5. Column 5 already has a 6 and a 3…',
       solution: ['Solved grid: 316245 / 542613 / 253164 / 164352 / 421536 / 635421', 'Bottom row: <b>635421</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): Sudoku is not in the KSSR content; it trains <b>logical reasoning</b>, one of the KSSR mathematical processes. No arithmetic is needed, so every pupil can join in.<br><b>Where the idea comes from:</b> the puzzle grew from the "Latin squares" studied by the Swiss mathematician Leonhard Euler in the 1700s (his famous "36 officers" problem). The modern Sudoku was published in 1979 and named in Japan in the 1980s.<br><b>Common mistakes:</b> guessing instead of ruling out; forgetting to check the box as well as the row and column.<br><b>Tip:</b> solve one together and say each reason out loud: "this can\'t be 3 because there\'s a 3 in this column".',
+  adult: '<b>Programme link:</b> enrichment: Sudoku is not in the GDPT 2018 content, but it trains <b>mathematical thinking and reasoning</b> (tư duy và lập luận toán học), one of the competences the programme aims to build. No arithmetic is needed, so every pupil can join in.<br><b>Where the idea comes from:</b> the puzzle grew from the "Latin squares" studied by the Swiss mathematician Leonhard Euler in the 1700s (his famous "36 officers" problem). The modern Sudoku was published in 1979 and named in Japan in the 1980s.<br><b>Common mistakes:</b> guessing instead of ruling out; forgetting to check the box as well as the row and column.<br><b>Tip:</b> solve one together and say each reason out loud: "this can\'t be 3 because there\'s a 3 in this column".',
 };
 
 export default { p3t05: t05, p3t06: t06, p3t07: t07, p3S2: S2 };

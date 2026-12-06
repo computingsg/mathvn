@@ -1,4 +1,4 @@
-// P1 Unit 7 · Maths Modelling — original content, Malaysian context.
+// P1 Unit 7 · Maths Modelling — original content, Vietnamese context.
 // Topics: counting shapes in a figure; counting line segments; making numbers with digit cards;
 // Maths in Life: how many games in a round robin.
 import { svg, T, INK } from './draw.js';
@@ -53,8 +53,7 @@ const t19 = {
   skills: ['Count 1-piece, 2-piece, 3-piece shapes', 'Don\'t forget the biggest one', 'Use a pattern'],
   img: { src: 'img/p1/t19-banner.webp', alt: 'In class, pupils point at triangles and squares drawn on a whiteboard, with shape tiles on the floor mat.' },
   explore: {
-    setup: 'Wei Ming draws a big triangle and two lines from the top. "I see 3 triangles," he says. Aisyah says there are more. How many triangles are there?',
-    img: { src: 'img/p1/t19-explore.webp', alt: 'Wei Ming holds up his drawing of a triangle and Aisyah points at it, smiling.' },
+    setup: 'Minh draws a big triangle and two lines from the top. "I see 3 triangles," he says. Mai says there are more. How many triangles are there?',
     art: () => fan(4, { label: 'A big triangle split by 2 lines from the top into 3 small triangles side by side' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I can see 3 small triangles. That\'s all, isn\'t it?' },
@@ -88,7 +87,7 @@ const t19 = {
     { id: 'h', level: 3, type: 'blanks', prompt: 'How many squares?', art: grid(3, 3),
       template: '{0} squares', blanks: [{ answer: 14 }], hint: 'Small, 2 by 2 and 3 by 3.', solution: ['Small: 9. 2 by 2: 4. 3 by 3: 1.', '9 + 4 + 1 = <b>14</b> squares.'] },
   ],
-  adult: '<b>Syllabus link:</b> Within KSSR Mathematics Year 1 (Space: 2D shapes, identifying triangles, squares and rectangles). Systematic counting of shapes in a figure is enrichment (KBAT) and leads to later work on combinations.<br><b>Common mistakes:</b> counting only the small pieces; counting the same shape twice.<br><b>Tip:</b> trace each shape with a different coloured pencil as you count it.',
+  adult: '<b>Syllabus link:</b> Within the GDPT 2018 Grade 1 programme (geometry: recognising squares, circles, triangles and rectangles). Counting every shape in a figure systematically (đếm hình) is enrichment, a classic of Vietnamese "Toán nâng cao" books, and leads to later work on counting.<br><b>Common mistakes:</b> counting only the small pieces; counting the same shape twice.<br><b>Tip:</b> trace each shape with a different coloured pencil as you count it.',
 };
 
 // ---------- t20 · Counting line segments ----------
@@ -97,10 +96,10 @@ const t20 = {
   title: 'Counting Line Segments',
   intro: 'A <b>line segment</b> is a straight piece of line between two points. With points A, B, C on a line, the segments are AB, AC and BC. Count in order: all the segments that start at A, then all that start at B, and so on.',
   skills: ['Start at each point', 'Count in order', 'Spot the pattern 1 + 2 + 3 …'],
-  img: { src: 'img/p1/t20-banner.webp', alt: 'A yellow minibus full of waving children drives along a road past bus shelters and blocks of flats.' },
+  img: { src: 'img/p1/t20-banner.webp', alt: 'A yellow minibus full of waving children drives along a road past bus shelters and tall apartment blocks.' },
   explore: {
-    setup: 'A shuttle bus runs along a straight road in Seremban with <b>4</b> stops: A, B, C and D. The driver needs one fare card for every trip <b>between two stops</b> (A to B is the same as B to A). How many different trips are there?',
-    img: { src: 'img/p1/t20-explore.webp', alt: 'Arjun and Dayang wait at a bus shelter beside a long, straight road lined with trees.' },
+    setup: 'A shuttle bus runs along a straight road beside the beach in Đà Nẵng with <b>4</b> stops: A, B, C and D. The driver needs one fare card for every trip <b>between two stops</b> (A to B is the same as B to A). How many different trips are there?',
+    img: { src: 'img/p1/t20-explore.webp', alt: 'Y Đăm and Mỷ wait at a bus shelter beside a long, straight road lined with trees.' },
     art: () => pointsLine(4, { label: '4 bus stops A, B, C, D on a straight road' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'A to B, B to C, C to D… only 3 trips?' },
@@ -134,7 +133,7 @@ const t20 = {
     { id: 'h', level: 3, type: 'blanks', prompt: 'A broken ruler only has marks at <b>0</b>, <b>1</b>, <b>3</b> and <b>7</b> cm. Measuring from one mark to another, how many <b>different</b> lengths can you measure?',
       template: '{0} lengths', blanks: [{ answer: 6 }], hint: 'List all pairs of marks and work out each length.', solution: ['0–1: 1, 0–3: 3, 0–7: 7, 1–3: 2, 1–7: 6, 3–7: 4.', 'All 6 lengths are different: <b>6</b> lengths.'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): beyond the KSSR Year 1 content. Straight lines are met informally with 2D shapes; counting all segments systematically builds on addition within 100 (the triangle numbers 1, 3, 6, 10, 15).<br><b>Common mistakes:</b> counting only neighbouring points; counting AB and BA as two segments.<br><b>Tip:</b> list segments in a neat table, one row for each starting point.',
+  adult: '<b>Syllabus link:</b> Enrichment: beyond the GDPT 2018 Grade 1 content. Points and line segments (điểm, đoạn thẳng) are named in Grade 2; counting all segments systematically (đếm đoạn thẳng) builds on addition within 100 (the triangle numbers 1, 3, 6, 10, 15).<br><b>Common mistakes:</b> counting only neighbouring points; counting AB and BA as two segments.<br><b>Tip:</b> list segments in a neat table, one row for each starting point.',
 };
 
 // ---------- t21 · Making numbers with cards ----------
@@ -145,8 +144,7 @@ const t21 = {
   skills: ['Fill the biggest place first', 'Zero can\'t go first', 'List in order'],
   img: { src: 'img/p1/t21-banner.webp', alt: 'Four children sit on a round rug, sorting coloured paper squares into piles.' },
   explore: {
-    setup: 'Aisyah has three digit cards: <b>0</b>, <b>4</b> and <b>5</b>. How many different <b>3-digit</b> numbers can she make, using each card once?',
-    img: { src: 'img/p1/t21-explore.webp', alt: 'Aisyah thinks hard over three blank cards on a table while Arjun and Dayang lean in to watch.' },
+    setup: 'Mai has three digit cards: <b>0</b>, <b>4</b> and <b>5</b>. How many different <b>3-digit</b> numbers can she make, using each card once?',
     art: () => cards([0, 4, 5], { label: 'Three digit cards: 0, 4 and 5' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Can 0 go first? 045 is just 45, not a 3-digit number.' },
@@ -180,7 +178,7 @@ const t21 = {
     { id: 'h', level: 3, type: 'blanks', prompt: 'Using two of the cards <b>1</b>, <b>2</b>, <b>3</b> and <b>4</b> (different cards), how many 2-digit numbers are <b>bigger than 30</b>?', art: cards([1, 2, 3, 4]),
       template: '{0} numbers', blanks: [{ answer: 6 }], hint: 'The tens digit must be 3 or 4.', solution: ['Tens 3: 31, 32, 34. Tens 4: 41, 42, 43.', '<b>6</b> numbers.'] },
   ],
-  adult: '<b>Syllabus link:</b> Within KSSR Mathematics Year 1 (Whole Numbers up to 100: place value, comparing numbers). 3-digit numbers are KSSR Year 2, and listing all arrangements systematically is enrichment (KBAT) that prepares for later counting work.<br><b>Common mistakes:</b> putting 0 in the first place; missing or repeating numbers because the list is not in order.<br><b>Tip:</b> use real cards and physically swap them while your child writes the list.',
+  adult: '<b>Syllabus link:</b> Within the GDPT 2018 Grade 1 programme (numbers to 100: tens and ones, comparing numbers). 3-digit numbers are Grade 2, and listing all arrangements systematically (lập số từ các chữ số) is enrichment that prepares for later counting work.<br><b>Common mistakes:</b> putting 0 in the first place; missing or repeating numbers because the list is not in order.<br><b>Tip:</b> use real cards and physically swap them while your child writes the list.',
 };
 
 // ---------- L4 · How many games? ----------
@@ -189,9 +187,9 @@ const L4 = {
   title: 'Maths in Life: How Many Games?',
   intro: 'In a <b>round robin</b>, every player plays every other player <b>once</b>. To count the games, draw each player as a dot and join every pair with a line. Each line is one game. It is the same as counting line segments: 1 + 2 + 3 + …',
   skills: ['Draw dots and lines', 'Each pair plays once', 'Spot the pattern'],
-  img: { src: 'img/p1/l4-banner.webp', alt: 'At the community hall, children cheer as two of them play carrom on a wooden board.' },
+  img: { src: 'img/p1/l4-banner.webp', alt: 'At the neighbourhood cultural house, children cheer as two of them play carrom on a wooden board.' },
   explore: {
-    setup: 'At the dewan orang ramai (community hall) in their taman, <b>6</b> children enter a carrom competition. Every pair of children plays each other <b>once</b>. How many games will be played?',
+    setup: 'At the nhà văn hóa (the neighbourhood cultural house) in their ward, <b>6</b> children enter a carrom competition. Every pair of children plays each other <b>once</b>. How many games will be played?',
     img: { src: 'img/p1/l4-explore.webp', alt: 'Children gather round a carrom board at a low table, watching a game.' },
     art: () => roundRobin(6, { label: '6 players in a circle, every pair joined by a line: 15 lines' }),
     steps: [
@@ -219,14 +217,14 @@ const L4 = {
       template: '{0} matches', blanks: [{ answer: 10 }], hint: '4 + 3 + 2 + 1.', solution: ['4 + 3 + 2 + 1 = <b>10</b> matches.'] },
     { id: 'e', level: 2, type: 'blanks', prompt: '<b>4</b> friends meet, and every two of them shake hands once. How many handshakes?',
       template: '{0} handshakes', blanks: [{ answer: 6 }], hint: 'It is the same as a round robin of 4.', solution: ['3 + 2 + 1 = <b>6</b> handshakes.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: '<b>4</b> friends send each other a Hari Raya card. Each friend sends one card to <b>every</b> other friend. How many cards are sent?',
+    { id: 'f', level: 2, type: 'blanks', prompt: '<b>4</b> friends send each other a Tết card. Each friend sends one card to <b>every</b> other friend. How many cards are sent?',
       template: '{0} cards', blanks: [{ answer: 12 }], hint: 'This time A to B and B to A are two different cards.', solution: ['Each friend sends 3 cards.', '3 + 3 + 3 + 3 = <b>12</b> cards.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'A round robin has <b>10</b> games. How many players are there?',
       template: '{0} players', blanks: [{ answer: 5 }], hint: 'Try 4 players, then 5 players.', solution: ['4 players: 6 games. 5 players: 4 + 3 + 2 + 1 = 10 games.', 'So there are <b>5</b> players.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'In a <b>knock-out</b> game, the loser of each game goes out. <b>8</b> players start. How many games until there is one winner?',
       template: '{0} games', blanks: [{ answer: 7 }], hint: 'Each game knocks out exactly 1 player.', solution: ['7 players must be knocked out, and each game knocks out 1.', 'So <b>7</b> games. (4 + 2 + 1 = 7 ✓)'] },
   ],
-  adult: '<b>About this page:</b> in a round robin of n players there are 1 + 2 + … + (n − 1) games. A knock-out needs one game fewer than the number of players.<br><b>Syllabus link:</b> addition within 100 (KSSR Mathematics Year 1); counting pairs is enrichment (KBAT).<br><b>Tip:</b> draw the dots-and-lines picture for a real family games night.',
+  adult: '<b>About this page:</b> in a round robin of n players there are 1 + 2 + … + (n − 1) games. A knock-out needs one game fewer than the number of players.<br><b>Syllabus link:</b> addition within 100 (GDPT 2018 Grade 1); counting pairs (bài toán bắt tay, thi đấu vòng tròn) is enrichment.<br><b>Tip:</b> draw the dots-and-lines picture for a real family games night.',
 };
 
 export default { p1t19: t19, p1t20: t20, p1t21: t21, p1L4: L4 };

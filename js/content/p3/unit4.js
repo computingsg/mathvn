@@ -1,6 +1,7 @@
-// P3 Unit 4 · Shape Sense — original content, Malaysian context.
+// P3 Unit 4 · Shape Sense — original content, Vietnamese context.
 // Topics: clever perimeters (shift the sides, swap in one unit); clever areas (cut and fill, the difference stays the same).
-import { fig } from './draw.js';
+import { fig, svg } from './draw.js';
+import { kid } from '../../art.js';
 
 // label beside a side: vertical sides need more room for the text. Sign of off picks the side.
 const LEN = (F, a, b, t, off) => F.len(a, b, t, { off: Math.sign(off) * (a[0] === b[0] ? 27 : 15) });
@@ -30,9 +31,9 @@ const t08 = {
   title: 'Clever Perimeters',
   intro: 'The <b>perimeter</b> is the distance all the way round a shape. For a shape with steps and corners, you don\'t need every side: <b>slide</b> the sides outwards until they make a rectangle. Sliding a side doesn\'t change its length, so the perimeter stays the same.',
   skills: ['Slide sides to make a rectangle', 'Watch out for notches', 'Swap lengths into one unit'],
-  img: { src: 'img/p3/t08-banner.webp', alt: 'Residents and two schoolchildren putting up a low green fence round a stepped vegetable garden at the foot of a block of flats, with a measuring tape along one edge' },
+  img: { src: 'img/p3/t08-banner.webp', alt: 'Neighbours and two schoolchildren putting up a low green fence round a stepped vegetable garden at the foot of an apartment block in Hà Nội, with a measuring tape along one edge' },
   explore: {
-    setup: 'The Rukun Tetangga (residents\' association) holds a gotong-royong to fence a stair-shaped garden plot beside Wei Ming\'s flat in Kuantan. The plot is <b>9 m</b> long along the bottom and <b>6 m</b> tall on the left, with three equal steps. How much fencing goes all the way round?',
+    setup: 'On a Sunday working morning, the neighbours of Minh\'s residents\' group (tổ dân phố) fence a stair-shaped vegetable plot beside his apartment block in Hà Nội. The plot is <b>9 m</b> long along the bottom and <b>6 m</b> tall on the left, with three equal steps. How much fencing goes all the way round?',
     art: () => shape(STAIRS, { lab: [[0, '9 m'], [7, '6 m']], dash: [[[9, 2], [9, 6]], [[0, 6], [9, 6]]], label: 'A garden plot shaped like three steps, 9 m along the bottom and 6 m up the left side, with dashed lines showing the steps slid out to make a 9 m by 6 m rectangle' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'There are 8 sides and I only know 2 of them. Do I need to measure every step?' },
@@ -81,11 +82,11 @@ const t08 = {
       template: '{0} cm', blanks: [{ answer: 38 }],
       hint: 'Add both perimeters, then take away the parts that are hidden where they touch.',
       solution: ['Each rectangle: 2 × (8 + 3) = 22 cm. Two of them: 44 cm.', 'Where they touch, 3 cm of each is hidden: 44 − 3 − 3 = <b>38 cm</b>', 'Or slide the sides: it fits an 8 cm by 11 cm rectangle, 2 × (8 + 11) = 38 cm.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Dayang and Arjun each start with a <b>6 cm</b> square of card. Dayang cuts a 2 cm square from a <b>corner</b>. Arjun cuts a 2 cm square from the <b>middle of one side</b>. Find the perimeter of each new shape.',
-      art: rects([[0, 0, 6, 6, PEACH], [4, 4, 2, 2, '#fff'], [9, 0, 6, 6, PEACH], [11, 4, 2, 2, '#fff']], { lab: [[[0, 0], [6, 0], 'Dayang'], [[9, 0], [15, 0], 'Arjun']], scale: 18, label: 'Two 6 cm squares: the first has a 2 cm square cut from its top right corner, the second has a 2 cm square cut from the middle of its top side' }),
-      template: 'Dayang: {0} cm &nbsp;&nbsp; Arjun: {1} cm', blanks: [{ answer: 24, label: 'Dayang' }, { answer: 28, label: 'Arjun' }],
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Mỷ and Y Đăm each start with a <b>6 cm</b> square of card. Mỷ cuts a 2 cm square from a <b>corner</b>. Y Đăm cuts a 2 cm square from the <b>middle of one side</b>. Find the perimeter of each new shape.',
+      art: rects([[0, 0, 6, 6, PEACH], [4, 4, 2, 2, '#fff'], [9, 0, 6, 6, PEACH], [11, 4, 2, 2, '#fff']], { lab: [[[0, 0], [6, 0], 'Mỷ'], [[9, 0], [15, 0], 'Y Đăm']], scale: 18, label: 'Two 6 cm squares: the first has a 2 cm square cut from its top right corner, the second has a 2 cm square cut from the middle of its top side' }),
+      template: 'Mỷ: {0} cm &nbsp;&nbsp; Y Đăm: {1} cm', blanks: [{ answer: 24, label: 'Mỷ' }, { answer: 28, label: 'Y Đăm' }],
       hint: 'A corner cut slides back out. A notch adds two walls.',
-      solution: ['Dayang: the corner\'s sides slide out to make the 6 cm square again: 4 × 6 = <b>24 cm</b>', 'Arjun: 24 cm plus the notch\'s two 2 cm walls: 24 + 4 = <b>28 cm</b>'] },
+      solution: ['Mỷ: the corner\'s sides slide out to make the 6 cm square again: 4 × 6 = <b>24 cm</b>', 'Y Đăm: 24 cm plus the notch\'s two 2 cm walls: 24 + 4 = <b>28 cm</b>'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'Three identical small rectangles make one big rectangle. Each small rectangle has a perimeter of <b>18 cm</b>. Find the perimeter of the big rectangle.',
       art: rects([[0, 6, 6, 3, SKY], [0, 0, 3, 6, PEACH], [3, 0, 3, 6, PEACH]], { label: 'A big rectangle made of three identical small rectangles: one lying flat on top and two standing side by side below it' }),
       template: '{0} cm', blanks: [{ answer: 30 }],
@@ -97,8 +98,17 @@ const t08 = {
       hint: 'The step slides out. The notch does not.',
       solution: ['The step slides out to make a 14 cm by 10 cm rectangle: 2 × (14 + 10) = 48 cm', 'The notch adds two 3 cm walls: 48 + 6 = <b>54 cm</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> perimeter of squares, rectangles and composite shapes is in KSSR Mathematics <b>Year 4</b> (Space: perimeter and area), so this is an early start for Year 3. Sliding sides ("translation") and expressing lengths in one unit are problem-solving heuristics that go beyond routine questions.<br><b>Common mistakes:</b> thinking a cut-off corner makes the perimeter shorter; forgetting the two walls of a notch; adding only the labelled sides.<br><b>Tip:</b> cut a stair shape from paper and let your child trace its outline, then the outline of the full rectangle, with a piece of string.',
+  adult: '<b>Programme link:</b> perimeter of triangles, quadrilaterals, rectangles and squares is in the GDPT 2018 <b>Grade 3</b> programme. Stepped and notched shapes, sliding sides ("translation") and expressing lengths in one unit are problem-solving heuristics that go beyond routine questions (enrichment).<br><b>Common mistakes:</b> thinking a cut-off corner makes the perimeter shorter; forgetting the two walls of a notch; adding only the labelled sides.<br><b>Tip:</b> cut a stair shape from paper and let your child trace its outline, then the outline of the full rectangle, with a piece of string.',
 };
+
+// banner for t09: a room floor being covered with wood planks, with a storeroom in one corner
+function floorBanner() {
+  let g = `<rect width="360" height="220" fill="#fdf3e4"/><rect x="20" y="30" width="220" height="150" fill="#f6e2c4" stroke="#23304a" stroke-width="3"/>`;
+  for (let i = 0; i < 7; i++) g += `<rect x="20" y="${30 + i * 21.4}" width="${i < 3 ? 160 : 220}" height="21.4" fill="${i % 2 ? '#d9a066' : '#e5b27a'}" stroke="#a8713f" stroke-width="1.5"/>`;
+  g += `<rect x="180" y="30" width="60" height="64" fill="#e4e8f0" stroke="#23304a" stroke-width="3"/><rect x="196" y="48" width="28" height="46" rx="3" fill="#fff" stroke="#23304a" stroke-width="2"/>`;
+  g += `<rect x="20" y="30" width="220" height="150" fill="none" stroke="#23304a" stroke-width="3"/>` + kid('aisyah', { x: 300, y: 64, s: 0.82, pose: 'wave' });
+  return svg('0 0 360 220', g, 'A living-room floor half covered with wood planks, with a small storeroom in one corner, and Mai waving beside it');
+}
 
 // ---------- t09 · Clever areas ----------
 const t09 = {
@@ -106,9 +116,9 @@ const t09 = {
   title: 'Clever Areas',
   intro: 'To find the area of an odd-shaped figure, <b>fill in</b> the missing part to make a rectangle and take it away, or <b>cut</b> the shape into rectangles and add. When two shapes overlap, the overlap is in both, so it cancels out when you find the difference.',
   skills: ['Fill in, then take away', 'Cut up, then add', 'The overlap cancels out'],
-  img: { src: 'img/p3/t09-banner.webp', alt: 'Aisyah and her father laying wood-pattern vinyl planks in the living room of their flat, with the furniture pushed aside and a small storeroom door in the corner' },
+  art: floorBanner,
   explore: {
-    setup: 'Aisyah\'s family is laying new vinyl in their living room. The room is <b>10 m by 6 m</b>, but a <b>3 m by 2 m</b> storeroom takes up one corner. How much floor needs vinyl?',
+    setup: 'Mai\'s family is laying new vinyl in the living room of their apartment in TP. Hồ Chí Minh. The room is <b>10 m by 6 m</b>, but a <b>3 m by 2 m</b> storeroom takes up one corner. How much floor needs vinyl?',
     art: () => rects([[0, 0, 10, 6, PEACH], [7, 4, 3, 2, '#e4e8f0', 'store']], { lab: [[[0, 0], [10, 0], '10 m'], [[0, 6], [0, 0], '6 m'], [[7, 6], [10, 6], '3 m', 1], [[7, 6], [7, 4], '2 m', -1]], label: 'A 10 m by 6 m living room with a 3 m by 2 m storeroom in its top right corner' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'It\'s not a rectangle any more. How do I find its area?' },
@@ -147,7 +157,7 @@ const t09 = {
       template: '{0} cm²', blanks: [{ answer: 39 }],
       hint: 'The overlap is in both squares, so it cancels out.',
       solution: ['Pink part − blue part = big square − small square (the overlap cancels).', '8 × 8 − 5 × 5 = 64 − 25 = <b>39 cm²</b>'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'A rectangular lawn beside the dewan orang ramai (community hall) is <b>12 m by 8 m</b>. A path <b>1 m</b> wide runs all round the <b>inside</b> edge. What is the area of the path?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'A rectangular lawn beside the village cultural house (nhà văn hóa) is <b>12 m by 8 m</b>. A path <b>1 m</b> wide runs all round the <b>inside</b> edge. What is the area of the path?',
       art: rects([[0, 0, 12, 8, '#e4e8f0'], [1, 1, 10, 6, MINT, 'grass']], { lab: [[[0, 0], [12, 0], '12 m'], [[0, 8], [0, 0], '8 m']], scale: 20, label: 'A 12 m by 8 m lawn with a 1 m wide grey path all round its inside edge and grass in the middle' }),
       template: '{0} m²', blanks: [{ answer: 36 }],
       hint: 'The grass in the middle is (12 − 2) m by (8 − 2) m.',
@@ -172,7 +182,7 @@ const t09 = {
       hint: 'Slide the paths to the edges of the garden. What shape is the grass now?',
       solution: ['Slide the across path to the bottom and the down path to the right.', 'The grass becomes one (10 − 1) m by (10 − 1) m square.', '9 × 9 = <b>81 m²</b>'] },
   ],
-  adult: '<b>Syllabus link:</b> area of squares, rectangles and composite shapes is in KSSR Mathematics <b>Year 4</b> (Space: perimeter and area), so this is an early start for Year 3. "Fill in and subtract" and "the difference is unchanged" are heuristics for non-routine questions.<br><b>Common mistakes:</b> subtracting the wrong piece (reading 9 − 5 as the height); counting the crossing square of two paths twice; trying to find the overlap when it isn\'t needed.<br><b>Tip:</b> draw on squared paper so your child can count squares to check a "clever" answer.',
+  adult: '<b>Programme link:</b> area of rectangles and squares in cm² is in the GDPT 2018 <b>Grade 3</b> programme; the square metre (m²) comes in <b>Grade 4</b>, and composite shapes are enrichment. "Fill in and subtract" and "the difference is unchanged" are heuristics for non-routine questions.<br><b>Common mistakes:</b> subtracting the wrong piece (reading 9 − 5 as the height); counting the crossing square of two paths twice; trying to find the overlap when it isn\'t needed.<br><b>Tip:</b> draw on squared paper so your child can count squares to check a "clever" answer.',
 };
 
 export default { p3t08: t08, p3t09: t09 };

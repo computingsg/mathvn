@@ -1,4 +1,4 @@
-// P5 Unit 9 · Addition Principle (counting shortest routes) — original content, Malaysian context.
+// P5 Unit 9 · Addition Principle (counting shortest routes) — original content, Vietnamese context.
 import { fig, T, INK, svg } from './draw.js';
 
 const rect = (w, h, holes = []) => { const out = []; for (let x = 0; x < w; x++) for (let y = 0; y < h; y++) if (!holes.some(([a, b]) => a === x && b === y)) out.push([x, y]); return out; };
@@ -64,10 +64,9 @@ const t22 = {
   title: 'Counting Shortest Routes',
   intro: 'How many different shortest ways are there to walk from home to school on a grid of streets? Too many to draw one by one, but a clever <b>adding trick</b> counts them all.',
   skills: ['Addition principle', 'Labelling points', 'Grids'],
-  img: { src: 'img/p5/t22-banner.webp', alt: 'A grid of streets between colourful blocks of flats in a taman, seen from above' },
+  img: { src: 'img/p5/t22-banner.webp', alt: 'A grid of streets between colourful apartment blocks, a school and small parks in a city neighbourhood, seen from above' },
   explore: {
-    img: { src: 'img/p5/t22-explore.webp', alt: 'Two pupils tracing routes with their fingers on a big street map on a classroom table' },
-    setup: 'Aisyah walks from her block <b>A</b> to the MRT station <b>B</b>. The paths make a grid, 4 blocks across and 2 blocks up. She always walks <b>right</b> or <b>up</b>, so every route is a shortest route. How many different shortest routes are there?',
+    setup: 'Mai walks from her apartment block <b>A</b> to the metro station <b>B</b> in Hồ Chí Minh City. The paths make a grid, 4 blocks across and 2 blocks up. She always walks <b>right</b> or <b>up</b>, so every route is a shortest route. How many different shortest routes are there?',
     art: () => routeMap(rect(4, 2), { to: [4, 2] }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'I tried drawing them all and lost count after 9!' },
@@ -100,7 +99,7 @@ const t22 = {
       art: routeMap(rect(5, 3), { to: [5, 3], maxw: 300 }), template: '{0} routes', blanks: [{ answer: 56 }],
       hint: 'Keep adding row by row. The top row ends with the answer.',
       solution: ['Rows: 1 1 1 1 1 1 → 1 2 3 4 5 6 → 1 3 6 10 15 21 → 1 4 10 20 35 <b>56</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Arjun walks from A to B on this grid but must stop at the bubble tea shop <b>C</b> on the way. How many shortest routes pass through C?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Y Đăm walks from A to B on this grid but must stop at the bubble tea shop <b>C</b> on the way. How many shortest routes pass through C?',
       art: routeMap(rect(4, 3), { to: [4, 3], marks: { '2,1': 'C' }, maxw: 280 }), template: '{0} routes', blanks: [{ answer: 18 }],
       hint: 'Count A to C, then C to B. For each way to C there are the same number of ways on to B.',
       solution: ['A to C (2 across, 1 up): 3 routes.', 'C to B (2 across, 2 up): 6 routes.', '3 × 6 = <b>18</b> routes.'] },
@@ -121,7 +120,7 @@ const t22 = {
       hint: 'Now each square adds THREE numbers: from the left, from below and from the bottom-left diagonal.',
       solution: ['Row 1: 1 1 1 1. Row 2: 1 3 5 7. Row 3: 1 5 13 25. Row 4: 1 7 25 <b>63</b>.', '(Each square = left + below + diagonal below-left.)'] },
   ],
-  adult: '<b>KSSR link:</b> systematic counting and number patterns appear across KSSR Years 1–6, but the <b>addition and multiplication principles</b> are <b>Enrichment (KBAT)</b>, not in the KSSR primary content (they belong to secondary school and olympiad combinatorics).<br><b>Common mistakes:</b> drawing routes one by one and missing some; multiplying instead of adding at a corner; forgetting a blocked corner counts as 0.<br><b>Tip:</b> after your child fills in a grid, ask them to check the diagonal pattern 1, 2, 6, 20… (these are Pascal\'s triangle numbers).',
+  adult: '<b>GDPT 2018 link:</b> systematic counting and number patterns appear across Grades 1–5, but the <b>addition and multiplication principles</b> (quy tắc cộng, quy tắc nhân) are <b>Enrichment</b>, not in the GDPT 2018 primary programme (they are formally taught in upper secondary, and appear in olympiad combinatorics).<br><b>Common mistakes:</b> drawing routes one by one and missing some; multiplying instead of adding at a corner; forgetting a blocked corner counts as 0.<br><b>Tip:</b> after your child fills in a grid, ask them to check the diagonal pattern 1, 2, 6, 20… (these are Pascal\'s triangle numbers).',
 };
 
 /* ===================== Topic 23: Shortest Routes on Tricky Maps ===================== */
@@ -132,10 +131,10 @@ const t23 = {
   title: 'Shortest Routes on Tricky Maps',
   intro: 'Real maps are not perfect rectangles. There are ponds, staircases, closed roads and shortcuts. The adding trick still works: you just have to be careful at the tricky corners.',
   skills: ['Irregular grids', 'Closed roads', 'Shortcuts'],
-  img: { src: 'img/p5/t23-banner.webp', alt: 'Children walking along a path around a park pond with a wooden bridge and blocks of flats behind' },
+  img: { src: 'img/p5/t23-banner.webp', alt: 'Children walking along a path around a park pond with a wooden bridge and apartment blocks behind' },
   explore: {
     img: { src: 'img/p5/t23-explore.webp', alt: 'A boy climbing wide stone steps in a park' },
-    setup: 'The wide stone steps in the park have tiles that make a grid shaped like a staircase. Wei Ming starts at the bottom-left corner <b>A</b> and climbs to the top-right corner <b>B</b>, always moving <b>right</b> or <b>up</b> along the lines. How many shortest routes are there?',
+    setup: 'The wide stone steps in the park have tiles that make a grid shaped like a staircase. Minh starts at the bottom-left corner <b>A</b> and climbs to the top-right corner <b>B</b>, always moving <b>right</b> or <b>up</b> along the lines. How many shortest routes are there?',
     art: () => routeMap(stairCells, { to: [5, 4], maxw: 320 }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'The grid is not a rectangle. Some corners are missing!' },
@@ -160,15 +159,15 @@ const t23 = {
       art: routeMap(rect(4, 4, [[1, 1], [2, 1], [1, 2], [2, 2]]), { to: [4, 4], holes: [[1, 1], [2, 1], [1, 2], [2, 2]], maxw: 290 }), template: '{0} routes', blanks: [{ answer: 34 }],
       hint: 'The centre corner of the pond has no lines at all. Write 0 there.',
       solution: ['The only corner that loses its lines is the centre of the pond.', 'All routes on a 4 by 4 grid: 70. Routes through the centre: 6 × 6 = 36.', '70 − 36 = <b>34</b>.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Start at the <b>K</b> at the top. Each step goes to one of the two letters just below. In how many ways can you read the word <b>KUIH</b>?',
-      art: letterTriangle('KUIH'), template: '{0} ways', blanks: [{ answer: 8 }],
-      hint: 'Write how many ways reach each letter. The top K gets 1.',
-      solution: ['Row U: 1, 1. Row I: 1, 2, 1. Row H: 1, 3, 3, 1.', 'Add the bottom row: 1 + 3 + 3 + 1 = <b>8</b>.'] },
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Start at the <b>T</b> at the top. Each step goes to one of the two letters just below. In how many ways can you read the word <b>TOÁN</b> ("maths")?',
+      art: letterTriangle('TOÁN'), template: '{0} ways', blanks: [{ answer: 8 }],
+      hint: 'Write how many ways reach each letter. The top T gets 1.',
+      solution: ['Row O: 1, 1. Row Á: 1, 2, 1. Row N: 1, 3, 3, 1.', 'Add the bottom row: 1 + 3 + 3 + 1 = <b>8</b>.'] },
     { id: 'd', level: 2, type: 'blanks', prompt: 'One short road (dashed, ✖) is closed for repairs. How many shortest routes from A to B?',
       art: routeMap(rect(4, 3), { to: [4, 3], cuts: [[[1, 1], [2, 1]]], maxw: 280 }), template: '{0} routes', blanks: [{ answer: 23 }],
       hint: 'At the corner just right of the closed road, only add the number from below.',
       solution: ['Row 0: 1 1 1 1 1.', 'Row 1: 1, 2, (closed from the left) 1, 2, 3.', 'Row 2: 1, 3, 4, 6, 9. Row 3: 1, 4, 8, 14, <b>23</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Dayang must collect a parcel at <b>C</b> but must avoid the closed corner ✖. How many shortest routes from A to B?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Mỷ must collect a parcel at <b>C</b> but must avoid the closed corner ✖. How many shortest routes from A to B?',
       art: routeMap(rect(4, 3), { to: [4, 3], marks: { '1,1': 'C' }, blocked: [[3, 2]], maxw: 280 }), template: '{0} routes', blanks: [{ answer: 8 }],
       hint: 'A to C: count. Then C to B without the ✖ corner: count. Multiply.',
       solution: ['A to C: 2 routes.', 'C to B avoiding ✖ (label from C): row of C: 1 1 1 1; next row: 1 2 0 1; top row: 1 3 3 4. So 4 routes.', '2 × 4 = <b>8</b> routes.'] },
@@ -176,7 +175,7 @@ const t23 = {
       art: routeMap(rect(3, 2), { to: [3, 2], diag: [[1, 0], [2, 1]], maxw: 240 }), template: '{0} routes', blanks: [{ answer: 16 }],
       hint: 'At the top-right corner of each shortcut block, add three numbers: left, below and the diagonal.',
       solution: ['Row 0: 1 1 1 1.', 'Row 1: 1, 2, then 2 + 1 + 1 (shortcut) = 4, then 4 + 1 = 5.', 'Row 2: 1, 3, 3 + 4 = 7, then 7 + 5 + 4 (shortcut) = <b>16</b>.'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'Letters are arranged in a triangle with 7 rows: <b>S</b> on top, then E, K, O, L, A, H. Moving down to one of the two letters just below each time, in how many ways can you read <b>SEKOLAH</b> (Malay for "school")?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'Letters are arranged in a triangle with 7 rows: <b>H</b> on top, then Ọ, C, S, I, N, H. Moving down to one of the two letters just below each time, in how many ways can you read <b>HỌCSINH</b> ("học sinh", Vietnamese for "pupil")?',
       template: '{0} ways', blanks: [{ answer: 64 }],
       hint: 'Each step has 2 choices. How many steps are there?',
       solution: ['There are 6 steps down, each with 2 choices.', '2 × 2 × 2 × 2 × 2 × 2 = <b>64</b>. (Or add the bottom row of Pascal\'s triangle: 1 + 6 + 15 + 20 + 15 + 6 + 1 = 64.)'] },
@@ -185,7 +184,7 @@ const t23 = {
       hint: 'The corners on the left edge above the garden can\'t be reached at all. Write the numbers carefully along the garden\'s edge.',
       solution: ['Rows 0–2 as usual: 1 1 1 1 1 1 / 1 2 3 4 5 6 / 1 3 6 10 15 21.', 'Row 3 (the first corner has only a line from below): 6, 16, 31, 52.', 'Row 4: 6, 22, 53, <b>105</b>.'] },
   ],
-  adult: '<b>KSSR link:</b> <b>Enrichment (KBAT)</b> counting (addition principle), beyond the KSSR Year 5 content. Irregular maps train careful, systematic work, which helps with all heuristics.<br><b>Common mistakes:</b> using a formula for a rectangle when the map is not a rectangle; adding a neighbour across a missing line; forgetting the extra number from a shortcut.<br><b>Tip:</b> print a map and let your child write the numbers in pencil. Mistakes are easy to find by checking each corner\'s two (or three) arrows.',
+  adult: '<b>GDPT 2018 link:</b> <b>Enrichment</b> counting (addition principle), beyond the GDPT 2018 Grade 5 programme. Irregular maps train careful, systematic work, which helps with all heuristics.<br><b>Common mistakes:</b> using a formula for a rectangle when the map is not a rectangle; adding a neighbour across a missing line; forgetting the extra number from a shortcut.<br><b>Tip:</b> print a map and let your child write the numbers in pencil. Mistakes are easy to find by checking each corner\'s two (or three) arrows.',
 };
 
 export default { p5t22: t22, p5t23: t23 };

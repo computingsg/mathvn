@@ -1,8 +1,8 @@
-// Year 4 course map. Topic list follows the structure of the source workbook (topics only);
+// Grade 4 course map. Topic list follows the structure of the source workbook (topics only);
 // all questions, stories and art in this site are original.
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Build number sense, calculation power, spatial sense, logical thinking and modelling.', color: '#0f9d94' },
-  { id: 'B', title: 'Maths Methods', blurb: 'Learn powerful problem-solving strategies (KBAT) for tricky word problems.', color: '#ff6b5b' },
+  { id: 'B', title: 'Maths Methods', blurb: 'Learn powerful problem-solving strategies for tricky word problems.', color: '#ff6b5b' },
 ];
 export const UNITS = [
   { id: 1, part: 'A', title: 'Number Sense', icon: 'number', color: '#0f9d94',
@@ -44,7 +44,7 @@ export const UNITS = [
       { id: 't17', n: 17, title: 'Excess and Shortage' },
       { id: 't18', n: 18, title: 'Matching Quantities' },
       { id: 't19', n: 19, title: 'Number Patterns with a Common Difference' },
-      { id: 'S2', n: 'Story', title: 'Maths Story: Counting the Merdeka Contingent', feature: true },
+      { id: 'S2', n: 'Story', title: 'Maths Story: Counting the Phù Đổng Parade', feature: true },
     ] },
   { id: 7, part: 'B', title: 'Work Backwards', icon: 'back', color: '#4aa8ff',
     topics: [{ id: 't20', n: 20, title: 'Working Backwards with Many Quantities' }] },

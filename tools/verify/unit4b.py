@@ -176,8 +176,8 @@ cands = [(d, n) for d in range(1, 50) for n in range(1, 3000) if n // d == 47 an
 report('t13/g', list(min(cands)) == Q['t13']['g']['answer'], f'computed={list(min(cands))} stored={Q["t13"]["g"]["answer"]}')
 
 # ---- S1: Sports Day relay. Times in seconds; the smaller time wins a leg.
-RED = [('Daniel', 15.2), ('Nurul', 16.4), ('Ravi', 17.6)]          # Red's posted order, legs 1-3
-BLUE = {'Hafiz': 15.6, 'Mei Ling': 16.8, 'Jun Jie': 18.0}
+RED = [('Bảo', 15.2), ('Ngọc', 16.4), ('Khang', 17.6)]          # Red's posted order, legs 1-3
+BLUE = {'Hùng': 15.6, 'Lan': 16.8, 'Tuấn': 18.0}
 orders = list(permutations(BLUE))
 wins = lambda o: sum(BLUE[b] < r[1] for b, r in zip(o, RED))
 q = Q['S1']
@@ -190,7 +190,7 @@ EX = json.loads(subprocess.check_output(['node', '--input-type=module', '-e',
 import re
 def leg_rows(html):
     return [(m[0], m[1]) for m in re.findall(r'<tr><td[^>]*>\d</td><td[^>]*>[^<]*<br><small>[^<]*</small></td><td[^>]*>([^<]*)<br><small>[^<]*</small></td><td[^>]*>(Blue|Red)</td></tr>', html)]
-for k, order, want in ((0, ('Hafiz', 'Mei Ling', 'Jun Jie'), 0), (2, ('Jun Jie', 'Hafiz', 'Mei Ling'), 2)):
+for k, order, want in ((0, ('Hùng', 'Lan', 'Tuấn'), 0), (2, ('Tuấn', 'Hùng', 'Lan'), 2)):
     rows = leg_rows(EX[k]); shown = sum(w == 'Blue' for _, w in rows)
     report(f'S1/explore step {k+1}', tuple(n for n, _ in rows) == order and shown == wins(order) == want,
            f'order={order} shown Blue wins={shown} computed={wins(order)}')
@@ -200,13 +200,13 @@ comp = {o: wins(o) for o in orders}
 report('S1/explore table', shown == comp, f'{len(shown)} rows; ' + '; '.join(f"{'/'.join(o)}={comp[o]}" for o in orders))
 ticks = [(n.replace('&nbsp;', ' '), t) for n, t in re.findall(r'<td[^>]*>([^<]*)<br>([✓✗])</td>', EX[5])]
 report('S1/explore ticks', all((t == '✓') == (BLUE[n] < RED[i % 3][1]) for i, (n, t) in enumerate(ticks)) and len(ticks) == 18, f'{len(ticks)} cells checked')
-# a: runners faster than Nurul
+# a: runners faster than Ngọc
 allr = dict(RED) | BLUE
 opt = [o.split(',')[0] for o in q['a']['options']]
-want = [i for i, n in enumerate(opt) if allr[n] < allr['Nurul']]
+want = [i for i, n in enumerate(opt) if allr[n] < allr['Ngọc']]
 report('S1/a', want == q['a']['answer'], f'computed={want} ({[opt[i] for i in want]}) stored={q["a"]["answer"]}')
-report('S1/b', q['b']['answer'] == [wins(('Hafiz', 'Mei Ling', 'Jun Jie')), wins(('Jun Jie', 'Hafiz', 'Mei Ling'))],
-       f"computed={[wins(('Hafiz','Mei Ling','Jun Jie')), wins(('Jun Jie','Hafiz','Mei Ling'))]} stored={q['b']['answer']}")
+report('S1/b', q['b']['answer'] == [wins(('Hùng', 'Lan', 'Tuấn')), wins(('Tuấn', 'Hùng', 'Lan'))],
+       f"computed={[wins(('Hùng','Lan','Tuấn')), wins(('Tuấn','Hùng','Lan'))]} stored={q['b']['answer']}")
 report('S1/c', q['c']['answer'] == [len(orders)], f'computed={len(orders)} stored={q["c"]["answer"]}')
 n2 = [o for o in orders if wins(o) >= 2]
 report('S1/d', q['d']['answer'] == [len(n2)], f'computed={len(n2)} stored={q["d"]["answer"]} winning orders={n2}')
@@ -226,9 +226,9 @@ GS = json.loads(subprocess.check_output(['node', '--input-type=module', '-e',
 rows = re.findall(r'<tr><td>([^<]*)</td><td[^>]*>(\d)</td></tr>', GS)
 parsed = {tuple(int(x) for x in re.findall(r'\d+', r)): int(n) for r, n in rows}
 report('S1/g table', parsed == {o: cw(o) for o in permutations(C)}, f'{len(parsed)} rows in the solution table match enumeration')
-# h: chess. strength ranks O1 > Kumar > O2 > Siti > O3 > Marcus. Boards worth 3,2,1.
-st = {'O1': 6, 'Kumar': 5, 'O2': 4, 'Siti': 3, 'O3': 2, 'Marcus': 1}
-best = max(sum(pts for p, o, pts in zip(perm, ['O1', 'O2', 'O3'], [3, 2, 1]) if st[p] > st[o]) for perm in permutations(['Kumar', 'Siti', 'Marcus']))
+# h: chess. strength ranks O1 > Phong > O2 > Thảo > O3 > Đức. Boards worth 3,2,1.
+st = {'O1': 6, 'Phong': 5, 'O2': 4, 'Thảo': 3, 'O3': 2, 'Đức': 1}
+best = max(sum(pts for p, o, pts in zip(perm, ['O1', 'O2', 'O3'], [3, 2, 1]) if st[p] > st[o]) for perm in permutations(['Phong', 'Thảo', 'Đức']))
 report('S1/h', q['h']['answer'] == [best], f'computed={best} stored={q["h"]["answer"]}')
 # i: 4-runner race, smaller time wins
 G = [11.8, 12.6, 13.4, 14.5]; Y = [12.2, 13.0, 13.9, 14.8]

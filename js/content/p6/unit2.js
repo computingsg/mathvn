@@ -1,6 +1,6 @@
-// P6 Unit 2 · Calculation Power — original content, Malaysian context.
+// P6 Unit 2 · Calculation Power — original content, Vietnamese context.
 // Topics: fraction shortcuts, recurring decimals to fractions, defined operations, simple inequalities, powers.
-// Story: a knotted rope and right angles (Pythagoras' theorem) at a taman community garden.
+// Story: a knotted rope and right angles (Pythagoras' theorem) at an apartment-block community garden in Đà Nẵng.
 import { frac } from '../../format.js';
 import { svg, T, INK, fig, numberLine } from './draw.js';
 
@@ -17,8 +17,7 @@ const t02 = {
   skills: ['Regroup and factor out', 'Split and cancel', 'Name a repeated part'],
   img: { src: 'img/p6/t02-banner.webp', alt: 'Three excited pupils watch a long curving line of colourful dominoes topple across a classroom floor' },
   explore: {
-    setup: 'It is Maths Week. Mrs Pillai pins a speed challenge on the class noticeboard: work out ' + F(1, '1 × 2') + ' + ' + F(1, '2 × 3') + ' + ' + F(1, '3 × 4') + ' + … + ' + F(1, '9 × 10') + ' without a calculator.',
-    img: { src: 'img/p6/t02-explore.webp', alt: 'Wei Ming, Aisyah, Arjun and Dayang look up at a challenge sheet pinned on the class noticeboard while Mrs Pillai, in an orange sari, smiles beside it' },
+    setup: 'It is Maths Week. Ms Hạnh pins a speed challenge on the class noticeboard: work out ' + F(1, '1 × 2') + ' + ' + F(1, '2 × 3') + ' + ' + F(1, '3 × 4') + ' + … + ' + F(1, '9 × 10') + ' without a calculator.',
     steps: [
       { who: 'weiming', mood: 'think', text: 'Nine fractions with different denominators? Finding a common denominator will take forever!' },
       { who: 'leo', mood: 'think', text: 'Look closely at one piece. ' + F(1, '2 × 3') + ' = ' + F(1, 6) + '. Now try ' + F(1, 2) + ' − ' + F(1, 3) + ' = ' + F(3, 6) + ' − ' + F(2, 6) + ' = ' + F(1, 6) + '. The same! When the two numbers below differ by 1, ' + F(1, 'n × (n + 1)') + ' = ' + F(1, 'n') + ' − ' + F(1, 'n + 1') + '.' },
@@ -27,7 +26,7 @@ const t02 = {
       { who: 'leo', mood: 'happy', text: 'Every "− ' + F(1, 2) + '" is cancelled by a "+ ' + F(1, 2) + '", and so on down the line, like dominoes knocking each other over. Only the very first and the very last terms survive: 1 − ' + F(1, 10) + ' = <b>' + F(9, 10) + '</b>.' },
       { who: 'chloe', mood: 'think', text: 'What if the numbers differ by 3, like ' + F(1, '4 × 7') + '? ' + F(1, 4) + ' − ' + F(1, 7) + ' = ' + F(3, 28) + '. That is 3 times too big.' },
       { who: 'leo', mood: 'teach', text: 'Then share the difference out: ' + F(1, '4 × 7') + ' = ' + F(1, 3) + ' × (' + F(1, 4) + ' − ' + F(1, 7) + '). In general, when the gap is d, ' + F('d', 'n × (n + d)') + ' = ' + F(1, 'n') + ' − ' + F(1, 'n + d') + '. If the top number already equals the gap, no sharing is needed.' },
-      { who: 'arjun', text: 'And for ' + F(5, 8) + ' × ' + F(7, 9) + ' + ' + F(5, 8) + ' × ' + F(2, 9) + ', I can take out the ' + F(5, 8) + ' that appears twice: ' + F(5, 8) + ' × (' + F(7, 9) + ' + ' + F(2, 9) + ') = ' + F(5, 8) + ' × 1 = ' + F(5, 8) + '. Syok!' },
+      { who: 'arjun', text: 'And for ' + F(5, 8) + ' × ' + F(7, 9) + ' + ' + F(5, 8) + ' × ' + F(2, 9) + ', I can take out the ' + F(5, 8) + ' that appears twice: ' + F(5, 8) + ' × (' + F(7, 9) + ' + ' + F(2, 9) + ') = ' + F(5, 8) + ' × 1 = ' + F(5, 8) + '. Neat!' },
     ],
   },
   keys: [
@@ -74,7 +73,7 @@ const t02 = {
       hint: 'Try ' + F(3, '1 × 2') + ' = ' + F(1, 1) + ' + ' + F(1, 2) + ' and ' + F(5, '2 × 3') + ' = ' + F(1, 2) + ' + ' + F(1, 3) + '. Split every fraction into an <b>addition</b>, then watch the signs.',
       solution: [F('a + b', 'a × b') + ' = ' + F(1, 'b') + ' + ' + F(1, 'a') + ', so each fraction splits into a sum:', '(1 + ' + F(1, 2) + ') − (' + F(1, 2) + ' + ' + F(1, 3) + ') + (' + F(1, 3) + ' + ' + F(1, 4) + ') − (' + F(1, 4) + ' + ' + F(1, 5) + ') + (' + F(1, 5) + ' + ' + F(1, 6) + ')', 'Because the signs alternate, the middle terms cancel in pairs.', 'Left: 1 + ' + F(1, 6) + ' = <b>' + F(7, 6) + '</b> (or [[m:1 1/6]])'] },
   ],
-  adult: '<b>KSSR link:</b> uses KSSR Year 5–6 fraction skills (adding, subtracting, multiplying and dividing fractions) and the order-of-operations rules children already use with whole numbers (mixed operations). The splitting method (often called <i>telescoping</i>) and naming a repeated sum are <b>Enrichment (KBAT)</b> ideas from maths competitions, beyond the KSSR Year 6 content; naming a sum with a letter also previews Form 1 algebra.<br><b>Common mistakes:</b> forgetting the factor ' + F(1, 'd') + ' when the gap d is more than the top number; cancelling terms that do not actually match; multiplying out large numbers in question g instead of looking for a pattern.<br><b>Tip:</b> before calculating, ask "Is there a pair that makes 1? A factor that repeats? A chain that cancels?" Writing out the first two and last two terms of a chain usually shows the pattern.',
+  adult: '<b>GDPT 2018 link:</b> uses the fraction skills of Grade 4–5 and Grade 6 (adding, subtracting, multiplying and dividing fractions) and the properties of operations (a × b + a × c = a × (b + c)), which are core content in Grade 6, the first year of lower secondary (THCS). The splitting method (often called <i>telescoping</i>) and naming a repeated sum are <b>Enrichment</b>: classic "tính nhanh" (quick calculation) problems from Vietnamese olympiad books such as "Toán nâng cao" and Violympic. Naming a sum with a letter also previews Grade 7 algebra.<br><b>Common mistakes:</b> forgetting the factor ' + F(1, 'd') + ' when the gap d is more than the top number; cancelling terms that do not actually match; multiplying out large numbers in question g instead of looking for a pattern.<br><b>Tip:</b> before calculating, ask "Is there a pair that makes 1? A factor that repeats? A chain that cancels?" Writing out the first two and last two terms of a chain usually shows the pattern.',
 };
 
 // ---------- t03 · Recurring decimals to fractions ----------
@@ -86,10 +85,8 @@ const t03 = {
   title: 'Recurring Decimals to Fractions',
   intro: 'Some decimals never end: 0.272727… goes on forever. Yet every recurring decimal is secretly a fraction. Learn the multiply-and-subtract trick that makes the endless tail vanish.',
   skills: ['Recurring decimals', 'Multiply and subtract', 'Simplest form'],
-  img: { src: 'img/p6/t03-banner.webp', alt: 'Aisyah at a stone table in the open ground-floor lobby of her block of flats, delighted as a never-ending rainbow ribbon streams out of her calculator' },
   explore: {
-    setup: 'Aisyah is doing homework at the study corner in the ground-floor lobby of her block of flats in Shah Alam. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
-    img: { src: 'img/p6/t03-explore.webp', alt: 'Aisyah and Arjun doing homework together at a stone table in a sunny ground-floor lobby, with worksheets and a calculator' },
+    setup: 'Mai is doing homework at the study corner in the ground-floor lobby of her apartment block in TP. Hồ Chí Minh. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
     steps: [
       { who: 'aisyah', mood: 'think', text: 'If someone just showed me 0.272727…, could I find the fraction it came from?' },
       { who: 'leo', mood: 'teach', text: 'Yes! Call the number N. The repeating block "27" has <b>2 digits</b>, so multiply by 100 to shift the decimal point one whole block: N = 0.2727…, and 100 × N = 27.2727…' },
@@ -135,11 +132,11 @@ const t03 = {
       blanks: [{ answer: 1 }, { answer: 4 }],
       hint: R('0.(3)') + ' = ' + F(3, 9) + ' and ' + R('0.(6)') + ' = ' + F(6, 9) + '. For the second, ' + R('0.(12)') + ' = ' + F(12, 99) + '.',
       solution: [F(3, 9) + ' + ' + F(6, 9) + ' = ' + F(9, 9) + ' = <b>1</b>. (So 0.333… + 0.666… = 0.999… is exactly 1!)', F(12, 99) + ' × 33 = ' + F(12, 3) + ' = <b>4</b>'] },
-    { id: 'g', level: 2, type: 'mcq', prompt: 'Mei Ling divided one whole number by another, both less than 10. Her calculator showed ' + R('0.(285714)') + '. Which division did she do?',
+    { id: 'g', level: 2, type: 'mcq', prompt: 'Lan divided one whole number by another, both less than 10. Her calculator showed ' + R('0.(285714)') + '. Which division did she do?',
       options: ['2 ÷ 7', '3 ÷ 7', '2 ÷ 9', '5 ÷ 7'], answer: 0,
       hint: 'Turn it into a fraction: the 6-digit block over 999999. Then simplify, or try dividing each option.',
       solution: [R('0.(285714)') + ' = ' + F(285714, 999999), 'Both numbers divide by 142857: ' + F(285714, 999999) + ' = ' + F(2, 7), 'So she did <b>2 ÷ 7</b>. (Check: 3 ÷ 7 = 0.428571…, 2 ÷ 9 = 0.222…, 5 ÷ 7 = 0.714285…)'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Siti meant to multiply ' + R('0.(27)') + ' by a whole number. By mistake she swapped the two repeating digits and used ' + R('0.(72)') + ' instead. Her answer was <b>5 more</b> than the correct answer. What is the correct answer?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'H\'Linh meant to multiply ' + R('0.(27)') + ' by a whole number. By mistake she swapped the two repeating digits and used ' + R('0.(72)') + ' instead. Her answer was <b>5 more</b> than the correct answer. What is the correct answer?',
       template: 'Correct answer: {0}', blanks: [{ answer: 3 }],
       hint: 'Turn both decimals into fractions. The difference between them, times the whole number, must be 5.',
       solution: [R('0.(72)') + ' − ' + R('0.(27)') + ' = ' + F(72, 99) + ' − ' + F(27, 99) + ' = ' + F(45, 99) + ' = ' + F(5, 11), F(5, 11) + ' × (the whole number) = 5, so the whole number is 11.', 'Correct answer: ' + F(27, 99) + ' × 11 = ' + F(27, 9) + ' = <b>3</b>'] },
@@ -148,19 +145,18 @@ const t03 = {
       hint: 'Each one is a 3-digit block over 999. Add the three blocks.',
       solution: ['= ' + F(123, 999) + ' + ' + F(231, 999) + ' + ' + F(312, 999) + ' = ' + F(666, 999), 'Notice each place (hundreds, tens, ones) has 1 + 2 + 3 = 6 in it, so the total block is 666.', F(666, 999) + ' = <b>' + F(2, 3) + '</b> (divide by 333)'] },
   ],
-  adult: '<b>KSSR link:</b> KSSR Year 4–6 pupils convert between fractions and decimals and divide to get decimals, but recurring decimals are not in primary KSSR (Year 4 of this site met them as answers to divisions). Turning a recurring decimal <i>back</i> into a fraction is <b>Enrichment (KBAT)</b>: beyond primary, it belongs to secondary-school (KSSM) work on rational numbers. The multiply-and-subtract idea is an early taste of solving equations.<br><b>Common mistakes:</b> putting the block over 100 instead of 99; forgetting the non-repeating digit in mixed cases (writing ' + R('0.2(5)') + ' as ' + F(25, 99) + '); not simplifying.<br><b>Tip:</b> after each answer, divide the fraction on a calculator to check it gives back the decimal. The surprising fact 0.999… = 1 (question f) makes a great dinner-table discussion.',
+  adult: '<b>GDPT 2018 link:</b> pupils change fractions to decimals in Grade 5 and work with fractions and decimals again in Grade 6, but recurring decimals (số thập phân vô hạn tuần hoàn) are <b>Grade 7</b> content in the GDPT 2018 programme (real numbers). Turning a recurring decimal <i>back</i> into a fraction is therefore <b>Beyond Grade 6 (Enrichment)</b>. The multiply-and-subtract idea is an early taste of solving equations.<br><b>Common mistakes:</b> putting the block over 100 instead of 99; forgetting the non-repeating digit in mixed cases (writing ' + R('0.2(5)') + ' as ' + F(25, 99) + '); not simplifying.<br><b>Tip:</b> after each answer, divide the fraction on a calculator to check it gives back the decimal. The surprising fact 0.999… = 1 (question f) makes a great dinner-table discussion.',
 };
 
 // ---------- t04 · New operations: work backwards ----------
 const t04 = {
   id: 'p6t04',
   title: 'New Operations: Work Backwards',
-  intro: 'You met made-up operations in Year 5. Now the unknown is hidden <b>inside</b> them! Treat a bracket as one block, work backwards, and split into cases when a rule depends on which number is larger.',
+  intro: 'You met made-up operations in Grade 5. Now the unknown is hidden <b>inside</b> them! Treat a bracket as one block, work backwards, and split into cases when a rule depends on which number is larger.',
   skills: ['Follow a new rule', 'Treat a bracket as a block', 'Check every case'],
   img: { src: 'img/p6/t04-banner.webp', alt: 'Three pupils try to open a treasure chest with a lock made of shape buttons, matching it against shape clue cards on the table' },
   explore: {
-    setup: 'At the Coding Club, a co-curricular activity (kokurikulum), Rimau writes two new rules on the whiteboard.<br><b>a ◆ b</b> = 2 × (the larger number) − (the smaller number)<br><b>a ● b</b> = 3 × a + 2 × b<br>Then he asks: <b>x</b> is a positive whole number and (5 ◆ x) ● 4 = 47. What is x?',
-    img: { src: 'img/p6/t04-explore.webp', alt: 'Wei Ming points at a whiteboard of coloured diamonds, circles, stars and arrows while Aisyah, Arjun and Dayang think, laptops open on their desks' },
+    setup: 'At the after-school Coding Club, Nghé writes two new rules on the whiteboard.<br><b>a ◆ b</b> = 2 × (the larger number) − (the smaller number)<br><b>a ● b</b> = 3 × a + 2 × b<br>Then he asks: <b>x</b> is a positive whole number and (5 ◆ x) ● 4 = 47. What is x?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'Let\'s just try x = 1, 2, 3, … until it works?' },
       { who: 'leo', mood: 'teach', text: 'That could take a while. Smarter: treat the whole bracket as one block. Call (5 ◆ x) = <b>A</b>. Then the puzzle is just A ● 4 = 47, which means 3 × A + 2 × 4 = 47.' },
@@ -190,7 +186,7 @@ const t04 = {
       template: '2 ⊕ 3 = {f:0,1} &nbsp;&nbsp; 4 ⊕ 12 = {f:2,3}', blanks: [{ answer: 5 }, { answer: 6 }, { answer: 1 }, { answer: 3 }],
       hint: 'Top: add the two numbers. Bottom: multiply them. Then simplify.',
       solution: ['2 ⊕ 3 = ' + F('2 + 3', '2 × 3') + ' = <b>' + F(5, 6) + '</b>', '4 ⊕ 12 = ' + F(16, 48) + ' = <b>' + F(1, 3) + '</b>'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'At Coding Club, Jun Hao uses the rule a ● b = 3 × a + 2 × b. He says x ● 5 = 34. Find x.',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'At Coding Club, Khang uses the rule a ● b = 3 × a + 2 × b. He says x ● 5 = 34. Find x.',
       template: 'x = {0}', blanks: [{ answer: 8 }],
       hint: 'Write it out: 3 × x + 2 × 5 = 34. Now work backwards.',
       solution: ['3 × x + 10 = 34', '3 × x = 24', 'x = <b>8</b>. Check: 3 × 8 + 2 × 5 = 34 ✓'] },
@@ -215,28 +211,28 @@ const t04 = {
       hint: 'Notice that (a ⊗ b) + 1 = (a + 1) × (b + 1). Or just work carefully from left to right.',
       solution: ['1 ⊗ 2 = 2 + 1 + 2 = 5', '5 ⊗ 3 = 15 + 5 + 3 = 23', '23 ⊗ 4 = 92 + 23 + 4 = <b>119</b>', 'Shortcut: a ⊗ b + 1 = (a + 1)(b + 1), so the answer is 2 × 3 × 4 × 5 − 1 = 119.'] },
   ],
-  adult: '<b>KSSR link:</b> defined operations are <b>Enrichment (KBAT)</b>, not in KSSR, but they rely on KSSR Year 4–6 skills: mixed operations, fractions, and working backwards to find an unknown (nilai anu). LCM and HCF (question h) are formally taught in KSSM Form 1. Treating a bracket as one unknown block is a key algebra habit.<br><b>Common mistakes:</b> swapping a and b; working out the outer operation before the bracket; finding only one answer in a "larger/smaller" rule, or keeping an answer that does not fit its case (question g).<br><b>Tip:</b> ask your child to invent a rule and quiz you. Explaining a rule clearly is a great test of understanding.',
+  adult: '<b>GDPT 2018 link:</b> defined operations are <b>Enrichment</b> (a favourite of Vietnamese olympiad practice), not in the programme, but they rely on core skills: the order of operations, fractions, and "tìm x" (working backwards to find an unknown). HCF and LCM (ước chung lớn nhất, bội chung nhỏ nhất, question h) are <b>core Grade 6</b> content. Treating a bracket as one unknown block is a key algebra habit.<br><b>Common mistakes:</b> swapping a and b; working out the outer operation before the bracket; finding only one answer in a "larger/smaller" rule, or keeping an answer that does not fit its case (question g).<br><b>Tip:</b> ask your child to invent a rule and quiz you. Explaining a rule clearly is a great test of understanding.',
 };
 
 // ---------- t05 · Simple inequalities ----------
 const t05 = {
   id: 'p6t05',
   title: 'Simple Inequalities',
-  intro: '"At most RM20." "At least 150 pupils." Real life is full of limits. An <b>inequality</b> uses &lt;, &gt;, ≤ or ≥ instead of =, and it usually has a whole range of answers.',
+  intro: '"At most 200,000 đồng." "At least 150 pupils." Real life is full of limits. An <b>inequality</b> uses &lt;, &gt;, ≤ or ≥ instead of =, and it usually has a whole range of answers.',
   skills: ['Inequality signs', 'Solving step by step', 'Whole-number answers'],
-  img: { src: 'img/p6/t05-banner.webp', alt: 'Pupils queue with coupons between a ring-toss stall and a duck-fishing pool at a school carnival on the field' },
+  img: { src: 'img/p6/t05-banner.webp', alt: 'Pupils queue with coupons between a ring-toss stall and a duck-fishing pool at a school fair in the schoolyard' },
   explore: {
-    setup: 'Wei Ming has <b>RM20</b> to spend at the school carnival, which is raising money for a children\'s home. Entry costs <b>RM4</b> and each game coupon costs <b>RM3</b>. How many coupons can he buy?',
-    img: { src: 'img/p6/t05-explore.webp', alt: 'Wei Ming counts his ringgit notes at a carnival coupon booth while two friends wait and a parent volunteer holds a roll of coupons' },
+    setup: 'Minh has <b>200,000 đồng</b> to spend at the school spring fair (hội chợ xuân) before Tết, which is raising money for a children\'s home. Entry to the games area costs <b>40,000 đồng</b> and each game coupon costs <b>30,000 đồng</b>. How many coupons can he buy?',
+    img: { src: 'img/p6/t05-explore.webp', alt: 'Minh counts his đồng notes at a fair coupon booth while two friends wait and a parent volunteer holds a roll of coupons' },
     steps: [
-      { who: 'weiming', mood: 'think', text: 'If I spend exactly RM20: 4 + 3 × x = 20, so 3 × x = 16 and x = 5⅓. But I can\'t buy a third of a coupon!' },
-      { who: 'leo', mood: 'teach', text: 'You don\'t have to spend exactly RM20, just <b>at most</b> RM20. We write 4 + 3x ≤ 20. A statement with &lt;, &gt;, ≤ ("at most") or ≥ ("at least") is an <b>inequality</b>.' },
-      { who: 'leo', mood: 'think', text: 'Solve it like an equation, step by step. Take 4 from both sides: 3x ≤ 16. Divide both sides by 3: x ≤ 5⅓. Adding or subtracting the same number, or multiplying or dividing by the same <b>positive</b> number, keeps the sign pointing the same way.',
-        art: () => `<table class="tbl"><tbody><tr><td>4 + 3x ≤ 20</td><td></td></tr><tr><td>3x ≤ 16</td><td>take 4 from both sides</td></tr><tr><td class="hl">x ≤ 5⅓</td><td>divide both sides by 3</td></tr></tbody></table>` },
+      { who: 'weiming', mood: 'think', text: 'If I spend exactly 200,000 đồng, then in thousands of đồng: 40 + 30 × x = 200, so 30 × x = 160 and x = 5⅓. But I can\'t buy a third of a coupon!' },
+      { who: 'leo', mood: 'teach', text: 'You don\'t have to spend exactly 200,000 đồng, just <b>at most</b> 200,000 đồng. In thousands of đồng we write 40 + 30x ≤ 200. A statement with &lt;, &gt;, ≤ ("at most") or ≥ ("at least") is an <b>inequality</b>.' },
+      { who: 'leo', mood: 'think', text: 'Solve it like an equation, step by step. Take 40 from both sides: 30x ≤ 160. Divide both sides by 30: x ≤ 5⅓. Adding or subtracting the same number, or multiplying or dividing by the same <b>positive</b> number, keeps the sign pointing the same way.',
+        art: () => `<table class="tbl"><tbody><tr><td>40 + 30x ≤ 200</td><td></td></tr><tr><td>30x ≤ 160</td><td>take 40 from both sides</td></tr><tr><td class="hl">x ≤ 5⅓</td><td>divide both sides by 30</td></tr></tbody></table>` },
       { who: 'aisyah', text: 'So x can be anything up to 5⅓. An equation usually has one answer, but an inequality has a whole <b>range</b> of answers. Coupons are whole numbers, so x = 0, 1, 2, 3, 4 or 5.',
         art: () => numberLine(0, 7, { points: [0, 1, 2, 3, 4, 5].map(v => ({ v, color: '#3dbb6b' })).concat([{ v: 5.333, color: '#ffc94a', label: '5⅓' }]) }) },
       { who: 'chloe', text: 'So he can buy <b>at most 5</b> coupons.' },
-      { who: 'leo', mood: 'happy', text: 'Always check the edge: 5 coupons cost 4 + 15 = RM19 ≤ RM20 ✓, but 6 coupons cost RM22 ✗.' },
+      { who: 'leo', mood: 'happy', text: 'Always check the edge: 5 coupons cost 40,000 + 150,000 = 190,000 đồng ≤ 200,000 đồng ✓, but 6 coupons cost 220,000 đồng ✗.' },
     ],
   },
   keys: [
@@ -262,10 +258,10 @@ const t05 = {
       template: 'There are {0} of them.', blanks: [{ answer: 8 }],
       hint: 'Solve the inequality first, then list the whole numbers in the range.',
       solution: ['2x + 7 &lt; 25', '2x &lt; 18', 'x &lt; 9', 'Positive whole numbers less than 9: 1, 2, …, 8. That is <b>8</b> numbers. (9 itself does not work: 2 × 9 + 7 = 25, which is not less than 25.)'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Class 6 Bestari is collecting money for Children\'s Day gifts. They already have <b>RM35</b>, and each pupil who joins in gives <b>RM4</b>. They need <b>at least RM150</b>. What is the smallest number of pupils who must give?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Class 6A is collecting money for Children\'s Day gifts for a village school in Hà Giang. They already have <b>350,000 đồng</b>, and each pupil who joins in gives <b>40,000 đồng</b>. They need <b>at least 1,500,000 đồng</b>. What is the smallest number of pupils who must give?',
       template: 'At least {0} pupils', blanks: [{ answer: 29 }],
-      hint: 'Write 35 + 4p ≥ 150. Solve it, then think: p must be a whole number.',
-      solution: ['35 + 4p ≥ 150', '4p ≥ 115', 'p ≥ 28.75', 'p must be a whole number, so the smallest is <b>29</b>. Check: 35 + 4 × 28 = RM147 (not enough), 35 + 4 × 29 = RM151 ✓'] },
+      hint: 'Work in thousands of đồng: 350 + 40p ≥ 1500. Solve it, then think: p must be a whole number.',
+      solution: ['In thousands of đồng: 350 + 40p ≥ 1500', '40p ≥ 1150', 'p ≥ 28.75', 'p must be a whole number, so the smallest is <b>29</b>. Check: 350,000 + 40,000 × 28 = 1,470,000 đồng (not enough), 350,000 + 40,000 × 29 = 1,510,000 đồng ✓'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'What is the <b>largest</b> whole number x that makes 5x − 12 ≤ 3x + 9 true?',
       template: 'x = {0}', blanks: [{ answer: 10 }],
       hint: 'Take 3x from both sides so the x terms are on one side. Then add 12 to both sides.',
@@ -274,7 +270,7 @@ const t05 = {
       template: 'x = {0}', blanks: [{ answer: 12 }],
       hint: 'Multiply both sides by 2 first.',
       solution: ['x + 3 &lt; 16 (multiply both sides by 2)', 'x &lt; 13', 'The largest whole number less than 13 is <b>12</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Cikgu Zainab is arranging chairs for the school concert. The number of rows, x, must satisfy <b>both</b> 3x − 4 &gt; 20 and 2x + 1 &lt; 25. How many whole numbers could x be?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Mr Long is arranging chairs for the school concert. The number of rows, x, must satisfy <b>both</b> 3x − 4 &gt; 20 and 2x + 1 &lt; 25. How many whole numbers could x be?',
       template: '{0} possible numbers', blanks: [{ answer: 3 }],
       hint: 'Solve each inequality on its own. Then find the whole numbers that fit both ranges.',
       solution: ['3x − 4 &gt; 20 → 3x &gt; 24 → x &gt; 8', '2x + 1 &lt; 25 → 2x &lt; 24 → x &lt; 12', 'Both: x = 9, 10 or 11. That is <b>3</b> possible numbers.'] },
@@ -283,7 +279,7 @@ const t05 = {
       hint: 'First solve 4x − 12 = 0 to find x. Put that x into the inequality, then solve for a.',
       solution: ['4x − 12 = 0 gives x = 3.', 'Put x = 3 into the inequality: ' + F('15 − a', 2) + ' &gt; a', 'Multiply both sides by 2: 15 − a &gt; 2a', 'Add a to both sides: 15 &gt; 3a, so a &lt; 5.', 'The largest whole number is <b>a = 4</b>. Check: (15 − 4) ÷ 2 = 5.5 &gt; 4 ✓, but a = 5 gives 5 &gt; 5, which is false.'] },
   ],
-  adult: '<b>KSSR link:</b> <b>Enrichment (KBAT)</b>, beyond primary. KSSR Year 4–6 pupils find unknowns in simple number sentences; linear equations and linear inequalities are <b>KSSM Form 1</b> work. This topic is a preview that only multiplies or divides by <b>positive</b> numbers (so the sign never flips). The "at most / at least" language links to familiar Year 5–6 money word problems.<br><b>Common mistakes:</b> giving 5⅓ coupons instead of a whole number; rounding 28.75 down to 28 when the question asks "at least"; mixing up &lt; and ≤ at the edge value.<br><b>Tip:</b> always test the edge: try the boundary whole number and the next one. It quickly shows whether the answer should go up or down.',
+  adult: '<b>GDPT 2018 link:</b> <b>Enrichment</b>, beyond Grade 6. Grade 6 pupils find unknowns ("tìm x") in number sentences; linear equations in one unknown are taught in <b>Grade 8</b> and linear inequalities (bất phương trình bậc nhất một ẩn) in <b>Grade 9</b> of the GDPT 2018 programme. This topic is a preview that only multiplies or divides by <b>positive</b> numbers (so the sign never flips). The "at most / at least" language links to familiar money word problems.<br><b>Common mistakes:</b> giving 5⅓ coupons instead of a whole number; rounding 28.75 down to 28 when the question asks "at least"; mixing up &lt; and ≤ at the edge value.<br><b>Tip:</b> always test the edge: try the boundary whole number and the next one. It quickly shows whether the answer should go up or down.',
 };
 
 // ---------- t06 · Powers ----------
@@ -294,8 +290,7 @@ const t06 = {
   skills: ['Index notation', 'Multiplying and dividing powers', 'Repeated patterns'],
   img: { src: 'img/p6/t06-banner.webp', alt: 'A sheet of paper shown folded again and again into smaller, thicker stacks, surrounded by origami cranes, boats and frogs' },
   explore: {
-    setup: 'At an origami workshop at the public library in Kuching, Dayang folds a sheet of paper in half, then in half again, five times. How many layers thick is the paper now?',
-    img: { src: 'img/p6/t06-explore.webp', alt: 'Dayang carefully folds paper in half at a library origami workshop while Aisyah and Arjun fold their own sheets' },
+    setup: 'At an origami workshop at the public library in Hà Giang, Mỷ folds a sheet of paper in half, then in half again, five times. How many layers thick is the paper now?',
     steps: [
       { who: 'chloe', text: 'Each fold doubles the layers: 2, 4, 8, 16, 32. That is 2 × 2 × 2 × 2 × 2 = <b>32 layers</b>.' },
       { who: 'leo', mood: 'teach', text: 'Writing 2 × 2 × 2 × 2 × 2 is long. Mathematicians write ' + P(2, 5) + ', read "2 to the power of 5". The <b>2</b> is the <b>base</b> (the number being multiplied) and the small <b>5</b> is the <b>index</b> (how many 2s are multiplied).' },
@@ -333,7 +328,7 @@ const t06 = {
       template: 'm = {0} &nbsp; n = {1}', blanks: [{ answer: 6, label: 'm' }, { answer: 6, label: 'n' }],
       hint: 'The first is a multiplication of powers: add the indices. The second is an <b>addition</b>: two lots of ' + P(2, 5) + ' is 2 × ' + P(2, 5) + '.',
       solution: [P(5, 2) + ' × ' + P(5, 2) + ' × ' + P(5, 2) + ' = ' + P(5, '2 + 2 + 2') + ' = ' + P(5, 6) + ', so m = <b>6</b>.', P(2, 5) + ' + ' + P(2, 5) + ' = 2 × ' + P(2, 5) + ' = ' + P(2, 6) + ', so n = <b>6</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'In a university laboratory in Serdang, a type of bacteria doubles every 20 minutes. There is 1 cell at 9 a.m. How many cells are there at 11 a.m.? Write your answer as a power of 2 and as a number.',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'In a university laboratory in Hà Nội, a type of bacteria doubles every 20 minutes. There is 1 cell at 9 a.m. How many cells are there at 11 a.m.? Write your answer as a power of 2 and as a number.',
       template: '2 to the power {0} = {1} cells', blanks: [{ answer: 6, label: 'index' }, { answer: 64, label: 'number of cells' }],
       hint: 'How many 20-minute periods are there from 9 a.m. to 11 a.m.? Each one multiplies by 2.',
       solution: ['9 a.m. to 11 a.m. is 120 minutes = 6 periods of 20 minutes.', 'The number doubles 6 times: ' + P(2, 6) + '.', P(2, 6) + ' = <b>64</b> cells.'] },
@@ -350,7 +345,7 @@ const t06 = {
       hint: '(3, 81) asks: "3 to which power gives 81?"',
       solution: [P(3, 4) + ' = 81, so (3, 81) = <b>4</b>', P(2, 6) + ' = 64, so (2, 64) = <b>6</b>', '(5, x) = 3 means ' + P(5, 3) + ' = x, so x = <b>125</b>'] },
   ],
-  adult: '<b>KSSR link:</b> <b>Enrichment (KBAT)</b>, beyond primary. KSSR pupils meet cm² and cm³ in area and volume; squares and cubes of numbers are KSSM Form 1, and index notation and the laws ' + P('a', 'm') + ' × ' + P('a', 'n') + ' = ' + P('a', 'm + n') + ' and ' + P('a', 'm') + ' ÷ ' + P('a', 'n') + ' = ' + P('a', 'm − n') + ' are <b>KSSM Form 3</b> work (Indices); here they are introduced through counting factors, so the rules make sense rather than being memorised. The (a, b) = c notation in question i is a gentle preview of logarithms.<br><b>Common mistakes:</b> reading ' + P(2, 5) + ' as 2 × 5; adding indices when the bases are different; thinking ' + P(2, 3) + ' + ' + P(2, 4) + ' = ' + P(2, 7) + '.<br><b>Tip:</b> fold a real sheet of paper. Most people cannot fold it more than 7 times, because ' + P(2, 7) + ' = 128 layers!',
+  adult: '<b>GDPT 2018 link:</b> <b>core Grade 6</b> (lower secondary): powers with natural-number exponents (lũy thừa với số mũ tự nhiên) and the rules ' + P('a', 'm') + ' × ' + P('a', 'n') + ' = ' + P('a', 'm + n') + ' and ' + P('a', 'm') + ' ÷ ' + P('a', 'n') + ' = ' + P('a', 'm − n') + ' are in the Grade 6 programme. Here they are introduced through counting factors, so the rules make sense rather than being memorised. The last-digit pattern (question h) is <b>Enrichment</b>, and the (a, b) = c notation in question i is a gentle preview of logarithms (upper secondary).<br><b>Common mistakes:</b> reading ' + P(2, 5) + ' as 2 × 5; adding indices when the bases are different; thinking ' + P(2, 3) + ' + ' + P(2, 4) + ' = ' + P(2, 7) + '.<br><b>Tip:</b> fold a real sheet of paper. Most people cannot fold it more than 7 times, because ' + P(2, 7) + ' = 128 layers!',
 };
 
 // ---------- S2 · The knotted rope (Pythagoras) ----------
@@ -389,12 +384,11 @@ function knotRope(p, q, unit = 34) {
 const S2 = {
   id: 'p6S2',
   title: 'The Knotted Rope at the Community Garden',
-  intro: 'How do you mark a perfect square corner with no set square? Uncle Ravi\'s community garden needs one, and a simple knotted rope holds the secret of one of the most famous facts in maths.',
+  intro: 'How do you mark a perfect square corner with no set square? Uncle Ba\'s community garden needs one, and a simple knotted rope holds the secret of one of the most famous facts in maths.',
   skills: ['Right angles', 'Squares on the sides', 'a² + b² = c²'],
-  img: { src: 'img/p6/s2-banner.webp', alt: 'Residents of all ages tend chilli, vegetables and climbing gourds in raised planter beds at the foot of a block of flats' },
+  img: { src: 'img/p6/s2-banner.webp', alt: 'Residents of all ages tend chilli, vegetables and climbing gourds in raised planter beds at the foot of an apartment block' },
   explore: {
-    setup: 'Uncle Ravi is building a new rectangular planter bed at the community garden of their taman in Petaling Jaya. Its corners must be perfect right angles, but no set square is big enough. Rimau hands Aisyah and Wei Ming a rope with knots tied at <b>12 equal gaps</b>.',
-    img: { src: 'img/p6/s2-explore.webp', alt: 'Uncle Ravi, Aisyah and Wei Ming stretch a knotted rope into a right-angled triangle on the grass beside an unfinished planter frame' },
+    setup: 'Uncle Ba is building a new rectangular planter bed at the community garden of their apartment block in Đà Nẵng. Its corners must be perfect right angles, but no set square is big enough. Nghé hands Mai and Minh a rope with knots tied at <b>12 equal gaps</b>.',
     steps: [
       { who: 'aisyah', mood: 'think', text: 'How can a rope make a right angle?' },
       { who: 'leo', mood: 'teach', text: 'Stretch it tight into a triangle with sides of <b>3 gaps, 4 gaps and 5 gaps</b> (3 + 4 + 5 = 12). The corner between the 3-side and the 4-side is exactly a right angle!',
@@ -427,7 +421,7 @@ const S2 = {
       options: ['3, 4, 5', '5, 12, 13', '4, 5, 6', '8, 15, 17', '2, 3, 4'], answer: [0, 1, 3],
       hint: 'For each set, check whether the squares of the two smaller numbers add up to the square of the largest.',
       solution: ['9 + 16 = 25 ✓', '25 + 144 = 169 ✓', '16 + 25 = 41, but 6² = 36 ✗', '64 + 225 = 289 = 17² ✓', '4 + 9 = 13, but 4² = 16 ✗'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'A town council worker leans a <b>5 m</b> ladder against the wall of a block of flats. The foot of the ladder is <b>3 m</b> from the wall. How high up the wall does the ladder reach?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'A maintenance worker leans a <b>5 m</b> ladder against the wall of an apartment block. The foot of the ladder is <b>3 m</b> from the wall. How high up the wall does the ladder reach?',
       template: '{0} m', blanks: [{ answer: 4 }],
       hint: 'The wall and the ground make a right angle. The ladder is the hypotenuse.',
       solution: ['Ladder = hypotenuse = 5 m.', 'Height² = 5² − 3² = 25 − 9 = 16', 'Height = <b>4 m</b>'] },
@@ -435,15 +429,15 @@ const S2 = {
       template: 'Area of the square on the longest side: {0} cm²<br>Length of the longest side: {1} cm', blanks: [{ answer: 100 }, { answer: 10 }],
       hint: 'The square on the hypotenuse has the same area as the two smaller squares together.',
       solution: ['64 + 36 = <b>100 cm²</b>', '10 × 10 = 100, so the longest side is <b>10 cm</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'From the MRT station exit in Kajang, Farah walks <b>900 m</b> east and then <b>1200 m</b> north to the public library. How far is the library from the MRT exit in a straight line?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'From a metro station exit on the Bến Thành–Suối Tiên line, Thảo walks <b>900 m</b> east and then <b>1200 m</b> north to the public library. How far is the library from the metro exit in a straight line?',
       template: '{0} m', blanks: [{ answer: 1500 }],
       hint: 'East and north meet at a right angle. You can work in hundreds of metres: 9, 12 and ?',
       solution: ['9² + 12² = 81 + 144 = 225 = 15², so in hundreds of metres the distance is 15.', 'Straight-line distance = <b>1500 m</b>. (It is a 3-4-5 triangle made 300 times bigger.)'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'A rectangular garden plot measures <b>20 m</b> by <b>21 m</b>. Uncle Ravi lays a straight path along its diagonal. How long is the path?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'A rectangular garden plot measures <b>20 m</b> by <b>21 m</b>. Uncle Ba lays a straight path along its diagonal. How long is the path?',
       template: '{0} m', blanks: [{ answer: 29 }],
       hint: 'The diagonal splits the rectangle into two right-angled triangles. Add 20² and 21².',
       solution: ['20² + 21² = 400 + 441 = 841', '29 × 29 = 841', 'The path is <b>29 m</b> long.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Aisyah wants to make a bigger right angle with a knotted rope, using a <b>5-12-13</b> triangle.<br>(a) How many equal gaps must the rope have?<br>(b) If each gap is <b>20 cm</b>, how long is the longest side of the triangle?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Mai wants to make a bigger right angle with a knotted rope, using a <b>5-12-13</b> triangle.<br>(a) How many equal gaps must the rope have?<br>(b) If each gap is <b>20 cm</b>, how long is the longest side of the triangle?',
       template: '(a) {0} gaps &nbsp;&nbsp; (b) {1} cm', blanks: [{ answer: 30, label: 'number of gaps' }, { answer: 260, label: 'longest side in cm' }],
       hint: 'The rope goes all the way round the triangle.',
       solution: ['(a) 5 + 12 + 13 = <b>30</b> gaps', '(b) The longest side has 13 gaps: 13 × 20 = <b>260 cm</b>'] },
@@ -452,7 +446,7 @@ const S2 = {
       hint: 'Length + width = 17. Length² + width² = 13² = 169. Try pairs of whole numbers that add up to 17.',
       solution: ['Length + width = 34 ÷ 2 = 17.', 'Length² + width² = 169.', 'Try pairs: 12 and 5 give 144 + 25 = 169 ✓', 'Area = 12 × 5 = <b>60 m²</b>'] },
   ],
-  adult: '<b>KSSR link:</b> <b>Enrichment (KBAT)</b>: Pythagoras\' theorem is <b>KSSM Form 2</b> work, beyond primary. This story uses only KSSR Year 6 ideas (area of squares, right angles, adding and subtracting) and whole-number side lengths, so pupils can discover the pattern by counting squares.<br><b>Where the idea comes from:</b> the relationship was known in several ancient cultures, including ancient China (where it is called the <i>gou-gu</i> rule), Babylon and India, and it is named after the Greek mathematician Pythagoras. Builders and gardeners still use knotted or measured 3-4-5 lines to set out square corners.<br><b>Common mistakes:</b> adding the sides instead of their squares; using the hypotenuse as one of the "shorter" sides; forgetting to find the number that multiplies by itself at the end.<br><b>Tip:</b> try it! Mark 3 m and 4 m from a corner of a room; the distance between the marks should be exactly 5 m.',
+  adult: '<b>GDPT 2018 link:</b> <b>Beyond Grade 6</b>: Pythagoras\' theorem (định lí Pythagore) is taught in <b>Grade 8</b> of the GDPT 2018 programme. This story uses only Grade 5–6 ideas (area of squares, right angles, adding and subtracting) and whole-number side lengths, so pupils can discover the pattern by counting squares.<br><b>Where the idea comes from:</b> the relationship was known in several ancient cultures, including ancient China (where it is called the <i>gou-gu</i> rule), Babylon and India, and it is named after the Greek mathematician Pythagoras. Builders and gardeners still use knotted or measured 3-4-5 lines to set out square corners.<br><b>Common mistakes:</b> adding the sides instead of their squares; using the hypotenuse as one of the "shorter" sides; forgetting to find the number that multiplies by itself at the end.<br><b>Tip:</b> try it! Mark 3 m and 4 m from a corner of a room; the distance between the marks should be exactly 5 m.',
 };
 
 export default { p6t02: t02, p6t03: t03, p6t04: t04, p6t05: t05, p6t06: t06, p6S2: S2 };

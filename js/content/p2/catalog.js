@@ -1,5 +1,5 @@
-// Year 2 course map. The topic list follows the structure of the source workbook (topics only);
-// all questions, stories and art in this site are original and set in Malaysia.
+// Grade 2 course map. The topic list follows the structure of the source workbook (topics only);
+// all questions, stories and art in this site are original and set in Vietnam.
 // Topic ids carry a "p2" prefix so they never clash with other levels (progress is stored by id).
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Build your number sense, sense of size, symbol sense, calculation power, shape sense, logical thinking and modelling skills.', color: '#0f9d94' },
@@ -24,7 +24,7 @@ export const UNITS = [
       { id: 'p2t07', n: 7, title: 'How Multiplication Works' },
       { id: 'p2t08', n: 8, title: 'How Division Works' },
       { id: 'p2S1', n: 'Story', title: 'Maths Story: The Magic Square Lantern', feature: true },
-      { id: 'p2L1', n: 'Life', title: 'Maths in Life: Did Uncle Really Earn RM15?', feature: true },
+      { id: 'p2L1', n: 'Life', title: 'Maths in Life: Did Uncle Really Earn 15 Thousand Đồng?', feature: true },
     ] },
   { id: 5, part: 'A', title: 'Shape Sense', icon: 'geometry', color: '#f2a516',
     topics: [

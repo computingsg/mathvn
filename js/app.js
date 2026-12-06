@@ -12,19 +12,19 @@ import { t as tr, isVi, setLang, artLabel, translateCatalogs, translateTopic, is
 import * as A from './art.js';
 
 const main = document.getElementById('main');
-const SITE = 'MY Maths Thinkers';
+const SITE = 'VN Maths Thinkers';
 
 // Levels: #/ is the all-levels index; each level has its own home (#/p1 … #/p6). Topic links (#/t/id) work from anywhere.
-// Routes keep the p1…p6 keys (and progress is stored by topic id), but every label says Year / Tahun.
+// Routes keep the p1…p6 keys (and progress is stored by topic id), but every label says Grade / Lớp.
 const LEVELS = {
-  p1: { key: 'p1', label: tr('Year 1'), home: '#/p1', parts: P1_PARTS, units: P1_UNITS },
-  p2: { key: 'p2', label: tr('Year 2'), home: '#/p2', parts: P2_PARTS, units: P2_UNITS },
-  p3: { key: 'p3', label: tr('Year 3'), home: '#/p3', parts: P3_PARTS, units: P3_UNITS },
-  p4: { key: 'p4', label: tr('Year 4'), home: '#/p4', parts: PARTS, units: UNITS },
-  p5: { key: 'p5', label: tr('Year 5'), home: '#/p5', parts: P5_PARTS, units: P5_UNITS },
-  p6: { key: 'p6', label: tr('Year 6'), home: '#/p6', parts: P6_PARTS, units: P6_UNITS },
+  p1: { key: 'p1', label: tr('Grade 1'), home: '#/p1', parts: P1_PARTS, units: P1_UNITS },
+  p2: { key: 'p2', label: tr('Grade 2'), home: '#/p2', parts: P2_PARTS, units: P2_UNITS },
+  p3: { key: 'p3', label: tr('Grade 3'), home: '#/p3', parts: P3_PARTS, units: P3_UNITS },
+  p4: { key: 'p4', label: tr('Grade 4'), home: '#/p4', parts: PARTS, units: UNITS },
+  p5: { key: 'p5', label: tr('Grade 5'), home: '#/p5', parts: P5_PARTS, units: P5_UNITS },
+  p6: { key: 'p6', label: tr('Grade 6'), home: '#/p6', parts: P6_PARTS, units: P6_UNITS },
 };
-await translateCatalogs(Object.values(LEVELS)); // BM titles and blurbs, before anything copies them
+await translateCatalogs(Object.values(LEVELS)); // Vietnamese titles and blurbs, before anything copies them
 const allTopics = Object.values(LEVELS).flatMap(L => L.units.flatMap(u => u.topics.map(t => ({ ...t, unit: u, level: L.key }))));
 let current = LEVELS.p4;
 
@@ -32,8 +32,8 @@ let current = LEVELS.p4;
 function shell() {
   document.getElementById('brandLogo').innerHTML = artLabel(A.leoFace('happy'));
   document.querySelector('.skip').textContent = tr('Skip to content');
-  document.querySelector('.brand').setAttribute('aria-label', tr('MY Maths Thinkers home'));
-  document.querySelector('.brand-text small').textContent = tr('Year 1 to 6');
+  document.querySelector('.brand').setAttribute('aria-label', tr('VN Maths Thinkers home'));
+  document.querySelector('.brand-text small').textContent = tr('Grade 1 to 6');
   const nav = document.querySelector('.topnav');
   nav.querySelector('a[href="#/"]').textContent = tr('Home');
   nav.querySelector('a[href="#/progress"]').textContent = tr('My Stars');
@@ -53,18 +53,18 @@ function shell() {
   });
   nav.append(box);
   const foot = document.querySelector('.foot');
-  foot.innerHTML = `<p>${tr('Free maths-thinking practice for Malaysian pupils from Year 1 to Year 6, built on KSSR. Questions and stories are set in Malaysia. Scene illustrations are AI-generated; Rimau and all maths diagrams are hand-drawn SVG.')}</p>
+  foot.innerHTML = `<p>${tr('Free maths-thinking practice for pupils in Vietnam from Grade 1 to Grade 6, built on the 2018 general education programme. Questions and stories are set in Vietnam. Scene illustrations are AI-generated; Nghé and all maths diagrams are hand-drawn SVG.')}</p>
   <p>${tr('Adapted from {0} by ComputingSG · Progress is saved on this device only.', '<a href="https://github.com/computingsg/mathsg" rel="noopener">SG Maths Thinkers</a>')}</p>`;
 }
 shell();
 
 function setLevel(L) {
   current = L;
-  document.querySelector('.brand-text small').textContent = L ? L.label : tr('Year 1 to 6');
+  document.querySelector('.brand-text small').textContent = L ? L.label : tr('Grade 1 to 6');
   document.body.dataset.level = L ? L.key : 'all';
 }
-const levelSwitch = () => `<nav class="level-switch" aria-label="${tr('Choose a year')}">${Object.values(LEVELS).map(L =>
-  `<a href="${L.home}" class="${L === current ? 'on' : ''}" ${L === current ? 'aria-current="page"' : ''}>${L.label}</a>`).join('')}<a href="#/">${tr('All years')}</a></nav>`;
+const levelSwitch = () => `<nav class="level-switch" aria-label="${tr('Choose a grade')}">${Object.values(LEVELS).map(L =>
+  `<a href="${L.home}" class="${L === current ? 'on' : ''}" ${L === current ? 'aria-current="page"' : ''}>${L.label}</a>`).join('')}<a href="#/">${tr('All grades')}</a></nav>`;
 const starStr = n => `${'★'.repeat(n)}<span class="off">${'★'.repeat(3 - n)}</span>`;
 
 let routeNo = 0;
@@ -106,23 +106,23 @@ function topicLink(t) {
   return `<li><a href="#/t/${t.id}">${num}<span>${t.title}</span><span class="stars" aria-label="${tr('{0} of 3 stars', sc.stars)}">${starStr(sc.stars)}</span></a></li>`;
 }
 
-// A feature page shows its kind in the kicker, so the heading drops a repeated "Maths Story:" prefix (English or BM).
+// A feature page shows its kind in the kicker, so the heading drops a repeated "Maths Story:" prefix (English or Vietnamese).
 const bareTitle = s => String(s).replace(/^(Maths Story|Maths in Life|Method|Investigation|Kisah Matematik|Matematik dalam Kehidupan|Kaedah|Penyiasatan): /, '');
 const topicLabel = t => (t.feature ? (FEAT_LABEL[t.n] || t.n) + ': ' : tr('Topic {0}', t.n) + ': ') + bareTitle(t.title);
 const btnAdults = (style = '') => `<a class="btn alt" href="#/about"${style ? ` style="${style}"` : ''}>${tr('For parents & teachers')}</a>`;
 
 // The all-levels index: pick any level and any topic to start from.
 function renderIndex() {
-  document.title = tr('MY Maths Thinkers · Year 1 to Year 6');
+  document.title = tr('VN Maths Thinkers · Grade 1 to Grade 6');
   const ready = Object.values(LEVELS).map(L => ({ L, topics: allTopics.filter(t => t.level === L.key && TOPICS[t.id]) }));
   const opts = L => ready.find(r => r.L === L).topics.map(t => `<option value="${t.id}">${unitKicker(t.unit) + ' · ' + topicLabel(t)}</option>`).join('');
   main.innerHTML = `
   <section class="hero hero-index">
     <div>
       <h1>${tr('Choose where to ')}<span>${tr('start.')}</span></h1>
-      <p>${tr('Maths-thinking practice from <b>Year 1</b> to <b>Year 6</b>, set around Malaysia and built on KSSR. Pick any year, then jump straight to any topic: you do not have to begin at Topic 1.')}</p>
+      <p>${tr('Maths-thinking practice from <b>Grade 1</b> to <b>Grade 6</b>, set around Vietnam and built on the 2018 programme. Pick any grade, then jump straight to any topic: you do not have to begin at Topic 1.')}</p>
       <form class="picker" id="picker">
-        <label>${tr('Year')} <select id="pkLevel">${Object.values(LEVELS).map(L => `<option value="${L.key}">${L.label}</option>`).join('')}</select></label>
+        <label>${tr('Grade')} <select id="pkLevel">${Object.values(LEVELS).map(L => `<option value="${L.key}">${L.label}</option>`).join('')}</select></label>
         <label>${tr('Topic')} <select id="pkTopic">${opts(LEVELS.p1)}</select></label>
         <button class="btn coral" type="submit">${tr('Start here →')}</button>
       </form>
@@ -143,26 +143,22 @@ function renderIndex() {
   main.querySelector('#picker').addEventListener('submit', e => { e.preventDefault(); if (tp.value) location.hash = '#/t/' + tp.value; });
 }
 
-// Level home heroes. img: an AI scene (P1 and P2 scenes showed the old lion mascot, so they use the SVG scene instead).
+// Level home heroes. The AI hero scenes of the original showed its old cast, so every level uses the SVG scene.
 const HEROES = {
-  p1: { h: ["Hello, I'm ", 'Rimau!'], p: 'Year 1 is here! Rimau the tiger cub brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Malaysia.' },
-  p2: { h: ["Let's think with ", 'Rimau!'], p: 'Year 2 is here! Rimau the tiger cub brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Malaysia.' },
-  p3: { h: ['Puzzle time with ', 'Rimau!'], p: 'Year 3 is here! Rimau the tiger cub brings clever ways to add and multiply, magic number shapes, catch-up races, counting tricks and more, all set around Malaysia.',
-    img: { src: 'img/p3/hero.webp', h: 676, alt: 'Four pupils in school uniform playing hopscotch on a grid of coloured shapes in a park beside blocks of flats' } },
-  p4: { h: ['Think like a ', 'maths detective!'], p: 'Join Rimau the tiger cub and friends for Year 4 puzzles set around Malaysia: the mamak stall, the LRT, the pasar malam and more.',
-    img: { src: 'img/p4/hero.webp', h: 675, alt: 'Wei Ming, Aisyah, Arjun and Dayang solving maths puzzles together at a picnic table under a tree near blocks of flats' } },
-  p5: { h: ['Level up your ', 'maths thinking!'], p: 'Year 5 is here! Rimau the tiger cub is back with new puzzles about factors, areas, journeys, clever counting and more, all set around Malaysia.',
-    img: { src: 'img/p5/hero.webp', h: 676, alt: 'Four pupils in school uniform solving number puzzles at a round stone table on the ground floor of a block of flats' } },
-  p6: { h: ['Ready for the ', 'big leagues?'], p: 'Year 6 is here! Rimau the tiger cub brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Malaysia.',
-    img: { src: 'img/p6/hero.webp', h: 676, alt: 'Four pupils in school uniform solving shape puzzles at a round table in a sunny rooftop garden among blocks of flats' } },
+  p1: { h: ["Hello, I'm ", 'Nghé!'], p: 'Grade 1 is here! Nghé the buffalo calf brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Vietnam.' },
+  p2: { h: ["Let's think with ", 'Nghé!'], p: 'Grade 2 is here! Nghé the buffalo calf brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Vietnam.' },
+  p3: { h: ['Puzzle time with ', 'Nghé!'], p: 'Grade 3 is here! Nghé the buffalo calf brings clever ways to add and multiply, magic number shapes, catch-up races, counting tricks and more, all set around Vietnam.' },
+  p4: { h: ['Think like a ', 'maths detective!'], p: 'Join Nghé the buffalo calf and friends for Grade 4 puzzles set around Vietnam: the street-food stall, the metro, the floating market and more.' },
+  p5: { h: ['Level up your ', 'maths thinking!'], p: 'Grade 5 is here! Nghé the buffalo calf is back with new puzzles about factors, areas, journeys, clever counting and more, all set around Vietnam.' },
+  p6: { h: ['Ready for the ', 'big leagues?'], p: 'Grade 6 is here! Nghé the buffalo calf brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Vietnam.' },
 };
 function renderHome() {
   const L = current, H = HEROES[L.key];
   document.title = `${SITE} · ${L.label}`;
   const first = allTopics.find(t => t.level === L.key && TOPICS[t.id]);
-  const rimau = `<div class="hero-leo float">${A.svg('-80 -70 160 200', A.leo({ pose: 'wave', mood: 'happy' }), tr('Rimau the tiger cub'))}</div>`;
+  const nghe = `<div class="hero-leo float">${A.svg('-80 -70 160 200', A.leo({ pose: 'wave', mood: 'happy' }), tr('Nghé the buffalo calf'))}</div>`;
   const art = H.img
-    ? `<div class="hero-art hero-photo"><img src="${H.img.src}" width="1200" height="${H.img.h}" alt="${tr(H.img.alt)}">${rimau}</div>`
+    ? `<div class="hero-art hero-photo"><img src="${H.img.src}" width="1200" height="${H.img.h}" alt="${tr(H.img.alt)}">${nghe}</div>`
     : `<div class="hero-art">${artLabel(A.heroScene())}</div>`;
   const hero = `
   <section class="hero hero-${L.key}">
@@ -193,7 +189,7 @@ const WHO = {
 function renderTopic(id) {
   const t = TOPICS[id];
   const meta = allTopics.find(x => x.id === id);
-  if (!t || !meta) { main.innerHTML = `<div class="card"><h2>${tr("That page isn't ready yet")}</h2><p><a href="#/">${tr('Back to all years')}</a></p></div>`; return; }
+  if (!t || !meta) { main.innerHTML = `<div class="card"><h2>${tr("That page isn't ready yet")}</h2><p><a href="#/">${tr('Back to all grades')}</a></p></div>`; return; }
   document.title = `${meta.title} · ${SITE}`;
   const u = meta.unit;
   const ready = allTopics.filter(x => x.level === meta.level && TOPICS[x.id]);
@@ -210,7 +206,7 @@ function renderTopic(id) {
       <p>${fmt(t.intro)}</p>
       <div class="chips">${(t.skills || []).map(s => `<span class="chip">${s}</span>`).join('')}</div>
     </div>
-    <div class="art${t.img ? ' photo' : ''}">${t.img ? pic(t.img) : t.art ? t.art() : ''}</div>
+    <div class="art${t.img ? ' photo' : ''}">${t.img ? pic(t.img) : t.art ? t.art() : artLabel(A.castScene((t.explore?.steps || []).map(x => x.who)))}</div>
   </section>
 
   <section class="section" id="explore">
@@ -218,7 +214,7 @@ function renderTopic(id) {
     <div class="card"><div class="story">
       <div><p style="margin-top:0">${fmt(t.explore.setup)}</p>${t.explore.img && t.explore.art ? `<div class="art-inline setup-art">${t.explore.art()}</div>` : ''}<div class="steps" id="steps"></div>
         <div class="step-controls"><button class="btn sun" id="nextStep">${tr('Next step ▶')}</button><button class="btn alt small" id="allSteps">${tr('Show all')}</button><span class="step-count" id="stepCount"></span></div></div>
-      <div class="art${t.explore.img ? ' photo' : ''}">${t.explore.img ? pic(t.explore.img) : t.explore.art ? t.explore.art() : ''}</div>
+      <div class="art${t.explore.img ? ' photo' : ''}">${t.explore.img ? pic(t.explore.img) : t.explore.art ? t.explore.art() : artLabel(A.castScene(t.explore.steps.map(x => x.who).reverse()))}</div>
     </div></div>
   </section>
 
@@ -280,7 +276,7 @@ function shade(hex) {
 }
 
 function renderProgress() {
-  document.title = tr('My Stars · MY Maths Thinkers');
+  document.title = tr('My Stars · VN Maths Thinkers');
   const rows = Object.values(LEVELS).map(L => {
     const ts = allTopics.filter(t => t.level === L.key && TOPICS[t.id]);
     if (!ts.length) return '';
@@ -292,24 +288,24 @@ function renderProgress() {
   const total = allTopics.filter(t => TOPICS[t.id]).reduce((a, t) => a + topicScore(TOPICS[t.id]).stars, 0);
   const big = `<b style="font-size:26px;color:var(--teal)">${total}</b>`;
   main.innerHTML = `<div class="card" style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
-    <div style="width:120px">${A.svg('-80 -70 160 200', A.leo({ pose: 'wave', mood: 'happy' }), tr('Rimau the tiger cub'))}</div>
+    <div style="width:120px">${A.svg('-80 -70 160 200', A.leo({ pose: 'wave', mood: 'happy' }), tr('Nghé the buffalo calf'))}</div>
     <div><h1 style="margin:0">${tr('My Stars')}</h1><p style="margin:0">${tr(total === 1 ? 'You have collected {0} star so far. Keep going!' : 'You have collected {0} stars so far. Keep going!', big)}</p></div></div>
     <div class="card" style="margin-top:18px;overflow-x:auto"><table class="tbl" style="width:100%"><thead><tr><th style="text-align:left">${tr('Topic')}</th><th>${tr('Done')}</th><th>${tr('Stars')}</th></tr></thead><tbody>${rows}</tbody></table>
     <p><button class="btn alt small" id="resetAll">${tr('Clear all my progress')}</button></p></div>`;
   main.querySelector('#resetAll').onclick = () => { if (confirm(tr('Clear ALL progress on this device?'))) { resetAll(); renderProgress(); } };
 }
 
-// ---------- For parents & teachers (English and BM versions) ----------
-const STAR_LINK = 'https://www.thestar.com.my/news/nation/2026/09/09/academics-urge-mathematics-reforms-to-improve-pisa-literacy';
-const KSSR_DOC = 'https://github.com/computingsg/mathmy/blob/main/docs/KSSR-ALIGNMENT.md';
+// ---------- For parents & teachers (English and Vietnamese versions) ----------
+const GDPT_DOC = 'https://github.com/computingsg/mathvn/blob/main/docs/GDPT-ALIGNMENT.md';
 const ORIGINAL = 'https://github.com/computingsg/mathsg';
+const MY_SITE = 'https://github.com/computingsg/mathmy';
 const LICENCE = 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
-const ISSUES = 'https://github.com/computingsg/mathmy/issues';
+const ISSUES = 'https://github.com/computingsg/mathvn/issues';
 const ABOUT_EN = `
   <h1>For parents &amp; teachers</h1>
-  <p><b>MY Maths Thinkers</b> is free, interactive maths-thinking practice for pupils from <b>Year 1</b> to <b>Year 6</b> in Malaysia. It is in English, with a <b>Bahasa Melayu</b> version of every page: press <b>BM</b> at the top. Questions and stories are set in everyday Malaysian life, from the mamak stall and the pasar malam to Hari Raya open houses, Gawai, Kaamatan, the LRT and the kampung. Pupils meet Rimau the tiger cub and four friends: Aisyah, Wei Ming, Arjun and Dayang.</p>
+  <p><b>VN Maths Thinkers</b> is free, interactive maths-thinking practice for pupils from <b>Grade 1</b> to <b>Grade 6</b> in Vietnam. It is in English, with a <b>Vietnamese</b> version of every page: press <b>VI</b> at the top. Questions and stories are set in everyday Vietnamese life, from the phở stall and the floating market to Tết, the Mid-Autumn Festival, the metro and village life from Hà Giang to Cần Thơ. Pupils meet Nghé the buffalo calf and four friends: Minh, Mai, Y Đăm and Mỷ.</p>
   <h3>Why this site</h3>
-  <p>Malaysia scored <b>397</b> in mathematics in PISA 2025, <b>11 points</b> lower than in the previous round. Academics have urged reforms so that pupils grasp <b>"the why behind the how"</b>, with strong foundations, such as fractions, built in the early primary years (<a href="${STAR_LINK}" rel="noopener">The Star, 9 September 2026</a>). These pages are <b>KBAT</b> (higher-order thinking) problem solving designed to build exactly that understanding: children reason, draw a bar model, make a guess and test it, work backwards and explain, instead of memorising steps.</p>
+  <p>The pages are non-routine problem solving that builds understanding, not drill: children reason, draw a bar model (the line-segment diagram of Vietnamese textbooks), make a guess and test it, work backwards and explain, instead of memorising steps. This matches the 2018 programme's aim of developing mathematical thinking, reasoning, modelling and problem solving.</p>
   <h3>How it works</h3>
   <ul>
     <li><b>Let's Explore</b>: a short worked example, revealed one step at a time, so children think before they see the next step.</li>
@@ -317,36 +313,36 @@ const ABOUT_EN = `
     <li><b>Practise</b>: questions rated ★ to ★★★. A wrong first try gives a <i>hint</i>; a second wrong try shows the <i>worked solution</i>, and the child can try again. Children can also press "Show me how" at any time.</li>
     <li><b>Stars</b>: earned per topic (★★★ for 90% or more, with first-try answers counting most). Progress is stored only in this browser, so nothing is sent anywhere.</li>
   </ul>
-  <h3>KSSR alignment</h3>
-  <p>The topics are built on <b>KSSR Mathematics</b> (Kurikulum Standard Sekolah Rendah, Semakan 2017) for Years 1 to 6: whole numbers and operations; fractions, decimals and percentages; money; time; measurement; space; coordinates, ratio and proportion; and data handling. From 2027, Year 1 follows the new <b>Kurikulum Persekolahan 2027 (KP2027)</b> (numbers to 100, adding and subtracting within 30, money, shapes, time and pictographs), while Years 2 to 6 keep KSSR.</p>
-  <p>Many pages are <b>enrichment (KBAT)</b>: they use the year's content in non-routine problems. Some go <b>beyond primary KSSR</b> on purpose for curious pupils, for example recurring decimals, negative numbers (Form 1), the volume of cylinders and cones, arrangements, the pigeonhole principle and clock-hand problems. Each topic has a "Notes for parents &amp; teachers" box saying where it fits in KSSR, common mistakes and a tip. The full topic-by-topic map is in <a href="${KSSR_DOC}" rel="noopener">docs/KSSR-ALIGNMENT.md</a>.</p>
+  <h3>Fit with the 2018 programme</h3>
+  <p>The topics are mapped to the <b>2018 General Education Programme for Mathematics</b> (Chương trình GDPT 2018, Thông tư 32/2018/TT-BGDĐT): numbers and operations, geometry and measurement, and statistics and probability. Primary school in Vietnam is Grades 1 to 5; <b>Grade 6 here matches the first year of lower secondary</b> (lớp 6, THCS).</p>
+  <p>Many pages are <b>enrichment</b>: they use the grade's content in non-routine problems, like the "toán nâng cao" practice many Vietnamese families know. Some go <b>beyond the grade</b> on purpose for curious pupils, for example recurring decimals, negative numbers, the volume of cylinders and cones, arrangements, the pigeonhole principle and clock-hand problems. Each topic has a "Notes for parents &amp; teachers" box saying where it fits in the programme, common mistakes and a tip. The full topic-by-topic map is in <a href="${GDPT_DOC}" rel="noopener">docs/GDPT-ALIGNMENT.md</a>.</p>
   <h3>Typing answers</h3>
-  <p>Answer boxes accept whole numbers, decimals (<code>0.625</code>), fractions (<code>7/4</code>), mixed numbers (<code>1 3/4</code>) and negative numbers (<code>-5</code>). Fractions must be in their <b>simplest form</b>: an equal but unsimplified fraction such as <code>10/24</code> gets a gentle "simplify it" nudge. Units such as <code>cm</code>, <code>RM</code>, <code>sen</code> or <code>jam</code> are ignored, so answers work the same in English and in BM.</p>
+  <p>Answer boxes accept whole numbers, decimals (<code>0.625</code> or <code>0,625</code>), large numbers (<code>125000</code>, <code>125 000</code>, <code>125.000</code>), fractions (<code>7/4</code>), mixed numbers (<code>1 3/4</code>) and negative numbers (<code>-5</code>). Fractions must be in their <b>simplest form</b>: an equal but unsimplified fraction such as <code>10/24</code> gets a gentle "simplify it" nudge. Units such as <code>cm</code>, <code>đồng</code>, <code>đ</code>, <code>giờ</code> or <code>phút</code> are ignored, so answers work the same in English and in Vietnamese.</p>
   <h3>Credits and licence</h3>
-  <p>MY Maths Thinkers is adapted from <a href="${ORIGINAL}" rel="noopener">SG Maths Thinkers</a> by ComputingSG, a Singapore site for Primary 1 to Secondary 1. Its Primary 1 to 6 pages were localised for Malaysia and translated into Bahasa Melayu. Each level's topic sequence follows the contents list of a maths-thinking workbook; no text or images from those books are reproduced. The <b>scene illustrations are AI-generated</b>; Rimau the tiger cub and all maths diagrams are hand-coded SVG, and every diagram is drawn to match the numbers in its question. Content and illustrations are shared under <a href="${LICENCE}" rel="noopener">CC BY-NC-SA 4.0</a>; the code is MIT.</p>
+  <p>VN Maths Thinkers is adapted from <a href="${ORIGINAL}" rel="noopener">SG Maths Thinkers</a> by ComputingSG, a Singapore site for Primary 1 to Secondary 1, by way of its Malaysian edition <a href="${MY_SITE}" rel="noopener">MY Maths Thinkers</a>. Its Primary 1 to 6 pages were localised for Vietnam and translated into Vietnamese. Money is in đồng, with amounts rescaled and every changed answer re-checked by a script. Each level's topic sequence follows the contents list of a maths-thinking workbook; no text or images from those books are reproduced. The <b>scene illustrations are AI-generated</b>; Nghé the buffalo calf and all maths diagrams are hand-coded SVG, and every diagram is drawn to match the numbers in its question. Content and illustrations are shared under <a href="${LICENCE}" rel="noopener">CC BY-NC-SA 4.0</a>; the code is MIT.</p>
   <p class="note">Spotted a mistake or have an idea? Let us know via the <a href="${ISSUES}" rel="noopener">GitHub project page</a>.</p>`;
 const ABOUT_VI = `
-  <h1>Untuk ibu bapa &amp; guru</h1>
-  <p><b>MY Maths Thinkers</b> ialah latihan pemikiran matematik interaktif yang percuma untuk murid <b>Tahun 1</b> hingga <b>Tahun 6</b> di Malaysia. Laman ini dalam bahasa Inggeris, dengan versi <b>Bahasa Melayu</b> bagi setiap halaman: tekan <b>BM</b> atau <b>EN</b> di bahagian atas. Soalan dan cerita berlatarkan kehidupan seharian di Malaysia, dari kedai mamak dan pasar malam hingga rumah terbuka Hari Raya, Gawai, Kaamatan, LRT dan kampung. Murid akan bertemu Rimau si anak harimau dan empat orang kawannya: Aisyah, Wei Ming, Arjun dan Dayang.</p>
-  <h3>Mengapa laman ini</h3>
-  <p>Malaysia mendapat skor <b>397</b> bagi matematik dalam PISA 2025, <b>11 mata</b> lebih rendah berbanding pusingan sebelumnya. Ahli akademik menggesa pembaharuan supaya murid memahami <b>"sebab di sebalik cara"</b> (<i>the why behind the how</i>), dengan asas yang kukuh, seperti pecahan, dibina pada tahun-tahun awal sekolah rendah (<a href="${STAR_LINK}" rel="noopener">The Star, 9 September 2026</a>). Halaman-halaman ini ialah penyelesaian masalah <b>KBAT</b> (kemahiran berfikir aras tinggi) yang direka untuk membina kefahaman itu: murid menaakul, melukis model bar, membuat andaian lalu mengujinya, bekerja ke belakang dan menerangkan pemikiran mereka, bukan sekadar menghafal langkah.</p>
-  <h3>Cara laman ini berfungsi</h3>
+  <h1>Dành cho phụ huynh &amp; thầy cô</h1>
+  <p><b>VN Maths Thinkers</b> là trang luyện tư duy toán học tương tác, miễn phí, dành cho học sinh từ <b>lớp 1</b> đến <b>lớp 6</b> ở Việt Nam. Trang viết bằng tiếng Anh và có <b>bản tiếng Việt</b> cho mọi trang: bấm <b>VI</b> hoặc <b>EN</b> ở phía trên. Các câu hỏi và câu chuyện gắn với cuộc sống hằng ngày ở Việt Nam, từ quán phở, chợ nổi đến ngày Tết, Tết Trung Thu, tàu điện ngầm và cuộc sống ở bản làng từ Hà Giang đến Cần Thơ. Các em sẽ gặp chú nghé Nghé và bốn người bạn: Minh, Mai, Y Đăm và Mỷ.</p>
+  <h3>Vì sao có trang này</h3>
+  <p>Các trang là những bài toán không theo khuôn mẫu, giúp các em hiểu bản chất chứ không chỉ luyện thuộc: các em lập luận, vẽ sơ đồ đoạn thẳng, thử và kiểm tra, tính ngược từ cuối và giải thích cách nghĩ của mình, thay vì học thuộc các bước. Điều này phù hợp với mục tiêu của chương trình 2018 là phát triển năng lực tư duy và lập luận, mô hình hóa và giải quyết vấn đề toán học.</p>
+  <h3>Cách sử dụng</h3>
   <ul>
-    <li><b>Jom Teroka</b>: satu contoh lengkap yang dibuka selangkah demi selangkah, supaya murid berfikir dahulu sebelum melihat langkah seterusnya.</li>
-    <li><b>Ingat</b>: idea-idea utama dalam beberapa ayat.</li>
-    <li><b>Latihan</b>: soalan bertaraf ★ hingga ★★★. Jawapan salah kali pertama memberi <i>petunjuk</i>; jawapan salah kali kedua menunjukkan <i>penyelesaian</i>, dan murid boleh mencuba lagi. Murid juga boleh menekan "Tunjukkan caranya" pada bila-bila masa.</li>
-    <li><b>Bintang</b>: diperoleh bagi setiap topik (★★★ untuk 90% atau lebih, dan jawapan betul pada cubaan pertama paling banyak markahnya). Kemajuan disimpan dalam pelayar ini sahaja, jadi tiada apa-apa yang dihantar ke mana-mana.</li>
+    <li><b>Cùng khám phá</b>: một ví dụ giải mẫu ngắn, mở ra từng bước một, để các em suy nghĩ trước khi xem bước tiếp theo.</li>
+    <li><b>Ghi nhớ</b>: những ý chính trong vài câu.</li>
+    <li><b>Luyện tập</b>: các câu hỏi được xếp mức ★ đến ★★★. Trả lời sai lần đầu sẽ có <i>gợi ý</i>; sai lần thứ hai sẽ hiện <i>lời giải</i>, và các em có thể làm lại. Các em cũng có thể bấm "Chỉ cho em cách làm" bất cứ lúc nào.</li>
+    <li><b>Sao</b>: nhận theo từng chủ đề (★★★ khi đúng từ 90% trở lên, câu đúng ngay lần đầu được tính nhiều nhất). Tiến độ chỉ lưu trong trình duyệt này, không gửi đi đâu cả.</li>
   </ul>
-  <h3>Penjajaran dengan KSSR</h3>
-  <p>Topik-topik dibina berasaskan <b>KSSR Matematik</b> (Kurikulum Standard Sekolah Rendah, Semakan 2017) bagi Tahun 1 hingga 6: nombor bulat dan operasi; pecahan, perpuluhan dan peratus; wang; masa dan waktu; ukuran; ruang; koordinat, nisbah dan kadaran; serta pengurusan data. Mulai 2027, Tahun 1 mengikut <b>Kurikulum Persekolahan 2027 (KP2027)</b> yang baharu (nombor hingga 100, tambah dan tolak dalam lingkungan 30, wang, bentuk, masa dan piktograf), manakala Tahun 2 hingga 6 kekal dengan KSSR.</p>
-  <p>Banyak halaman ialah <b>pengayaan (KBAT)</b>: kandungan tahun itu digunakan dalam masalah bukan rutin. Ada juga yang sengaja pergi <b>melangkaui KSSR sekolah rendah</b> untuk murid yang ingin tahu, contohnya perpuluhan berulang, nombor negatif (Tingkatan 1), isi padu silinder dan kon, susunan, prinsip sarang merpati dan masalah jarum jam. Setiap topik mempunyai kotak "Nota untuk ibu bapa &amp; guru" yang menyatakan kedudukannya dalam KSSR, kesilapan lazim dan satu tip. Peta lengkap bagi setiap topik terdapat dalam <a href="${KSSR_DOC}" rel="noopener">docs/KSSR-ALIGNMENT.md</a>.</p>
-  <h3>Menaip jawapan</h3>
-  <p>Kotak jawapan menerima nombor bulat, perpuluhan (<code>0.625</code>), pecahan (<code>7/4</code>), nombor bercampur (<code>1 3/4</code>) dan nombor negatif (<code>-5</code>). Pecahan mesti dalam <b>bentuk termudah</b>: pecahan yang sama nilai tetapi belum dipermudahkan, seperti <code>10/24</code>, akan mendapat peringatan lembut untuk mempermudahkannya. Unit seperti <code>cm</code>, <code>RM</code>, <code>sen</code> atau <code>jam</code> diabaikan, jadi jawapan disemak dengan cara yang sama dalam bahasa Inggeris dan BM.</p>
-  <h3>Penghargaan dan lesen</h3>
-  <p>MY Maths Thinkers diadaptasi daripada <a href="${ORIGINAL}" rel="noopener">SG Maths Thinkers</a> oleh ComputingSG, sebuah laman Singapura untuk Darjah 1 hingga Menengah 1. Halaman Darjah 1 hingga 6 laman itu telah disesuaikan untuk Malaysia dan diterjemahkan ke dalam Bahasa Melayu. Urutan topik bagi setiap tahun mengikut senarai kandungan sebuah buku kerja pemikiran matematik; tiada teks atau gambar daripada buku-buku itu disalin. <b>Ilustrasi pemandangan dijana oleh AI</b>; Rimau si anak harimau dan semua rajah matematik dilukis dengan kod SVG, dan setiap rajah dilukis mengikut nombor dalam soalannya. Kandungan dan ilustrasi dikongsi di bawah lesen <a href="${LICENCE}" rel="noopener">CC BY-NC-SA 4.0</a>; kodnya di bawah lesen MIT.</p>
-  <p class="note">Terjumpa kesilapan atau ada cadangan? Beritahu kami melalui <a href="${ISSUES}" rel="noopener">halaman projek GitHub</a>.</p>`;
+  <h3>Đối chiếu với chương trình 2018</h3>
+  <p>Các chủ đề được đối chiếu với <b>Chương trình giáo dục phổ thông 2018 môn Toán</b> (Thông tư 32/2018/TT-BGDĐT): số và phép tính, hình học và đo lường, thống kê và xác suất. Ở Việt Nam, tiểu học gồm lớp 1 đến lớp 5; <b>lớp 6 ở đây tương ứng với năm đầu của trung học cơ sở</b>.</p>
+  <p>Nhiều trang là bài <b>nâng cao</b>: dùng kiến thức của lớp trong những bài toán không quen thuộc, giống như phần "toán nâng cao" mà nhiều gia đình đã biết. Một số trang cố ý <b>vượt chương trình của lớp</b> dành cho các em ham tìm tòi, ví dụ số thập phân vô hạn tuần hoàn, số âm, thể tích hình trụ và hình nón, bài toán sắp xếp, nguyên lí Dirichlet và bài toán kim đồng hồ. Mỗi chủ đề có mục "Ghi chú cho phụ huynh &amp; thầy cô" cho biết chủ đề nằm ở đâu trong chương trình, những lỗi thường gặp và một mẹo nhỏ. Bảng đối chiếu đầy đủ theo từng chủ đề có trong <a href="${GDPT_DOC}" rel="noopener">docs/GDPT-ALIGNMENT.md</a>.</p>
+  <h3>Cách gõ đáp án</h3>
+  <p>Ô trả lời nhận số tự nhiên, số thập phân (<code>0,625</code> hoặc <code>0.625</code>), số lớn (<code>125000</code>, <code>125 000</code>, <code>125.000</code>), phân số (<code>7/4</code>), hỗn số (<code>1 3/4</code>) và số âm (<code>-5</code>). Phân số phải ở dạng <b>tối giản</b>: một phân số bằng đáp án nhưng chưa rút gọn như <code>10/24</code> sẽ nhận được lời nhắc "hãy rút gọn". Các đơn vị như <code>cm</code>, <code>đồng</code>, <code>đ</code>, <code>giờ</code> hay <code>phút</code> được bỏ qua, nên đáp án dùng được như nhau ở cả tiếng Anh và tiếng Việt.</p>
+  <h3>Nguồn và giấy phép</h3>
+  <p>VN Maths Thinkers được chuyển thể từ <a href="${ORIGINAL}" rel="noopener">SG Maths Thinkers</a> của ComputingSG, một trang của Singapore cho lớp 1 đến năm đầu trung học, qua phiên bản Malaysia <a href="${MY_SITE}" rel="noopener">MY Maths Thinkers</a>. Các trang lớp 1 đến lớp 6 đã được bản địa hóa cho Việt Nam và dịch sang tiếng Việt. Tiền dùng đơn vị đồng; các số tiền đã được quy đổi và mọi đáp án thay đổi đều được kiểm tra lại bằng chương trình. Trình tự chủ đề của mỗi lớp theo mục lục của một cuốn sách luyện tư duy toán; không sao chép chữ hay hình nào từ các sách đó. <b>Tranh minh họa cảnh vật được tạo bằng AI</b>; chú nghé Nghé và mọi hình vẽ toán học được vẽ bằng mã SVG, và mỗi hình đều khớp với số liệu trong câu hỏi. Nội dung và tranh minh họa được chia sẻ theo giấy phép <a href="${LICENCE}" rel="noopener">CC BY-NC-SA 4.0</a>; mã nguồn theo giấy phép MIT.</p>
+  <p class="note">Phát hiện lỗi hay có ý tưởng? Hãy cho chúng tôi biết qua <a href="${ISSUES}" rel="noopener">trang dự án trên GitHub</a>.</p>`;
 function renderAbout() {
-  document.title = tr('For Parents & Teachers · MY Maths Thinkers');
+  document.title = tr('For Parents & Teachers · VN Maths Thinkers');
   main.innerHTML = `<div class="card about" lang="${isVi ? 'vi' : 'en'}">${isVi ? ABOUT_VI : ABOUT_EN}</div>`;
 }
 

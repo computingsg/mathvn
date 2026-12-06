@@ -1,4 +1,4 @@
-// Unit 2 · Calculation Power — original content, Malaysian context.
+// Unit 2 · Calculation Power — original content, Vietnamese context.
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const INK = A.ink, S = A.stroke;
@@ -43,9 +43,9 @@ function tee(x, y, s = 1, c = '#4aa8ff') {
     <path d="M-14 -30 q14 12 28 0" fill="none" stroke="#fff" stroke-width="3"/></g>`;
 }
 // price tag prop
-function tag(x, y, text, c = '#ffc94a') {
+function tag(x, y, text, c = '#ffc94a', fs = 18) {
   return `<g transform="translate(${x} ${y}) rotate(-8)"><path d="M0 0 h70 l16 18 l-16 18 h-70z" fill="${c}" ${S}/><circle cx="72" cy="18" r="4" fill="#fff" ${S} stroke-width="2"/>
-    <text x="34" y="25" text-anchor="middle" ${HEAD} font-size="18" fill="${INK}">${text}</text></g>`;
+    <text x="34" y="25" text-anchor="middle" ${HEAD} font-size="${fs}" fill="${INK}">${text}</text></g>`;
 }
 // a row of digit cards; returns raw group markup
 function cards(digits, x, y, { w = 46, gap = 12, colors = ['#ffc94a', '#4aa8ff', '#ff8fb1', '#3dbb6b', '#b7a8ff'], tilt = true } = {}) {
@@ -93,30 +93,30 @@ const t05 = {
   title: 'Smart Multiplication with the Distributive Law',
   intro: 'Can you work out 15 × 104 in your head? Break a tricky number into friendly parts, and big multiplications become easy!',
   skills: ['Multiplication', 'Mental maths', 'Number sense'],
-  img: { src: 'img/p4/t05-banner.webp', alt: 'Pupils in sports-house T-shirts cheering at the stands of a running track on Sports Day (Sukan Tahunan)' },
+  img: { src: 'img/p4/t05-banner.webp', alt: 'Pupils in team T-shirts cheering at the stands of a running track at the school Phù Đổng sports festival' },
   art: t05art,
   explore: {
-    setup: 'For Sports Day (Sukan Tahunan), the school orders sports-house T-shirts for the Year 4 pupils. Each T-shirt costs <b>RM15</b>. Wei Ming is helping Cikgu Kavitha check the bills, but nobody has a calculator!',
-    img: { src: 'img/p4/t05-explore.webp', alt: 'Wei Ming helping Cikgu Kavitha sort piles of new sports-house T-shirts in the school office' },
+    setup: 'For the school\'s Phù Đổng sports festival (Hội khỏe Phù Đổng), the school orders team T-shirts for the Grade 4 pupils. Each T-shirt costs <b>150,000 đồng</b>. Minh is helping Ms Hạnh check the bills, but nobody has a calculator!',
+    img: { src: 'img/p4/t05-explore.webp', alt: 'Minh helping Ms Hạnh sort piles of new team T-shirts in the school office' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       <path d="M0 0 h340 v52 h-340z" fill="#ffe0a3"/><path d="M14 52 h312" stroke="#ff6b5b" stroke-width="8" stroke-dasharray="22 12"/>
       <text x="170" y="36" text-anchor="middle" ${HEAD} font-size="22" fill="${INK}">SPORTS DAY</text>
       ${A.table(108, 224, 220)}
       ${tee(150, 199, .8, '#ff6b5b')}${tee(218, 199, .8, '#4aa8ff')}${tee(286, 199, .8, '#3dbb6b')}
-      ${tag(222, 96, 'RM15')}
+      ${tag(222, 96, '150,000đ', '#ffc94a', 14)}
       <path d="M22 70 h130 q10 0 10 10 v22 q0 10 -10 10 h-96 l-14 12 l2 -12 h-22 q-10 0 -10 -10 v-22 q0 -10 10 -10z" fill="#fff" ${S}/>
-      <text x="87" y="98" text-anchor="middle" ${HEAD} font-size="16" fill="${INK}">104 × RM15 = ?</text>
-      ${kid('weiming', { x: 64, y: 170, s: .82, mood: 'think', pose: 'think' })}`, 'Wei Ming thinking beside stacks of sports-house T-shirts priced at RM15 each'),
+      <text x="87" y="98" text-anchor="middle" ${HEAD} font-size="13" fill="${INK}">104 × 150,000đ = ?</text>
+      ${kid('weiming', { x: 64, y: 170, s: .82, mood: 'think', pose: 'think' })}`, 'Minh thinking beside stacks of team T-shirts priced at 150,000 đồng each'),
     steps: [
-      { who: 'weiming', mood: 'think', text: 'The first bill is for <b>104</b> T-shirts at RM15 each… 15 × 104. That looks hard to do in my head!' },
+      { who: 'weiming', mood: 'think', text: 'The first bill is for <b>104</b> T-shirts at 150,000 đồng each. Counting in thousands of đồng, that is 150 × 104. That looks hard to do in my head!' },
       { who: 'leo', mood: 'teach', text: 'Break 104 into friendly parts: <b>104 = 100 + 4</b>. Pay for 100 shirts, then pay for 4 more shirts, and add.',
-        art: () => area(15, [{ top: '100', w: 220, fill: '#bfe9e6', text: '15 × 100', sub: '= 1500' }, { top: '+ 4', w: 70, fill: '#ffd0ca', text: '15 × 4', sub: '= 60' }], { total: '15 × 104 = 1500 + 60 = 1560', label: 'Area model: 15 × 104 split into 15 × 100 and 15 × 4' }) },
-      { who: 'aisyah', text: 'So the bill is <b>RM1560</b>. We split the <b>104</b>, but the <b>15</b> had to multiply <b>both</b> parts.' },
-      { who: 'chloe', mood: 'think', text: 'Class 4 Bestari ordered <b>98</b> T-shirts. 98 is not 100 + something…' },
+        art: () => area(150, [{ top: '100', w: 220, fill: '#bfe9e6', text: '150 × 100', sub: '= 15000' }, { top: '+ 4', w: 70, fill: '#ffd0ca', text: '150 × 4', sub: '= 600' }], { total: '150 × 104 = 15000 + 600 = 15600', label: 'Area model: 150 × 104 split into 150 × 100 and 150 × 4' }) },
+      { who: 'aisyah', text: 'So the bill is 15,600 thousand đồng, that is <b>15,600,000 đồng</b>. We split the <b>104</b>, but the <b>150</b> had to multiply <b>both</b> parts.' },
+      { who: 'chloe', mood: 'think', text: 'Class 4A ordered <b>98</b> T-shirts. 98 is not 100 + something…' },
       { who: 'leo', mood: 'teach', text: 'But 98 is <b>100 − 2</b>! Pretend you bought 100 shirts, then take away the 2 extra shirts.',
-        art: () => area(15, [{ top: '100', w: 290, fill: '#bfe9e6', text: '15 × 100 = 1500' }], { cut: { w: 64, top: '− 2', text: '15 × 2 = 30' }, total: '15 × 98 = 1500 − 30 = 1470', label: 'Area model: 15 × 100 with a strip of 15 × 2 taken away' }) },
-      { who: 'arjun', text: 'It works backwards too! Another bill: the Red House got <b>37</b> shirts and the Blue House got <b>63</b> shirts, all at RM15. 15 × 37 + 15 × 63 = 15 × (37 + 63) = 15 × 100 = <b>RM1500</b>. Same 15, so I just add 37 + 63 first.' },
-      { who: 'leo', text: 'That is the <b>distributive law</b>: 15 × (100 + 4) = 15 × 100 + 15 × 4. Look for a number close to a hundred, or a number that is shared by both parts. Then let the friendly numbers do the work!' },
+        art: () => area(150, [{ top: '100', w: 290, fill: '#bfe9e6', text: '150 × 100 = 15000' }], { cut: { w: 64, top: '− 2', text: '150 × 2 = 300' }, total: '150 × 98 = 15000 − 300 = 14700', label: 'Area model: 150 × 100 with a strip of 150 × 2 taken away' }) },
+      { who: 'arjun', text: 'It works backwards too! Another bill: the Red team got <b>37</b> shirts and the Blue team got <b>63</b> shirts, all at 150,000 đồng. In thousands: 150 × 37 + 150 × 63 = 150 × (37 + 63) = 150 × 100 = 15,000, so the bill is <b>15,000,000 đồng</b>. Same 150, so I just add 37 + 63 first.' },
+      { who: 'leo', text: 'That is the <b>distributive law</b>: 150 × (100 + 4) = 150 × 100 + 150 × 4. Look for a number close to a hundred, or a number that is shared by both parts. Then let the friendly numbers do the work!' },
     ],
   },
   keys: [
@@ -135,19 +135,19 @@ const t05 = {
       template: '18 × 102 = 18 × 100 + 18 × {0}<br>= {1} + {2}<br>= {3}', blanks: [{ answer: 2, size: 'sm' }, { answer: 1800 }, { answer: 36 }, { answer: 1836 }],
       hint: '102 = 100 + 2. Work out each block of the diagram, then add.',
       solution: ['102 = 100 + 2', '18 × 100 = 1800', '18 × 2 = 36', '1800 + 36 = <b>1836</b>'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'A storybook costs <b>RM8</b>. The school library buys <b>99</b> copies. How much does the library pay? Try the smart way: 99 = 100 − 1.',
-      template: 'The library pays RM{0}.', blanks: [{ answer: 792 }],
+    { id: 'c', level: 1, type: 'blanks', prompt: 'A storybook costs <b>80,000 đồng</b>. The school library buys <b>99</b> copies. How much does the library pay? Try the smart way: count in thousands of đồng, and use 99 = 100 − 1.',
+      template: 'The library pays {0} đồng.', blanks: [{ answer: 7920000 }],
       hint: 'How much would 100 copies cost? Then take away the cost of 1 copy.',
-      solution: ['8 × 99 = 8 × 100 − 8 × 1', '= 800 − 8', '= 792', 'The library pays <b>RM792</b>.'] },
+      solution: ['In thousands of đồng: 80 × 99 = 80 × 100 − 80 × 1', '= 8000 − 80', '= 7920 thousand đồng', 'The library pays <b>7,920,000 đồng</b>.'] },
     { id: 'd', level: 2, type: 'compare', prompt: 'Compare. Choose &lt;, = or &gt;. Use smart splitting, not long multiplication!',
       pairs: [['37 × 101', '3737', '='], ['46 × 99', '4600 − 99', '>'], ['26 × 104', '2600 + 4', '>'], ['48 × 98', '4800 − 96', '=']],
       hint: 'Split the number near 100. For example, 37 × 101 = 37 × 100 + 37 × 1.',
       solution: ['37 × 101 = 3700 + 37 = 3737, so they are <b>equal</b>.', '46 × 99 = 4600 − <b>46</b> = 4554, but 4600 − 99 = 4501. So 46 × 99 <b>&gt;</b> 4600 − 99.', '26 × 104 = 2600 + <b>104</b> = 2704, but 2600 + 4 = 2604. So 26 × 104 <b>&gt;</b> 2600 + 4.', '48 × 98 = 4800 − 48 × 2 = 4800 − 96, so they are <b>equal</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'A bakery packs curry puffs in boxes of <b>24</b>. On Saturday it sold <b>46</b> boxes, and on Sunday it sold <b>54</b> boxes. How many curry puffs did it sell altogether?',
-      template: '{0} curry puffs', blanks: [{ answer: 2400 }],
+    { id: 'e', level: 2, type: 'blanks', prompt: 'A bakery in Hà Nội packs small bánh bao (steamed buns) in boxes of <b>24</b>. On Saturday it sold <b>46</b> boxes, and on Sunday it sold <b>54</b> boxes. How many steamed buns did it sell altogether?',
+      template: '{0} steamed buns', blanks: [{ answer: 2400 }],
       hint: 'Both days are boxes of 24. How many boxes were sold altogether?',
-      solution: ['24 × 46 + 24 × 54 = 24 × (46 + 54)', '= 24 × 100', '= <b>2400</b> curry puffs'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Volunteers are packing goodie bags for a Hari Merdeka celebration at the community hall. <b>16</b> volunteers each pack <b>58</b> goodie bags, and <b>32</b> volunteers each pack <b>21</b> goodie bags. How many goodie bags are packed altogether? Work it out the smart way: <b>16 × 58 + 32 × 21</b>',
+      solution: ['24 × 46 + 24 × 54 = 24 × (46 + 54)', '= 24 × 100', '= <b>2400</b> steamed buns'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Volunteers are packing gift bags for a Children\'s Day (1 June) party at the neighbourhood cultural house (nhà văn hóa). <b>16</b> volunteers each pack <b>58</b> gift bags, and <b>32</b> volunteers each pack <b>21</b> gift bags. How many gift bags are packed altogether? Work it out the smart way: <b>16 × 58 + 32 × 21</b>',
       template: '16 × 58 + 32 × 21 = {0}', blanks: [{ answer: 1600 }],
       hint: '32 = 16 × 2. Can you rewrite 32 × 21 as 16 × something?',
       solution: ['32 × 21 = 16 × 2 × 21 = 16 × 42', 'So 16 × 58 + 32 × 21 = 16 × 58 + 16 × 42', '= 16 × (58 + 42) = 16 × 100', '= <b>1600</b>'] },
@@ -164,7 +164,7 @@ const t05 = {
       hint: 'Write 2468 as 2467 + 1, and 1358 as 1357 + 1. Then split both products.',
       solution: ['A = (2467 + 1) × 1357 = 2467 × 1357 + <b>1357</b>', 'B = 2467 × (1357 + 1) = 2467 × 1357 + <b>2467</b>', 'Both have the same part 2467 × 1357, so compare what is left: 2467 &gt; 1357.', 'B is bigger by 2467 − 1357 = 1110. The answer is <b>B is bigger by 1110</b>.'] },
   ],
-  adult: 'Within KSSR Mathematics Year 4 (Whole Numbers and Operations: multiplication within 100 000, mixed operations and mental calculation). Splitting a number to multiply is <b>within</b> Year 4, but naming the distributive law and "factoring out" a shared number (questions 5 to 9) is <b>enrichment</b>. Common mistakes: multiplying only one part (23 × 104 = 2300 + 4), and taking away the wrong amount (46 × 99 = 4600 − 99 instead of 4600 − 46). Encourage your child to draw a quick area model (a rectangle split into blocks) when unsure.',
+  adult: 'Within the GDPT 2018 Grade 4 programme (Numbers and operations: the four operations, properties of multiplication, and "tính bằng cách thuận tiện", calculating the convenient way). Multiplying a number by a sum or a difference (the distributive property) and taking out a shared number, as in questions 1 to 6, are <b>core</b> Grade 4 work in Vietnamese textbooks. Questions 7 to 9, where the shared number must first be made (45 = 15 × 3, 4444 = 1111 × 4) or two products are compared, are <b>enrichment</b> in the style of "Toán nâng cao 4" and Violympic. The money questions use đồng counted in thousands (150,000 đồng = 150 thousand đồng), which keeps the numbers friendly. Common mistakes: multiplying only one part (23 × 104 = 2300 + 4), and taking away the wrong amount (46 × 99 = 4600 − 99 instead of 4600 − 46). Encourage your child to draw a quick area model (a rectangle split into blocks) when unsure.',
 };
 
 /* ===================== Topic 6 ===================== */
@@ -188,11 +188,10 @@ const t06 = {
   title: 'Place Value Puzzles',
   intro: 'A 7 can be worth 7, 70, 700 or even 7000. It all depends on where it sits! Use place value to crack number tricks and digit puzzles.',
   skills: ['Place value', 'Digit puzzles', 'Reasoning'],
-  img: { src: 'img/p4/t06-banner.webp', alt: 'Families at a community centre Family Day fair with booths and balloons' },
-  art: t06art,
+    art: t06art,
   explore: {
-    setup: 'At the community centre\'s Family Day in their taman, Arjun runs a "Maths Magic" booth. He asks Dayang to choose <b>three different digit cards</b>.',
-    img: { src: 'img/p4/t06-explore.webp', alt: 'Arjun showing cards at his Maths Magic booth while Dayang watches, amazed' },
+    setup: 'At the Children\'s Day (1 June) fair at the cultural house in their neighbourhood, Y Đăm runs a "Maths Magic" booth. He asks Mỷ to choose <b>three different digit cards</b>.',
+    img: { src: 'img/p4/t06-explore.webp', alt: 'Y Đăm showing cards at his Maths Magic booth while Mỷ watches, amazed' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eafaf0"/>
       <rect x="70" y="14" width="200" height="40" rx="10" fill="#7b61ff" ${S}/><text x="170" y="41" text-anchor="middle" ${HEAD} font-size="20" fill="#fff">MATHS MAGIC ✨</text>
       <rect x="78" y="76" width="184" height="36" rx="18" fill="#fff" ${S}/>
@@ -200,12 +199,12 @@ const t06 = {
       <path d="M0 262 h340 v18 q0 20 -20 20 h-300 q-20 0 -20 -20z" fill="#cdebd6"/>
       ${A.table(92, 220, 156)}
       ${cards([4, 7, 2], 104, 170, { w: 36, gap: 12 })}
-      ${kid('arjun', { x: 48, y: 160, s: .85, pose: 'wave' })}${kid('chloe', { x: 292, y: 160, s: .85, mood: 'think', pose: 'think', flip: true })}`, 'Arjun and Dayang at a Maths Magic booth with digit cards 4, 7 and 2'),
+      ${kid('arjun', { x: 48, y: 160, s: .85, pose: 'wave' })}${kid('chloe', { x: 292, y: 160, s: .85, mood: 'think', pose: 'think', flip: true })}`, 'Y Đăm and Mỷ at a Maths Magic booth with digit cards 4, 7 and 2'),
     steps: [
-      { who: 'arjun', text: 'Dayang picked <b>4, 7 and 2</b>. Make a number, then move the first digit to the back, twice: <b>472, 724, 247</b>. Add them up, and I\'ll tell you the answer before you finish!' },
+      { who: 'arjun', text: 'Mỷ picked <b>4, 7 and 2</b>. Make a number, then move the first digit to the back, twice: <b>472, 724, 247</b>. Add them up, and I\'ll tell you the answer before you finish!' },
       { who: 'chloe', mood: 'think', text: '472 + 724 + 247 = <b>1443</b>. But how did you know so fast?' },
       { who: 'leo', mood: 'teach', text: 'The secret is <b>place value</b>. The value of a digit = the digit × the value of its place. Look at where each digit sits:', art: rotTable },
-      { who: 'aisyah', text: 'So the total is 444 + 777 + 222 = 111 × (4 + 7 + 2) = 111 × 13 = <b>1443</b>. Arjun only had to add the digits and multiply by 111!' },
+      { who: 'aisyah', text: 'So the total is 444 + 777 + 222 = 111 × (4 + 7 + 2) = 111 × 13 = <b>1443</b>. Y Đăm only had to add the digits and multiply by 111!' },
       { who: 'leo', mood: 'teach', text: 'When we don\'t know the digits, we use letters with a bar on top. ' + ov('abc') + ' means the 3-digit number with digits ' + v('a') + ', ' + v('b') + ', ' + v('c') + '. So ' + ov('abc') + ' = 100 × ' + v('a') + ' + 10 × ' + v('b') + ' + ' + v('c') + '. It does <b>not</b> mean ' + v('a') + ' × ' + v('b') + ' × ' + v('c') + '!' },
       { who: 'weiming', text: 'We can also split a number into <b>groups</b> of digits: 4725 = 47 × 100 + 25, or 472 × 10 + 5. Just never skip a place!' },
     ],
@@ -231,17 +230,17 @@ const t06 = {
       template: 'The largest number is {0}.<br>The smallest number is {1}.', blanks: [{ answer: 7530 }, { answer: 3057 }],
       hint: 'For the largest, put the biggest digit in the biggest place. For the smallest, remember a 4-digit number cannot start with 0.',
       solution: ['Largest: digits from biggest to smallest, 7, 5, 3, 0, gives <b>7530</b>.', 'Smallest: 0 cannot go first, so start with the smallest non-zero digit, 3. Then 0, 5, 7.', 'The smallest is <b>3057</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Priya uses the digit cards 2, 5 and 8 to make 258, 582 and 825. Use the 111 trick to find their sum.',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Lan uses the digit cards 2, 5 and 8 to make 258, 582 and 825. Use the 111 trick to find their sum.',
       template: '258 + 582 + 825 = 111 × {0} = {1}', blanks: [{ answer: 15 }, { answer: 1665 }],
       hint: 'Each digit appears once in the hundreds, once in the tens and once in the ones place.',
       solution: ['The 2 gives 200 + 20 + 2 = 222 = 2 × 111. The same happens for 5 and 8.', 'So the sum is 111 × (2 + 5 + 8) = 111 × 15', '= <b>1665</b>'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Hafiz writes a 2-digit number. Its two digits add up to <b>11</b>. When he swaps the two digits, the new number is <b>27 more</b> than his number. What is Hafiz\'s number?',
-      template: 'Hafiz\'s number is {0}.', blanks: [{ answer: 47 }],
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Tuấn writes a 2-digit number. Its two digits add up to <b>11</b>. When he swaps the two digits, the new number is <b>27 more</b> than his number. What is Tuấn\'s number?',
+      template: 'Tuấn\'s number is {0}.', blanks: [{ answer: 47 }],
       hint: 'Swapping the digits of ' + ov('ab') + ' gives ' + ov('ba') + '. Each 1 of difference between the digits changes the number by 9.',
-      solution: ['Let Hafiz\'s number be ' + ov('ab') + ', with tens digit ' + v('a') + ' and ones digit ' + v('b') + '. Swapped, it becomes ' + ov('ba') + '.', ov('ba') + ' − ' + ov('ab') + ' = (10' + v('b') + ' + ' + v('a') + ') − (10' + v('a') + ' + ' + v('b') + ') = 9 × (' + v('b') + ' − ' + v('a') + ')', '9 × (' + v('b') + ' − ' + v('a') + ') = 27, so ' + v('b') + ' − ' + v('a') + ' = 27 ÷ 9 = 3. The ones digit is 3 more than the tens digit.', 'Two digits with sum 11 and difference 3: the smaller one is (11 − 3) ÷ 2 = 4, the bigger one is 7.', 'Hafiz\'s number is <b>47</b>. Check: 74 − 47 = 27 ✓'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Siti writes a 2-digit number. Then she writes the digit <b>3</b> in front of it to make a 3-digit number. The 3-digit number is <b>12 more than 5 times</b> her 2-digit number. What is her 2-digit number?',
+      solution: ['Let Tuấn\'s number be ' + ov('ab') + ', with tens digit ' + v('a') + ' and ones digit ' + v('b') + '. Swapped, it becomes ' + ov('ba') + '.', ov('ba') + ' − ' + ov('ab') + ' = (10' + v('b') + ' + ' + v('a') + ') − (10' + v('a') + ' + ' + v('b') + ') = 9 × (' + v('b') + ' − ' + v('a') + ')', '9 × (' + v('b') + ' − ' + v('a') + ') = 27, so ' + v('b') + ' − ' + v('a') + ' = 27 ÷ 9 = 3. The ones digit is 3 more than the tens digit.', 'Two digits with sum 11 and difference 3: the smaller one is (11 − 3) ÷ 2 = 4, the bigger one is 7.', 'Tuấn\'s number is <b>47</b>. Check: 74 − 47 = 27 ✓'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Hoa writes a 2-digit number. Then she writes the digit <b>3</b> in front of it to make a 3-digit number. The 3-digit number is <b>12 more than 5 times</b> her 2-digit number. What is her 2-digit number?',
       template: 'Her 2-digit number is {0}.', blanks: [{ answer: 72 }],
-      hint: 'Writing 3 in front of a 2-digit number adds 300 to it. Draw a bar model: 1 unit + 300 = 5 units + 12.',
+      hint: 'Writing 3 in front of a 2-digit number adds 300 to it. Draw a bar model (sơ đồ đoạn thẳng): 1 unit + 300 = 5 units + 12.',
       solution: ['Let the 2-digit number be 1 unit. Writing 3 in front makes it 300 + 1 unit.', 'So 1 unit + 300 = 5 units + 12.', 'Take away 1 unit from both sides: 300 = 4 units + 12, so 4 units = 288.', '1 unit = 288 ÷ 4 = 72. Check: 372 = 5 × 72 + 12 = 360 + 12 ✓', 'Her number is <b>72</b>.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'Call a 2-digit number a <b>"lucky number"</b> if it is exactly <b>7 times</b> the sum of its digits. For example, 42 is lucky because 7 × (4 + 2) = 42. How many lucky numbers are there, and which is the largest?',
       template: 'There are {0} lucky numbers. The largest is {1}.', blanks: [{ answer: 4, size: 'sm' }, { answer: 84 }],
@@ -251,12 +250,12 @@ const t06 = {
       template: ov('abcd') + ' = {0}', blanks: [{ answer: 3726 }],
       hint: 'Count how many thousands, hundreds, tens and ones each letter gives: ' + v('a') + ' appears as 1000 + 100 + 10 + 1 = 1111 × ' + v('a') + '. Find ' + v('a') + ' first, then ' + v('b') + ', then ' + v('c') + '.',
       solution: ['Splitting by place value: 1111' + v('a') + ' + 111' + v('b') + ' + 11' + v('c') + ' + ' + v('d') + ' = 4138', '1111 × 3 = 3333 and 1111 × 4 = 4444 is too big, so ' + v('a') + ' = 3. Left: 4138 − 3333 = 805.', '111 × 7 = 777 (111 × 8 = 888 is too big), so ' + v('b') + ' = 7. Left: 805 − 777 = 28.', '11 × 2 = 22, so ' + v('c') + ' = 2. Left: 28 − 22 = 6, so ' + v('d') + ' = 6.', ov('abcd') + ' = <b>3726</b>. Check: 3726 + 372 + 37 + 3 = 4138 ✓'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Mei Ling has a 5-digit number. If she writes the digit <b>1</b> in <b>front</b> of it, she gets a 6-digit number P. If she writes the digit <b>1</b> at the <b>end</b> of it, she gets a 6-digit number Q. Q is exactly <b>3 times</b> P. What is Mei Ling\'s number?',
-      template: 'Mei Ling\'s number is {0}.', blanks: [{ answer: 42857 }],
+    { id: 'i', level: 3, type: 'blanks', prompt: 'H\'Linh has a 5-digit number. If she writes the digit <b>1</b> in <b>front</b> of it, she gets a 6-digit number P. If she writes the digit <b>1</b> at the <b>end</b> of it, she gets a 6-digit number Q. Q is exactly <b>3 times</b> P. What is H\'Linh\'s number?',
+      template: 'H\'Linh\'s number is {0}.', blanks: [{ answer: 42857 }],
       hint: 'Let her number be 1 unit. Writing 1 in front adds 100 000: P = 1 unit + 100 000. Writing 1 at the end moves every digit up one place: Q = 10 units + 1.',
       solution: ['P = 1 unit + 100 000 and Q = 10 units + 1.', 'Q = 3 × P, so 10 units + 1 = 3 units + 300 000.', 'Take away 3 units and 1 from both sides: 7 units = 299 999.', '1 unit = 299 999 ÷ 7 = 42 857.', 'Check: P = 142 857, Q = 428 571, and 3 × 142 857 = 428 571 ✓', 'Her number is <b>42857</b>.'] },
   ],
-  adult: 'Within KSSR Mathematics Year 4 (Whole Numbers and Operations: numbers up to 100 000, place value, forming the largest and smallest numbers). Questions 1 to 3 are <b>within</b> the Year 4 syllabus. Using letters for unknown digits (' + ov('abc') + ' = 100' + v('a') + ' + 10' + v('b') + ' + ' + v('c') + ') and the digit puzzles in questions 4 to 9 are <b>enrichment</b> (KBAT, olympiad style), although the unit-based solutions use the familiar "units and parts" bar model (model bar) thinking from Years 4 to 6. Common mistakes: reading ' + ov('abc') + ' as ' + v('a') + ' × ' + v('b') + ' × ' + v('c') + ', and putting 0 first when forming the smallest number. A fun extension: try the 142 857 number on a calculator by multiplying it by 2, 3, 4, 5 and 6.',
+  adult: 'Within the GDPT 2018 Grade 4 programme (Numbers and operations: numbers in the millions, place value, forming the largest and smallest numbers). Questions 1 to 3 are <b>core</b> Grade 4 work. Using letters for unknown digits (' + ov('abc') + ' = 100' + v('a') + ' + 10' + v('b') + ' + ' + v('c') + ') and the digit puzzles in questions 4 to 9 are <b>enrichment</b>: these "cấu tạo số" (how a number is built) puzzles are classic in "Toán nâng cao 4" and Violympic. The unit-based solutions use the bar model (sơ đồ đoạn thẳng, the line-segment diagram used in Vietnamese textbooks) and "units and parts" thinking from Grades 4 and 5. Common mistakes: reading ' + ov('abc') + ' as ' + v('a') + ' × ' + v('b') + ' × ' + v('c') + ', and putting 0 first when forming the smallest number. A fun extension: try the 142 857 number on a calculator by multiplying it by 2, 3, 4, 5 and 6.',
 };
 
 export default { t05, t06 };

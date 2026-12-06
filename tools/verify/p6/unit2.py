@@ -56,10 +56,12 @@ chk('t04 h', (diam(6,8), diam(12,18), [a for a in range(1,20) if diam(a,6) == 28
 ot = lambda a, b: a*b + a + b
 chk('t04 i', ot(ot(ot(1,2),3),4), 119)
 # t05
-chk('t05 explore', max(x for x in range(100) if 4 + 3*x <= 20), 5)
+chk('t05 explore', max(x for x in range(100) if 40000 + 30000*x <= 200000), 5)  # money in dong
 chk('t05 b', min(x for x in range(100) if 3*x + 5 > 26), 8)  # so boundary is x > 7
 chk('t05 d', len([x for x in range(1, 100) if 2*x + 7 < 25]), 8)
-chk('t05 e', min(p for p in range(200) if 35 + 4*p >= 150), 29)
+chk('t05 e', min(p for p in range(200) if 350000 + 40000*p >= 1500000), 29)  # money in dong
+chk('t05 e check', (350000 + 40000*28, 350000 + 40000*29), (1470000, 1510000))
+chk('t05 explore check', (40000 + 30000*5, 40000 + 30000*6), (190000, 220000))
 chk('t05 f', max(x for x in range(-100, 100) if 5*x - 12 <= 3*x + 9), 10)
 chk('t05 g', max(x for x in range(-100, 100) if Fr(x+3, 2) < 8), 12)
 chk('t05 h', len([x for x in range(-100, 100) if 3*x - 4 > 20 and 2*x + 1 < 25]), 3)

@@ -1,4 +1,4 @@
-// Unit 6 (Part B) · Draw a Model: t18, t19, S2 — original content, Malaysian context.
+// Unit 6 (Part B) · Draw a Model: t18, t19, S2 — original content, Vietnamese context.
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const INK = A.ink, S = A.stroke;
@@ -63,7 +63,7 @@ const t18 = {
   title: 'Matching Quantities',
   intro: 'Two shopping trips, two receipts, but no price list! Line the purchases up, match what is the same, and the difference tells you the price of one item.',
   skills: ['Comparing', 'Money', 'Bar models'],
-  img: { src: 'img/p4/t18-banner.webp', alt: 'Pupils queuing at the school canteen snack stall with curry puffs and soya milk' },
+  img: { src: 'img/p4/t18-banner.webp', alt: 'Pupils queuing at the school canteen snack counter with bánh gối pastries and soy milk cartons' },
   art: () => svg('0 0 360 220', panel(360, 220, `
     <rect x="0" y="0" width="360" height="44" fill="${TEAL}"/>
     ${tx(180, 30, 'SCHOOL BOOKSHOP', { size: 20, fill: '#fff', b: true })}
@@ -73,54 +73,53 @@ const t18 = {
     ${[0, 1].map(j => icon('pen', 42 + j * 32, 148, 1.05)).join('')}${icon('book', 120, 148, 1.05)}
     <rect x="144" y="127" width="114" height="42" rx="9" fill="#ffe1dd" stroke="${CORAL}" stroke-width="2.2" stroke-dasharray="5 4"/>
     ${[0, 1, 2].map(j => icon('pen', 164 + j * 36, 148, 1.05)).join('')}
-    <g transform="translate(286 66)"><path d="M0 0 h60 v30 h-60 l-10 -15z" fill="${SUN}" ${S}/><circle cx="2" cy="15" r="3" fill="#fff" ${S} stroke-width="1.6"/>${tx(32, 21, 'RM4.60', { size: 15 })}</g>
-    <g transform="translate(286 130)"><path d="M0 0 h60 v30 h-60 l-10 -15z" fill="${SUN}" ${S}/><circle cx="2" cy="15" r="3" fill="#fff" ${S} stroke-width="1.6"/>${tx(32, 21, 'RM8.20', { size: 15 })}</g>
-    ${tx(180, 204, '3 more pens cost RM3.60 more!', { size: 17, fill: '#d6453a', b: true })}`, '#fff8e6'), 'Two sets of pens and notebooks: 3 extra pens cost RM3.60 more'),
+    <g transform="translate(286 66)"><path d="M0 0 h60 v30 h-60 l-10 -15z" fill="${SUN}" ${S}/><circle cx="2" cy="15" r="3" fill="#fff" ${S} stroke-width="1.6"/>${tx(32, 21, '46,000đ', { size: 13 })}</g>
+    <g transform="translate(286 130)"><path d="M0 0 h60 v30 h-60 l-10 -15z" fill="${SUN}" ${S}/><circle cx="2" cy="15" r="3" fill="#fff" ${S} stroke-width="1.6"/>${tx(32, 21, '82,000đ', { size: 13 })}</g>
+    ${tx(180, 204, '3 more pens cost 36,000đ more!', { size: 17, fill: '#d6453a', b: true })}`, '#fff8e6'), 'Two sets of pens and notebooks: 3 extra pens cost 36,000 đồng more'),
   explore: {
-    setup: 'It rained during recess and the price list at the canteen snack stall got smudged! Four friends still have their receipts. Can they work out the price of <b>one curry puff</b> and <b>one packet of soya milk</b>?',
-    img: { src: 'img/p4/t18-explore.webp', alt: 'Aisyah and Wei Ming comparing receipts at a canteen table on a rainy day' },
+    setup: 'It rained during recess (giờ ra chơi) and the price list at the canteen snack counter got smudged! Four friends still have their receipts. Can they work out the price of <b>one bánh gối</b> (a crescent-shaped fried pastry) and <b>one carton of soy milk</b>?',
     art: () => svg('0 0 340 300', panel(340, 300, `
       <rect x="0" y="0" width="340" height="40" fill="${CORAL}"/>
       ${tx(170, 28, 'SNACKS &amp; DRINKS', { size: 19, fill: '#fff', b: true })}
       <rect x="66" y="50" width="208" height="70" rx="10" fill="#fff" ${S}/>
-      ${icon('puff', 92, 72, 1)}${tx(112, 78, 'Curry puff', { anchor: 'start', size: 14 })}${tx(250, 78, 'RM?.??', { anchor: 'end', size: 15, fill: '#9aa6bd' })}
-      ${icon('soya', 92, 102, .9)}${tx(112, 108, 'Soya milk', { anchor: 'start', size: 14 })}${tx(250, 108, 'RM?.??', { anchor: 'end', size: 15, fill: '#9aa6bd' })}
+      ${icon('puff', 92, 72, 1)}${tx(112, 78, 'Bánh gối', { anchor: 'start', size: 14 })}${tx(250, 78, '?,000đ', { anchor: 'end', size: 15, fill: '#9aa6bd' })}
+      ${icon('soya', 92, 102, .9)}${tx(112, 108, 'Soy milk', { anchor: 'start', size: 14 })}${tx(250, 108, '?,000đ', { anchor: 'end', size: 15, fill: '#9aa6bd' })}
       <ellipse cx="226" cy="74" rx="34" ry="12" fill="#8fc8ff" opacity=".55"/><ellipse cx="232" cy="104" rx="30" ry="11" fill="#8fc8ff" opacity=".55"/>
       ${kid('aisyah', { x: 82, y: 168, s: .72, pose: 'wave' })}
       <g transform="translate(110 150) rotate(12)"><path d="M0 0 h30 v38 l-5 -4 l-5 4 l-5 -4 l-5 4 l-5 -4 l-5 4z" fill="#fff" ${S} stroke-width="2.2"/><path d="M6 9 h18 M6 17 h18 M6 25 h12" stroke="#9aa6bd" stroke-width="2.2" stroke-linecap="round"/></g>
       ${kid('weiming', { x: 250, y: 168, s: .72, pose: 'think', mood: 'think' })}
       <rect x="0" y="262" width="340" height="38" fill="#e9d8b8"/>
       ${A.table(150, 238, 160).replace(/height="60"/g, 'height="40"')}
-      ${icon('puff', 180, 228, .9)}${icon('puff', 212, 228, .9)}${icon('soya', 250, 226, .85)}${icon('soya', 276, 226, .85)}`, '#fff4ec'), 'A canteen stall with a smudged price list; Aisyah holds a receipt and Wei Ming is thinking'),
+      ${icon('puff', 180, 228, .9)}${icon('puff', 212, 228, .9)}${icon('soya', 250, 226, .85)}${icon('soya', 276, 226, .85)}`, '#fff4ec'), 'A canteen counter with a smudged price list; Mai holds a receipt and Minh is thinking'),
     steps: [
-      { who: 'aisyah', text: 'My receipt says <b>2 curry puffs and 1 soya milk: RM3.70</b>. Arjun\'s says <b>2 curry puffs and 3 soya milk: RM5.50</b>. Let\'s line them up, one under the other.',
+      { who: 'aisyah', text: 'My receipt says <b>2 bánh gối and 1 soy milk: 37,000 đồng</b>. Y Đăm\'s says <b>2 bánh gối and 3 soy milk: 55,000 đồng</b>. Let\'s line them up, one under the other.',
         art: () => orderRows([
-          { who: 'Aisyah', items: [['puff', 2], ['soya', 1]], price: '= RM3.70', boxes: [[0, 3, 'same']] },
-          { who: 'Arjun', items: [['puff', 2], ['soya', 3]], price: '= RM5.50', boxes: [[0, 3, 'same'], [3, 5, 'extra']] },
-        ], { note: '2 more soya milk ↔ RM1.80 more', label: 'Aisyah: 2 curry puffs and 1 soya milk cost 3.70. Arjun: 2 curry puffs and 3 soya milk cost 5.50' }) },
-      { who: 'arjun', text: 'The green parts are exactly the same. I only bought <b>2 more soya milk</b>, and paid <b>RM1.80 more</b>. So the extra soya milk must cost the extra money!' },
-      { who: 'leo', mood: 'teach', text: 'That\'s <b>matching quantities</b>: a difference in <b>quantity</b> matches a difference in <b>money</b>. 2 soya milk cost RM1.80, so 1 soya milk costs RM1.80 ÷ 2 = <b>RM0.90</b>. Then 2 curry puffs cost RM3.70 − RM0.90 = RM2.80, so 1 curry puff costs <b>RM1.40</b>.' },
-      { who: 'weiming', mood: 'think', text: 'My receipt is trickier: <b>1 curry puff and 2 soya milk: RM3.20</b>. Dayang\'s is <b>3 curry puffs and 4 soya milk: RM7.80</b>. Nothing matches!',
+          { who: 'Mai', items: [['puff', 2], ['soya', 1]], price: '= 37,000đ', boxes: [[0, 3, 'same']] },
+          { who: 'Y Đăm', items: [['puff', 2], ['soya', 3]], price: '= 55,000đ', boxes: [[0, 3, 'same'], [3, 5, 'extra']] },
+        ], { note: '2 more soy milk ↔ 18,000đ more', label: 'Mai: 2 bánh gối and 1 soy milk cost 37,000 đồng. Y Đăm: 2 bánh gối and 3 soy milk cost 55,000 đồng' }) },
+      { who: 'arjun', text: 'The green parts are exactly the same. I only bought <b>2 more soy milk</b>, and paid <b>18,000 đồng more</b>. So the extra soy milk must cost the extra money!' },
+      { who: 'leo', mood: 'teach', text: 'That\'s <b>matching quantities</b>: a difference in <b>quantity</b> matches a difference in <b>money</b>. 2 soy milk cost 18,000 đồng, so 1 soy milk costs 18,000 ÷ 2 = <b>9,000 đồng</b>. Then 2 bánh gối cost 37,000 − 9,000 = 28,000 đồng, so 1 bánh gối costs <b>14,000 đồng</b>.' },
+      { who: 'weiming', mood: 'think', text: 'My receipt is trickier: <b>1 bánh gối and 2 soy milk: 32,000 đồng</b>. Mỷ\'s is <b>3 bánh gối and 4 soy milk: 78,000 đồng</b>. Nothing matches!',
         art: () => orderRows([
-          { who: 'Wei Ming', items: [['puff', 1], ['soya', 2]], price: '= RM3.20' },
-          { who: 'Dayang', items: [['puff', 3], ['soya', 4]], price: '= RM7.80' },
-        ], { note: 'Nothing lines up!', noteColor: '#5a43d6', label: 'Wei Ming: 1 curry puff and 2 soya milk cost 3.20. Dayang: 3 curry puffs and 4 soya milk cost 7.80' }) },
-      { who: 'chloe', text: 'Then <b>make</b> them match! Imagine Wei Ming buying his order <b>3 times</b>: 3 curry puffs and 6 soya milk. Remember to triple the money too: 3 × RM3.20 = RM9.60.',
+          { who: 'Minh', items: [['puff', 1], ['soya', 2]], price: '= 32,000đ' },
+          { who: 'Mỷ', items: [['puff', 3], ['soya', 4]], price: '= 78,000đ' },
+        ], { note: 'Nothing lines up!', noteColor: '#5a43d6', label: 'Minh: 1 bánh gối and 2 soy milk cost 32,000 đồng. Mỷ: 3 bánh gối and 4 soy milk cost 78,000 đồng' }) },
+      { who: 'chloe', text: 'Then <b>make</b> them match! Imagine Minh buying his order <b>3 times</b>: 3 bánh gối and 6 soy milk. Remember to triple the money too: 3 × 32,000 = 96,000 đồng.',
         art: () => orderRows([
-          { who: 'Wei Ming\'s order × 3', items: [['puff', 3], ['soya', 6]], price: '= RM9.60', boxes: [[0, 7, 'same'], [7, 9, 'extra']] },
-          { who: 'Dayang', items: [['puff', 3], ['soya', 4]], price: '= RM7.80', boxes: [[0, 7, 'same']] },
-        ], { note: '2 more soya milk ↔ RM1.80 more', label: 'Wei Ming\'s order times 3 lined up with Dayang\'s order' }) },
-      { who: 'leo', mood: 'teach', text: 'Now the curry puffs match. 2 more soya milk cost RM1.80 more, so 1 soya milk is <b>RM0.90</b>, the same as before! Wei Ming\'s 2 soya milk cost RM1.80, so his curry puff cost RM3.20 − RM1.80 = <b>RM1.40</b>.',
-        art: () => `<table class="tbl" style="font-size:15px"><thead><tr><th></th><th>Puffs</th><th>Soya</th><th>Cost</th></tr></thead><tbody>
-          <tr><th>Wei Ming × 3</th><td>3</td><td>6</td><td>RM9.60</td></tr>
-          <tr><th>Dayang</th><td>3</td><td>4</td><td>RM7.80</td></tr>
-          <tr><th>Extra</th><td>0</td><td class="hl">2</td><td class="hl">RM1.80</td></tr></tbody></table>` },
-      { who: 'weiming', text: 'Let me check Dayang\'s receipt: 3 × RM1.40 + 4 × RM0.90 = RM4.20 + RM3.60 = RM7.80 ✓. Syok, the prices work for every receipt!' },
+          { who: 'Minh\'s order × 3', items: [['puff', 3], ['soya', 6]], price: '= 96,000đ', boxes: [[0, 7, 'same'], [7, 9, 'extra']] },
+          { who: 'Mỷ', items: [['puff', 3], ['soya', 4]], price: '= 78,000đ', boxes: [[0, 7, 'same']] },
+        ], { note: '2 more soy milk ↔ 18,000đ more', label: 'Minh\'s order times 3 lined up with Mỷ\'s order' }) },
+      { who: 'leo', mood: 'teach', text: 'Now the bánh gối match. 2 more soy milk cost 18,000 đồng more, so 1 soy milk is <b>9,000 đồng</b>, the same as before! Minh\'s 2 soy milk cost 18,000 đồng, so his bánh gối cost 32,000 − 18,000 = <b>14,000 đồng</b>.',
+        art: () => `<table class="tbl" style="font-size:15px"><thead><tr><th></th><th>Bánh gối</th><th>Soy milk</th><th>Cost</th></tr></thead><tbody>
+          <tr><th>Minh × 3</th><td>3</td><td>6</td><td>96,000đ</td></tr>
+          <tr><th>Mỷ</th><td>3</td><td>4</td><td>78,000đ</td></tr>
+          <tr><th>Extra</th><td>0</td><td class="hl">2</td><td class="hl">18,000đ</td></tr></tbody></table>` },
+      { who: 'weiming', text: 'Let me check Mỷ\'s receipt: 3 × 14,000 + 4 × 9,000 = 42,000 + 36,000 = 78,000 đồng ✓. Great, the prices work for every receipt!' },
     ],
   },
   keys: [
     { title: 'Line them up', text: 'Write the two purchases one under the other, so the same kind of item sits in the same place. A table or a row of pictures helps.' },
-    { title: 'Match the difference', text: 'Cross out what is the same. The <b>extra items</b> cost the <b>extra money</b>. 4 more pencils cost RM2.00 more, so 1 pencil costs RM2.00 ÷ 4 = RM0.50.' },
+    { title: 'Match the difference', text: 'Cross out what is the same. The <b>extra items</b> cost the <b>extra money</b>. 4 more pencils cost 20,000 đồng more, so 1 pencil costs 20,000 ÷ 4 = 5,000 đồng.' },
     { title: 'Make it match', text: 'If nothing matches, multiply a <b>whole</b> purchase so that one item has the same quantity. Multiply the money too!' },
     { title: 'Check every line', text: 'Put your prices back into <b>every</b> purchase. If they all work, you have found the answer.' },
   ],
@@ -129,51 +128,51 @@ const t18 = {
       template: `${tri(CORAL)} = {0} &nbsp;&nbsp; ${dot(SKY)} = {1}`, blanks: [{ answer: 8, size: 'sm' }, { answer: 7, size: 'sm' }],
       hint: `Both lines have one ${dot(SKY)}. How many more ${tri(CORAL)} does the first line have? How much bigger is its total?`,
       solution: [`Both lines have one ${dot(SKY)}. The first line has 2 more ${tri(CORAL)}.`, 'Its total is 31 − 15 = 16 more.', `So 2 ${tri(CORAL)} = 16, and ${tri(CORAL)} = 16 ÷ 2 = <b>8</b>.`, `${dot(SKY)} = 15 − 8 = <b>7</b>.`, 'Check: 8 + 8 + 8 + 7 = 31 ✓'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'At the school bookshop, Mei Ling pays <b>RM6.10</b> for 3 pens and 1 file. Ravi pays <b>RM8.70</b> for 5 pens and 1 file of the same kinds. Find the cost of 1 pen and 1 file.',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'At the school bookshop, Lan pays <b>61,000 đồng</b> for 3 pens and 1 file. Y Khoa pays <b>87,000 đồng</b> for 5 pens and 1 file of the same kinds. Find the cost of 1 pen and 1 file.',
       art: orderRows([
-        { who: 'Mei Ling', items: [['pen', 3], ['file', 1]], price: '= RM6.10' },
-        { who: 'Ravi', items: [['pen', 5], ['file', 1]], price: '= RM8.70' },
-      ], { label: 'Mei Ling: 3 pens and 1 file for 6.10. Ravi: 5 pens and 1 file for 8.70' }),
-      template: '1 pen: RM{0} &nbsp;&nbsp; 1 file: RM{1}', blanks: [{ answer: 1.3 }, { answer: 2.2 }],
-      hint: 'Both bought 1 file. What is different about Ravi\'s purchase, and how much more did he pay?',
-      solution: ['Both bought 1 file. Ravi bought 5 − 3 = 2 more pens.', 'He paid RM8.70 − RM6.10 = RM2.60 more.', 'So 2 pens cost RM2.60, and 1 pen costs RM2.60 ÷ 2 = <b>RM1.30</b>.', 'Mei Ling\'s 3 pens cost 3 × RM1.30 = RM3.90, so 1 file costs RM6.10 − RM3.90 = <b>RM2.20</b>.', 'Check Ravi: 5 × RM1.30 + RM2.20 = RM6.50 + RM2.20 = RM8.70 ✓'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'At a Ramadan bazaar, Siti and Nurul buy the same kind of kuih lapis. Siti buys <b>4 more pieces</b> than Nurul and pays <b>RM3.40 more</b>. Nurul buys 7 pieces. How much does 1 piece cost? How much does Nurul pay?',
+        { who: 'Lan', items: [['pen', 3], ['file', 1]], price: '= 61,000đ' },
+        { who: 'Y Khoa', items: [['pen', 5], ['file', 1]], price: '= 87,000đ' },
+      ], { label: 'Lan: 3 pens and 1 file for 61,000 đồng. Y Khoa: 5 pens and 1 file for 87,000 đồng' }),
+      template: '1 pen: {0} đồng &nbsp;&nbsp; 1 file: {1} đồng', blanks: [{ answer: 13000 }, { answer: 22000 }],
+      hint: 'Both bought 1 file. What is different about Y Khoa\'s purchase, and how much more did he pay?',
+      solution: ['Both bought 1 file. Y Khoa bought 5 − 3 = 2 more pens.', 'He paid 87,000 − 61,000 = 26,000 đồng more.', 'So 2 pens cost 26,000 đồng, and 1 pen costs 26,000 ÷ 2 = <b>13,000 đồng</b>.', 'Lan\'s 3 pens cost 3 × 13,000 = 39,000 đồng, so 1 file costs 61,000 − 39,000 = <b>22,000 đồng</b>.', 'Check Y Khoa: 5 × 13,000 + 22,000 = 65,000 + 22,000 = 87,000 đồng ✓'] },
+    { id: 'c', level: 1, type: 'blanks', prompt: 'At a market in Cần Thơ, Thạch Sa Ri and Ngọc buy the same kind of bánh da lợn (layered steamed cake). Sa Ri buys <b>4 more boxes</b> than Ngọc and pays <b>68,000 đồng more</b>. Ngọc buys 7 boxes. How much does 1 box cost? How much does Ngọc pay?',
       art: svg('0 0 340 124', panel(340, 124, `
-        ${tx(64, 34, 'Nurul', { anchor: 'end', size: 15 })}
+        ${tx(64, 34, 'Ngọc', { anchor: 'end', size: 15 })}
         ${[...Array(7)].map((_, i) => `<rect x="${72 + i * 22}" y="14" width="22" height="30" fill="#ffd0dc" ${S} stroke-width="2.2"/>`).join('')}
-        ${tx(240, 35, 'RM?', { anchor: 'start', size: 16, b: true })}
-        ${tx(64, 82, 'Siti', { anchor: 'end', size: 15 })}
+        ${tx(240, 35, '?đ', { anchor: 'start', size: 16, b: true })}
+        ${tx(64, 82, 'Sa Ri', { anchor: 'end', size: 15 })}
         ${[...Array(11)].map((_, i) => `<rect x="${72 + i * 22}" y="62" width="22" height="30" fill="${i < 7 ? '#ffd0dc' : '#ffb3ab'}" ${S} stroke-width="2.2"/>`).join('')}
-        ${bracket(226, 314, 100, '4 more: RM3.40', { color: '#d6453a', size: 14 })}`, '#fffaf0'), 'Bar model: Nurul 7 units; Siti 11 units, the extra 4 units cost 3.40', 'style="max-width:380px"'),
-      template: '1 piece: RM{0} &nbsp;&nbsp; Nurul pays: RM{1}', blanks: [{ answer: 0.85 }, { answer: 5.95 }],
-      hint: 'Look at the bar model. The extra 4 pieces match the extra RM3.40.',
-      solution: ['The extra 4 pieces cost the extra RM3.40.', '1 piece costs RM3.40 ÷ 4 = <b>RM0.85</b>.', 'Nurul pays 7 × RM0.85 = <b>RM5.95</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Mr Kumar packs storybooks for the school library. A carton with <b>8</b> identical storybooks in it weighs <b>3.9 kg</b>. The same carton with only <b>5</b> of the storybooks weighs <b>2.7 kg</b>. Find the mass of 1 storybook and the mass of the empty carton.',
+        ${bracket(226, 314, 100, '4 more: 68,000đ', { color: '#d6453a', size: 14 })}`, '#fffaf0'), 'Bar model: Ngọc 7 units; Sa Ri 11 units, the extra 4 units cost 68,000 đồng', 'style="max-width:380px"'),
+      template: '1 box: {0} đồng &nbsp;&nbsp; Ngọc pays: {1} đồng', blanks: [{ answer: 17000 }, { answer: 119000 }],
+      hint: 'Look at the bar model (sơ đồ đoạn thẳng). The extra 4 boxes match the extra 68,000 đồng.',
+      solution: ['The extra 4 boxes cost the extra 68,000 đồng.', '1 box costs 68,000 ÷ 4 = <b>17,000 đồng</b>.', 'Ngọc pays 7 × 17,000 = <b>119,000 đồng</b>.'] },
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Mr Long packs storybooks for the school library. A carton with <b>8</b> identical storybooks in it weighs <b>3.9 kg</b>. The same carton with only <b>5</b> of the storybooks weighs <b>2.7 kg</b>. Find the mass of 1 storybook and the mass of the empty carton.',
       template: '1 storybook: {0} kg &nbsp;&nbsp; Empty carton: {1} kg', blanks: [{ answer: 0.4 }, { answer: 0.7 }],
       hint: 'The carton is the same both times. How many storybooks were taken out, and how much lighter did it get?',
       solution: ['The carton is the same, so the difference is 8 − 5 = 3 storybooks.', '3 storybooks weigh 3.9 − 2.7 = 1.2 kg.', '1 storybook weighs 1.2 ÷ 3 = <b>0.4 kg</b>.', '8 storybooks weigh 8 × 0.4 = 3.2 kg, so the empty carton weighs 3.9 − 3.2 = <b>0.7 kg</b>.', 'Check: 0.7 + 5 × 0.4 = 0.7 + 2 = 2.7 kg ✓'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'At the hawker centre, Mr Rahman pays <b>RM7.70</b> for 1 plate of chicken rice and 2 cups of lime juice. Mrs Pillai pays <b>RM15.10</b> for 3 plates of chicken rice and 1 cup of lime juice. Find the price of 1 plate of chicken rice and 1 cup of lime juice.',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'At a food court in TP. Hồ Chí Minh, Mr Tuấn pays <b>77,000 đồng</b> for 1 plate of cơm tấm (broken rice) and 2 cups of lime juice. Mrs Lan pays <b>151,000 đồng</b> for 3 plates of cơm tấm and 1 cup of lime juice. Find the price of 1 plate of cơm tấm and 1 cup of lime juice.',
       art: orderRows([
-        { who: 'Mr Rahman', items: [['rice', 1], ['lime', 2]], price: '= RM7.70' },
-        { who: 'Mrs Pillai', items: [['rice', 3], ['lime', 1]], price: '= RM15.10' },
-      ], { label: 'Mr Rahman: 1 chicken rice and 2 lime juice for 7.70. Mrs Pillai: 3 chicken rice and 1 lime juice for 15.10' }),
-      template: 'Chicken rice: RM{0} &nbsp;&nbsp; Lime juice: RM{1}', blanks: [{ answer: 4.5 }, { answer: 1.6 }],
-      hint: 'Nothing matches yet. What if Mr Rahman bought his whole order 3 times? Remember to multiply the money too.',
-      solution: ['Make the chicken rice match: Mr Rahman\'s order × 3 is 3 chicken rice and 6 lime juice, costing 3 × RM7.70 = RM23.10.', 'Compare with Mrs Pillai: the same 3 chicken rice, but 6 − 1 = 5 more lime juice, and RM23.10 − RM15.10 = RM8.00 more.', '5 lime juice cost RM8.00, so 1 lime juice costs RM8.00 ÷ 5 = <b>RM1.60</b>.', 'Mr Rahman\'s 2 lime juice cost RM3.20, so 1 chicken rice costs RM7.70 − RM3.20 = <b>RM4.50</b>.', 'Check Mrs Pillai: 3 × RM4.50 + RM1.60 = RM13.50 + RM1.60 = RM15.10 ✓'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'At the gift shop at Zoo Negara:<br>• a cap and a keychain cost <b>RM15</b> together,<br>• a keychain and a mug cost <b>RM17</b> together,<br>• a cap and a mug cost <b>RM22</b> together.<br>Find the price of each item.',
-      template: 'Cap: RM{0} &nbsp;&nbsp; Keychain: RM{1} &nbsp;&nbsp; Mug: RM{2}', blanks: [{ answer: 10 }, { answer: 5 }, { answer: 12 }],
+        { who: 'Mr Tuấn', items: [['rice', 1], ['lime', 2]], price: '= 77,000đ' },
+        { who: 'Mrs Lan', items: [['rice', 3], ['lime', 1]], price: '= 151,000đ' },
+      ], { label: 'Mr Tuấn: 1 cơm tấm and 2 lime juice for 77,000 đồng. Mrs Lan: 3 cơm tấm and 1 lime juice for 151,000 đồng' }),
+      template: 'Cơm tấm: {0} đồng &nbsp;&nbsp; Lime juice: {1} đồng', blanks: [{ answer: 45000 }, { answer: 16000 }],
+      hint: 'Nothing matches yet. What if Mr Tuấn bought his whole order 3 times? Remember to multiply the money too.',
+      solution: ['Make the cơm tấm match: Mr Tuấn\'s order × 3 is 3 cơm tấm and 6 lime juice, costing 3 × 77,000 = 231,000 đồng.', 'Compare with Mrs Lan: the same 3 cơm tấm, but 6 − 1 = 5 more lime juice, and 231,000 − 151,000 = 80,000 đồng more.', '5 lime juice cost 80,000 đồng, so 1 lime juice costs 80,000 ÷ 5 = <b>16,000 đồng</b>.', 'Mr Tuấn\'s 2 lime juice cost 32,000 đồng, so 1 plate of cơm tấm costs 77,000 − 32,000 = <b>45,000 đồng</b>.', 'Check Mrs Lan: 3 × 45,000 + 16,000 = 135,000 + 16,000 = 151,000 đồng ✓'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'At the gift shop at Thủ Lệ Zoo in Hà Nội:<br>• a cap and a keychain cost <b>150,000 đồng</b> together,<br>• a keychain and a mug cost <b>170,000 đồng</b> together,<br>• a cap and a mug cost <b>220,000 đồng</b> together.<br>Find the price of each item.',
+      template: 'Cap: {0} đồng &nbsp;&nbsp; Keychain: {1} đồng &nbsp;&nbsp; Mug: {2} đồng', blanks: [{ answer: 100000 }, { answer: 50000 }, { answer: 120000 }],
       hint: 'Add all three totals. How many caps, keychains and mugs is that?',
-      solution: ['Add all three: 2 caps + 2 keychains + 2 mugs = RM15 + RM17 + RM22 = RM54.', 'So 1 cap + 1 keychain + 1 mug = RM54 ÷ 2 = RM27.', 'Cap: RM27 − (keychain + mug) = RM27 − RM17 = <b>RM10</b>.', 'Keychain: RM27 − (cap + mug) = RM27 − RM22 = <b>RM5</b>.', 'Mug: RM27 − (cap + keychain) = RM27 − RM15 = <b>RM12</b>.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'At a kopitiam, 2 bowls of laksa and 3 cups of teh cost <b>RM15.10</b>. 3 bowls of laksa and 2 cups of teh cost <b>RM18.40</b>. Find the price of 1 bowl of laksa and 1 cup of teh.',
-      template: 'Laksa: RM{0} &nbsp;&nbsp; Teh: RM{1}', blanks: [{ answer: 5 }, { answer: 1.7 }],
-      hint: 'Put both orders together. How many bowls of laksa and cups of teh is that? What does 1 laksa + 1 teh cost?',
-      solution: ['Both orders together: 5 laksa + 5 teh = RM15.10 + RM18.40 = RM33.50.', 'So 1 laksa + 1 teh = RM33.50 ÷ 5 = RM6.70.', 'The second order is 2 sets of (laksa + teh) plus 1 more laksa.', '2 sets cost 2 × RM6.70 = RM13.40, so 1 laksa = RM18.40 − RM13.40 = <b>RM5.00</b>.', '1 teh = RM6.70 − RM5.00 = <b>RM1.70</b>.', 'Check the first order: 2 × RM5.00 + 3 × RM1.70 = RM10.00 + RM5.10 = RM15.10 ✓'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Priya has 5 glitter stickers. Jun Jie has 8 animal stickers. Altogether their stickers are worth <b>RM6.30</b>. If Priya gives Jun Jie 1 glitter sticker and he gives her 1 animal sticker, their stickers will be worth the <b>same</b> amount. How much is 1 glitter sticker worth? How much is 1 animal sticker worth?',
-      template: 'Glitter sticker: RM{0} &nbsp;&nbsp; Animal sticker: RM{1}', blanks: [{ answer: 0.7 }, { answer: 0.35 }],
-      hint: 'After the swap, Priya has 4 glitter + 1 animal, and Jun Jie has 7 animal + 1 glitter. These are worth the same. Take away what matches on both sides.',
-      solution: ['After the swap: Priya has 4 glitter + 1 animal. Jun Jie has 1 glitter + 7 animal. Both are worth the same.', 'Take away 1 glitter and 1 animal from both: 3 glitter are worth the same as 6 animal.', 'So 1 glitter sticker is worth the same as 2 animal stickers.', 'At the start: 5 glitter + 8 animal = 10 animal + 8 animal = 18 animal stickers\' worth = RM6.30.', '1 animal sticker = RM6.30 ÷ 18 = <b>RM0.35</b>. 1 glitter sticker = 2 × RM0.35 = <b>RM0.70</b>.', 'Check: after the swap each has RM3.15 (4 × RM0.70 + RM0.35 = RM3.15 and 7 × RM0.35 + RM0.70 = RM3.15) ✓'] },
+      solution: ['Add all three: 2 caps + 2 keychains + 2 mugs = 150,000 + 170,000 + 220,000 = 540,000 đồng.', 'So 1 cap + 1 keychain + 1 mug = 540,000 ÷ 2 = 270,000 đồng.', 'Cap: 270,000 − (keychain + mug) = 270,000 − 170,000 = <b>100,000 đồng</b>.', 'Keychain: 270,000 − (cap + mug) = 270,000 − 220,000 = <b>50,000 đồng</b>.', 'Mug: 270,000 − (cap + keychain) = 270,000 − 150,000 = <b>120,000 đồng</b>.'] },
+    { id: 'g', level: 3, type: 'blanks', prompt: 'At a noodle shop in Huế, 2 bowls of bún bò Huế and 3 glasses of sugarcane juice cost <b>151,000 đồng</b>. 3 bowls of bún bò Huế and 2 glasses of sugarcane juice cost <b>184,000 đồng</b>. Find the price of 1 bowl of bún bò Huế and 1 glass of sugarcane juice.',
+      template: 'Bún bò Huế: {0} đồng &nbsp;&nbsp; Sugarcane juice: {1} đồng', blanks: [{ answer: 50000 }, { answer: 17000 }],
+      hint: 'Put both orders together. How many bowls of bún bò and glasses of juice is that? What does 1 bún bò + 1 juice cost?',
+      solution: ['Both orders together: 5 bún bò + 5 juice = 151,000 + 184,000 = 335,000 đồng.', 'So 1 bún bò + 1 juice = 335,000 ÷ 5 = 67,000 đồng.', 'The second order is 2 sets of (bún bò + juice) plus 1 more bún bò.', '2 sets cost 2 × 67,000 = 134,000 đồng, so 1 bún bò = 184,000 − 134,000 = <b>50,000 đồng</b>.', '1 juice = 67,000 − 50,000 = <b>17,000 đồng</b>.', 'Check the first order: 2 × 50,000 + 3 × 17,000 = 100,000 + 51,000 = 151,000 đồng ✓'] },
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Vy has 5 sheets of glitter stickers. Hùng has 8 sheets of animal stickers. Altogether their sheets are worth <b>126,000 đồng</b>. If Vy gives Hùng 1 glitter sheet and he gives her 1 animal sheet, their sheets will be worth the <b>same</b> amount. How much is 1 glitter sheet worth? How much is 1 animal sheet worth?',
+      template: 'Glitter sheet: {0} đồng &nbsp;&nbsp; Animal sheet: {1} đồng', blanks: [{ answer: 14000 }, { answer: 7000 }],
+      hint: 'After the swap, Vy has 4 glitter + 1 animal, and Hùng has 7 animal + 1 glitter. These are worth the same. Take away what matches on both sides.',
+      solution: ['After the swap: Vy has 4 glitter + 1 animal. Hùng has 1 glitter + 7 animal. Both are worth the same.', 'Take away 1 glitter and 1 animal from both: 3 glitter are worth the same as 6 animal.', 'So 1 glitter sheet is worth the same as 2 animal sheets.', 'At the start: 5 glitter + 8 animal = 10 animal + 8 animal = 18 animal sheets\' worth = 126,000 đồng.', '1 animal sheet = 126,000 ÷ 18 = <b>7,000 đồng</b>. 1 glitter sheet = 2 × 7,000 = <b>14,000 đồng</b>.', 'Check: after the swap each has 63,000 đồng (4 × 14,000 + 7,000 = 63,000 and 7 × 7,000 + 14,000 = 63,000) ✓'] },
   ],
-  adult: 'Links to school work: KSSR Year 4 whole numbers, decimals and money (and mass), and the comparison bar model (model bar). Finding a unit price from "same items, plus a few extra" is <b>within</b> KSSR Year 4 problem solving. Multiplying a whole purchase to make the quantities match, adding several purchases, and the sticker-swap question are really simultaneous equations in disguise, so those questions (questions 5 to 8) are <b>Enrichment (KBAT)</b>: beyond the KSSR Year 4 content (olympiad style). Common mistakes: multiplying the items but forgetting to multiply the money; dividing the money difference by the total number of items instead of the <i>extra</i> items; stopping after one price without checking the other purchase. Tip: get your child to draw the items as little pictures in two rows and circle what is the same.',
+  adult: 'Links to school work: GDPT 2018 Grade 4 four operations with whole numbers, money in đồng (introduced from Grade 2) and mass, solved with the comparison bar model (sơ đồ đoạn thẳng, the line-segment diagram used in Vietnamese textbooks). Finding a unit price from "same items, plus a few extra" is <b>within</b> the GDPT 2018 Grade 4 programme (problem solving with the four operations). Multiplying a whole purchase to make the quantities match, adding several purchases, and the sticker-swap question are really simultaneous equations in disguise (equations with letters come in Grade 7), so those questions (questions 5 to 8) are <b>Enrichment</b>: the "khử" (eliminate one item) method found in Vietnamese "Toán nâng cao" books and olympiad practice. Money is in đồng; questions 3 and 8 use whole-thousand prices so that no 500-đồng notes are needed. Common mistakes: multiplying the items but forgetting to multiply the money; dividing the money difference by the total number of items instead of the <i>extra</i> items; stopping after one price without checking the other purchase. Tip: get your child to draw the items as little pictures in two rows and circle what is the same.',
 };
 
 /* ===================== Topic 19 ===================== */
@@ -221,14 +220,14 @@ function saveBars({ first, d, k = 4, n = 12, unit = 3.2, W = 370, H = 200 }) {
   let g = `<path d="M10 ${base} H${W - 10}" ${S}/>`;
   for (let i = 0; i < k; i++) {
     const v = first + i * d, h = v * unit, x = x0 + i * (bw + gap);
-    g += `<rect x="${x}" y="${base - h}" width="${bw}" height="${h}" rx="4" fill="${i % 2 ? '#9fe3dc' : '#c9f0eb'}" ${S} stroke-width="2.2"/>` + tx(x + bw / 2, base - h - 8, `RM${v}`, { size: 15, b: true }) + tx(x + bw / 2, base + 20, `Wk ${i + 1}`, { size: 13 });
-    if (i) g += tx(x - gap / 2, base - h - 30, `+${d}`, { size: 14, fill: '#d6453a', b: true });
+    g += `<rect x="${x}" y="${base - h}" width="${bw}" height="${h}" rx="4" fill="${i % 2 ? '#9fe3dc' : '#c9f0eb'}" ${S} stroke-width="2.2"/>` + tx(x + bw / 2, base - h - 8, `${v},000đ`, { size: 12, b: true }) + tx(x + bw / 2, base + 20, `Wk ${i + 1}`, { size: 13 });
+    if (i) g += tx(x - gap / 2, base - h - 30, `+${d},000`, { size: 12, fill: '#d6453a', b: true });
   }
   const xd = x0 + k * (bw + gap);
   g += tx(xd + 10, base - 30, '…', { size: 24, b: true });
   const xl = xd + 44, last = first + (n - 1) * d, hl = last * unit;
   g += `<rect x="${xl}" y="${base - hl}" width="${bw}" height="${hl}" rx="4" fill="#fff3c4" stroke="${INK}" stroke-width="2.2" stroke-dasharray="6 4"/>` + tx(xl + bw / 2, base - hl / 2 + 8, '?', { size: 24, b: true, fill: '#c77d00' }) + tx(xl + bw / 2, base + 20, `Wk ${n}`, { size: 13 });
-  return svg(`0 0 ${W} ${H}`, panel(W, H, g, '#f6fbff'), `Savings: week 1 RM${first}, each week RM${d} more; week ${n} unknown`, `style="max-width:${W + 40}px"`);
+  return svg(`0 0 ${W} ${H}`, panel(W, H, g, '#f6fbff'), `Savings: week 1 ${first},000 đồng, each week ${d},000 đồng more; week ${n} unknown`, `style="max-width:${W + 40}px"`);
 }
 // stack of cans: rows listed top to bottom; null = gap row
 function canStack(rows, { W = 340, cw = 18, ch = 20 } = {}) {
@@ -275,7 +274,7 @@ const t19 = {
   },
   explore: {
     setup: 'The school hall is being set up for the Children\'s Day concert. Row 1 has <b>12</b> seats, and each row has <b>2 more</b> seats than the row in front of it. There are <b>15</b> rows.',
-    img: { src: 'img/p4/t19-explore.webp', alt: 'Dayang and Arjun arranging rows of chairs in the school hall' },
+    img: { src: 'img/p4/t19-explore.webp', alt: 'Mỷ and Y Đăm arranging rows of chairs in the school hall for the Children\'s Day concert' },
     art: () => {
       let chairs = '';
       for (let r = 0; r < 5; r++) {
@@ -322,16 +321,16 @@ const t19 = {
       template: 'Common difference = {0} &nbsp;&nbsp; 20th number = {1}', blanks: [{ answer: 4, size: 'sm' }, { answer: 83 }],
       hint: 'From the 1st number to the 20th number, how many jumps are there?',
       solution: ['Each number is 4 more than the one before, so the common difference is <b>4</b>.', 'From the 1st to the 20th number there are 20 − 1 = 19 jumps.', '20th number = 7 + 19 × 4 = 7 + 76 = <b>83</b>.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Priya saves <b>RM5</b> in her tabung in the first week. Each week after that, she saves <b>RM3 more</b> than the week before. How much does she save in week 12?',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Ngọc saves <b>5,000 đồng</b> in her piggy bank (heo đất) in the first week. Each week after that, she saves <b>3,000 đồng more</b> than the week before. How much does she save in week 12?',
       art: saveBars({ first: 5, d: 3 }),
-      template: 'RM{0}', blanks: [{ answer: 38 }],
-      hint: 'From week 1 to week 12, how many times does she add RM3?',
-      solution: ['From week 1 to week 12 there are 12 − 1 = 11 jumps of RM3.', 'Week 12: RM5 + 11 × RM3 = RM5 + RM33 = <b>RM38</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Along a cycling trail in Putrajaya, the first water point is <b>1.8 km</b> from the start. After that, there is a water point every <b>1.2 km</b>. How far from the start is the <b>9th</b> water point?',
+      template: '{0} đồng', blanks: [{ answer: 38000 }],
+      hint: 'From week 1 to week 12, how many times does she add 3,000 đồng?',
+      solution: ['From week 1 to week 12 there are 12 − 1 = 11 jumps of 3,000 đồng.', 'Week 12: 5,000 + 11 × 3,000 = 5,000 + 33,000 = <b>38,000 đồng</b>.'] },
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Along a cycling route around West Lake (Hồ Tây) in Hà Nội, the first water point is <b>1.8 km</b> from the start. After that, there is a water point every <b>1.2 km</b>. How far from the start is the <b>9th</b> water point?',
       template: '{0} km', blanks: [{ answer: 11.4 }],
       hint: 'The 1st water point is at 1.8 km. How many 1.2 km gaps are there between the 1st and the 9th water point?',
       solution: ['Between the 1st and the 9th water point there are 9 − 1 = 8 gaps.', '8 × 1.2 km = 9.6 km', '9th water point: 1.8 + 9.6 = <b>11.4 km</b> from the start.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'In a shopping mall\'s multi-storey car park, Uncle Tan paints a green marker on lots number <b>4, 10, 16, 22, …, 154</b> (every 6th lot). How many markers does he paint? Lot 100 has a marker. Which marker is it (1st, 2nd, 3rd, …)?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'In a shopping mall\'s multi-storey car park in Đà Nẵng, Uncle Ba paints a green marker on lots number <b>4, 10, 16, 22, …, 154</b> (every 6th lot). How many markers does he paint? Lot 100 has a marker. Which marker is it (1st, 2nd, 3rd, …)?',
       template: '{0} markers &nbsp;&nbsp; Lot 100 has marker number {1}', blanks: [{ answer: 26 }, { answer: 17 }],
       hint: 'How many jumps of 6 take you from 4 to 154? Remember: there is one more number than jumps.',
       solution: ['The common difference is 6.', 'From 4 to 154: (154 − 4) ÷ 6 = 150 ÷ 6 = 25 jumps, so there are 25 + 1 = <b>26</b> markers.', 'From 4 to 100: (100 − 4) ÷ 6 = 96 ÷ 6 = 16 jumps, so lot 100 has marker number 16 + 1 = <b>17</b>.'] },
@@ -344,21 +343,21 @@ const t19 = {
       template: '{0} rows &nbsp;&nbsp; {1} cans', blanks: [{ answer: 12 }, { answer: 114 }],
       hint: 'Rows: (15 − 4) ÷ 1 + 1. Then add the rows in pairs: top row + bottom row.',
       solution: ['Number of rows: (15 − 4) ÷ 1 + 1 = 11 + 1 = <b>12</b>.', 'Top + bottom = 4 + 15 = 19. The 2nd row + the 2nd-last row = 5 + 14 = 19, and so on.', 'Total = 19 × 12 ÷ 2 = <b>114</b> cans.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'On Hari Merdeka, <b>380</b> pupils stand in rings around the school flagpole, one ring inside another. The inner ring has <b>20</b> pupils and the outer ring has <b>56</b> pupils. Each ring has the same number of pupils more than the ring inside it. How many rings are there? How many more pupils does each ring have than the ring inside it?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'At the opening ceremony of the school year (lễ khai giảng) on 5 September, <b>380</b> pupils stand in rings around the school flagpole, one ring inside another. The inner ring has <b>20</b> pupils and the outer ring has <b>56</b> pupils. Each ring has the same number of pupils more than the ring inside it. How many rings are there? How many more pupils does each ring have than the ring inside it?',
       art: ringsArt(),
       template: '{0} rings &nbsp;&nbsp; {1} more pupils in each ring', blanks: [{ answer: 10 }, { answer: 4 }],
       hint: 'Use total = (first + last) × number of rings ÷ 2. What is first + last here?',
       solution: ['Inner + outer = 20 + 56 = 76.', 'Total = 76 × number of rings ÷ 2 = 380, so 76 × number of rings = 760.', 'Number of rings = 760 ÷ 76 = <b>10</b>.', 'From the inner ring to the outer ring there are 10 − 1 = 9 jumps, and 56 − 20 = 36 pupils are added.', 'Each ring has 36 ÷ 9 = <b>4</b> more pupils than the ring inside it.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Jun Jie saves money for 9 weeks. In week 1 he saves <b>RM6</b>. Each week he saves the same amount more than the week before. He saves <b>RM198</b> altogether. How much more does he save each week? How much does he save in week 9?',
-      template: 'RM{0} more each week &nbsp;&nbsp; Week 9: RM{1}', blanks: [{ answer: 4 }, { answer: 38 }],
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Hùng saves money in his piggy bank for 9 weeks. In week 1 he saves <b>6,000 đồng</b>. Each week he saves the same amount more than the week before. He saves <b>198,000 đồng</b> altogether. How much more does he save each week? How much does he save in week 9?',
+      template: '{0} đồng more each week &nbsp;&nbsp; Week 9: {1} đồng', blanks: [{ answer: 4000 }, { answer: 38000 }],
       hint: 'Total = (week 1 + week 9) × 9 ÷ 2. Use the total to find week 1 + week 9 first.',
-      solution: ['(Week 1 + week 9) × 9 ÷ 2 = RM198, so (week 1 + week 9) × 9 = RM396.', 'Week 1 + week 9 = RM396 ÷ 9 = RM44, so week 9 = RM44 − RM6 = <b>RM38</b>.', 'From week 1 to week 9 there are 8 jumps: RM38 − RM6 = RM32.', 'Each jump: RM32 ÷ 8 = <b>RM4</b> more each week.', 'Check: 6 + 10 + 14 + 18 + 22 + 26 + 30 + 34 + 38 = 198 ✓'] },
+      solution: ['(Week 1 + week 9) × 9 ÷ 2 = 198,000 đồng, so (week 1 + week 9) × 9 = 396,000 đồng.', 'Week 1 + week 9 = 396,000 ÷ 9 = 44,000 đồng, so week 9 = 44,000 − 6,000 = <b>38,000 đồng</b>.', 'From week 1 to week 9 there are 8 jumps: 38,000 − 6,000 = 32,000 đồng.', 'Each jump: 32,000 ÷ 8 = <b>4,000 đồng</b> more each week.', 'Check (in thousands of đồng): 6 + 10 + 14 + 18 + 22 + 26 + 30 + 34 + 38 = 198 ✓'] },
   ],
-  adult: 'Links to school work: number patterns are part of KSSR Mathematics Year 4 (Whole Numbers and Operations: number patterns) and Year 5, so finding the next numbers and the common difference is <b>within</b> KSSR. Writing a general rule for the <i>n</i>th number, counting how many numbers are in a list, and adding a whole pattern by pairing (the trick told about the young Carl Friedrich Gauss) go beyond it and are <b>Enrichment (KBAT)</b>: beyond the KSSR Year 4 content (olympiad style). Common mistakes: using <i>n</i> × difference instead of (<i>n</i> − 1) × difference (the "fence-post" mistake: there is one gap fewer than posts); forgetting the +1 when counting numbers; forgetting to halve when pairing. Tip: for any new pattern, write out the first few numbers and test the rule on them before trusting it.',
+  adult: 'Links to school work: finding the next numbers in a pattern and the common difference is <b>within</b> the GDPT 2018 programme (number patterns appear in the Grade 3 and Grade 4 textbooks, e.g. "dãy số theo quy luật"). Writing a general rule for the <i>n</i>th number, counting how many numbers are in a list, and adding a whole pattern by pairing (the trick told about the young Carl Friedrich Gauss) go beyond it and are <b>Enrichment</b>: the classic "dãy số cách đều" (evenly spaced sequences) chapter of Vietnamese "Toán nâng cao" books for Grades 4 and 5, and common in Violympic-style practice. Money is in đồng (small pocket-money amounts). Common mistakes: using <i>n</i> × difference instead of (<i>n</i> − 1) × difference (the "fence-post" mistake: there is one gap fewer than posts, the same idea as the "bài toán trồng cây" tree-planting problems); forgetting the +1 when counting numbers; forgetting to halve when pairing. Tip: for any new pattern, write out the first few numbers and test the rule on them before trusting it.',
 };
 
-/* ===================== Maths Story: Counting the Merdeka Contingent ===================== */
-// uniformed-group colours (uniform, beret, trim)
+/* ===================== Maths Story: Counting the Phù Đổng Parade ===================== */
+// parade-team colours (uniform, cap, trim): drum team, flag team, gymnastics team, athletics team
 const UNI = {
   npcc: { uni: '#2f4a7a', beret: '#1c2a4a', trim: '#ffc94a', tud: '#2f4a7a' },
   scout: { uni: '#c9a66b', beret: '#3b5d3a', trim: '#e1484b', tud: '#3b5d3a', scarf: true },
@@ -366,8 +365,8 @@ const UNI = {
   brigade: { uni: '#4a5d8c', beret: '#23304a', trim: '#ffffff', tud: '#23304a' },
 };
 const SKIN = ['#f6d2b0', '#d9a77d', '#a8714f', '#f3cfae', '#8a5a3c'];
-// a modern uniformed-group cadet, about 50 units tall at s = 1 (head centre at y = -5, shoes at y = 32)
-function cadet(x, y, s = 1, { g = 'npcc', skin = SKIN[0], tudung = false } = {}) {
+// a parade pupil, about 50 units tall at s = 1 (head centre at y = -5, shoes at y = 32)
+function cadet(x, y, s = 1, { g = 'npcc', skin = SKIN[0] } = {}) {
   const u = UNI[g];
   const collar = u.scarf
     ? `<path d="M-5 3.5 l5 8 l5 -8z" fill="${u.trim}" stroke="${INK}" stroke-width="1.4" stroke-linejoin="round"/>`
@@ -376,37 +375,32 @@ function cadet(x, y, s = 1, { g = 'npcc', skin = SKIN[0], tudung = false } = {})
     <rect x="-6" y="20" width="5" height="11" rx="1" fill="#2b3550" stroke="${INK}" stroke-width="1.6"/><rect x="1" y="20" width="5" height="11" rx="1" fill="#2b3550" stroke="${INK}" stroke-width="1.6"/>
     <ellipse cx="-3.8" cy="32" rx="4.4" ry="2.3" fill="${INK}"/><ellipse cx="3.8" cy="32" rx="4.4" ry="2.3" fill="${INK}"/>
     <path d="M-9.5 4 q9.5 -3.5 19 0 l1 18 h-21z" fill="${u.uni}" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>${collar}
-    ${tudung ? `<path d="M-9.5 -4 q0 -12 9.5 -12 q9.5 0 9.5 12 q1 7 -3 10 h-13 q-4 -3 -3 -10z" fill="${u.tud}" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/>` : ''}
-    <circle cx="0" cy="-5" r="${tudung ? 6 : 7}" fill="${skin}" stroke="${INK}" stroke-width="1.8"/>
+    <circle cx="0" cy="-5" r="7" fill="${skin}" stroke="${INK}" stroke-width="1.8"/>
     <circle cx="-2.5" cy="-4.5" r="1.1" fill="${INK}"/><circle cx="2.5" cy="-4.5" r="1.1" fill="${INK}"/>
     <path d="M-8.5 -7.5 q-1.5 -9 8 -10 q10 -1 10 7 q-8 -3 -18 3z" fill="${u.beret}" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round"/><circle cx="-3.5" cy="-12" r="1.7" fill="#ffc94a"/>
   </g>`;
 }
-// small cadet head with beret (for counting diagrams)
+// small pupil head with a cap (for counting diagrams)
 const cadetHead = (x, y, g, hi = false) => `<g transform="translate(${r1(x)} ${r1(y)}) scale(.78)">${hi ? `<circle r="10.5" fill="${CORAL}" opacity=".55"/>` : ''}<circle cy="1" r="6.5" fill="${SKIN[(Math.round(x) >> 4) % 5]}" stroke="${INK}" stroke-width="1.8"/><path d="M-8 -1.5 q-1.5 -9 8 -10 q10 -1 10 7 q-8 -3 -18 3z" fill="${UNI[g].beret}" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round"/></g>`;
-// Kavitha, the cadet leader: a kid figure in uniform with a beret and lanyard
+// H'Linh, the team leader: a kid figure in uniform with a cap and lanyard
 function leader(x, y, s) {
   const k = { skin: '#a8714f', hair: 'ponytail', hairC: '#1d1716', shirt: '#2f4a7a', bottom: '#2f4a7a' };
   return kid(k, { x, y, s, pose: 'wave' }) + `<g transform="translate(${x} ${y}) scale(${s})">
     <path d="M-20 42 q8 18 20 10" fill="none" stroke="#ffc94a" stroke-width="3.5" stroke-linecap="round"/>
     <path d="M-34 -14 q-3 -28 30 -30 q36 -2 40 22 q-32 -10 -70 8z" fill="#1c2a4a" ${S}/><circle cx="-15" cy="-28" r="5" fill="#ffc94a" ${S} stroke-width="2"/></g>`;
 }
-// Malaysian flag (Jalur Gemilang): 14 red and white stripes, blue canton with a yellow crescent and 14-point star
-function myFlag(x, y, w = 54) {
-  const h = w / 2, sh = h / 14, cw = w / 2, ch = sh * 8, cy = ch / 2, cx = cw * .36, R = ch * .36;
-  let stripes = '';
-  for (let i = 0; i < 14; i += 2) stripes += `<rect y="${r1(i * sh)}" width="${w}" height="${r1(sh + .05)}" fill="#cc0001"/>`;
-  const sx = cw * .72, so = ch * .3, si = so * .45;
-  const star = `<path d="${[...Array(28)].map((_, i) => { const t = -Math.PI / 2 + i * Math.PI / 14, rr = i % 2 ? si : so; return `${i ? 'L' : 'M'}${r1(sx + rr * Math.cos(t))} ${r1(cy + rr * Math.sin(t))}`; }).join('')}Z" fill="#ffcc00"/>`;
-  return `<g transform="translate(${x} ${y})"><rect width="${w}" height="${r1(h)}" fill="#fff"/>${stripes}<rect width="${r1(cw)}" height="${r1(ch)}" fill="#010066"/>
-    <circle cx="${r1(cx)}" cy="${r1(cy)}" r="${r1(R)}" fill="#ffcc00"/><circle cx="${r1(cx + R * .3)}" cy="${r1(cy)}" r="${r1(R * .84)}" fill="#010066"/>${star}
+// Vietnamese national flag (cờ đỏ sao vàng), as flown at every school's flag ceremony: red with a yellow five-point star
+function vnFlag(x, y, w = 54) {
+  const h = w * 2 / 3, cx = w / 2, cy = h / 2, R = h * .3, ri = R * .382;
+  const star = `<path d="${[...Array(10)].map((_, i) => { const t = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? ri : R; return `${i ? 'L' : 'M'}${r1(cx + rr * Math.cos(t))} ${r1(cy + rr * Math.sin(t))}`; }).join('')}Z" fill="#ffcd00"/>`;
+  return `<g transform="translate(${x} ${y})"><rect width="${w}" height="${r1(h)}" fill="#da251d"/>${star}
     <rect width="${w}" height="${r1(h)}" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/></g>`;
 }
-// distant Petronas Twin Towers skyline (base at y)
-function twinTowers(x, y, s = 1) {
-  const tw = (dx) => `<path d="M${dx} 0 V-46 l2 -8 l2 -6 h8 l2 6 l2 8 V0z" fill="#cfe0f2" stroke="#7f98bd" stroke-width="2" stroke-linejoin="round"/><path d="M${dx + 8} -60 v-16" stroke="#7f98bd" stroke-width="2.2" stroke-linecap="round"/>`;
-  return `<g transform="translate(${x} ${y}) scale(${s})">${tw(0)}${tw(30)}
-    <path d="M16 -30 h14 v4 h-14z" fill="#e6eef8" stroke="#7f98bd" stroke-width="1.6" stroke-linejoin="round"/></g>`;
+// a distant stadium grandstand (base at y)
+function grandstand(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0 V-26 L18 -40 H112 L130 -26 V0z" fill="#e6eef8" stroke="#7f98bd" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 -10 H124 M8 -20 H122 M20 -32 H110" stroke="#9fb4d6" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M10 -40 L65 -52 L120 -40" fill="none" stroke="#7f98bd" stroke-width="2.4" stroke-linejoin="round"/></g>`;
 }
 // clue panels: rows of k with r left over (unknown total, so only a few rows are shown)
 function lineUps(clues, { W = 340, unitWord = 'rows', label = 'Lining up in rows, with some left over', cadets = false } = {}) {
@@ -445,34 +439,34 @@ const remRow = (n, d, want) => { const q = Math.floor(n / d), r = n % d; return 
 
 const S2 = {
   id: 'S2',
-  title: 'Counting the Merdeka Contingent',
-  intro: 'How many cadets turned up for the Hari Merdeka parade rehearsal? Nobody has time to count them one by one! A few drill commands and the cadets left over in each line-up are all the clues you need.',
+  title: 'Counting the Phù Đổng Parade',
+  intro: 'How many pupils turned up for the Phù Đổng sports festival parade rehearsal? Nobody has time to count them one by one! A few line-up commands and the pupils left over in each line-up are all the clues you need.',
   skills: ['Remainders', 'Common multiples', 'List and test'],
   art: () => {
     const mix = [['npcc', 0], ['scout', 2], ['redcross', 3], ['brigade', 1], ['npcc', 4], ['redcross', 0], ['scout', 1], ['brigade', 3], ['npcc', 2], ['scout', 4], ['redcross', 1], ['brigade', 0]];
     let troops = '', k = 0;
-    [86, 110, 134, 158].forEach(y => [214, 246, 278].forEach(x => { const [g, sk] = mix[k]; troops += cadet(x, y, .8, { g, skin: SKIN[sk], tudung: k === 4 || k === 10 }); k++; }));
-    troops += cadet(214, 184, .8, { g: 'scout', skin: SKIN[3] }) + cadet(246, 184, .8, { g: 'npcc', skin: SKIN[1], tudung: true });
+    [86, 110, 134, 158].forEach(y => [214, 246, 278].forEach(x => { const [g, sk] = mix[k]; troops += cadet(x, y, .8, { g, skin: SKIN[sk] }); k++; }));
+    troops += cadet(214, 184, .8, { g: 'scout', skin: SKIN[3] }) + cadet(246, 184, .8, { g: 'npcc', skin: SKIN[1] });
     return svg('0 0 360 220', panel(360, 220, `
       <rect x="0" y="0" width="360" height="220" fill="#dff1ff"/>
       ${A.cloud(250, 52, .6)}
-      ${twinTowers(98, 112, .8)}
+      ${grandstand(70, 112, .9)}
       <path d="M0 112 ${[...Array(12)].map(() => 'q15 -12 30 0').join(' ')} V120 H0z" fill="#6fcf87"/>
       <rect x="0" y="112" width="360" height="108" fill="#9edcaa"/>
       <path d="M0 204 H360" stroke="#fff" stroke-width="4"/>
       <path d="M30 206 V18" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><path d="M30 206 V18" stroke="#c9cfdc" stroke-width="2"/><circle cx="30" cy="16" r="4" fill="${SUN}" ${S} stroke-width="2"/>
-      ${myFlag(32, 22, 56)}
+      ${vnFlag(32, 22, 54)}
       ${leader(138, 124, .5)}
       ${troops}
       <rect x="194" y="164" width="72" height="50" rx="10" fill="none" stroke="${CORAL}" stroke-width="2.6" stroke-dasharray="6 4"/>
       ${tx(314, 190, '2 left', { size: 15, b: true, fill: '#d6453a' })}${tx(314, 206, 'over!', { size: 15, b: true, fill: '#d6453a' })}
       <path d="M170 46 L152 96 L190 46z" fill="#fff" ${S}/>
       <rect x="146" y="10" width="200" height="38" rx="19" fill="#fff" ${S}/><path d="M168 46 h24" stroke="#fff" stroke-width="5"/>
-      ${tx(246, 36, 'In threes, fall in!', { size: 18, b: true, fill: '#c0392b' })}`, '#dff1ff'), 'At Dataran Merdeka, cadet leader Kavitha calls the contingent into rows of 3 beside the Jalur Gemilang; 2 cadets are left over');
+      ${tx(246, 36, 'In threes, fall in!', { size: 18, b: true, fill: '#c0392b' })}`, '#dff1ff'), 'At the stadium in Buôn Ma Thuột, team leader H\'Linh calls the parade into rows of 3 beside the flagpole; 2 pupils are left over');
   },
   explore: {
     title: 'The Story',
-    setup: 'It\'s a Hari Merdeka parade rehearsal at <b>Dataran Merdeka</b> in Kuala Lumpur! Arjun\'s cousin <b>Kavitha</b> leads a school contingent of uniformed-body cadets from the Kadet Polis, Pengakap (Scouts), Bulan Sabit Merah (Red Crescent) and Boys\' Brigade. Just before the march-past, a sudden shower soaks the attendance sheet of the teacher-in-charge, <b>Mr Gomes</b>. He must report how many cadets are present, and all he knows is that there are <b>between 150 and 200</b>.',
+    setup: 'It\'s the parade rehearsal for the province\'s <b>Phù Đổng sports festival</b> (Hội khỏe Phù Đổng) at the stadium in <b>Buôn Ma Thuột</b>! Y Đăm\'s cousin <b>H\'Linh</b> leads the school\'s Young Pioneers from four teams: the drum team, the flag team, the gymnastics team and the athletics team. Just before the march-past, a sudden shower soaks the attendance sheet of the teacher-in-charge, <b>Mr Long</b>. He must report how many pupils are present, and all he knows is that there are <b>between 150 and 200</b>.',
     art: () => svg('0 0 340 300', panel(340, 300, `
       <rect x="0" y="0" width="340" height="300" fill="#eaf6ff"/>
       <path d="M0 6 Q170 30 340 6" fill="none" stroke="${INK}" stroke-width="1.6"/>
@@ -497,24 +491,24 @@ const S2 = {
         ${tx(71, 52, 'rows of 3 → 2 left', { size: 13 })}
         ${tx(71, 74, 'rows of 5 → 3 left', { size: 13 })}
         ${tx(71, 96, 'rows of 7 → 4 left', { size: 13 })}
-        ${tx(71, 116, '150 to 200 cadets', { size: 12, fill: '#5d6b88' })}
+        ${tx(71, 116, '150 to 200 pupils', { size: 12, fill: '#5d6b88' })}
       </g>
       ${kid('chloe', { x: 62, y: 230, s: .52, pose: 'wave' })}
       ${leo({ x: 168, y: 230, s: .47, pose: 'point' })}
-      ${kid('weiming', { x: 282, y: 230, s: .52, pose: 'think', mood: 'think' })}`, '#eaf6ff'), 'A rain-soaked attendance sheet with the total smudged, next to a notepad of three clues; Dayang, Rimau and Wei Ming are ready to help'),
+      ${kid('weiming', { x: 282, y: 230, s: .52, pose: 'think', mood: 'think' })}`, '#eaf6ff'), 'A rain-soaked attendance sheet with the total smudged, next to a notepad of three clues; Mỷ, Nghé and Minh are ready to help'),
     steps: [
-      { who: 'arjun', text: 'Kavitha has a plan. "Contingent, in rows of 3, fall in!" <b>2</b> cadets are left over. "Rows of 5!" <b>3</b> are left over. "Rows of 7!" <b>4</b> are left over. Mr Gomes is still counting heads one by one. Can we beat him?',
-        art: () => lineUps([[3, 2], [5, 3], [7, 4]], { cadets: true, label: 'Rows of 3: 2 cadets left over. Rows of 5: 3 left over. Rows of 7: 4 left over' }) },
+      { who: 'arjun', text: 'H\'Linh has a plan. "Team, in rows of 3, fall in!" <b>2</b> pupils are left over. "Rows of 5!" <b>3</b> are left over. "Rows of 7!" <b>4</b> are left over. Mr Long is still counting heads one by one. Can we beat him?',
+        art: () => lineUps([[3, 2], [5, 3], [7, 4]], { cadets: true, label: 'Rows of 3: 2 pupils left over. Rows of 5: 3 left over. Rows of 7: 4 left over' }) },
       { who: 'leo', mood: 'teach', text: 'Each group left over is a <b>remainder</b> clue: the number ÷ 3 leaves 2, ÷ 5 leaves 3 and ÷ 7 leaves 4. Start with the <b>biggest</b> divisor, 7, because its list has the fewest numbers to test. Start at 4, then add 7 each time: 4, 11, 18, 25, 32, …' },
       { who: 'chloe', text: 'Now test them with the rows-of-5 clue. Which one leaves <b>3</b> when divided by 5?',
         art: () => remTable([remRow(4, 5, 3), remRow(11, 5, 3), remRow(18, 5, 3)], ['Number', '÷ 5', 'r 3?']) },
-      { who: 'weiming', text: '<b>18</b> fits both clues! To find the next one, jump by <b>35</b>. 35 is a multiple of both 5 and 7, so adding 35 cadets just adds full rows of 5 and full rows of 7. The left-overs stay the same: 18, 53, 88, 123, 158, 193.',
+      { who: 'weiming', text: '<b>18</b> fits both clues! To find the next one, jump by <b>35</b>. 35 is a multiple of both 5 and 7, so adding 35 pupils just adds full rows of 5 and full rows of 7. The left-overs stay the same: 18, 53, 88, 123, 158, 193.',
         art: () => hopLine({ start: 18, d: 35 }) },
       { who: 'aisyah', text: 'Last clue: which of these leave <b>2</b> when divided by 3?',
         art: () => remTable([18, 53, 88, 123, 158, 193].map(n => remRow(n, 3, 2)), ['Number', '÷ 3', 'r 2?']) },
       { who: 'leo', mood: 'teach', text: '<b>53</b> is the smallest number that fits all three clues, and <b>158</b> is the next. They are 105 apart, because 3 × 5 × 7 = <b>105</b> is a common multiple of 3, 5 and 7. So the numbers that fit go 53, 158, 263, … Only <b>158</b> is between 150 and 200. The range picks the one answer!',
         art: () => hopLine({ start: 53, d: 105, max: 300, good: [53, 158], faded: [263] }) },
-      { who: 'weiming', text: 'Let me check: 158 ÷ 3 = 52 r <b>2</b> ✓, 158 ÷ 5 = 31 r <b>3</b> ✓, 158 ÷ 7 = 22 r <b>4</b> ✓. Mr Gomes reports <b>158 cadets</b> in time for the march-past, and his head count a few minutes later agrees. Can lah!' },
+      { who: 'weiming', text: 'Let me check: 158 ÷ 3 = 52 r <b>2</b> ✓, 158 ÷ 5 = 31 r <b>3</b> ✓, 158 ÷ 7 = 22 r <b>4</b> ✓. Mr Long reports <b>158 pupils</b> in time for the march-past, and his head count a few minutes later agrees. Done!' },
     ],
   },
   keys: [
@@ -524,47 +518,47 @@ const S2 = {
     { title: 'All short by the same?', text: 'If every grouping is short by the same amount, the number is a common multiple minus that amount. ÷ 3 r 2 and ÷ 4 r 3: both are 1 short, so try 12 − 1 = 11.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'mcq', prompt: 'Puan Rahimah packs her kuih bahulu into bags of 4. She has <b>1</b> kuih bahulu left over. How many could she have made?',
+    { id: 'a', level: 1, type: 'mcq', prompt: 'Grandma Tư packs her bánh bò (steamed rice cakes) into bags of 4. She has <b>1</b> bánh bò left over. How many could she have made?',
       options: ['18', '21', '24', '26'], answer: 1,
       hint: 'Divide each number by 4. Which one leaves a remainder of 1?',
       solution: ['18 ÷ 4 = 4 r 2 ✗', '21 ÷ 4 = 5 r <b>1</b> ✓', '24 ÷ 4 = 6 r 0 ✗', '26 ÷ 4 = 6 r 2 ✗', 'So she could have made <b>21</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Arjun has fewer than 12 marbles. When he puts them in groups of 3, <b>2</b> are left over. When he puts them in groups of 4, <b>1</b> is left over. How many marbles does he have?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Y Đăm has fewer than 12 marbles. When he puts them in groups of 3, <b>2</b> are left over. When he puts them in groups of 4, <b>1</b> is left over. How many marbles does he have?',
       template: '{0} marbles', blanks: [{ answer: 5, size: 'sm' }],
       hint: 'List the numbers under 12 that leave 1 when divided by 4: 1, 5, 9. Which one leaves 2 when divided by 3?',
-      solution: ['Numbers under 12 that leave 1 when divided by 4: 1, 5, 9.', '1 ÷ 3 = 0 r 1 ✗ &nbsp; 5 ÷ 3 = 1 r 2 ✓ &nbsp; 9 ÷ 3 = 3 r 0 ✗', 'Arjun has <b>5</b> marbles.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Between 30 and 40 pupils come for a co-curricular session. When they line up in rows of 5, <b>4</b> are left over. When they get into pairs, <b>1</b> pupil has no partner. How many pupils are there?',
+      solution: ['Numbers under 12 that leave 1 when divided by 4: 1, 5, 9.', '1 ÷ 3 = 0 r 1 ✗ &nbsp; 5 ÷ 3 = 1 r 2 ✓ &nbsp; 9 ÷ 3 = 3 r 0 ✗', 'Y Đăm has <b>5</b> marbles.'] },
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Between 30 and 40 pupils come for a school club session. When they line up in rows of 5, <b>4</b> are left over. When they get into pairs, <b>1</b> pupil has no partner. How many pupils are there?',
       art: lineUps([[5, 4], [2, 1, 'pairs']], { unitWord: 'rows', label: 'Rows of 5: 4 left over. Pairs: 1 left over' }),
       template: '{0} pupils', blanks: [{ answer: 39 }],
       hint: 'Which numbers between 30 and 40 leave 4 when divided by 5? Which of them is odd?',
       solution: ['Between 30 and 40, the numbers that leave 4 when divided by 5 are 34 and 39.', '1 left over in pairs means the number is <b>odd</b>. 34 is even, 39 is odd.', 'There are <b>39</b> pupils. Check: 39 ÷ 5 = 7 r 4 ✓, 39 ÷ 2 = 19 r 1 ✓'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Siti is making bead bracelets for Malaysia Day. When she sorts her beads into groups of 3, <b>2</b> are left over. In groups of 5, <b>4</b> are left over. What is the <b>smallest</b> number of beads she could have?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Mỷ is making bead bracelets to sell at the Bắc Hà market fair. When she sorts her beads into groups of 3, <b>2</b> are left over. In groups of 5, <b>4</b> are left over. What is the <b>smallest</b> number of beads she could have?',
       template: '{0} beads', blanks: [{ answer: 14 }],
       hint: 'List numbers that leave 4 when divided by 5: 4, 9, 14, … Test each one with ÷ 3.',
       solution: ['Numbers that leave 4 when divided by 5: 4, 9, 14, 19, …', '4 ÷ 3 = 1 r 1 ✗ &nbsp; 9 ÷ 3 = 3 r 0 ✗ &nbsp; 14 ÷ 3 = 4 r 2 ✓', 'The smallest number is <b>14</b> beads.', 'Another way: both clues are 1 short of a full group, so the number is 1 less than a multiple of 15: 15 − 1 = 14.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Auntie Lim baked between 30 and 50 ang ku kuih for a full-month celebration. When she packs them in boxes of 6, <b>4</b> are left over. In boxes of 8, <b>6</b> are left over. How many ang ku kuih did she bake?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Auntie Hằng made between 30 and 50 bánh ít (sticky rice cakes) for her grandson\'s đầy tháng (full-month) party. When she packs them in boxes of 6, <b>4</b> are left over. In boxes of 8, <b>6</b> are left over. How many bánh ít did she make?',
       art: lineUps([[6, 4], [8, 6]], { unitWord: 'boxes', label: 'Boxes of 6: 4 left over. Boxes of 8: 6 left over' }),
-      template: '{0} ang ku kuih', blanks: [{ answer: 46 }],
-      hint: 'How many more kuih would fill the last box each time? Is it the same for both?',
-      solution: ['Boxes of 6 with 4 left over: 2 more kuih would fill another box.', 'Boxes of 8 with 6 left over: 2 more would fill another box too.', 'So the number + 2 is a common multiple of 6 and 8: 24, 48, 72, …', 'The number is 22, 46, 70, … Only <b>46</b> is between 30 and 50.', 'Check: 46 ÷ 6 = 7 r 4 ✓, 46 ÷ 8 = 5 r 6 ✓'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Between 100 and 150 Year 4 pupils line up for the school assembly. In rows of 8, <b>5</b> are left over. In rows of 10, <b>7</b> are left over. How many Year 4 pupils are there?',
+      template: '{0} bánh ít', blanks: [{ answer: 46 }],
+      hint: 'How many more cakes would fill the last box each time? Is it the same for both?',
+      solution: ['Boxes of 6 with 4 left over: 2 more cakes would fill another box.', 'Boxes of 8 with 6 left over: 2 more would fill another box too.', 'So the number + 2 is a common multiple of 6 and 8: 24, 48, 72, …', 'The number is 22, 46, 70, … Only <b>46</b> is between 30 and 50.', 'Check: 46 ÷ 6 = 7 r 4 ✓, 46 ÷ 8 = 5 r 6 ✓'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Between 100 and 150 Grade 4 pupils line up for the Monday flag ceremony (chào cờ). In rows of 8, <b>5</b> are left over. In rows of 10, <b>7</b> are left over. How many Grade 4 pupils are there?',
       template: '{0} pupils', blanks: [{ answer: 117 }],
       hint: 'Rows of 10 with 7 left over: the number ends in 7. Which of 107, 117, 127, 137, 147 leaves 5 when divided by 8?',
       solution: ['7 left over in rows of 10 means the number ends in 7: 107, 117, 127, 137 or 147.', '107 ÷ 8 = 13 r 3 ✗ &nbsp; 117 ÷ 8 = 14 r 5 ✓ &nbsp; 127 ÷ 8 = 15 r 7 ✗ &nbsp; 137 ÷ 8 = 17 r 1 ✗ &nbsp; 147 ÷ 8 = 18 r 3 ✗', 'There are <b>117</b> pupils.', 'Shortcut: both rows are 3 short of full, so the number is 3 less than a multiple of 40: 120 − 3 = 117.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Mr Hassan sells rambutans at the wet market. Tied in bundles of 3, <b>1</b> is left over. In bundles of 4, <b>2</b> are left over. In bundles of 5, <b>3</b> are left over. What is the <b>smallest</b> number of rambutans he could have?',
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Uncle Ba sells rambutans from his boat at the Cái Răng floating market in Cần Thơ. Tied in bundles of 3, <b>1</b> is left over. In bundles of 4, <b>2</b> are left over. In bundles of 5, <b>3</b> are left over. What is the <b>smallest</b> number of rambutans he could have?',
       template: '{0} rambutans', blanks: [{ answer: 58 }],
       hint: 'In each case, how many more would make a full group? Is it the same every time?',
       solution: ['÷ 3 r 1: 2 short of a full group. ÷ 4 r 2: 2 short. ÷ 5 r 3: 2 short.', 'So the number + 2 is a common multiple of 3, 4 and 5.', 'The smallest common multiple of 3, 4 and 5 is 60.', 'The number is 60 − 2 = <b>58</b> rambutans.', 'Check: 58 ÷ 3 = 19 r 1 ✓, 58 ÷ 4 = 14 r 2 ✓, 58 ÷ 5 = 11 r 3 ✓'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'For the Mid-Autumn Festival, the community hall in Ipoh hangs up lanterns. Counted in 3s, <b>2</b> are left over. Counted in 5s, <b>4</b> are left over. Counted in 7s, <b>5</b> are left over. What is the <b>smallest</b> possible number of lanterns?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'For the Mid-Autumn Festival (Tết Trung Thu), the cultural house (nhà văn hóa) of a neighbourhood in Hội An hangs up star lanterns. Counted in 3s, <b>2</b> are left over. Counted in 5s, <b>4</b> are left over. Counted in 7s, <b>5</b> are left over. What is the <b>smallest</b> possible number of lanterns?',
       template: '{0} lanterns', blanks: [{ answer: 89 }],
       hint: 'First find the numbers that fit the 3s and 5s clues (they go up in 15s). Then test them with ÷ 7.',
       solution: ['3s clue and 5s clue: both are 1 short, so the numbers are 15 − 1 = 14, then 29, 44, 59, 74, 89, … (jumps of 15).', 'Test with ÷ 7: 14 r 0, 29 r 1, 44 r 2, 59 r 3, 74 r 4, 89 r <b>5</b> ✓', 'The smallest number is <b>89</b> lanterns.', 'Check: 89 ÷ 3 = 29 r 2 ✓, 89 ÷ 5 = 17 r 4 ✓, 89 ÷ 7 = 12 r 5 ✓'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'For Deepavali, Priya\'s family and their neighbours set out between 100 and 200 clay oil lamps (diyas) along the porches of their terrace houses. In rows of 3, <b>1</b> lamp is left over. In rows of 4, <b>1</b> is left over. In rows of 7, <b>none</b> are left over. How many lamps are there?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'For Tết, Hoa\'s family and their neighbours set out between 100 and 200 pots of marigolds (cúc vạn thọ) along their alley (ngõ). In rows of 3, <b>1</b> pot is left over. In rows of 4, <b>1</b> is left over. In rows of 7, <b>none</b> are left over. How many pots are there?',
       art: lineUps([[3, 1], [4, 1], [7, 0]], { label: 'Rows of 3: 1 left over. Rows of 4: 1 left over. Rows of 7: none left over' }),
-      template: '{0} lamps', blanks: [{ answer: 133 }],
+      template: '{0} pots', blanks: [{ answer: 133 }],
       hint: 'If 1 is left over in rows of 3 and in rows of 4, then the number is 1 more than a multiple of 12. List those numbers and test them with ÷ 7.',
       solution: ['1 left over in rows of 3 and of 4 means the number is 1 more than a common multiple of 3 and 4 (a multiple of 12): 13, 25, 37, 49, …', 'Test with ÷ 7: 13 ✗, 25 ✗, 37 ✗, 49 = 7 × 7 ✓', '49 is the smallest. Now jump by 12 × 7 = 84 to keep all the clues: 49, 133, 217, …', 'Only <b>133</b> is between 100 and 200.', 'Check: 133 ÷ 3 = 44 r 1 ✓, 133 ÷ 4 = 33 r 1 ✓, 133 ÷ 7 = 19 r 0 ✓'] },
   ],
-  adult: 'About the story: Kavitha, Mr Gomes and their contingent are made up (a Hari Merdeka contingent from many schools and communities marching together), but the puzzle behind them is very old. "Find the number from its remainders" puzzles have been told in many cultures for well over a thousand years, and mathematicians call the idea the <b>Chinese Remainder Theorem</b>. Links to school work: listing multiples, finding <b>common multiples</b> (KSSR Year 4 whole numbers and operations; factors and multiples are developed further in Year 5) and <b>division with remainder</b> are <b>within</b> KSSR Year 4, and every step here uses only these. Question 1 needs nothing more. Combining two or three remainder clues at once (questions 2 to 9 and the story) is <b>Enrichment (KBAT)</b>: beyond the KSSR Year 4 content (olympiad style), though the short two-clue lists in questions 2 and 3 are a gentle first step. Why the jumps work: adding a common multiple of 5 and 7 adds whole rows of 5 and whole rows of 7, so the numbers left over do not change. Because 3, 5 and 7 have no common factor, the numbers that fit all three clues are exactly 105 apart, so a range narrower than 105 can hold only one answer. Common mistakes: stopping after checking only one or two clues; jumping by the product of the divisors when a smaller common multiple works (for groups of 6 and 8, jump by 24, not 48); forgetting to use the given range to pick the answer. Tip: always start the list with the biggest divisor, because the list is shorter, and finish by dividing the answer by every divisor to check each remainder.',
+  adult: 'About the story: H\'Linh, Mr Long and their parade are made up (the Phù Đổng sports festival, Hội khỏe Phù Đổng, is a real school sports festival held across Vietnam), but the puzzle behind them is very old. "Find the number from its remainders" puzzles have been told in many cultures for well over a thousand years; in Vietnam the classic version is "Hàn Tín điểm binh" (General Han Xin counting his soldiers), and mathematicians call the idea the <b>Chinese Remainder Theorem</b>. Links to school work: listing multiples and <b>division with remainder</b> are <b>within</b> the GDPT 2018 programme (division with a remainder from Grade 3, four operations in Grade 4), and every step here uses only these. <b>Common multiples</b> (bội chung, BCNN) are formally taught in Grade 6 (lower secondary), but here they are only found by listing. Question 1 needs nothing more. Combining two or three remainder clues at once (questions 2 to 9 and the story) is <b>Enrichment</b> (olympiad style, as in "Toán nâng cao" books), though the short two-clue lists in questions 2 and 3 are a gentle first step. Why the jumps work: adding a common multiple of 5 and 7 adds whole rows of 5 and whole rows of 7, so the numbers left over do not change. Because 3, 5 and 7 have no common factor, the numbers that fit all three clues are exactly 105 apart, so a range narrower than 105 can hold only one answer. Common mistakes: stopping after checking only one or two clues; jumping by the product of the divisors when a smaller common multiple works (for groups of 6 and 8, jump by 24, not 48); forgetting to use the given range to pick the answer. Tip: always start the list with the biggest divisor, because the list is shorter, and finish by dividing the answer by every divisor to check each remainder.',
 };
 
 export default { t18, t19, S2 };

@@ -1,4 +1,4 @@
-// Unit 11 · Overlapping Groups (inclusion–exclusion) — original content, Malaysian context.
+// Unit 11 · Overlapping Groups (inclusion–exclusion) — original content, Vietnamese context.
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const INK = A.ink, S = A.stroke;
@@ -77,7 +77,7 @@ function vtext(x, y, v, size) {
   if (/^[a-z]$/.test(s)) return tx(x, r1(y + size * .36), s, { size: size + 2, fill: '#5a43d6', b: true, extra: 'font-style="italic"' });
   return tx(x, r1(y + size * .36), s, { size, b: true });
 }
-/* venn({ n: 2|3, names: ['Satay (19)', …], vals: { a: 8, ab: 5, …, none: 1 }, hi: ['abc'], box: true, title: '…', label }) */
+/* venn({ n: 2|3, names: ['Bánh mì (19)', …], vals: { a: 8, ab: 5, …, none: 1 }, hi: ['abc'], box: true, title: '…', label }) */
 function venn({ n = 3, names = [], vals = {}, hi = [], hiSoft = [], hiColor = SUN, box = false, title = '', r, W = 340, label = 'Venn diagram', maxw = 380, fs = 21 } = {}) {
   r = r || (n === 3 ? 64 : 66);
   const rel = centres(n, r), P = poles(n, r);
@@ -175,12 +175,12 @@ function ticketsArt() {
   return svg(`0 0 ${W} ${H}`, panel(W, H, g, '#fff9ef'), 'Lucky draw tickets 1 to 10 and 100; tickets divisible by 2, 3 or 5 are starred', 'style="max-width:420px"');
 }
 
-// Uncle Ahmad's stamp card and the day totals
+// Auntie Hằng's stamp card and the day totals
 function stampArt() {
   const W = 340, H = 150;
   let g = `<g transform="translate(18 22) rotate(-3)"><rect width="150" height="100" rx="10" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` +
     `<rect width="150" height="26" rx="10" fill="${CORAL}" stroke="${INK}" stroke-width="2.6"/><rect y="14" width="150" height="12" fill="${CORAL}"/>` +
-    tx(75, 18, 'TEH TARIK REGULAR', { size: 11, fill: '#fff', b: true });
+    tx(75, 18, 'BÁNH MÌ REGULAR', { size: 11, fill: '#fff', b: true });
   ['Mon', 'Tue', 'Wed'].forEach((d, i) => {
     const x = 12 + i * 46;
     g += `<rect x="${x}" y="38" width="38" height="38" rx="6" fill="#fffaf0" stroke="${INK}" stroke-width="2"/>` + tx(x + 19, 92, d, { size: 12 });
@@ -196,22 +196,22 @@ function stampArt() {
 }
 
 /* ================= Explore pictures ================= */
-const ANSW = { a: 8, b: 4, c: 4, ab: 5, bc: 2, ac: 3, abc: 3 }; // satay, mee siam, kuih survey
-const partyNames = ['Satay (19)', 'Mee siam (14)', 'Kuih (12)'];
+const ANSW = { a: 8, b: 4, c: 4, ab: 5, bc: 2, ac: 3, abc: 3 }; // bánh mì, gỏi cuốn, chè survey
+const partyNames = ['Bánh mì (19)', 'Gỏi cuốn (14)', 'Chè (12)'];
 const classroom = () => svg('0 0 340 300', panel(340, 300, `
   <rect width="340" height="226" fill="#fff4e0"/><rect y="226" width="340" height="74" fill="#e8d3b4"/>
   ${[0, 1, 2, 3, 4, 5, 6].map(i => `<path d="M${i * 56} 226 l-30 74" stroke="#d8c09c" stroke-width="2"/>`).join('')}
   <rect x="22" y="14" width="296" height="136" rx="10" fill="#fff" ${S}/><rect x="22" y="146" width="296" height="8" rx="3" fill="#cfd8e6" ${S} stroke-width="2"/>
   ${tx(170, 38, 'Class party: what shall we order?', { size: 15, fill: TEAL, b: true })}
-  ${tx(40, 70, 'Satay', { size: 15, anchor: 'start' })}${tally(130, 56, 19)}${tx(300, 70, '19', { size: 16, anchor: 'end', fill: '#d6453a', b: true })}
-  ${tx(40, 102, 'Mee siam', { size: 15, anchor: 'start' })}${tally(130, 88, 14)}${tx(300, 102, '14', { size: 16, anchor: 'end', fill: '#d6453a', b: true })}
-  ${tx(40, 134, 'Kuih', { size: 15, anchor: 'start' })}${tally(130, 120, 12)}${tx(300, 134, '12', { size: 16, anchor: 'end', fill: '#d6453a', b: true })}
+  ${tx(40, 70, 'Bánh mì', { size: 15, anchor: 'start' })}${tally(130, 56, 19)}${tx(300, 70, '19', { size: 16, anchor: 'end', fill: '#d6453a', b: true })}
+  ${tx(40, 102, 'Gỏi cuốn', { size: 15, anchor: 'start' })}${tally(130, 88, 14)}${tx(300, 102, '14', { size: 16, anchor: 'end', fill: '#d6453a', b: true })}
+  ${tx(40, 134, 'Chè', { size: 15, anchor: 'start' })}${tally(130, 120, 12)}${tx(300, 134, '12', { size: 16, anchor: 'end', fill: '#d6453a', b: true })}
   ${kid('chloe', { x: 58, y: 196, s: .68, mood: 'think', pose: 'think' })}
   <g transform="translate(78 236) rotate(8)"><rect x="-14" y="-18" width="28" height="36" rx="3" fill="#c98b55" ${S} stroke-width="2.2"/><rect x="-10" y="-12" width="20" height="26" fill="#fff"/><path d="M-6 -5 h12 M-6 1 h12 M-6 7 h8" stroke="${INK}" stroke-width="1.6"/></g>
   ${kid('weiming', { x: 148, y: 206, s: .64, pose: 'wave' })}
   ${kid('aisyah', { x: 220, y: 206, s: .64, pose: 'wave' })}
   ${kid('arjun', { x: 290, y: 206, s: .64, pose: 'wave', flip: true })}`, '#fff4e0'),
-  'Dayang with a clipboard in the classroom; Wei Ming, Aisyah and Arjun put up their hands; the whiteboard shows tallies for satay 19, mee siam 14 and kuih 12');
+  'Mỷ with a clipboard in the classroom; Minh, Mai and Y Đăm put up their hands; the whiteboard shows tallies for bánh mì 19, gỏi cuốn 14 and chè 12');
 
 /* ===================== Topic 25 ===================== */
 const t25 = {
@@ -219,7 +219,7 @@ const t25 = {
   title: 'Two and Three Overlapping Groups',
   intro: 'When some people belong to two or three groups at once, simply adding up the groups counts them more than once! Learn to sort everyone into a Venn diagram, fill it from the middle outwards, and count each person exactly once.',
   skills: ['Venn diagrams', 'Counting without double-counting', 'Working from the middle'],
-  img: { src: 'img/p4/t25-banner.webp', alt: 'Pupils in choir, badminton and robotics clubs (co-curricular activities) on the school field' },
+  img: { src: 'img/p4/t25-banner.webp', alt: 'Pupils in the choir, badminton and robotics clubs on the school field' },
   art: () => svg('0 0 360 220', panel(360, 220, `
     <rect width="360" height="110" fill="#dff3ff"/>${A.cloud(18, 12, .7)}${A.cloud(250, 20, .55)}
     <circle cx="326" cy="34" r="18" fill="#ffd45c"/>
@@ -235,23 +235,23 @@ const t25 = {
     ${pill(46, 126, 'Choir', { size: 14, fill: '#e3f7f5', color: SETC[0].d, stroke: TEAL })}
     ${pill(310, 98, 'Badminton', { size: 14, fill: '#ffe9e6', color: SETC[1].d, stroke: CORAL })}
     ${pill(302, 196, 'Robotics', { size: 14, fill: '#efebff', color: SETC[2].d, stroke: GRAPE })}`, '#dff3ff'),
-    'Three overlapping hula hoops on a school field labelled Choir, Badminton and Robotics, with pupils and Rimau standing inside the overlaps'),
+    'Three overlapping hula hoops on a school field labelled Choir, Badminton and Robotics, with pupils and Nghé standing inside the overlaps'),
   explore: {
-    setup: 'Mr Rahman\'s class, 4 Bestari, has <b>30</b> pupils. For the end-of-year class party, class monitor Dayang asks, "Hands up if you want <b>satay</b>!" and then, "Hands up if you want <b>mee siam</b>!" Pupils may put up their hands both times.',
-    img: { src: 'img/p4/t25-explore.webp', alt: 'Dayang counting raised hands as class monitor before the class party' },
+    setup: 'Mr Long\'s class, 4A, has <b>30</b> pupils. For the end-of-year class party, class monitor Mỷ asks, "Hands up if you want <b>bánh mì</b>!" and then, "Hands up if you want <b>gỏi cuốn</b>!" Pupils may put up their hands both times.',
+    img: { src: 'img/p4/t25-explore.webp', alt: 'Mỷ counting raised hands as class monitor before the class party' },
     art: classroom,
     steps: [
-      { who: 'chloe', mood: 'think', text: 'Satay: <b>19</b> hands. Mee siam: <b>14</b> hands. So 19 + 14 = 33 pupils want food… but our class has only <b>30</b> pupils! How can that be?' },
-      { who: 'weiming', text: 'I put up my hand both times. I love satay <i>and</i> mee siam! So I was counted <b>twice</b>. Dayang asked again, "Hands up if you chose <b>both</b>," and <b>8</b> of us put up our hands.' },
-      { who: 'leo', mood: 'teach', text: 'Let\'s draw it! A rectangle stands for the whole class, and each circle is one group. The <b>8</b> pupils who chose both go where the circles <b>overlap</b>. That leaves 19 − 8 = <b>11</b> for satay only and 14 − 8 = <b>6</b> for mee siam only. So 11 + 8 + 6 = <b>25</b> pupils want at least one, and 30 − 25 = <b>5</b> want neither. Quick way: 19 + 14 − 8 = 25, because the 8 were counted twice.',
-        art: () => venn({ n: 2, names: ['Satay (19)', 'Mee siam (14)'], vals: { a: 11, ab: 8, b: 6, none: 5 }, hi: ['ab'], box: true, title: '4 Bestari: 30 pupils', label: 'Two-circle Venn diagram: satay only 11, both 8, mee siam only 6, neither 5' }) },
-      { who: 'arjun', text: 'Now kuih: <b>12</b> hands. Dayang also counted the pupils in two groups: satay and mee siam <b>8</b>, mee siam and kuih <b>5</b>, satay and kuih <b>6</b>. And <b>3</b> pupils want all three! (Those 3 are included in the 8, the 5 and the 6.)' },
-      { who: 'aisyah', text: 'With three circles, fill the diagram <b>from the middle outwards</b>. The 3 pupils who chose all three go in the very centre. Next, the parts where exactly two circles overlap: satay and mee siam has 8 pupils, but 3 of them are already in the middle, so 8 − 3 = <b>5</b> go there. In the same way, 5 − 3 = <b>2</b> and 6 − 3 = <b>3</b>.',
-        art: () => venn({ n: 3, names: partyNames, vals: { abc: 3, ab: 5, bc: 2, ac: 3 }, hi: ['abc', 'ab', 'bc', 'ac'], label: 'Three-circle Venn diagram: centre 3; satay and mee siam only 5; mee siam and kuih only 2; satay and kuih only 3' }) },
-      { who: 'weiming', text: 'Last, the "only" parts. Take away everything already inside each circle: satay only = 19 − 5 − 3 − 3 = <b>8</b>, mee siam only = 14 − 5 − 2 − 3 = <b>4</b>, kuih only = 12 − 3 − 2 − 3 = <b>4</b>. Add all seven parts: 8 + 4 + 4 + 5 + 2 + 3 + 3 = <b>29</b>. So only 30 − 29 = <b>1</b> pupil wants none of them!',
-        art: () => venn({ n: 3, names: partyNames, vals: { ...ANSW, none: 1 }, hi: ['a', 'b', 'c'], box: true, title: '4 Bestari: 30 pupils', label: 'Completed Venn diagram: satay only 8, mee siam only 4, kuih only 4, pairs 5, 2 and 3, centre 3, none 1' }) },
+      { who: 'chloe', mood: 'think', text: 'Bánh mì: <b>19</b> hands. Gỏi cuốn: <b>14</b> hands. So 19 + 14 = 33 pupils want food… but our class has only <b>30</b> pupils! How can that be?' },
+      { who: 'weiming', text: 'I put up my hand both times. I love bánh mì <i>and</i> gỏi cuốn! So I was counted <b>twice</b>. Mỷ asked again, "Hands up if you chose <b>both</b>," and <b>8</b> of us put up our hands.' },
+      { who: 'leo', mood: 'teach', text: 'Let\'s draw it! A rectangle stands for the whole class, and each circle is one group. The <b>8</b> pupils who chose both go where the circles <b>overlap</b>. That leaves 19 − 8 = <b>11</b> for bánh mì only and 14 − 8 = <b>6</b> for gỏi cuốn only. So 11 + 8 + 6 = <b>25</b> pupils want at least one, and 30 − 25 = <b>5</b> want neither. Quick way: 19 + 14 − 8 = 25, because the 8 were counted twice.',
+        art: () => venn({ n: 2, names: ['Bánh mì (19)', 'Gỏi cuốn (14)'], vals: { a: 11, ab: 8, b: 6, none: 5 }, hi: ['ab'], box: true, title: '4A: 30 pupils', label: 'Two-circle Venn diagram: bánh mì only 11, both 8, gỏi cuốn only 6, neither 5' }) },
+      { who: 'arjun', text: 'Now chè: <b>12</b> hands. Mỷ also counted the pupils in two groups: bánh mì and gỏi cuốn <b>8</b>, gỏi cuốn and chè <b>5</b>, bánh mì and chè <b>6</b>. And <b>3</b> pupils want all three! (Those 3 are included in the 8, the 5 and the 6.)' },
+      { who: 'aisyah', text: 'With three circles, fill the diagram <b>from the middle outwards</b>. The 3 pupils who chose all three go in the very centre. Next, the parts where exactly two circles overlap: bánh mì and gỏi cuốn has 8 pupils, but 3 of them are already in the middle, so 8 − 3 = <b>5</b> go there. In the same way, 5 − 3 = <b>2</b> and 6 − 3 = <b>3</b>.',
+        art: () => venn({ n: 3, names: partyNames, vals: { abc: 3, ab: 5, bc: 2, ac: 3 }, hi: ['abc', 'ab', 'bc', 'ac'], label: 'Three-circle Venn diagram: centre 3; bánh mì and gỏi cuốn only 5; gỏi cuốn and chè only 2; bánh mì and chè only 3' }) },
+      { who: 'weiming', text: 'Last, the "only" parts. Take away everything already inside each circle: bánh mì only = 19 − 5 − 3 − 3 = <b>8</b>, gỏi cuốn only = 14 − 5 − 2 − 3 = <b>4</b>, chè only = 12 − 3 − 2 − 3 = <b>4</b>. Add all seven parts: 8 + 4 + 4 + 5 + 2 + 3 + 3 = <b>29</b>. So only 30 − 29 = <b>1</b> pupil wants none of them!',
+        art: () => venn({ n: 3, names: partyNames, vals: { ...ANSW, none: 1 }, hi: ['a', 'b', 'c'], box: true, title: '4A: 30 pupils', label: 'Completed Venn diagram: bánh mì only 8, gỏi cuốn only 4, chè only 4, pairs 5, 2 and 3, centre 3, none 1' }) },
       { who: 'leo', mood: 'teach', text: 'Here is the shortcut. 19 + 14 + 12 = 45 counts the "two-group" pupils <b>twice</b> and the centre pupils <b>3 times</b> (see the picture). Take away the pairs: 45 − (8 + 5 + 6) = 26. But each pair number includes the centre, so now the centre pupils have been taken away 3 times and are not counted at all! Add them back once: 26 + 3 = <b>29</b> ✓<br><b>Total = A + B + C − (AB + BC + CA) + ABC</b>',
-        art: () => venn({ n: 3, names: ['Satay', 'Mee siam', 'Kuih'], vals: { a: '1', b: '1', c: '1', ab: '2', bc: '2', ac: '2', abc: '3' }, hi: ['abc'], hiSoft: ['ab', 'bc', 'ac'], label: 'How many times each part is counted in 19 + 14 + 12: once in the only parts, twice in the pair parts, three times in the centre' }) +
+        art: () => venn({ n: 3, names: ['Bánh mì', 'Gỏi cuốn', 'Chè'], vals: { a: '1', b: '1', c: '1', ab: '2', bc: '2', ac: '2', abc: '3' }, hi: ['abc'], hiSoft: ['ab', 'bc', 'ac'], label: 'How many times each part is counted in 19 + 14 + 12: once in the only parts, twice in the pair parts, three times in the centre' }) +
           `<small>How many times each part is counted in 19 + 14 + 12</small>` },
     ],
   },
@@ -262,45 +262,45 @@ const t25 = {
     { title: 'Don\'t forget "none"', text: 'The rectangle is everybody. <b>Everybody = (in at least one group) + (in none)</b>. Always check that the parts add up.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'mcq', prompt: 'Every pupil in Mrs Pillai\'s class, 4 Cemerlang, goes for at least one Saturday enrichment class: swimming or art. <b>18</b> pupils go for swimming, <b>15</b> go for art, and <b>7</b> go for both. How many pupils are there in 4 Cemerlang?',
+    { id: 'a', level: 1, type: 'mcq', prompt: 'Every pupil in Mrs Lan\'s class, 4B, goes for at least one Saturday enrichment class: swimming or art. <b>18</b> pupils go for swimming, <b>15</b> go for art, and <b>7</b> go for both. How many pupils are there in 4B?',
       art: venn({ n: 2, names: ['Swimming (18)', 'Art (15)'], vals: { ab: 7 }, label: 'Two circles, swimming 18 and art 15, with 7 in the overlap' }),
       options: ['26', '33', '40', '19'], answer: 0,
       hint: 'The 7 pupils who go for both are inside the 18 <b>and</b> inside the 15. How many times have they been counted in 18 + 15?',
       solution: ['18 + 15 = 33 counts the 7 "both" pupils twice.', 'Take them away once: 33 − 7 = 26.', 'Check with the diagram: swimming only = 18 − 7 = 11, art only = 15 − 7 = 8, and 11 + 7 + 8 = 26 ✓',
         venn({ n: 2, names: ['Swimming (18)', 'Art (15)'], vals: { a: 11, ab: 7, b: 8 }, hi: ['ab'], label: 'Swimming only 11, both 7, art only 8' }),
         'There are <b>26</b> pupils. (33 counts some pupils twice, 40 adds the "both" pupils a third time, and 19 takes them away twice.)'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Hafiz asked the <b>40</b> pupils in his class which MRT lines they rode during the school holidays. <b>24</b> rode the MRT Kajang Line (KGL), <b>19</b> rode the MRT Putrajaya Line (PYL) and <b>9</b> rode both lines. Find the missing numbers <i>p</i>, <i>q</i> and <i>r</i> in the Venn diagram.',
-      art: venn({ n: 2, names: ['KGL (24)', 'PYL (19)'], vals: { a: 'p', ab: 9, b: 'q', none: 'r' }, box: true, title: 'Hafiz\'s class: 40 pupils', label: 'Venn diagram in a rectangle of 40 pupils: KGL only p, both 9, PYL only q, neither r' }),
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Hùng asked the <b>40</b> pupils in his class which Hà Nội metro lines they rode during the school holidays. <b>24</b> rode Line 2A (Cát Linh–Hà Đông), <b>19</b> rode Line 3 (Nhổn–Ga Hà Nội) and <b>9</b> rode both lines. Find the missing numbers <i>p</i>, <i>q</i> and <i>r</i> in the Venn diagram.',
+      art: venn({ n: 2, names: ['Line 2A (24)', 'Line 3 (19)'], vals: { a: 'p', ab: 9, b: 'q', none: 'r' }, box: true, title: 'Hùng\'s class: 40 pupils', label: 'Venn diagram in a rectangle of 40 pupils: Line 2A only p, both 9, Line 3 only q, neither r' }),
       template: '<i>p</i> = {0} &nbsp;&nbsp; <i>q</i> = {1} &nbsp;&nbsp; <i>r</i> = {2}', blanks: [{ answer: 15 }, { answer: 10 }, { answer: 6 }],
-      hint: '<i>p</i> is the part of the KGL circle that is <b>not</b> in the overlap. For <i>r</i>, first find how many pupils rode at least one of the lines.',
-      solution: ['KGL only: <i>p</i> = 24 − 9 = 15', 'PYL only: <i>q</i> = 19 − 9 = 10', 'Rode at least one line: 15 + 9 + 10 = 34 (or 24 + 19 − 9 = 34)', 'Rode neither line: <i>r</i> = 40 − 34 = 6',
-        venn({ n: 2, names: ['KGL (24)', 'PYL (19)'], vals: { a: 15, ab: 9, b: 10, none: 6 }, hi: ['a', 'b', 'none'], box: true, title: 'Hafiz\'s class: 40 pupils', label: 'KGL only 15, both 9, PYL only 10, neither 6' }),
+      hint: '<i>p</i> is the part of the Line 2A circle that is <b>not</b> in the overlap. For <i>r</i>, first find how many pupils rode at least one of the lines.',
+      solution: ['Line 2A only: <i>p</i> = 24 − 9 = 15', 'Line 3 only: <i>q</i> = 19 − 9 = 10', 'Rode at least one line: 15 + 9 + 10 = 34 (or 24 + 19 − 9 = 34)', 'Rode neither line: <i>r</i> = 40 − 34 = 6',
+        venn({ n: 2, names: ['Line 2A (24)', 'Line 3 (19)'], vals: { a: 15, ab: 9, b: 10, none: 6 }, hi: ['a', 'b', 'none'], box: true, title: 'Hùng\'s class: 40 pupils', label: 'Line 2A only 15, both 9, Line 3 only 10, neither 6' }),
         '<i>p</i> = <b>15</b>, <i>q</i> = <b>10</b>, <i>r</i> = <b>6</b>'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'For the school\'s Hari Merdeka celebration, every Year 4 pupil took part in at least one item: the mass dance, the choir or the kompang troupe. <b>46</b> pupils were in the dance, <b>38</b> in the choir and <b>29</b> in the kompang troupe. <b>12</b> were in the dance and the choir, <b>9</b> in the choir and the kompang troupe, <b>10</b> in the dance and the kompang troupe, and <b>4</b> were in all three. How many Year 4 pupils are there? <small>(Numbers for two groups include anyone in all three.)</small>',
-      art: venn({ n: 3, names: ['Dance (46)', 'Choir (38)', 'Kompang (29)'], vals: { abc: 4 }, hi: ['abc'], label: 'Three circles: dance 46, choir 38, kompang 29, with 4 in the centre' }),
+    { id: 'c', level: 1, type: 'blanks', prompt: 'For the school\'s Vietnamese Teachers\' Day (20 November) celebration, every Grade 4 pupil took part in at least one item: the mass dance, the choir or the drum troupe. <b>46</b> pupils were in the dance, <b>38</b> in the choir and <b>29</b> in the drum troupe. <b>12</b> were in the dance and the choir, <b>9</b> in the choir and the drum troupe, <b>10</b> in the dance and the drum troupe, and <b>4</b> were in all three. How many Grade 4 pupils are there? <small>(Numbers for two groups include anyone in all three.)</small>',
+      art: venn({ n: 3, names: ['Dance (46)', 'Choir (38)', 'Drums (29)'], vals: { abc: 4 }, hi: ['abc'], label: 'Three circles: dance 46, choir 38, drums 29, with 4 in the centre' }),
       template: '{0} pupils', blanks: [{ answer: 86 }],
       hint: 'Add the three groups, take away the three pair numbers, then add back the pupils who are in all three.',
       solution: ['Add the three groups: 46 + 38 + 29 = 113', 'Take away the pairs: 113 − (12 + 9 + 10) = 113 − 31 = 82', 'The 4 pupils in all three were added 3 times and taken away 3 times, so add them back: 82 + 4 = 86',
-        'Check by filling from the middle: pairs only are 12 − 4 = 8, 9 − 4 = 5 and 10 − 4 = 6. Dance only = 46 − 8 − 6 − 4 = 28, choir only = 38 − 8 − 5 − 4 = 21, kompang only = 29 − 6 − 5 − 4 = 14. 28 + 21 + 14 + 8 + 5 + 6 + 4 = 86 ✓',
-        venn({ n: 3, names: ['Dance (46)', 'Choir (38)', 'Kompang (29)'], vals: { a: 28, b: 21, c: 14, ab: 8, bc: 5, ac: 6, abc: 4 }, hi: ['abc'], label: 'Filled diagram: dance only 28, choir only 21, kompang only 14, pairs 8, 5 and 6, centre 4' }),
-        'There are <b>86</b> Year 4 pupils.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Jun Jie asked some Year 4 pupils where they went during the school holidays. <b>27</b> went to Langkawi, <b>18</b> went to Putrajaya and <b>22</b> went to Zoo Negara. <b>8</b> went to Langkawi and Putrajaya, <b>7</b> went to Putrajaya and the Zoo, and <b>11</b> went to Langkawi and the Zoo. <b>5</b> pupils went to all three places. (Each "two places" number includes these 5 pupils.) Find <i>p</i>, <i>q</i> and <i>r</i>.',
-      art: venn({ n: 3, names: ['Langkawi (27)', 'Putrajaya (18)', 'Zoo (22)'], vals: { abc: 5, a: 'p', bc: 'q', c: 'r' }, hi: ['abc'], label: 'Three circles: Langkawi 27, Putrajaya 18, Zoo 22; centre 5; p is Langkawi only, q is Putrajaya and Zoo but not Langkawi, r is Zoo only' }),
+        'Check by filling from the middle: pairs only are 12 − 4 = 8, 9 − 4 = 5 and 10 − 4 = 6. Dance only = 46 − 8 − 6 − 4 = 28, choir only = 38 − 8 − 5 − 4 = 21, drums only = 29 − 6 − 5 − 4 = 14. 28 + 21 + 14 + 8 + 5 + 6 + 4 = 86 ✓',
+        venn({ n: 3, names: ['Dance (46)', 'Choir (38)', 'Drums (29)'], vals: { a: 28, b: 21, c: 14, ab: 8, bc: 5, ac: 6, abc: 4 }, hi: ['abc'], label: 'Filled diagram: dance only 28, choir only 21, drums only 14, pairs 8, 5 and 6, centre 4' }),
+        'There are <b>86</b> Grade 4 pupils.'] },
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Phương asked some Grade 4 pupils where they went during the school holidays. <b>27</b> went to Phú Quốc, <b>18</b> went to Đà Lạt and <b>22</b> went to the Saigon Zoo (Thảo Cầm Viên). <b>8</b> went to Phú Quốc and Đà Lạt, <b>7</b> went to Đà Lạt and the Zoo, and <b>11</b> went to Phú Quốc and the Zoo. <b>5</b> pupils went to all three places. (Each "two places" number includes these 5 pupils.) Find <i>p</i>, <i>q</i> and <i>r</i>.',
+      art: venn({ n: 3, names: ['Phú Quốc (27)', 'Đà Lạt (18)', 'Zoo (22)'], vals: { abc: 5, a: 'p', bc: 'q', c: 'r' }, hi: ['abc'], label: 'Three circles: Phú Quốc 27, Đà Lạt 18, Zoo 22; centre 5; p is Phú Quốc only, q is Đà Lạt and Zoo but not Phú Quốc, r is Zoo only' }),
       template: '<i>p</i> = {0} &nbsp;&nbsp; <i>q</i> = {1} &nbsp;&nbsp; <i>r</i> = {2}', blanks: [{ answer: 13 }, { answer: 2 }, { answer: 9 }],
       hint: 'Fill from the middle outwards. First work out the three "exactly two places" parts by taking 5 away from each pair number. Then do the "only" parts.',
-      solution: ['Centre (all three): 5', 'Exactly two places: Langkawi and Putrajaya 8 − 5 = 3, Putrajaya and Zoo <i>q</i> = 7 − 5 = 2, Langkawi and Zoo 11 − 5 = 6',
-        'Langkawi only: <i>p</i> = 27 − 3 − 6 − 5 = 13', 'Zoo only: <i>r</i> = 22 − 2 − 6 − 5 = 9',
-        venn({ n: 3, names: ['Langkawi (27)', 'Putrajaya (18)', 'Zoo (22)'], vals: { a: 13, b: 8, c: 9, ab: 3, bc: 2, ac: 6, abc: 5 }, hi: ['a', 'bc', 'c'], label: 'Filled diagram: Langkawi only 13, Putrajaya only 8, Zoo only 9, pairs 3, 2 and 6, centre 5' }),
-        'Check: Putrajaya only = 18 − 3 − 2 − 5 = 8, and the Langkawi circle is 13 + 3 + 6 + 5 = 27 ✓', '<i>p</i> = <b>13</b>, <i>q</i> = <b>2</b>, <i>r</i> = <b>9</b>'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Mr Rodrigues asked the <b>40</b> pupils of 4 Amanah which school holiday workshops they joined at their community hall. <b>17</b> joined cooking, <b>14</b> joined kayaking and <b>16</b> joined robotics. <b>6</b> joined cooking and kayaking, <b>5</b> joined kayaking and robotics, <b>7</b> joined cooking and robotics, and <b>3</b> joined all three. How many pupils joined <b>none</b> of the workshops? <small>(Numbers for two groups include anyone in all three.)</small>',
-      art: venn({ n: 3, names: ['Cooking (17)', 'Kayaking (14)', 'Robotics (16)'], vals: { abc: 3, none: '?' }, hi: ['none'], box: true, title: '4 Amanah: 40 pupils', label: 'Three circles in a rectangle of 40 pupils: cooking 17, kayaking 14, robotics 16; centre 3; none unknown' }),
+      solution: ['Centre (all three): 5', 'Exactly two places: Phú Quốc and Đà Lạt 8 − 5 = 3, Đà Lạt and Zoo <i>q</i> = 7 − 5 = 2, Phú Quốc and Zoo 11 − 5 = 6',
+        'Phú Quốc only: <i>p</i> = 27 − 3 − 6 − 5 = 13', 'Zoo only: <i>r</i> = 22 − 2 − 6 − 5 = 9',
+        venn({ n: 3, names: ['Phú Quốc (27)', 'Đà Lạt (18)', 'Zoo (22)'], vals: { a: 13, b: 8, c: 9, ab: 3, bc: 2, ac: 6, abc: 5 }, hi: ['a', 'bc', 'c'], label: 'Filled diagram: Phú Quốc only 13, Đà Lạt only 8, Zoo only 9, pairs 3, 2 and 6, centre 5' }),
+        'Check: Đà Lạt only = 18 − 3 − 2 − 5 = 8, and the Phú Quốc circle is 13 + 3 + 6 + 5 = 27 ✓', '<i>p</i> = <b>13</b>, <i>q</i> = <b>2</b>, <i>r</i> = <b>9</b>'] },
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Mr Tuấn asked the <b>40</b> pupils of 4C which school holiday workshops they joined at their cultural house (nhà văn hóa). <b>17</b> joined cooking, <b>14</b> joined kayaking and <b>16</b> joined robotics. <b>6</b> joined cooking and kayaking, <b>5</b> joined kayaking and robotics, <b>7</b> joined cooking and robotics, and <b>3</b> joined all three. How many pupils joined <b>none</b> of the workshops? <small>(Numbers for two groups include anyone in all three.)</small>',
+      art: venn({ n: 3, names: ['Cooking (17)', 'Kayaking (14)', 'Robotics (16)'], vals: { abc: 3, none: '?' }, hi: ['none'], box: true, title: '4C: 40 pupils', label: 'Three circles in a rectangle of 40 pupils: cooking 17, kayaking 14, robotics 16; centre 3; none unknown' }),
       template: '{0} pupils joined none.', blanks: [{ answer: 8 }],
       hint: 'First find how many pupils joined <b>at least one</b> workshop. Then think about the rectangle: it holds all 40 pupils.',
       solution: ['At least one workshop: 17 + 14 + 16 − (6 + 5 + 7) + 3 = 47 − 18 + 3 = 32',
         'Check by filling from the middle: pairs only are 3, 2 and 4. Cooking only = 17 − 3 − 4 − 3 = 7, kayaking only = 14 − 3 − 2 − 3 = 6, robotics only = 16 − 4 − 2 − 3 = 7. 7 + 6 + 7 + 3 + 2 + 4 + 3 = 32 ✓',
-        venn({ n: 3, names: ['Cooking (17)', 'Kayaking (14)', 'Robotics (16)'], vals: { a: 7, b: 6, c: 7, ab: 3, bc: 2, ac: 4, abc: 3, none: 8 }, hi: ['none'], box: true, title: '4 Amanah: 40 pupils', label: 'Filled diagram: cooking only 7, kayaking only 6, robotics only 7, pairs 3, 2 and 4, centre 3, none 8' }),
+        venn({ n: 3, names: ['Cooking (17)', 'Kayaking (14)', 'Robotics (16)'], vals: { a: 7, b: 6, c: 7, ab: 3, bc: 2, ac: 4, abc: 3, none: 8 }, hi: ['none'], box: true, title: '4C: 40 pupils', label: 'Filled diagram: cooking only 7, kayaking only 6, robotics only 7, pairs 3, 2 and 4, centre 3, none 8' }),
         'None of the workshops: 40 − 32 = <b>8</b> pupils.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'At the school carnival, the lucky draw tickets are numbered from <b>1 to 100</b>. A ticket wins a prize if its number can be divided exactly by <b>2</b>, by <b>3</b> or by <b>5</b> (or by more than one of them). How many tickets win a prize?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'At the school fair on Children\'s Day, the lucky draw tickets are numbered from <b>1 to 100</b>. A ticket wins a prize if its number can be divided exactly by <b>2</b>, by <b>3</b> or by <b>5</b> (or by more than one of them). How many tickets win a prize?',
       art: ticketsArt(),
       template: '{0} tickets', blanks: [{ answer: 74 }],
       hint: 'Count the multiples of 2, of 3 and of 5 up to 100. A number in two groups is a multiple of both, for example 2 and 3 means a multiple of 6. A number in all three groups is a multiple of 30.',
@@ -311,16 +311,16 @@ const t25 = {
         'Winning tickets: 50 + 33 + 20 − (16 + 6 + 10) + 3 = 103 − 32 + 3 = 74',
         venn({ n: 3, names: ['÷ 2 (50)', '÷ 3 (33)', '÷ 5 (20)'], vals: { a: 27, b: 14, c: 7, ab: 13, bc: 3, ac: 7, abc: 3, none: 26 }, box: true, title: 'Tickets 1 to 100', label: 'Venn diagram of tickets: divisible by 2 only 27, by 3 only 14, by 5 only 7, by 2 and 3 only 13, by 3 and 5 only 3, by 2 and 5 only 7, all three 3, none 26' }),
         '<b>74</b> tickets win a prize. (The other 26, such as 1, 7 and 49, do not.)'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'On Malaysia Day, Ms Chua\'s class, 4 Muhibbah, has <b>38</b> pupils. Every pupil can say "thank you" in at least one of Malay ("terima kasih"), Mandarin ("xie xie") and Tamil ("nandri"). <b>26</b> can say it in Malay, <b>24</b> in Mandarin and <b>15</b> in Tamil. <b>14</b> can say it in Malay and Mandarin, <b>7</b> in Mandarin and Tamil, and <b>9</b> in Malay and Tamil. How many pupils can say "thank you" in <b>all three</b> languages? <small>(Numbers for two groups include anyone in all three.)</small>',
-      art: venn({ n: 3, names: ['Malay (26)', 'Mandarin (24)', 'Tamil (15)'], vals: { abc: '?' }, hi: ['abc'], label: 'Three circles: Malay 26, Mandarin 24, Tamil 15; the centre is unknown' }),
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Ms Hạnh\'s class, 4D, has <b>38</b> pupils. At recess (giờ ra chơi), every pupil can play at least one of three folk games: đá cầu (shuttlecock kicking), skipping (nhảy dây) and ô ăn quan (a stone-and-squares board game). <b>26</b> can play đá cầu, <b>24</b> can skip and <b>15</b> can play ô ăn quan. <b>14</b> can play đá cầu and skip, <b>7</b> can skip and play ô ăn quan, and <b>9</b> can play đá cầu and ô ăn quan. How many pupils can play <b>all three</b> games? <small>(Numbers for two groups include anyone in all three.)</small>',
+      art: venn({ n: 3, names: ['Đá cầu (26)', 'Skipping (24)', 'Ô ăn quan (15)'], vals: { abc: '?' }, hi: ['abc'], label: 'Three circles: Đá cầu 26, Skipping 24, Ô ăn quan 15; the centre is unknown' }),
       template: '{0} pupils', blanks: [{ answer: 3 }],
       hint: 'Use Total = A + B + C − (AB + BC + CA) + ABC. You know the total is 38. Which number is missing?',
       solution: ['Every pupil is in at least one circle, so the total is 38.', 'A + B + C − (AB + BC + CA) = 26 + 24 + 15 − (14 + 7 + 9) = 65 − 30 = 35',
         'The formula says 35 + (all three) = 38, so all three = 38 − 35 = 3.',
-        'Check by filling from the middle with 3 in the centre: pairs only are 11, 4 and 6. Malay only = 26 − 11 − 6 − 3 = 6, Mandarin only = 24 − 11 − 4 − 3 = 6, Tamil only = 15 − 6 − 4 − 3 = 2. 6 + 6 + 2 + 11 + 4 + 6 + 3 = 38 ✓',
-        venn({ n: 3, names: ['Malay (26)', 'Mandarin (24)', 'Tamil (15)'], vals: { a: 6, b: 6, c: 2, ab: 11, bc: 4, ac: 6, abc: 3 }, hi: ['abc'], label: 'Filled diagram: Malay only 6, Mandarin only 6, Tamil only 2, pairs 11, 4 and 6, centre 3' }),
-        '<b>3</b> pupils can say it in all three languages.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'For Deepavali, Priya pins three square greeting cards, A, B and C, on the class noticeboard so that they overlap, as shown. The grid lines are 1 cm apart. What area of the noticeboard do the three cards cover altogether?',
+        'Check by filling from the middle with 3 in the centre: pairs only are 11, 4 and 6. Đá cầu only = 26 − 11 − 6 − 3 = 6, Skipping only = 24 − 11 − 4 − 3 = 6, Ô ăn quan only = 15 − 6 − 4 − 3 = 2. 6 + 6 + 2 + 11 + 4 + 6 + 3 = 38 ✓',
+        venn({ n: 3, names: ['Đá cầu (26)', 'Skipping (24)', 'Ô ăn quan (15)'], vals: { a: 6, b: 6, c: 2, ab: 11, bc: 4, ac: 6, abc: 3 }, hi: ['abc'], label: 'Filled diagram: Đá cầu only 6, Skipping only 6, Ô ăn quan only 2, pairs 11, 4 and 6, centre 3' }),
+        '<b>3</b> pupils can play all three games.'] },
+    { id: 'h', level: 3, type: 'blanks', prompt: 'For Vietnamese Teachers\' Day, Vy pins three square greeting cards, A, B and C, on the class noticeboard so that they overlap, as shown. The grid lines are 1 cm apart. What area of the noticeboard do the three cards cover altogether?',
       art: cardsArt(),
       template: '{0} cm²', blanks: [{ answer: 156 }],
       hint: 'Add the areas of the three cards. Then find the four overlap rectangles on the grid: A and B, B and C, A and C, and the small part under all three cards.',
@@ -329,7 +329,7 @@ const t25 = {
         'Under all three cards: 4 cm × 2 cm = 8 cm².',
         'Just like counting people: 200 − (24 + 16 + 12) + 8 = 200 − 52 + 8 = 156',
         'The cards cover <b>156 cm²</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Uncle Ahmad runs a teh tarik stall at a hawker centre in Kota Bharu. Each regular customer has a stamp card, and Uncle Ahmad stamps a card at most once a day. On Monday he stamped <b>18</b> cards, on Tuesday <b>14</b> cards and on Wednesday <b>11</b> cards. Altogether, <b>24</b> different regulars got at least one stamp. What is the <b>greatest</b> possible number of regulars who came on <b>all three</b> days?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Auntie Hằng runs a bánh mì stall in an old street of Hội An. Each regular customer has a stamp card, and Auntie Hằng stamps a card at most once a day. On Monday she stamped <b>18</b> cards, on Tuesday <b>14</b> cards and on Wednesday <b>11</b> cards. Altogether, <b>24</b> different regulars got at least one stamp. What is the <b>greatest</b> possible number of regulars who came on <b>all three</b> days?',
       art: stampArt(),
       template: 'At most {0} regulars', blanks: [{ answer: 9 }],
       hint: 'Use supposition: suppose each of the 24 regulars got only <b>one</b> stamp. How many of the stamps are left over? How many extra stamps does a regular who came on all three days use?',
@@ -339,7 +339,7 @@ const t25 = {
         venn({ n: 3, names: ['Monday (18)', 'Tuesday (14)', 'Wednesday (11)'], vals: { a: 8, b: 4, c: 2, ab: 1, bc: 0, ac: 0, abc: 9 }, hi: ['abc'], label: 'One possible diagram: all three days 9, Monday and Tuesday only 1, Monday only 8, Tuesday only 4, Wednesday only 2' }),
         'The greatest possible number is <b>9</b>.'] },
   ],
-  adult: '<b>Syllabus fit:</b> Venn diagrams and the inclusion–exclusion principle are <b>not</b> in primary KSSR Mathematics. Sets and Venn diagrams are taught in Form 1 (KSSM), so this topic is <b>enrichment (KBAT)</b>, beyond the KSSR Year 4 content (Year 5 to 6 challenge and olympiad style). It does build on KSSR Year 4 skills: whole-number addition and subtraction, multiples and division with remainders (question 6), area of squares and rectangles (question 8, Year 4 Space: perimeter and area), and the strategies "draw a diagram", "make a list" and <b>making a supposition</b> (membuat andaian, question 9). Questions 1 and 2 (two groups) are a good starting point for any Year 4 pupil. <b>Common mistakes:</b> adding the groups without taking away the overlaps; forgetting that a "two groups" number already <i>includes</i> the people in all three groups (so the "exactly two" part is the pair number minus the centre); forgetting to add the centre back after taking away the pairs; and forgetting the "none" group outside the circles. <b>Tip:</b> always fill a three-circle diagram from the middle outwards, then check that the seven parts inside each circle add up to that circle\'s total.',
+  adult: '<b>Syllabus fit:</b> Venn diagrams (sơ đồ Ven) and the inclusion–exclusion principle are <b>not</b> in the GDPT 2018 primary programme (Grades 1 to 5). Sets (tập hợp) are introduced in Grade 6 (lower secondary), and union and intersection of sets come in Grade 10, so this topic is <b>Enrichment</b>: a classic chapter of Vietnamese "Toán nâng cao" books for Grades 4 and 5 and of olympiad (Violympic) practice. It does build on Grade 4 skills: whole-number addition and subtraction, multiples and division with remainders (question 6), area of squares and rectangles (question 8; rectangle area is Grade 3 content) and the strategies "draw a diagram", "make a list" and the <b>supposition method</b> (phương pháp giả thiết tạm, question 9). Questions 1 and 2 (two groups) are a good starting point for any Grade 4 pupil. <b>Common mistakes:</b> adding the groups without taking away the overlaps; forgetting that a "two groups" number already <i>includes</i> the people in all three groups (so the "exactly two" part is the pair number minus the centre); forgetting to add the centre back after taking away the pairs; and forgetting the "none" group outside the circles. <b>Tip:</b> always fill a three-circle diagram from the middle outwards, then check that the seven parts inside each circle add up to that circle\'s total.',
 };
 
 export default { t25 };

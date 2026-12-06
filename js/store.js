@@ -1,5 +1,5 @@
 // Progress kept on this device (localStorage, falls back to memory).
-const KEY = 'sgctmath:v1';
+const KEY = 'vnctmath:v1'; // own key: the SG, MY and VN sites share the computingsg.github.io origin
 let mem = {};
 function load() {
   try { const s = localStorage.getItem(KEY); return s ? JSON.parse(s) : {}; } catch { return mem; }

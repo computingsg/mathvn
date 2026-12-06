@@ -1,0 +1,8 @@
+# Grade 5 · Unit 3 (Seeing Shapes): fit with GDPT 2018
+
+| topic id | English title | GDPT 2018 grade and content (or "Enrichment") | fit | note |
+|---|---|---|---|---|
+| p5t09 | Cut and Fill to Find Area | Grade 3 (area of rectangles and squares) and Grade 5 (area of triangles and trapeziums), Geometry and measurement; composite shapes | Partly | Questions a–c, f–h are core-style composite areas. Moving pieces (parallelogram, a), the kite area from diagonals (e: rhombus/kite area is not in the 2018 programme), the "corner rectangle" fact (explore, d) and the two-squares puzzle (i) are enrichment ("Toán nâng cao 5"). |
+| p5t10 | Same Area, New Shape | Grade 5: area of a triangle and trapezium; Grade 4: parallel lines. Sliding a vertex along a parallel is Enrichment | Partly | b, c, e are core. Equal-area reasoning (a, d, f–i: base ratios, "butterfly wings" of a trapezium) is classic Vietnamese olympiad geometry, formally lower secondary. Deepavali bunting changed to Mid-Autumn Festival. |
+| p5t11 | Surface Area Shortcuts | Grade 5: surface area (diện tích xung quanh, toàn phần) and volume of cubes and cuboids | Partly | a, b, d core Grade 5. Three-views shortcut, notches, pits, drilled holes and the hollow 3 × 3 × 3 cube (c, e–i) are enrichment. (In Malaysia this was all enrichment; in Vietnam surface area itself is Grade 5 core.) |
+| p5L1 | Maths in Life: Packing with the Least Material | Grade 5: surface area of cuboids and cubes; comparing arrangements is Enrichment | Partly | a, c core computation; choosing the best stacking (d–g) is enrichment/real-life problem solving. Contexts: mooncake boxes, bánh pía from Sóc Trăng, parcel to Đà Nẵng. |

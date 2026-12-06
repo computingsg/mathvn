@@ -121,7 +121,7 @@ chk('t16 e', sorted({t for s in R for c in R for t in R if 2 * s + 2 * c == 38 a
 chk('t16 f', [(s, h) for s in R for h in R if s + h == 11 and s - h == 3], [(7, 4)])
 chk('t16 g', [s for s in R for c in R if 2 * s + 2 * c == 38 and s + 4 * c == 58], [6])
 chk('t16 h', [(t, c, h) for t in R for c in R for h in range(1, 40) if 3 * t == 18 and t * c == 30 and c == h], [(6, 5, 5)])
-chk('t16 i', 3 * (6 * 3 // 2), 27)
+chk('t16 i', 3 * (6 * 30 // 2), 270)  # thousand đồng
 # ---- L3, L4
 chk('L3', [23 * 7, 20 * 7, 18 * 7, 26 * 7, 175 // 7, (24 - 17) * 7, (40 + 10) // 2, (42 + 10) // 2 * 7, 540 // 9, 133 - 12 * 7],
     [161, 140, 126, 182, 25, 49, 25, 182, 60, 49])

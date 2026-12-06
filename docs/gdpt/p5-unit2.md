@@ -1,0 +1,12 @@
+# P5 Unit 2 · Calculation Power (Lớp 5)
+
+| topic id | English title | GDPT 2018 grade and content (or "Enrichment") | fit | note |
+|---|---|---|---|---|
+| p5t02 | Factors and Multiples | Grade 6 (lower secondary): factors and multiples (ước và bội); builds on Grade 2–4 times tables and division | Beyond primary | A head start for Grade 6. Questions f, h, i (counting factors from a product, square numbers having an odd number of factors) are enrichment. |
+| p5t03 | Common Factors and Common Multiples | Grade 6: common factors and multiples, HCF (ƯCLN) and LCM (BCNN) | Beyond primary | Grade 6 textbooks use prime factorisation; the ladder (short division) is a shortcut. Three numbers at once and HCF × LCM = product are enrichment. |
+| p5t04 | Prime and Composite Numbers | Grade 6: prime numbers and composite numbers (số nguyên tố, hợp số) | Beyond primary | Sieve and parity puzzles (d, f, h, i) are olympiad-style enrichment (Violympic, "Toán nâng cao"). |
+| p5t05 | Breaking Numbers into Prime Factors | Grade 6: prime factorisation and powers (lũy thừa) | Beyond primary | Counting factors with "add 1 to each power and multiply", trailing zeros of 20! and the smallest number with 6 factors are enrichment. |
+| p5t06 | Divisibility Detective | Grade 6: tests for 2, 5, 3 and 9 (dấu hiệu chia hết); tests for 4, 8, 11 are Enrichment | Beyond primary | Tests for 4, 8 and 11 are not in the programme at all. The explore smudged-digit puzzle now uses a weight in grams (□679□ g, 72 bags, 511 g each) instead of money, because the digit puzzle would break if the amount were scaled. |
+| p5t07 | Decimal Shortcuts | Grade 5: decimals, four operations, × and ÷ by 10, 100, 1000, "tính bằng cách thuận tiện" | Core | Moving the decimal point between factors goes a little beyond the textbook. Explore and question f changed from money to kg / m (decimals kept); question b rescaled ×10,000 to đồng (73,000 and 27,000 đồng per kg, answer 460,000 đồng). |
+| p5t08 | Make-Your-Own Operations | Grades 3–5: expressions, order of operations, finding unknowns; defined operations are Enrichment | Enrichment | Defined operations are not in the programme; they prepare for algebra with letters (Grades 6–7). Common in olympiad practice. |
+| p5S1 | Maths Story: Climbing the Block Stairs | Primary number patterns (dãy số theo quy luật); recursive counting is Enrichment | Enrichment | Fibonacci numbers and recursion are not in the programme; a classic enrichment story. |

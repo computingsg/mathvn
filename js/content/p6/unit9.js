@@ -1,4 +1,4 @@
-// P6 Unit 9 · Challenge Zone — original mixed problems, Malaysian context.
+// P6 Unit 9 · Challenge Zone — original mixed problems, Vietnamese context.
 import { svg, T, INK } from './draw.js';
 
 // a 1 × n path of tiles; pattern: list of tile lengths, colours by index
@@ -17,12 +17,12 @@ function tilePath(pattern, { s = 34, label = '', cols = { 1: '#ffffff', 2: '#4aa
 const cz = {
   id: 'p6CZ',
   title: 'Mixed Challenge Problems',
-  intro: 'You have a full Year 6 toolbox now: clever calculation, numbers below zero, circles and solids, counting arrangements, work and clock problems, letters for unknowns, equations and extremes. These problems don\'t tell you which tool to use. Choose wisely!',
+  intro: 'You have a full Grade 6 toolbox now: clever calculation, numbers below zero, circles and solids, counting arrangements, work and clock problems, letters for unknowns, equations and extremes. These problems don\'t tell you which tool to use. Choose wisely!',
   skills: ['Choosing a strategy', 'Build up from small cases', 'Checking'],
   explore: {
-    img: { src: 'img/p6/cz-explore.webp', alt: 'Two workers lay a long, narrow path of small white tiles and longer red and blue tiles at the ground floor of a block of flats while two pupils point at the pattern.' },
+    img: { src: 'img/p6/cz-explore.webp', alt: 'Two workers lay a long, narrow path of small white tiles and longer red and blue tiles at the foot of an apartment block while two pupils point at the pattern.' },
     title: 'Build Up from Small Cases',
-    setup: 'The town council in Seremban is tiling a path <b>5 squares long</b> beside the playground at a block of flats. It has <b>white</b> 1 × 1 tiles, and 1 × 2 tiles in <b>two colours</b>: blue and red. In how many different ways can the path be tiled?',
+    setup: 'The managers of an apartment block in Hải Phòng are tiling a path <b>5 squares long</b> beside the playground. It has <b>white</b> 1 × 1 tiles, and 1 × 2 tiles in <b>two colours</b>: blue and red. In how many different ways can the path be tiled?',
     art: () => tilePath([1, 2, { n: 2, c: '#ff6b5b' }], { label: 'One way to tile a path 5 squares long: a white 1 by 1 tile, a blue 1 by 2 tile, then a red 1 by 2 tile' }),
     steps: [
       { who: 'leo', text: '<b>1. Understand.</b> Order matters, and so do colours: "blue then red" is different from "red then blue".' },
@@ -44,7 +44,7 @@ const cz = {
       template: '{0} ways', blanks: [{ answer: 181 }],
       hint: 'ways(n) = ways(n − 1) + 4 × ways(n − 2). Start: length 1 → 1 way, length 2 → 5 ways.',
       solution: ['Length 1: 1. Length 2: 1 + 4 = 5.', 'Length 3: 5 + 4 × 1 = 9. Length 4: 9 + 4 × 5 = 29.', 'Length 5: 29 + 4 × 9 = 65. Length 6: 65 + 4 × 29 = <b>181</b>'] },
-    { id: 'b', level: 2, type: 'blanks', prompt: 'Dayang picks some of the numbers <b>1 to 8</b> for a game. No two picked numbers may be <b>next to each other</b> (so she can\'t pick both 3 and 4). Picking none at all is allowed. How many different choices are there?',
+    { id: 'b', level: 2, type: 'blanks', prompt: 'Mỷ picks some of the numbers <b>1 to 8</b> for a game. No two picked numbers may be <b>next to each other</b> (so she can\'t pick both 3 and 4). Picking none at all is allowed. How many different choices are there?',
       template: '{0} choices', blanks: [{ answer: 55 }],
       hint: 'Look at the number 8: either it is not picked (then choose from 1–7), or it is picked (then 7 is not, so choose from 1–6).',
       solution: ['Let c(n) = choices from 1 to n. c(n) = c(n − 1) + c(n − 2).', 'c(1) = 2 (none, or {1}); c(2) = 3.', 'c(3) = 5, c(4) = 8, c(5) = 13, c(6) = 21, c(7) = 34, c(8) = <b>55</b>'] },
@@ -61,7 +61,7 @@ const cz = {
       template: '{0} m', blanks: [{ answer: 36 }],
       hint: 'Half the circumference, plus the straight edge.',
       solution: ['Curved edge: ½ × [[f:22/7]] × 14 = 22 m', 'Fence: 22 + 14 = <b>36 m</b>'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: '<b>5</b> friends sit at a round table at a food court in Kota Kinabalu. Siti and Mei Ling refuse to sit <b>next to each other</b>. How many seating plans are there? (Turning the table doesn\'t make a new plan.)',
+    { id: 'f', level: 2, type: 'blanks', prompt: '<b>5</b> friends sit at a round table at a phở shop in Hà Nội. Hoa and Vy refuse to sit <b>next to each other</b>. How many seating plans are there? (Turning the table doesn\'t make a new plan.)',
       template: '{0} plans', blanks: [{ answer: 12 }],
       hint: 'All plans minus the plans where they sit together.',
       solution: ['All: fix one person, 4 × 3 × 2 × 1 = 24', 'Together: tie them, 4 "things" round the table: 3 × 2 × 1 = 6, × 2 for swapping = 12', 'Apart: 24 − 12 = <b>12</b>'] },
@@ -73,12 +73,12 @@ const cz = {
       template: '4 : {m:0,1,2}', blanks: [{ answer: 54, label: 'whole minutes' }, { answer: 6, label: 'numerator' }, { answer: 11, label: 'denominator' }],
       hint: 'At 4:00 the minute hand is 120° behind. It must catch up 120° and then get 180° ahead.',
       solution: ['Angle to gain: 120 + 180 = 300°', '300 × [[f:2/11]] = [[f:600/11]] = [[m:54 6/11]] minutes', 'Time: <b>4:[[m:54 6/11]]</b>'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'A shop raised the price of a bicycle by <b>25%</b>. In a sale it then gave <b>20% off</b> the new price, and a customer paid <b>RM360</b>. What was the price before the increase?',
-      template: 'RM{0}', blanks: [{ answer: 360 }],
+    { id: 'i', level: 3, type: 'blanks', prompt: 'A shop raised the price of a bicycle by <b>25%</b>. In a sale it then gave <b>20% off</b> the new price, and a customer paid <b>3,600,000 đồng</b>. What was the price before the increase?',
+      template: '{0} đồng', blanks: [{ answer: 3600000 }],
       hint: 'x × 1.25 × 0.8. What is 1.25 × 0.8?',
-      solution: ['x × 1.25 × 0.8 = x × 1 = x', 'So x = <b>RM360</b>. A 25% rise followed by a 20% cut brings the price exactly back!'] },
+      solution: ['x × 1.25 × 0.8 = x × 1 = x', 'So x = <b>3,600,000 đồng</b>. A 25% rise followed by a 20% cut brings the price exactly back!'] },
   ],
-  adult: '<b>KSSR link:</b> <b>Enrichment (KBAT)</b>: a mixed review of the whole Year 6 enrichment book, beyond the KSSR Year 6 content. Question i (percentage increase and discount) fits KSSR Year 6 percentages and money; KSSR Year 6 names the parts of a circle, but circumference (question e) is taught in Form 2, and recursion, round-table arrangements, work rates, clock-hand angles and the algebra in question d are not in primary KSSR. Questions a–c use <b>recursion</b> (building a count from smaller counts), a powerful competition idea that pupils met with staircases in Year 5; the others revisit Year 6 units (letting a part be unknown, circles, round tables, work, clock hands and percentages).<br><b>Common mistakes:</b> in tiling problems, forgetting that tiles of different colours make different patterns; starting the build-up with wrong small cases (check by listing!); in question i, assuming +25% and −20% leave a change.<br><b>Tip:</b> ask your child which tool they chose for each question and why. Explaining the choice is as valuable as the answer.',
+  adult: '<b>GDPT 2018 link:</b> <b>Enrichment</b>: a mixed review of the whole Grade 6 enrichment book, beyond the GDPT 2018 Grade 6 content. Question i (percentage increase and discount) fits Grade 5–6 percentages and money; the circumference of a circle (question e) is Grade 5 content in Vietnam; recursion, round-table arrangements, work rates, clock-hand angles and the algebra in question d (Grades 7–8) are not in the programme. Questions a–c use <b>recursion</b> (building a count from smaller counts), a powerful competition idea that pupils met with staircases in Grade 5; the others revisit Grade 6 units (letting a part be unknown, circles, round tables, work, clock hands and percentages).<br><b>Common mistakes:</b> in tiling problems, forgetting that tiles of different colours make different patterns; starting the build-up with wrong small cases (check by listing!); in question i, assuming +25% and −20% leave a change.<br><b>Tip:</b> ask your child which tool they chose for each question and why. Explaining the choice is as valuable as the answer.',
 };
 
 export default { p6CZ: cz };

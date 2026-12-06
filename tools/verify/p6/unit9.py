@@ -30,5 +30,5 @@ def angle(h, m):
     return min(a, 360 - a)
 ms = [Fr(k, 11) for k in range(0, 660) if angle(4, Fr(k, 11)) == 180]
 chk('h', ms, [Fr(600, 11)])
-chk('i', [x for x in range(1, 2000) if x * Fr(125, 100) * Fr(80, 100) == 360], [360])
+chk('i', [x for x in range(1000, 20000000, 1000) if x * Fr(125, 100) * Fr(80, 100) == 3600000], [3600000])  # đồng
 print('ALL OK' if ok else 'PROBLEMS')

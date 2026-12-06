@@ -14,7 +14,7 @@ chk('a', 1/(F(1,10)+F(1,15)), 6); chk('b', 6 / F(3,5), 10); chk('c', 1/(F(1,8)-F
 chk('d', 1/(F(1,10)+F(1,15)+F(1,30)), 5)
 chk('e', 5 + (1 - 5*F(1,20)) / (F(1,20)+F(1,30)), 14)
 chk('f', 1/(F(1,6)-F(1,10)), 15)
-# g: 10(j+p)=1 and Jun Jie works 5 days, Priya 20 days -> 5j+20p=1
+# g: 10(j+p)=1 and Khang works 5 days, H'Linh 20 days -> 5j+20p=1
 g = [p for p in range(1, 200) if (lambda pr: (F(1,10)-pr)*5 + 20*pr == 1)(F(1,p))]; chk('g', g, [30])
 chk('h', 40 - (1 - 40*F(1,50)) * 75, 25)
 chk('i', sim(lambda t: F(1,12) if int(t) % 2 == 0 else F(1,18), step=F(1,2)), F(29,2))

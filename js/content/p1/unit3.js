@@ -1,4 +1,4 @@
-// P1 Unit 3 · Symbol Sense — original content, Malaysian context.
+// P1 Unit 3 · Symbol Sense — original content, Vietnamese context.
 // Topics: choosing + or − (and comparing with >, <, =); filling in numbers to make > and < true.
 import { svg, T, INK, numberLine } from './draw.js';
 
@@ -28,10 +28,10 @@ const t07 = {
   title: 'Using + and − Signs',
   intro: '<b>+</b> means put together, so the answer gets <b>bigger</b>. <b>−</b> means take away, so the answer gets <b>smaller</b>. <b>&gt;</b> means "is greater than", <b>&lt;</b> means "is less than" and <b>=</b> means "is the same as". To choose a sign, ask: did the number go <b>up</b> or <b>down</b>?',
   skills: ['Up means +, down means −', 'Work out both sides first', 'Try and check'],
-  img: { src: 'img/p1/t07-banner.webp', alt: 'A teacher holds up a plus card and a minus card while Year 1 pupils raise their hands.' },
+  img: { src: 'img/p1/t07-banner.webp', alt: 'A teacher holds up a plus card and a minus card while Grade 1 pupils raise their hands.' },
   explore: {
-    setup: 'In class, Cikgu Tan holds up two missing-sign cards: <b>4 ○ 5 = 9</b> and <b>7 ○ 2 = 5</b>. Then she writes <b>7 + 5 ○ 11</b>. Which signs go in the circles?',
-    img: { src: 'img/p1/t07-explore.webp', alt: 'A smiling teacher holds up a card in front of a whiteboard. Arjun and Dayang raise their hands at their desk.' },
+    setup: 'In class, Ms Hạnh holds up two missing-sign cards: <b>4 ○ 5 = 9</b> and <b>7 ○ 2 = 5</b>. Then she writes <b>7 + 5 ○ 11</b>. Which signs go in the circles?',
+    img: { src: 'img/p1/t07-explore.webp', alt: 'A smiling teacher holds up a card in front of a whiteboard. Y Đăm and Mỷ raise their hands at their desk.' },
     art: () => cards([4, '○', 5, '=', 9]) + cards([7, '○', 2, '=', 5]),
     steps: [
       { who: 'arjun', mood: 'think', text: '4 and 5 make 9. The answer is bigger than both numbers…' },
@@ -73,7 +73,7 @@ const t07 = {
     { id: 'i', level: 3, type: 'blanks', prompt: 'What is the <b>biggest</b> number that makes this true?', template: '9 + {0} &lt; 15',
       blanks: [{ answer: 5 }], hint: '9 + 6 = 15, which is not less than 15.', solution: ['9 + 6 = 15 is too big.', '9 + 5 = 14 &lt; 15, so the biggest is <b>5</b>.'] },
   ],
-  adult: '<b>KSSR link:</b> Within KSSR Mathematics Year 1 (Whole Numbers up to 100: comparing numbers; Basic Operations: addition and subtraction within 100). The symbols &gt; and &lt; are used informally in Year 1 and become routine later; multi-sign puzzles (d, e, g, h) are KBAT.<br><b>Common mistakes:</b> comparing only the first numbers instead of working out each side; choosing a sign from the first two numbers without checking the whole sentence.<br><b>Tip:</b> make sign cards (+, −, &gt;, &lt;, =) and let your child slot them into number sentences built from playing cards.',
+  adult: '<b>GDPT 2018 link:</b> Within the GDPT 2018 Grade 1 programme (comparing numbers with &gt;, &lt; and =; adding and subtracting within 100 without regrouping). Sums that cross ten (7 + 5, 15 − 6) are formally Grade 2. Multi-sign puzzles (d, e, g, h) are Enrichment.<br><b>Common mistakes:</b> comparing only the first numbers instead of working out each side; choosing a sign from the first two numbers without checking the whole sentence.<br><b>Tip:</b> make sign cards (+, −, &gt;, &lt;, =) and let your child slot them into number sentences built from playing cards.',
 };
 
 // ---------- t08 · Filling in with > and < ----------
@@ -84,7 +84,7 @@ const t08 = {
   skills: ['Find the "equal" number first', 'Then go smaller or bigger', 'Count the numbers that work'],
   img: { src: 'img/p1/t08-banner.webp', alt: 'Four pupils in the school canteen laugh over picture cards of fruit and animals.' },
   explore: {
-    setup: 'Wei Ming plays a card game. He needs <b>3 + □ &lt; 8</b>. Which cards from <b>1</b> to <b>9</b> can he put in the box? What is the <b>biggest</b> card he can use?',
+    setup: 'Minh plays a card game. He needs <b>3 + □ &lt; 8</b>. Which cards from <b>1</b> to <b>9</b> can he put in the box? What is the <b>biggest</b> card he can use?',
     art: () => numberLine(0, 10, { points: [1, 2, 3, 4].map(v => ({ v, color: '#3dbb6b' })).concat([{ v: 5, color: '#ff6b5b', label: '= 8' }]), label: 'Number line from 0 to 10: 1, 2, 3 and 4 marked green, 5 marked red because 3 + 5 = 8' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I\'ll just try cards one by one…' },
@@ -118,7 +118,7 @@ const t08 = {
     { id: 'h', level: 3, type: 'blanks', prompt: 'The <b>same</b> number goes in both boxes: <b>15 − □ &gt; 6 + □</b>. What is the <b>biggest</b> number that works?', template: '{0}',
       blanks: [{ answer: 4 }], hint: 'Try 4: 15 − 4 and 6 + 4. Then try 5.', solution: ['4: 11 &gt; 10 ✓. 5: 10 &gt; 11 ✗.', 'The biggest is <b>4</b>.'] },
   ],
-  adult: '<b>KSSR link:</b> KSSR Mathematics Year 1 (comparing and ordering numbers within 100; addition and subtraction within 100). Finding all solutions to a simple inequality is Enrichment (KBAT): inequalities are formally Form 1.<br><b>Common mistakes:</b> including the number that makes both sides equal; forgetting that a 2-digit number like □5 cannot start with 0.<br><b>Tip:</b> always say "find the equal one first, then step up or down".',
+  adult: '<b>GDPT 2018 link:</b> Grade 1 (comparing and ordering numbers within 100; adding and subtracting). Grade 1 textbooks have pupils fill a box to make a comparison true; finding all the numbers that work is Enrichment, and inequalities with letters come only in lower secondary.<br><b>Common mistakes:</b> including the number that makes both sides equal; forgetting that a 2-digit number like □5 cannot start with 0.<br><b>Tip:</b> always say "find the equal one first, then step up or down".',
 };
 
 export default { p1t07: t07, p1t08: t08 };

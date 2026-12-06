@@ -1,4 +1,4 @@
-// P2 (Year 2) Unit 5 · Shape Sense — original content, Malaysian context.
+// P2 (Grade 2) Unit 5 · Shape Sense — original content, Vietnamese context.
 // Topics: perimeter and area on a grid; adding and taking away cubes; moving cubes;
 // Maths in Life: a big ring through a small hole (folding and cutting paper).
 import { svg, T, INK } from './draw.js';
@@ -67,14 +67,14 @@ const t09 = {
   skills: ['Count edges for perimeter', 'Count squares for area', 'Slide edges to make a rectangle'],
   img: { src: 'img/p2/t09-banner.webp', alt: 'Three pupils colour a garden plan drawn on a big sheet of squared paper, with flower beds, a path and a pond.' },
   explore: {
-    setup: 'Arjun and Wei Ming each make a plan for the community garden in their taman, on squared paper. Each square side is <b>1 m</b>. Arjun\'s is a 4 × 3 rectangle. Wei Ming\'s is a staircase that fits in the same 4 × 3 space. Whose garden needs the longer fence? Whose has more space for plants?',
-    img: { src: 'img/p2/t09-explore.webp', alt: 'Arjun shows Wei Ming the raised vegetable beds of a community garden beside blocks of flats in their taman, the kind of garden they are planning.' },
+    setup: 'Y Đăm and Minh each make a plan for the community garden of their apartment block (chung cư), on squared paper. Each square side is <b>1 m</b>. Y Đăm\'s is a 4 × 3 rectangle. Minh\'s is a staircase that fits in the same 4 × 3 space. Whose garden needs the longer fence? Whose has more space for plants?',
+    img: { src: 'img/p2/t09-explore.webp', alt: 'Y Đăm shows Minh the raised vegetable beds of a community garden beside the apartment blocks where they live, the kind of garden they are planning.' },
     art: () => gridShape([[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [2, 1], [3, 1], [0, 2], [1, 2], [2, 2], [3, 2]], 4, 3, { label: 'A 4 by 3 rectangle on squared paper' }) + gridShape([[0, 0], [0, 1], [1, 1], [0, 2], [1, 2], [2, 2], [3, 2]], 4, 3, { label: 'A staircase shape: 1 square in the top row, 2 in the middle row, 4 in the bottom row, all lined up on the left' }),
     steps: [
       { who: 'arjun', text: 'My rectangle has 4 + 3 + 4 + 3 = <b>14 m</b> of fence and 4 × 3 = <b>12</b> squares.' },
       { who: 'weiming', mood: 'think', text: 'My staircase has lots of little steps. Surely it needs more fence?' },
       { who: 'leo', mood: 'teach', text: 'Here\'s a trick. <b>Slide</b> each little step edge out to the side of the 4 × 3 box. The steps fill the box\'s edges exactly. So the staircase also needs <b>14 m</b> of fence!' },
-      { who: 'chloe', text: 'But count the squares: 1 + 2 + 4 = <b>7</b>. Wei Ming has less space for plants.' },
+      { who: 'chloe', text: 'But count the squares: 1 + 2 + 4 = <b>7</b>. Minh has less space for plants.' },
       { who: 'leo', mood: 'happy', text: 'Same perimeter, different area. Perimeter and area measure <b>different</b> things.' },
     ],
   },
@@ -109,13 +109,13 @@ const t09 = {
       art: gridShape([[0, 0], [1, 0], [3, 0], [4, 0], [0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [0, 2], [1, 2], [2, 2], [3, 2], [4, 2]], 5, 3, { label: 'A 5 by 3 rectangle with one square missing from the middle of the top edge' }),
       template: '{0} cm', blanks: [{ answer: 18 }], hint: 'The notch has edges you cannot slide away. It adds two extra sides.',
       solution: ['The rectangle alone: 5 + 3 + 5 + 3 = 16 cm.', 'Cutting the notch keeps the top length the same, but adds its two inner sides: 16 + 2 = <b>18 cm</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Dayang uses <b>12</b> matchsticks to make the edge of a rectangle on squared paper (one matchstick per square side). What is the <b>biggest</b> area she can make?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Mỷ uses <b>12</b> matchsticks to make the edge of a rectangle on squared paper (one matchstick per square side). What is the <b>biggest</b> area she can make?',
       template: '{0} squares', blanks: [{ answer: 9 }], hint: 'Length + width = 6. Try 1 × 5, 2 × 4 and 3 × 3.', solution: ['Length + width = 12 ÷ 2 = 6.', '1 × 5 = 5, 2 × 4 = 8, 3 × 3 = <b>9</b> squares.'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'Two 3 × 1 strips (each square side 1 cm) are joined to make a cross shape <b>+</b>, overlapping in the middle square. What is the perimeter of the cross?',
       art: gridShape([[1, 0], [0, 1], [1, 1], [2, 1], [1, 2]], 3, 3, { label: 'A plus-shaped cross of 5 squares' }),
       template: '{0} cm', blanks: [{ answer: 12 }], hint: 'Walk around the cross and count every square side on the edge.', solution: ['Each of the 4 arms shows 3 outside edges: 4 × 3 = <b>12 cm</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): perimeter and area are taught in KSSR Mathematics <b>Year 4</b> (Space: perimeter and area of squares and rectangles). This page is an early look using squared paper, building on Year 2 counting and 2D shapes.<br><b>Common mistakes:</b> counting squares instead of edges for the perimeter; thinking a bigger area always means a bigger perimeter.<br><b>Tip:</b> use a pencil to trace the edge while counting, and tick each square when counting area.',
+  adult: '<b>Syllabus link:</b> Enrichment: in the GDPT 2018 programme, perimeter (of triangles, quadrilaterals, rectangles and squares) and the area of rectangles and squares in cm² are taught in <b>Grade 3</b>. This page is an early look using squared paper, building on Grade 2 counting and shapes (quadrilaterals, broken lines).<br><b>Common mistakes:</b> counting squares instead of edges for the perimeter; thinking a bigger area always means a bigger perimeter.<br><b>Tip:</b> use a pencil to trace the edge while counting, and tick each square when counting area.',
 };
 
 // ---------- t10 · Adding and taking away cubes ----------
@@ -127,13 +127,13 @@ const t10 = {
   skills: ['Count cubes layer by layer', 'Find the target', 'Target − what you have'],
   img: { src: 'img/p2/t10-banner.webp', alt: 'Four children on a round rug build a castle of wooden blocks with towers and a ring-shaped wall.' },
   explore: {
-    setup: 'Dayang builds this stack of building blocks. No blocks are hidden behind. What is the <b>smallest</b> number of blocks she must add to make it into a big <b>cube</b>?',
-    img: { src: 'img/p2/t10-explore.webp', alt: 'At home, Dayang kneels on the floor stacking coloured cubes into a stepped pile, with a basket of spare cubes beside her.' },
+    setup: 'Mỷ builds this stack of building blocks. No blocks are hidden behind. What is the <b>smallest</b> number of blocks she must add to make it into a big <b>cube</b>?',
+    img: { src: 'img/p2/t10-explore.webp', alt: 'At home, Mỷ kneels on the floor stacking coloured cubes into a stepped pile, with a basket of spare cubes beside her.' },
     art: () => isoCubes(pyr, { label: 'A staircase stack of cubes on a 3 by 3 base: the back-left tower is 3 high, the towers next to it are 2 high, then 1 high, and the front-right corner is empty', maxw: 260 }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'The stack is 3 blocks tall and 3 wide each way. So the smallest cube it fits in is 3 × 3 × 3.' },
       { who: 'leo', mood: 'teach', text: 'A 3 × 3 × 3 cube has 3 layers of 3 × 3 = 9 blocks. That is 9 + 9 + 9 = <b>27</b> blocks.' },
-      { who: 'arjun', text: 'Now count Dayang\'s blocks tower by tower: 3 + 2 + 2 + 1 + 1 + 1 = <b>10</b>.' },
+      { who: 'arjun', text: 'Now count Mỷ\'s blocks tower by tower: 3 + 2 + 2 + 1 + 1 + 1 = <b>10</b>.' },
       { who: 'leo', mood: 'teach', text: 'Target − what we have: 27 − 10 = <b>17</b> blocks to add.' },
       { who: 'aisyah', mood: 'happy', text: 'Counting towers is easier than counting single blocks. Write the height on top of each tower!' },
     ],
@@ -151,7 +151,7 @@ const t10 = {
     { id: 'b', level: 1, type: 'blanks', prompt: 'How many cubes are in this wall?',
       art: isoCubes(wall([3, 2, 1, 2]), { label: 'A wall of cubes one cube deep, with towers 3, 2, 1 and 2 high', maxw: 240 }),
       template: '{0}', blanks: [{ answer: 8 }], hint: 'Add the heights of the towers.', solution: ['3 + 2 + 1 + 2 = <b>8</b> cubes.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Wei Ming has <b>5</b> cubes. How many more does he need to make a 2 × 2 × 2 cube?',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Minh has <b>5</b> cubes. How many more does he need to make a 2 × 2 × 2 cube?',
       template: '{0}', blanks: [{ answer: 3 }], hint: 'A 2 × 2 × 2 cube needs 8.', solution: ['8 − 5 = <b>3</b>.'] },
     { id: 'd', level: 2, type: 'blanks', prompt: 'No cubes are hidden. What is the smallest number of cubes to add to make a cube?',
       art: isoCubes(towers([[2, 2], [2, 1]]), { label: 'A 2 by 2 base with two towers 2 high at the back, a tower 2 high at the front left and a tower 1 high at the front right', maxw: 170 }),
@@ -159,7 +159,7 @@ const t10 = {
     { id: 'e', level: 2, type: 'blanks', prompt: 'How many cubes must be <b>taken away</b> from a 3 × 3 × 3 cube to leave this staircase? No cubes are hidden.',
       art: isoCubes(towers([[3, 3, 3], [2, 2, 2], [1, 1, 1]]), { label: 'A staircase on a 3 by 3 base: the back row of towers is 3 high, the middle row 2 high and the front row 1 high', maxw: 260 }),
       template: '{0}', blanks: [{ answer: 9 }], hint: 'Count the staircase: 3 rows of towers.', solution: ['Staircase: 3 × 3 + 3 × 2 + 3 × 1 = 9 + 6 + 3 = 18 cubes.', '27 − 18 = <b>9</b> taken away.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Aisyah wants to turn this wall into a <b>4 × 1 × 3</b> wall (4 long, 1 deep, 3 high). How many cubes must she add?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Mai wants to turn this wall into a <b>4 × 1 × 3</b> wall (4 long, 1 deep, 3 high). How many cubes must she add?',
       art: isoCubes(wall([3, 1, 2, 1]), { label: 'A wall of cubes one cube deep, with towers 3, 1, 2 and 1 high', maxw: 240 }),
       template: '{0}', blanks: [{ answer: 5 }], hint: 'The full wall needs 4 × 3 = 12 cubes.', solution: ['She has 3 + 1 + 2 + 1 = 7 cubes.', '12 − 7 = <b>5</b>.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'No cubes are hidden. What is the smallest number of cubes to add to make a big cube?',
@@ -167,10 +167,10 @@ const t10 = {
       template: '{0}', blanks: [{ answer: 19 }], hint: 'The tall tower is 3 high, so the big cube must be 3 × 3 × 3.', solution: ['Cubes now: 3 + 1 + 1 + 1 + 1 + 1 = 8.', 'A 3 × 3 × 3 cube has 27. 27 − 8 = <b>19</b>.'] },
     { id: 'h', level: 3, type: 'blanks', prompt: 'A 3 × 3 × 3 cube is painted red on the outside. Then the corner cubes are taken away. How many small cubes are left?',
       template: '{0}', blanks: [{ answer: 19 }], hint: 'A cube has 8 corners.', solution: ['27 − 8 = <b>19</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Arjun has <b>20</b> cubes. He makes the biggest cube he can. How many cubes are left over?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Y Đăm has <b>20</b> cubes. He makes the biggest cube he can. How many cubes are left over?',
       template: '{0}', blanks: [{ answer: 12 }], hint: 'Cube sizes: 1, 8, 27… Which is the biggest that is not more than 20?', solution: ['27 is too many, so the biggest cube is 2 × 2 × 2 = 8.', '20 − 8 = <b>12</b> left over.'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): not in KSSR Year 2. It uses Year 2 3D shapes (cubes) and multiplication facts, and builds spatial sense for volume of cubes and cuboids (KSSR Year 4 and 5).<br><b>Common mistakes:</b> forgetting hidden cubes (this page always says when none are hidden); counting faces instead of cubes.<br><b>Tip:</b> build the stacks with real blocks or Lego and count tower by tower.',
+  adult: '<b>Syllabus link:</b> Enrichment: not in the GDPT 2018 Grade 2 programme. It uses cubes (recognised from Grade 1) and multiplication facts, and builds spatial sense for the volume of cubes and cuboids (<b>Grade 5</b>, cm³ and dm³).<br><b>Common mistakes:</b> forgetting hidden cubes (this page always says when none are hidden); counting faces instead of cubes.<br><b>Tip:</b> build the stacks with real blocks or Lego and count tower by tower.',
 };
 
 // ---------- t11 · Moving cubes ----------
@@ -181,7 +181,7 @@ const t11 = {
   skills: ['Count the cubes', 'Pick the target shape', 'Keep what fits'],
   img: { src: 'img/p2/t11-banner.webp', alt: 'Four pupils build towers with coloured toy bricks at a table while their teacher leans in to watch.' },
   explore: {
-    setup: 'Wei Ming has built this wall of 6 cubes. He wants a neat <b>rectangle</b> wall instead. What is the <b>smallest</b> number of cubes he must move?',
+    setup: 'Minh has built this wall of 6 cubes. He wants a neat <b>rectangle</b> wall instead. What is the <b>smallest</b> number of cubes he must move?',
     art: () => isoCubes(wall([2, 2, 1, 1]), { label: 'A wall of 6 cubes one deep: towers 2, 2, 1 and 1 high', maxw: 240 }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I have 2 + 2 + 1 + 1 = 6 cubes. A rectangle of 6 could be 6 × 1, or 3 × 2.' },
@@ -210,7 +210,7 @@ const t11 = {
     { id: 'd', level: 2, type: 'blanks', prompt: 'What is the smallest number of cubes to move to make a rectangle wall?',
       art: isoCubes(wall([3, 1, 1, 3]), { label: 'A wall: towers 3, 1, 1 and 3 high', maxw: 240 }),
       template: '{0}', blanks: [{ answer: 2 }], hint: '8 cubes could be 4 long and 2 high.', solution: ['8 cubes: try 4 long, 2 high.', 'The two end towers each have 1 extra; the middle towers each need 1.', 'Move <b>2</b> cubes.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Dayang has a tower <b>6</b> cubes tall. She wants a wall <b>3</b> long and <b>2</b> high, using the tower\'s bottom 2 cubes as the first column. How many cubes must she move?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Mỷ has a tower <b>6</b> cubes tall. She wants a wall <b>3</b> long and <b>2</b> high, using the tower\'s bottom 2 cubes as the first column. How many cubes must she move?',
       template: '{0}', blanks: [{ answer: 4 }], hint: 'The first column keeps 2 cubes.', solution: ['The first column of the new wall is the bottom 2 cubes of the tower.', 'The other 4 cubes must move to make the next two columns: <b>4</b> moves.'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'What is the smallest number of cubes to move to make a 3 long, 2 high wall?',
       art: isoCubes(wall([1, 3, 1, 1]), { label: 'A wall: towers 1, 3, 1 and 1 high', maxw: 240 }),
@@ -224,7 +224,7 @@ const t11 = {
       art: isoCubes(wall([1, 3, 3, 1, 2]), { label: 'A wall: towers 1, 3, 3, 1 and 2 high', maxw: 280 }),
       template: '{0}', blanks: [{ answer: 2 }], hint: '10 cubes, 2 high, means 5 long.', solution: ['10 cubes, 2 high: the wall is 5 long, the same length as now.', 'Towers 2 and 3 each have 1 extra; towers 1 and 4 each need 1. Move <b>2</b> cubes.'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): not in KSSR. It uses Year 2 3D shapes and builds spatial reasoning and the idea of "keep what is already right", which helps in many puzzles.<br><b>Common mistakes:</b> picking a target that does not match the shape well; counting cubes that are already in the right place as moves.<br><b>Tip:</b> sketch the target outline over the picture and shade the cubes outside it.',
+  adult: '<b>Syllabus link:</b> Enrichment: not in the GDPT 2018 programme. It uses cubes and cuboids (recognised from Grade 1) and builds spatial reasoning and the idea of "keep what is already right", which helps in many puzzles.<br><b>Common mistakes:</b> picking a target that does not match the shape well; counting cubes that are already in the right place as moves.<br><b>Tip:</b> sketch the target outline over the picture and shade the cubes outside it.',
 };
 
 // ---------- L2 · Maths in Life: a big ring through a small hole ----------
@@ -233,13 +233,12 @@ const L2 = {
   title: 'A Big Ring Through a Small Hole',
   intro: 'Can a ring that is <b>bigger</b> than a square hole pass through it, without tearing the paper? Yes! <b>Folding</b> paper changes the shape of a hole. Folding and cutting are great ways to think about shapes, lines of symmetry and counting.',
   skills: ['Folding changes shapes', 'Fold and cut', 'Count the layers'],
-  img: { src: 'img/p2/l2-banner.webp', alt: 'On the school stage at a talent show, Arjun holds up a sheet of paper with a dragon drawing while classmates in the audience clap and cheer.' },
+  img: { src: 'img/p2/l2-banner.webp', alt: 'On the school stage at a talent show, Y Đăm holds up a sheet of paper with a dragon drawing while classmates in the audience clap and cheer.' },
   explore: {
-    setup: 'At a school talent show, Arjun cuts a <b>square hole</b> in a sheet of paper. He holds up a metal ring that is <b>wider</b> than the hole. "I will pass this ring through the hole without tearing the paper!" How can he do it?',
-    img: { src: 'img/p2/l2-explore.webp', alt: 'On stage, Arjun holds up a metal ring in one hand and a sheet of paper with a small square hole in the other, while Aisyah in the audience looks puzzled.' },
+    setup: 'At a school talent show, Y Đăm cuts a <b>square hole</b> in a sheet of paper. He holds up a metal ring that is <b>wider</b> than the hole. "I will pass this ring through the hole without tearing the paper!" How can he do it?',
     steps: [
       { who: 'aisyah', mood: 'think', text: 'The ring is wider than every side of the hole. It can\'t possibly fit!' },
-      { who: 'leo', mood: 'teach', text: 'Watch the trick. Arjun folds the paper in half along a line through two corners of the square. The hole becomes a triangle on the fold.' },
+      { who: 'leo', mood: 'teach', text: 'Watch the trick. Y Đăm folds the paper in half along a line through two corners of the square. The hole becomes a triangle on the fold.' },
       { who: 'arjun', text: 'Then I fold it again and gently pull the paper. The edge of the hole stretches into an almost straight line!' },
       { who: 'leo', mood: 'teach', text: 'All the way around, the square hole has 4 sides. When the paper is pulled straight, the hole\'s edge becomes a long slit, up to 2 sides long. The ring slips through!' },
       { who: 'chloe', mood: 'happy', text: 'So it\'s not magic: the hole\'s <b>edge</b> is longer than the ring is wide. Folding lets us use all of that edge.' },
@@ -254,14 +253,14 @@ const L2 = {
   practice: [
     { id: 'a', level: 1, type: 'blanks', prompt: 'A square hole has sides of <b>3 cm</b>. How long is its edge all the way round?',
       template: '{0} cm', blanks: [{ answer: 12 }], hint: 'A square has 4 equal sides.', solution: ['4 × 3 cm = <b>12 cm</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Dayang folds a sheet of paper in half <b>2</b> times. How many layers thick is it?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Mỷ folds a sheet of paper in half <b>2</b> times. How many layers thick is it?',
       art: folds(2), template: '{0} layers', blanks: [{ answer: 4 }], hint: 'Each fold doubles the layers.', solution: ['1 → 2 → <b>4</b> layers.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Dayang punches <b>one</b> hole through the paper from question 2 and opens it out. How many holes are there?',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Mỷ punches <b>one</b> hole through the paper from question 2 and opens it out. How many holes are there?',
       template: '{0} holes', blanks: [{ answer: 4 }], hint: 'One punch goes through every layer.', solution: ['There are 4 layers, so <b>4</b> holes.'] },
-    { id: 'd', level: 2, type: 'mcq', prompt: 'Wei Ming folds a paper in half and cuts out a <b>half circle</b> along the fold. What shape is the hole when he opens it?',
+    { id: 'd', level: 2, type: 'mcq', prompt: 'Minh folds a paper in half and cuts out a <b>half circle</b> along the fold. What shape is the hole when he opens it?',
       options: ['A half circle', 'A whole circle', 'Two half circles', 'A square'], answer: 1,
       hint: 'The cut is on the fold, so the other half is the same.', solution: ['The two halves join along the fold, making a <b>whole circle</b>.'] },
-    { id: 'e', level: 2, type: 'mcq', prompt: 'Aisyah folds a paper in half and cuts a <b>triangle</b> along the fold, with one side of the triangle on the fold. What shape is the hole when she opens it?',
+    { id: 'e', level: 2, type: 'mcq', prompt: 'Mai folds a paper in half and cuts a <b>triangle</b> along the fold, with one side of the triangle on the fold. What shape is the hole when she opens it?',
       options: ['A triangle', 'A diamond shape (4 sides)', 'A circle', 'Two triangles'], answer: 1,
       hint: 'Picture the triangle and its mirror image joined along the fold.', solution: ['The triangle and its mirror image share the side that lies on the fold.', 'Together they make a shape with 4 sides: a <b>diamond</b>.'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'A paper is folded in half <b>3</b> times. Then <b>2</b> holes are punched through it. How many holes are there when it is opened?',
@@ -273,7 +272,7 @@ const L2 = {
     { id: 'i', level: 3, type: 'blanks', prompt: 'A paper is folded in half <b>2</b> times. One corner, where all the folds meet, is cut off with a straight cut. When opened, how many sides does the hole in the middle have?',
       template: '{0} sides', blanks: [{ answer: 4 }], hint: 'The corner where both folds meet is the centre of the paper.', solution: ['The cut corner is at the centre. Each of the 4 layers there gives one straight edge.', 'So the hole is a diamond with <b>4</b> sides.'] },
   ],
-  adult: '<b>Syllabus link:</b> Enrichment (KBAT): not a KSSR topic. It connects to Year 2 2D shapes and Year 3 lines of symmetry, and practises doubling.<br><b>Where the idea comes from:</b> "passing a large object through a small hole" is a classic paper puzzle; the key is that the hole\'s perimeter, not its width, limits what can pass.<br><b>Tip:</b> try every question with real paper, scissors and a hole punch.',
+  adult: '<b>Syllabus link:</b> Enrichment: not a GDPT 2018 topic. It connects to Grade 2 shapes and to Grade 3 perimeter, and practises doubling. Lines of symmetry are taught formally in <b>Grade 6</b> (lower secondary).<br><b>Where the idea comes from:</b> "passing a large object through a small hole" is a classic paper puzzle; the key is that the hole\'s perimeter, not its width, limits what can pass.<br><b>Tip:</b> try every question with real paper, scissors and a hole punch.',
 };
 
 export default { p2t09: t09, p2t10: t10, p2t11: t11, p2L2: L2 };

@@ -1,11 +1,11 @@
-<svg viewBox="-50 -50 100 100" xmlns="http://www.w3.org/2000/svg" ><circle r="48" fill="#ffe3e3"/><g transform="translate(0 3) scale(.86)"><path d="M0.0 -33.3 Q7.2 -39.1 13.7 -35.7 Q20.9 -34.3 22.5 -25.5 Q32.0 -25.5 34.6 -19.0 Q39.2 -13.6 34.5 -5.8 Q41.8 0.0 39.4 6.6 Q39.2 13.6 30.3 16.6 Q32.0 25.5 25.7 29.1 Q20.9 34.3 12.0 31.2 Q7.2 39.1 0.0 38.0 Q-7.2 39.1 -12.0 31.2 Q-20.9 34.3 -25.7 29.1 Q-32.0 25.5 -30.3 16.6 Q-39.2 13.6 -39.4 6.6 Q-41.8 0.0 -34.5 -5.8 Q-39.2 -13.6 -34.6 -19.0 Q-32.0 -25.5 -22.5 -25.5 Q-20.9 -34.3 -13.7 -35.7 Q-7.2 -39.1 -0.0 -33.3Z" fill="#e8801f" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="-23" cy="-24" r="9" fill="#f7a23a" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="23" cy="-24" r="9" fill="#f7a23a" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="-23" cy="-24" r="4.5" fill="#fff6e8"/><circle cx="23" cy="-24" r="4.5" fill="#fff6e8"/>
-    <ellipse cx="0" cy="2" rx="31" ry="29" fill="#f7a23a" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M0 -27 v9 M-10 -25 l3 7 M10 -25 l-3 7 M-31 -2 h9 M-30 6 h8 M31 -2 h-9 M30 6 h-8" fill="none" stroke="#2b1d14" stroke-width="3.2" stroke-linecap="round"/>
+<svg viewBox="-50 -50 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nghé the buffalo calf" ><circle r="48" fill="#ffe3e3"/><g transform="translate(0 3) scale(.86)"><path d="M-22 -22 q-30 -4 -34 -34 q14 14 32 14z M22 -22 q30 -4 34 -34 q-14 14 -32 14z" fill="#f4ead2" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-28 -12 q-24 -4 -26 8 q14 6 28 0z" fill="#8a96a3" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 -12 q24 -4 26 8 q-14 6 -28 0z" fill="#8a96a3" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-42 -4 q8 2 12 0 M42 -4 q-8 2 -12 0" fill="none" stroke="#ff9b9b" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="0" cy="2" rx="31" ry="29" fill="#8a96a3" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-10 -27 q4 -10 10 -4 q6 -6 10 4 q-10 -4 -20 0z" fill="#5d6773" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
     <path d="M-17 -2 q6 -7 12 0" fill="none" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 -2 q6 -7 12 0" fill="none" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <ellipse cx="0" cy="12" rx="17" ry="11" fill="#fff6e8"/>
-    <path d="M-6 4 h12 l-6 7z" fill="#7a2a2a" stroke="#7a2a2a" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M0 11 v3 M-8 14 q8 10 16 0z" fill="#e9696b" stroke="#23304a" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
+    <ellipse cx="0" cy="13" rx="20" ry="13" fill="#dfe4ea" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+    <ellipse cx="-7" cy="8" rx="2.6" ry="3.4" fill="#3a3f47"/><ellipse cx="7" cy="8" rx="2.6" ry="3.4" fill="#3a3f47"/>
+    <path d="M0 11 v3 M-8 14 q8 10 16 0z" fill="#e9696b" stroke="#23304a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/>
     <circle cx="-20" cy="9" r="5" fill="#ff9b9b" opacity=".6"/><circle cx="20" cy="9" r="5" fill="#ff9b9b" opacity=".6"/>
 </g></svg>

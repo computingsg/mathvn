@@ -7,7 +7,7 @@ def chk(name, got, want):
     print(f"{'OK ' if good else 'BAD'} {name}: computed {got}, stored {want}")
 chk('t03 explore', 8 * 5, 40)
 chk('t03 a', 6 * 4, 24); chk('t03 b', (9 * 7, 12 * 12), (63, 144)); chk('t03 d', 48 // 8, 6)
-chk('t03 e', 100 * 100, 10000); chk('t03 f', 6 * 2 * 15, 180); chk('t03 g', 5 * 5 - 8 * 3, 1)
+chk('t03 e', 100 * 100, 10000); chk('t03 f', 6 * 2 * 150000, 1800000); chk('t03 g', 5 * 5 - 8 * 3, 1)
 chk('t03 h', 100 * 30, 3000); chk('t03 i', (9 + 4) ** 2, 169)
 chk('t04 explore', 1000 - 650, 350)
 chk('t04 a', (3000, 5000 // 1000, 2040), (3000, 5, 2040))

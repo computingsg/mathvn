@@ -1,0 +1,7 @@
+# Grade 4 · Unit 4 (part 2): Logical Thinking — GDPT 2018 fit
+
+| topic id | English title | GDPT 2018 grade and content (or "Enrichment") | fit: Core / Partly / Enrichment / Beyond primary | note |
+|---|---|---|---|---|
+| t12 | Multiplication Digit Puzzles | Grade 4: multiplying by one- and two-digit numbers, estimating; the missing-digit and letter (cryptarithm) puzzles are Enrichment | Enrichment | Practises Grade 4 core skills, but the puzzle format is olympiad style (Toán nâng cao). Vietnamese textbooks write the second partial product shifted one place left without the trailing 0; this site shows the 0, and the question says so. |
+| t13 | Division Digit Puzzles | Grade 3: division with remainders; Grade 4: dividing by a two-digit number (Q8); Q9 uses the line-segment diagram (sơ đồ đoạn thẳng) | Enrichment | Core division skills inside enrichment-style puzzles. The site draws long division in the bracket layout (divisor on the left, quotient on top); Vietnamese pupils write the divisor to the right of the dividend with the quotient under it, so teachers may want to point out the difference. |
+| S1 | The Sports Day Relay Plan | Grade 5: comparing and ordering decimals (race times such as 15.6 s); counting arrangements (3 × 2 × 1) is upper secondary (quy tắc nhân) | Partly | Decimals are Grade 5 in Vietnam, so Grade 4 pupils may read 15.6 s as "15 seconds and 6 tenths". Systematic listing with a tree diagram is accessible at Grade 4 as enrichment. Strategy idea is the classic Tian Ji (Điền Kỵ) horse race. |

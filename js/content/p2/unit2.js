@@ -1,4 +1,4 @@
-// P2 Unit 2 · Sense of Size — original content, Malaysian context.
+// P2 Unit 2 · Sense of Size — original content, Vietnamese context.
 // Topics: units of length (cm, m); units of mass (g, kg) with balance puzzles.
 import { svg, T, INK } from './draw.js';
 
@@ -44,15 +44,15 @@ const t02 = {
   skills: ['Choose cm or m', '1 m = 100 cm', 'Check that it makes sense'],
   img: { src: 'img/p2/t02-banner.webp', alt: 'Children in a classroom measuring things: two measure a desk with a ruler and two boys stretch a tape measure up a doorway.' },
   explore: {
-    setup: 'Arjun writes in his diary: "My pencil is <b>15 m</b> long and my classroom door is <b>2 cm</b> tall." Dayang laughs. What has Arjun mixed up?',
-    img: { src: 'img/p2/t02-explore.webp', alt: 'Arjun writes carefully in his diary while Dayang, beside him, laughs.' },
+    setup: 'Y Đăm writes in his diary: "My pencil is <b>15 m</b> long and my classroom door is <b>2 cm</b> tall." Mỷ laughs. What has Y Đăm mixed up?',
+    img: { src: 'img/p2/t02-explore.webp', alt: 'Y Đăm writes carefully in his diary while Mỷ, beside him, laughs.' },
     art: () => ruler(15, 15, { name: 'pencil', label: 'A pencil lying along a ruler from 0 to 15 centimetres' }),
     steps: [
       { who: 'chloe', mood: 'happy', text: 'A pencil as long as 15 metres? That\'s longer than a bus!' },
       { who: 'leo', mood: 'teach', text: 'A pencil fits on a 15 cm ruler, so it is <b>15 cm</b> long. Centimetres are for short things.' },
       { who: 'arjun', mood: 'think', text: 'And the door is much taller than me. I\'m more than 1 m tall… so the door must be about <b>2 m</b>!' },
       { who: 'leo', mood: 'teach', text: 'Right. <b>1 m = 100 cm</b>, so 2 m = 200 cm. A door is about 200 cm tall, not 2 cm.' },
-      { who: 'aisyah', text: 'So Arjun just swapped the units. 15 <b>cm</b> pencil, 2 <b>m</b> door.' },
+      { who: 'aisyah', text: 'So Y Đăm just swapped the units. 15 <b>cm</b> pencil, 2 <b>m</b> door.' },
     ],
   },
   keys: [
@@ -64,7 +64,7 @@ const t02 = {
   practice: [
     { id: 'a', level: 1, type: 'mcq', prompt: 'Which length is about right for the <b>height of a school bus</b>?',
       options: ['3 cm', '30 cm', '3 m', '30 m'], answer: 2,
-      hint: 'A bus is taller than a grown-up, but not as tall as a block of flats.',
+      hint: 'A bus is taller than a grown-up, but not as tall as an apartment block.',
       solution: ['3 cm and 30 cm are far too short.', '30 m is as tall as a 10-storey block. A bus is about <b>3 m</b> tall.'] },
     { id: 'b', level: 1, type: 'blanks', prompt: 'Fill in the blanks.',
       template: '4 m = {0} cm &nbsp;&nbsp; 600 cm = {1} m', blanks: [{ answer: 400, label: '4 m in cm' }, { answer: 6, label: '600 cm in m' }],
@@ -73,13 +73,13 @@ const t02 = {
       pairs: [['1 m', '90 cm', '>'], ['300 cm', '3 m', '='], ['2 m', '250 cm', '<'], ['5 m 5 cm', '550 cm', '<']],
       hint: 'Change the metres into centimetres first.',
       solution: ['1 m = 100 cm &gt; 90 cm', '300 cm = 3 m', '2 m = 200 cm &lt; 250 cm', '5 m 5 cm = 505 cm &lt; 550 cm'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Aisyah is <b>1 m 28 cm</b> tall. How tall is she in centimetres?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Mai is <b>1 m 28 cm</b> tall. How tall is she in centimetres?',
       template: '{0} cm', blanks: [{ answer: 128 }],
       hint: '1 m = 100 cm. Add the 28 cm.', solution: ['1 m 28 cm = 100 cm + 28 cm = <b>128 cm</b>.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'A ribbon is <b>2 m</b> long. Dayang cuts it into <b>4</b> equal pieces. How long is each piece?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'A ribbon is <b>2 m</b> long. Mỷ cuts it into <b>4</b> equal pieces. How long is each piece?',
       template: '{0} cm', blanks: [{ answer: 50 }],
       hint: 'Change 2 m into cm first.', solution: ['2 m = 200 cm.', '200 cm ÷ 4 = <b>50 cm</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Wei Ming joins a <b>1 m 60 cm</b> rope and an <b>80 cm</b> rope end to end. How long is the new rope?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Minh joins a <b>1 m 60 cm</b> rope and an <b>80 cm</b> rope end to end. How long is the new rope?',
       template: '{0} m {1} cm', blanks: [{ answer: 2, label: 'metres' }, { answer: 40, label: 'centimetres' }],
       hint: '60 cm + 80 cm = 140 cm, which is more than 1 m.', solution: ['160 cm + 80 cm = 240 cm.', '240 cm = <b>2 m 40 cm</b>.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'A frog jumps <b>30 cm</b> each time. How many jumps does it need to cover <b>3 m</b>?',
@@ -89,11 +89,11 @@ const t02 = {
       options: ['A, D, B, C', 'A, D, B = C', 'D, A, C, B', 'A, B, C, D'], answer: 1,
       hint: 'Change all of them into centimetres.',
       solution: ['A = 109 cm, B = 190 cm, C = 190 cm, D = 119 cm.', 'Shortest to longest: A, D, then B and C are equal: <b>A, D, B = C</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Arjun\'s stride is about <b>50 cm</b>. He takes <b>24</b> strides along the side of the school field. About how long is that side?',
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Y Đăm\'s stride is about <b>50 cm</b>. He takes <b>24</b> strides along the side of the school field. About how long is that side?',
       template: 'about {0} m', blanks: [{ answer: 12 }],
       hint: 'Two strides make 100 cm = 1 m.', solution: ['2 strides = 100 cm = 1 m.', '24 strides = 12 lots of 2 strides = <b>12 m</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> Within KSSR Mathematics <b>Year 2</b> (Measurement and Geometry: length in metres and centimetres, comparing, ordering and converting units). Mixed units such as 2 m 40 cm = 240 cm get more practice in Year 3, so they appear here only in ★★ and ★★★ questions.<br><b>Common mistakes:</b> writing 2 m 5 cm as 25 cm; choosing a unit without picturing the real object.<br><b>Tip:</b> keep "benchmarks" in mind: a finger is about 1 cm, a big step or a door width is about 1 m.',
+  adult: '<b>Syllabus link:</b> Within the GDPT 2018 <b>Grade 2</b> programme (measurement: cm, dm, m and km, 1 m = 100 cm, comparing and converting lengths). Vietnamese Grade 2 also uses the decimetre (1 dm = 10 cm, 1 m = 10 dm). Mixed units such as 2 m 40 cm = 240 cm get more practice in Grade 3, so they appear here only in ★★ and ★★★ questions.<br><b>Common mistakes:</b> writing 2 m 5 cm as 25 cm; choosing a unit without picturing the real object.<br><b>Tip:</b> keep "benchmarks" in mind: a finger is about 1 cm, a big step or a door width is about 1 m.',
 };
 
 // ---------- t03 · Units of mass ----------
@@ -104,8 +104,7 @@ const t03 = {
   skills: ['Choose g or kg', '1 kg = 1000 g', 'Swap things that balance'],
   img: { src: 'img/p2/t03-banner.webp', alt: 'A smiling uncle behind a fruit stall with a pan balance, oranges, mangoes, papayas and pineapples.' },
   explore: {
-    setup: 'At the pasar pagi (morning market) in Kuantan, Aisyah sees a balance. <b>3 oranges</b> balance <b>1 mango</b>, and <b>2 mangoes</b> balance <b>1 papaya</b>. How many oranges would balance the papaya?',
-    img: { src: 'img/p2/t03-explore.webp', alt: 'Aisyah watches a pan balance at a market stall: three oranges on one pan balance one mango on the other.' },
+    setup: 'At the morning market (chợ sáng) in Cần Thơ, Mai sees a balance. <b>3 oranges</b> balance <b>1 mango</b>, and <b>2 mangoes</b> balance <b>1 papaya</b>. How many oranges would balance the papaya?',
     art: () => balance(many('orange', 3), many('mango', 1), { label: 'A balance with 3 oranges on the left and 1 mango on the right, level' }) + balance(many('mango', 2), many('papaya', 1), { label: 'A balance with 2 mangoes on the left and 1 papaya on the right, level' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'There are no oranges next to the papaya. How can I tell?' },
@@ -122,7 +121,7 @@ const t03 = {
     { title: 'Swap on a balance', text: 'If A balances B, you can replace A with B anywhere.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'mcq', prompt: 'Which is about the mass of a <b>bag of rice</b> from the kedai runcit (grocery shop)?',
+    { id: 'a', level: 1, type: 'mcq', prompt: 'Which is about the mass of a <b>bag of rice</b> from the tạp hóa (grocery shop)?',
       options: ['5 g', '50 g', '5 kg', '500 kg'], answer: 2,
       hint: 'You can carry a bag of rice, but it feels heavy.',
       solution: ['5 g and 50 g are lighter than an egg.', '500 kg is heavier than a cow. A bag of rice is about <b>5 kg</b>.'] },
@@ -154,7 +153,7 @@ const t03 = {
       template: '{0} oranges', blanks: [{ answer: 6 }],
       hint: 'First find how many oranges balance one mango.', solution: ['1 mango = 1 orange + 1 apple = 1 orange + 2 oranges = 3 oranges.', '1 papaya = 2 mangoes = 2 × 3 = <b>6 oranges</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> Within KSSR Mathematics <b>Year 2</b> (Measurement and Geometry: mass in kilograms and grams, comparing masses). Converting mixed units (2 kg 300 g = 2300 g) gets more practice in Year 3.<br><b>Common mistakes:</b> thinking big things are always heavy (a big balloon is light); writing 2 kg 300 g as 2300 kg or 23 g.<br><b>Tip:</b> the balance puzzles train the idea of substitution, which children will meet again in "Shapes That Stand for Numbers" (Topic 16).',
+  adult: '<b>Syllabus link:</b> Partly within the GDPT 2018 <b>Grade 2</b> programme (mass in kilograms, comparing masses). Grams and 1 kg = 1000 g are taught in Grade 3, so the gram questions and converting mixed units (2 kg 300 g = 2300 g) look ahead to Grade 3.<br><b>Common mistakes:</b> thinking big things are always heavy (a big balloon is light); writing 2 kg 300 g as 2300 kg or 23 g.<br><b>Tip:</b> the balance puzzles train the idea of substitution, which children will meet again in "Shapes That Stand for Numbers" (Topic 16).',
 };
 
 export default { p2t02: t02, p2t03: t03 };

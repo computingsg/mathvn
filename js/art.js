@@ -174,6 +174,19 @@ export function heroScene() {
 }
 
 /* ---------------- Unit icons ---------------- */
+// Fallback picture for a topic or story with no illustration: Nghé and the friends who speak in it.
+export function castScene(whos = []) {
+  const ks = [...new Set(whos.filter(w => KIDS[w]))].slice(0, 2);
+  if (!ks.length) ks.push('aisyah', 'weiming');
+  const xs = ks.length === 1 ? [250] : [90, 270];
+  const g = id('sky');
+  return svg('0 0 360 240', `<defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe8ff"/><stop offset="1" stop-color="#f2fbff"/></linearGradient></defs>
+    <rect width="360" height="240" rx="22" fill="url(#${g})"/>${cloud(30, 30, .8)}${cloud(250, 18, .6)}
+    <path d="M0 190 q90 -16 180 0 t180 0 v50 h-360z" fill="#8edb9f"/>
+    <g font-family="Baloo 2, sans-serif" font-weight="800"><text x="160" y="60" font-size="30" fill="#ff6b5b">?</text><text x="200" y="44" font-size="24" fill="#7b61ff">+</text><text x="140" y="34" font-size="22" fill="#0f9d94">×</text></g>
+    ${ks.map((k, i) => kid(k, { x: xs[i], y: 92, s: .8, pose: i ? 'think' : 'wave', mood: i ? 'think' : 'happy', flip: i === 1 })).join('')}
+    <g>${leo({ x: ks.length === 1 ? 110 : 180, y: 100, s: .7, pose: 'point' })}</g>`, 'Nghé and friends');
+}
 export const UNIT_ICONS = {
   number: () => svg('0 0 64 64', `<rect x="6" y="10" width="52" height="44" rx="10" fill="#fff"/><text x="32" y="42" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="22" fill="#0f9d94">1.5</text><circle cx="46" cy="20" r="3" fill="#ff6b5b"/>`, ''),
   calc: () => svg('0 0 64 64', `<rect x="10" y="6" width="44" height="52" rx="8" fill="#fff"/><rect x="16" y="12" width="32" height="12" rx="3" fill="#bfe9e6"/><g fill="#ff6b5b"><circle cx="22" cy="34" r="4"/><circle cx="32" cy="34" r="4"/><circle cx="42" cy="34" r="4"/><circle cx="22" cy="46" r="4"/><circle cx="32" cy="46" r="4"/></g><rect x="38" y="42" width="8" height="8" rx="2" fill="#ffc94a"/>`, ''),

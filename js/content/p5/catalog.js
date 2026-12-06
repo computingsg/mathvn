@@ -1,6 +1,6 @@
-// Year 5 course map. The topic list follows the structure of the source workbook (topics only);
-// all questions, stories and art in this site are original and set in Malaysia.
-// Topic ids carry a "p5" prefix so they never clash with the Year 4 topics (progress is stored by id).
+// Grade 5 course map. The topic list follows the structure of the source workbook (topics only);
+// all questions, stories and art in this site are original and set in Vietnam.
+// Topic ids carry a "p5" prefix so they never clash with the Grade 4 topics (progress is stored by id).
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Grow your number sense, calculation power, spatial sense, logical thinking and modelling skills.', color: '#0f9d94' },
   { id: 'B', title: 'Maths Methods', blurb: 'Master problem-solving methods: diagrams, supposition, equations, counting principles and worst-case thinking.', color: '#ff6b5b' },

@@ -1,4 +1,4 @@
-// P6 Unit 6 · Let a Part Be Unknown — original content, Malaysian context.
+// P6 Unit 6 · Let a Part Be Unknown — original content, Vietnamese context.
 // Topics: give a repeated or nearly-equal part a letter so the working collapses; Maths in Life: pizza sizes.
 import { frac } from '../../format.js';
 import { svg, T, INK } from './draw.js';
@@ -41,7 +41,7 @@ const t19 = {
   skills: ['Spot the repeated part', 'Nearly equal numbers', 'Fractions inside fractions'],
   img: { src: 'img/p6/t19-banner.webp', alt: 'Pupils in a classroom look at a whiteboard covered in long sums, with some groups of digits circled in colour; one boy holds a calculator.' },
   explore: {
-    setup: 'Wei Ming\'s calculator shows "Error" when he tries to compare<br><b>A</b> = 123 456 789 × 987 654 322 and <b>B</b> = 123 456 790 × 987 654 321.<br>Which is bigger, and by how much?',
+    setup: 'Minh\'s calculator shows "Error" when he tries to compare<br><b>A</b> = 123 456 789 × 987 654 322 and <b>B</b> = 123 456 790 × 987 654 321.<br>Which is bigger, and by how much?',
     art: () => svg('0 0 340 200', `<rect x="8" y="8" width="324" height="184" rx="16" fill="#fff8e6" stroke="${INK}" stroke-width="2.5"/>`
       + T(170, 52, 'A = 123 456 789 × 987 654 322', { size: 15 }) + T(170, 84, 'B = 123 456 790 × 987 654 321', { size: 15 })
       + T(170, 124, 'a × b + a', { size: 18, fill: '#2f6fd6', weight: 700 }) + T(170, 160, 'a × b + b', { size: 18, fill: '#d6453a', weight: 700 }),
@@ -99,7 +99,7 @@ const t19 = {
       hint: 'Peel off one layer at a time. ' + CF([1, 2, 'x']) + ' = 0.7 = ' + F(7, 10) + ', so 1 + ' + F(1, '2 + ' + F(1, 'x')) + ' = ' + F(10, 7) + '.',
       solution: [CF([1, 2, 'x']) + ' = ' + F(7, 10) + ', so 1 + ' + F(1, '2 + ' + F(1, 'x')) + ' = ' + F(10, 7), F(1, '2 + ' + F(1, 'x')) + ' = ' + F(3, 7) + ', so 2 + ' + F(1, 'x') + ' = ' + F(7, 3), F(1, 'x') + ' = ' + F(1, 3) + ', so <b>x = 3</b>'] },
   ],
-  adult: '<b>KSSR link:</b> Enrichment (KBAT), building on finding unknowns in KSSR Year 4–5 and Year 6 mixed operations with fractions. Using letters in expressions is Form 1 algebra in Malaysia (Ungkapan Algebra), and letting a letter stand for a repeated chunk (substitution) and multiplying out a(b + 1) (expanding brackets) are secondary-school ideas.<br><b>Common mistakes:</b> trying to multiply the huge numbers anyway; forgetting a term when multiplying out (a + 1)(b) = ab + b, not ab + 1; working a fraction-inside-a-fraction from the top instead of the bottom.<br><b>Tip:</b> check the idea on small numbers first. For 12 × 35 − 13 × 34, let a = 12 and b = 34: a × (b + 1) − (a + 1) × b = a − b = −22. Check: 420 − 442 = −22 ✓',
+  adult: '<b>GDPT 2018 link:</b> Enrichment, building on finding unknowns (tìm thành phần chưa biết) in primary school and on Grade 6 work with the distributive law and fractions. Algebraic expressions with letters are Grade 7 content (biểu thức đại số), and letting a letter stand for a repeated chunk (substitution) and multiplying out a(b + 1) are lower-secondary ideas; Vietnamese olympiad practice often calls this "đặt phần lặp lại là một chữ".<br><b>Common mistakes:</b> trying to multiply the huge numbers anyway; forgetting a term when multiplying out (a + 1)(b) = ab + b, not ab + 1; working a fraction-inside-a-fraction from the top instead of the bottom.<br><b>Tip:</b> check the idea on small numbers first. For 12 × 35 − 13 × 34, let a = 12 and b = 34: a × (b + 1) − (a + 1) × b = a − b = −22. Check: 420 − 442 = −22 ✓',
 };
 
 // ---------- L3 · Pizza sizes ----------
@@ -108,10 +108,10 @@ const L3 = {
   title: 'One Big Pizza or Two Small Ones?',
   intro: 'A pizza deal says "one large or two medium, same price". Which gives more pizza? The answer depends on <b>area</b>, not diameter, and a letter for the diameter shows why doubling the size gives <b>four times</b> as much.',
   skills: ['Area of a circle', 'Scale and area', 'Best value'],
-  img: { src: 'img/p6/l3-banner.webp', alt: 'Families order at a pizza shop counter where pizzas of three different sizes are on display, with a brick pizza oven behind.' },
+  art: () => pizzas([26, 20, 14], { s: 4, names: ['large', 'medium', 'small'], label: 'Three pizzas drawn to scale: large, medium and small' }),
   explore: {
-    setup: 'For Dayang\'s class party, a pizza shop in Kuching offers a deal: <b>one 30 cm pizza</b> or <b>two 20 cm pizzas</b>, both for <b>RM24</b>. Which gives more pizza?',
-    img: { src: 'img/p6/l3-explore.webp', alt: 'At a class party, Dayang looks thoughtfully at one big pizza and two smaller pizzas in their boxes while Arjun measures across a pizza with a ruler.' },
+    setup: 'For Mỷ\'s class party, a pizza shop in Đà Lạt offers a deal: <b>one 30 cm pizza</b> or <b>two 20 cm pizzas</b>, both for <b>240,000 đồng</b>. Which gives more pizza?',
+    img: { src: 'img/p6/l3-explore.webp', alt: 'At a class party, Mỷ looks thoughtfully at one big pizza and two smaller pizzas in their boxes while Y Đăm measures across a pizza with a ruler.' },
     art: () => pizzas([30, 20, 20], { s: 4 }),
     steps: [
       { who: 'arjun', text: 'Two pizzas: 20 + 20 = 40 cm. That\'s more than 30 cm, so two pizzas win!' },
@@ -127,7 +127,7 @@ const L3 = {
     { title: 'Area, not width', text: 'Area of a circle = π × r × r, where r is the radius (half the diameter). Compare areas to compare amounts.' },
     { title: 'Scale rule', text: 'Make a circle k times as wide and its area becomes k × k times as big: twice as wide → 4 times the area; 3 times as wide → 9 times.' },
     { title: 'Keep π as π', text: 'When comparing, leave π in the answer (225π vs 200π). It is the same in every pizza, so it doesn\'t change which is bigger.' },
-    { title: 'Best value', text: 'Compare price ÷ area (ringgit per cm²), or area ÷ price (cm² per ringgit).' },
+    { title: 'Best value', text: 'Compare price ÷ area (đồng per cm²), or area ÷ price (cm² per 10,000 đồng).' },
   ],
   practice: [
     { id: 'a', level: 1, type: 'blanks', prompt: 'A pizza has diameter <b>20 cm</b>, and another has diameter <b>10 cm</b>. The big one has how many times the area of the small one?',
@@ -147,10 +147,10 @@ const L3 = {
       template: '{0} pizzas', blanks: [{ answer: 9 }],
       hint: 'The big one is 3 times as wide.',
       solution: ['3 times as wide → 3 × 3 = 9 times the area', '<b>9</b> pizzas'] },
-    { id: 'e', level: 2, type: 'mcq', prompt: 'Deal P: one <b>24 cm</b> pizza for <b>RM18</b>. Deal Q: three <b>12 cm</b> pizzas for <b>RM15</b>. Which deal gives more pizza for each ringgit?',
+    { id: 'e', level: 2, type: 'mcq', prompt: 'Deal P: one <b>24 cm</b> pizza for <b>180,000 đồng</b>. Deal Q: three <b>12 cm</b> pizzas for <b>150,000 đồng</b>. Which deal gives more pizza for each 10,000 đồng?',
       options: ['Deal P', 'Deal Q', 'They are the same'], answer: [0],
       hint: 'Find the total area (leave π in), then area ÷ price.',
-      solution: ['P: π × 12 × 12 = 144π cm² for RM18 → 8π cm² per ringgit', 'Q: 3 × π × 6 × 6 = 108π cm² for RM15 → 7.2π cm² per ringgit', '<b>Deal P</b> gives more pizza per ringgit.'] },
+      solution: ['P: π × 12 × 12 = 144π cm² for 180,000 đồng (18 lots of 10,000 đồng) → 8π cm² per 10,000 đồng', 'Q: 3 × π × 6 × 6 = 108π cm² for 150,000 đồng (15 lots of 10,000 đồng) → 7.2π cm² per 10,000 đồng', '<b>Deal P</b> gives more pizza for the money.'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'How much more pizza is one <b>32 cm</b> pizza than two <b>20 cm</b> pizzas? Take π = 3.14.',
       art: pizzas([32, 20, 20], { s: 3.5 }),
       template: '{0} cm²', blanks: [{ answer: 175.84 }],
@@ -170,7 +170,7 @@ const L3 = {
       hint: 'Let the side of the box be 2r. The pizza has radius r.',
       solution: ['Box: 2r × 2r = 4 × r × r', 'Pizza: 3.14 × r × r', '3.14 ÷ 4 = 0.785 = <b>78.5%</b>, whatever the size of the box!'] },
   ],
-  adult: '<b>KSSR link:</b> Enrichment (KBAT): KSSR Year 6 covers the parts of a circle (centre, radius, diameter), but the area of a circle (π × r × r) is taught in secondary school (KSSM Form 2), so this page goes beyond primary. The idea that scaling lengths by k scales area by k × k also comes later in secondary school; here pupils discover it by letting the diameter be d, which links to the "let a part be unknown" idea of this unit. Price comparison links to Year 6 money (best buy).<br><b>Common mistakes:</b> adding diameters to compare amounts; using the diameter instead of the radius in π × r × r; thinking twice as wide means twice as much.<br><b>Tip:</b> next time you order pizza, check the prices and sizes together. Larger pizzas are very often better value.',
+  adult: '<b>GDPT 2018 link:</b> Partly within the programme: the circle (centre, radius, diameter) is Grade 3, and the circumference and area of a circle with π ≈ 3.14 are Grade 5, so pupils already know area = r × r × 3.14. The idea that scaling lengths by k scales area by k × k is not in the Grade 6 programme (similarity comes in Grade 8); here pupils discover it by letting the diameter be d, which links to the "let a part be unknown" idea of this unit. Price comparison links to money and percentages (Grades 5–6).<br><b>Common mistakes:</b> adding diameters to compare amounts; using the diameter instead of the radius in π × r × r; thinking twice as wide means twice as much.<br><b>Tip:</b> next time you order pizza, check the prices and sizes together. Larger pizzas are very often better value.',
 };
 
 export default { p6t19: t19, p6L3: L3 };

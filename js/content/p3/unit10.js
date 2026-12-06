@@ -1,4 +1,4 @@
-// P3 Unit 10 · Multiplying Choices — original content, Malaysian context.
+// P3 Unit 10 · Multiplying Choices — original content, Vietnamese context.
 // Topics: counting shapes (segments and rectangles in grids); making numbers with rules.
 import { svg, T, INK } from './draw.js';
 
@@ -33,9 +33,9 @@ const t24 = {
   title: 'Counting Shapes',
   intro: 'How many rectangles hide in a grid? Counting them one by one is easy to get wrong. A rectangle is fixed by choosing its <b>side-to-side</b> part and its <b>up-and-down</b> part. Count the choices for each and <b>multiply</b>.',
   skills: ['Count segments: 1 + 2 + 3 + …', 'Rectangles = across × up', 'Rectangles through a marked square'],
-  img: { src: 'img/p3/t24-banner.webp', alt: 'A boy draws coloured rectangles on squared paper while a girl beside him points at a chocolate bar divided into squares' },
+  img: { src: 'img/p3/t24-banner.webp', alt: 'Minh draws coloured rectangles on squared paper while Mỷ beside him points at a chocolate bar divided into squares' },
   explore: {
-    setup: 'Dayang\'s classroom window has <b>3</b> panes across and <b>2</b> panes up. How many rectangles (including squares) can she find in the window?',
+    setup: 'Mỷ\'s classroom window in Hà Giang has <b>3</b> panes across and <b>2</b> panes up. How many rectangles (including squares) can she find in the window?',
     art: () => grid(3, 2, { hl: [1, 0, 3, 1], label: 'A grid 3 squares wide and 2 tall, with one 2 by 1 rectangle shaded' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Small ones: 6. Then 2 joined together… I keep losing count.' },
@@ -83,7 +83,7 @@ const t24 = {
       template: '{0}', blanks: [{ answer: 28 }],
       hint: 'Count for each star, then take away those containing both.', solution: ['Bottom-left star: 1 × 4 × 3 × 1 = 12.', 'Top star: 3 × 2 × 1 × 3 = 18.', 'Both stars: 1 × 2 × 1 × 1 = 2.', '12 + 18 − 2 = <b>28</b>'] },
   ],
-  adult: '<b>KSSR link:</b> Enrichment (KBAT): counting is not a separate KSSR topic, but "make a systematic list" and the multiplication principle are useful problem-solving strategies. It uses Year 3 multiplication and squares and rectangles (Space); the 1 + 2 + 3 + … pattern links to number patterns.<br><b>Common mistakes:</b> counting only the small rectangles; double counting when there are two stars.<br><b>Tip:</b> use a 3 by 2 piece of chocolate and ask how many rectangles can be snapped off.',
+  adult: '<b>Programme link:</b> enrichment: counting shapes (bài toán đếm hình) is not a GDPT 2018 topic, but it is a classic of Vietnamese enrichment books, and "make a systematic list" and the multiplication rule (quy tắc nhân, formally Grade 10) are useful problem-solving strategies. It uses Grade 3 multiplication and the rectangles and squares of Grades 1 to 3; the 1 + 2 + 3 + … pattern links to number patterns.<br><b>Common mistakes:</b> counting only the small rectangles; double counting when there are two stars.<br><b>Tip:</b> use a 3 by 2 piece of chocolate and ask how many rectangles can be snapped off.',
 };
 
 // ---------- t25 · Making numbers with rules ----------
@@ -92,9 +92,9 @@ const t25 = {
   title: 'Making Numbers with Rules',
   intro: 'How many numbers can you make with some digit cards? Fill the places one at a time: count the choices for each place and <b>multiply</b>. Watch out for the rules: a number cannot <b>start with 0</b>, and a card cannot be used twice.',
   skills: ['Choices for each place', 'Multiply the choices', 'Fill the hardest place first'],
-  img: { src: 'img/p3/t25-banner.webp', alt: 'Pupils at a round table with rows of blank cards; a boy cheers with both arms up while a teacher watches and smiles' },
+  img: { src: 'img/p3/t25-banner.webp', alt: 'Pupils at a round table with rows of blank number cards; a boy cheers with both arms up while a teacher watches and smiles' },
   explore: {
-    setup: 'Arjun has number cards <b>1</b>, <b>3</b> and <b>5</b>. How many different <b>2-digit</b> numbers can he make, using each card at most once?',
+    setup: 'Y Đăm has number cards <b>1</b>, <b>3</b> and <b>5</b>. How many different <b>2-digit</b> numbers can he make, using each card at most once?',
     art: () => cards([1, 3, 5]),
     steps: [
       { who: 'arjun', mood: 'think', text: '13, 15, 31, 35, 51, 53. Six! But is there a quicker way?' },
@@ -113,7 +113,7 @@ const t25 = {
     { id: 'a', level: 1, type: 'blanks', prompt: 'With cards 2, 5 and 8, how many different 2-digit numbers can you make (each card at most once)?',
       art: cards([2, 5, 8]), template: '{0}', blanks: [{ answer: 6 }],
       hint: 'Tens: 3 choices, ones: 2.', solution: ['3 × 2 = <b>6</b>'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Dayang has <b>3</b> T-shirts, <b>2</b> pairs of shorts and <b>2</b> caps. How many different outfits of one of each can she wear?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Mỷ has <b>3</b> T-shirts, <b>2</b> pairs of shorts and <b>2</b> caps. How many different outfits of one of each can she wear?',
       template: '{0}', blanks: [{ answer: 12 }],
       hint: 'Multiply the choices.', solution: ['3 × 2 × 2 = <b>12</b>'] },
     { id: 'c', level: 1, type: 'blanks', prompt: 'How many 3-digit numbers can be made from the cards 1, 2 and 3 (each used once)?',
@@ -138,7 +138,7 @@ const t25 = {
       template: '{0}', blanks: [{ answer: 10 }],
       hint: 'List them by the hundreds digit: 1, 2, 3 or 4.', solution: ['Hundreds 1: 103, 112, 121, 130 (4). Hundreds 2: 202, 211, 220 (3).', 'Hundreds 3: 301, 310 (2). Hundreds 4: 400 (1).', '4 + 3 + 2 + 1 = <b>10</b>'] },
   ],
-  adult: '<b>KSSR link:</b> place value up to 10 000 and odd and even numbers are KSSR <b>Year 3 to 4</b> (Whole Numbers and Operations); counting arrangements is Enrichment (KBAT): permutations are not in primary KSSR and come later in secondary school.<br><b>Common mistakes:</b> letting 0 be the first digit; forgetting that a used card is gone.<br><b>Tip:</b> use real cards and list the answers for small cases to check the multiplication.',
+  adult: '<b>Programme link:</b> place value up to 100 000 is GDPT 2018 <b>Grade 3</b>, and odd and even numbers are met in Grades 2 to 4; counting arrangements is enrichment: the counting rules and permutations (quy tắc nhân, hoán vị) are taught in Grade 10 (upper secondary).<br><b>Common mistakes:</b> letting 0 be the first digit; forgetting that a used card is gone.<br><b>Tip:</b> use real cards and list the answers for small cases to check the multiplication.',
 };
 
 export default { p3t24: t24, p3t25: t25 };

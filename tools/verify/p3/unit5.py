@@ -23,24 +23,24 @@ chk('t10 i', {p[0]+p[1]+p[2] for p in fills(range(1,10),TRI9,17)}, {6})
 P=['WM','Ai','Ar','Ch']
 def sols(items, clues, people):
     return [dict(zip(people,perm)) for perm in permutations(items) if all(c(dict(zip(people,perm))) for c in clues)]
-s=sols(['Milo','bandung','soya'],[lambda a:a['Ch']!='soya',lambda a:a['Ar']!='bandung',lambda a:a['WM']!='bandung',lambda a:a['Ar']!='soya'],['Ar','Ch','WM'])
-chk('t11 explore', s, [{'Ar':'Milo','Ch':'bandung','WM':'soya'}])
+s=sols(['cocoa','sugarcane','soy'],[lambda a:a['Ch']!='soy',lambda a:a['Ar']!='sugarcane',lambda a:a['WM']!='sugarcane',lambda a:a['Ar']!='soy'],['Ar','Ch','WM'])
+chk('t11 explore', s, [{'Ar':'cocoa','Ch':'sugarcane','WM':'soy'}])
 s=sols(['bad','foot','swim'],[lambda a:a['Ai'] not in('bad','foot'),lambda a:a['Ar']!='bad'],['Ai','Ar','WM']); chk('t11 a', [x['WM'] for x in s], ['bad'])
 s=sols(['cat','dog','ham'],[lambda a:a['Ch']!='dog',lambda a:a['Ar'] not in('dog','cat')],['Ch','Ar','WM']); chk('t11 b', [k for x in s for k in x if x[k]=='cat'], ['Ch'])
 s=sols(['durian','mango','rambutan'],[lambda a:a['Ai']!='durian',lambda a:a['Ch'] not in('mango','durian'),lambda a:a['Ar']!='rambutan'],['Ar','Ai','Ch']); chk('t11 c', [x['Ai'] for x in s], ['mango'])
-s=sols(['Chess','Choir','Robotics','Wushu'],[lambda a:a['Ai'] not in('Choir','Chess'),lambda a:a['WM'] not in('Chess','Robotics'),lambda a:a['Ch'] not in('Robotics','Wushu'),lambda a:a['Ar']!='Choir',lambda a:a['WM']!='Choir'],P)
-chk('t11 d', [k for x in s for k in x if x[k]=='Wushu'], ['WM'])
+s=sols(['Chess','Choir','Robotics','Vovinam'],[lambda a:a['Ai'] not in('Choir','Chess'),lambda a:a['WM'] not in('Chess','Robotics'),lambda a:a['Ch'] not in('Robotics','Vovinam'),lambda a:a['Ar']!='Choir',lambda a:a['WM']!='Choir'],P)
+chk('t11 d', [k for x in s for k in x if x[k]=='Vovinam'], ['WM'])
 s=sols([8,9,10],[lambda a:a['Ch']>a['Ar'],lambda a:a['WM']!=10,lambda a:a['Ar']!=8],['Ch','Ar','WM']); chk('t11 e', [x['WM'] for x in s], [8])
 s=[]
 for subj in permutations(['M','E','S']):
     for age in permutations([1,2,3]):
-        t=dict(zip(['Tan','Lim','Kumar'],subj)); g=dict(zip(['Tan','Lim','Kumar'],age)); eng=[k for k in t if t[k]=='E'][0]
-        if t['Tan']!='M' and g['Lim']>g[eng] and g[eng]>g['Tan']: s.append(eng)
-chk('t11 f', set(s), {'Kumar'})
+        t=dict(zip(['Long','Lan','Hanh'],subj)); g=dict(zip(['Long','Lan','Hanh'],age)); eng=[k for k in t if t[k]=='E'][0]
+        if t['Long']!='M' and g['Lan']>g[eng] and g[eng]>g['Long']: s.append(eng)
+chk('t11 f', set(s), {'Hanh'})
 s=[o for o in permutations(['Ch','WM','Ai','Ar']) if o.index('Ai')<o.index('Ar') and o.index('WM')<o.index('Ai') and o.index('Ch')<o.index('WM')]
 chk('t11 g', [o[1] for o in s], ['WM'])
-s=sols(['curry','kaya','popiah','putu'],[lambda a:a['Ar']!='curry' and a['Ch']!='curry',lambda a:a['Ai']!='curry',lambda a:a['Ai']!='kaya' and a['Ch']!='kaya',lambda a:a['Ai']!='popiah'],P)
-chk('t11 h', [x['Ch'] for x in s], ['popiah'])
+s=sols(['nem','banhmi','goicuon','che'],[lambda a:a['Ar']!='nem' and a['Ch']!='nem',lambda a:a['Ai']!='nem',lambda a:a['Ai']!='banhmi' and a['Ch']!='banhmi',lambda a:a['Ai']!='goicuon'],P)
+chk('t11 h', [x['Ch'] for x in s], ['goicuon'])
 s=sols(['red','blue','green'],[lambda a:a['Ch']!='red',lambda a:a['Ar']!='blue',lambda a:a['WM'] not in('red','green')],['Ch','Ar','WM']); chk('t11 i', [k for x in s for k in x if x[k]=='red'], ['Ar'])
 # t12
 def nxt_add(l,n):

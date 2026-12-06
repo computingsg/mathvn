@@ -1,4 +1,4 @@
-// Unit 7 · Work Backwards — original content, Malaysian context.
+// Unit 7 · Work Backwards — original content, Vietnamese context.
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const INK = A.ink, S = A.stroke;
@@ -39,7 +39,7 @@ function flowRow(x0, y, nodes, ops, { back = false, hi = [] } = {}) {
   nodes.forEach((v, i) => {
     const bx = x0 + i * (BW + AW), q = v === '?';
     g += `<rect x="${bx}" y="${y}" width="${BW}" height="42" rx="10" fill="${hi.includes(i) ? '#fff4d1' : q ? '#fff0ee' : '#fff'}" ${S}/>` +
-      tx(bx + BW / 2, y + 29, v === '' ? '…' : v, { size: v.length > 4 ? 17 : 20, b: true, fill: q ? CORAL_D : v === '' ? '#9aa6bd' : INK });
+      tx(bx + BW / 2, y + 29, v === '' ? '…' : v, { size: v.length > 6 ? 13 : v.length > 4 ? 17 : 20, b: true, fill: q ? CORAL_D : v === '' ? '#9aa6bd' : INK });
   });
   ops.forEach((o, i) => {
     const xa = x0 + i * (BW + AW) + BW + 5, xb = xa + AW - 10;
@@ -106,8 +106,9 @@ function purse(x, y, s = 1, color = CORAL) {
   return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-30 -8 q0 -14 14 -14 h32 q14 0 14 14 v26 q0 10 -10 10 h-40 q-10 0 -10 -10z" fill="${color}" ${S}/>
     <path d="M-30 -2 h60" stroke="#fff" stroke-width="2.5" opacity=".6"/><circle cx="-5" cy="-23" r="4" fill="#ffc94a" ${S} stroke-width="2"/><circle cx="5" cy="-23" r="4" fill="#ffc94a" ${S} stroke-width="2"/></g>`;
 }
+// a small đồng banknote (Vietnam uses notes, not coins), centred at (x, y)
 function coin(x, y, r = 9) {
-  return `<circle cx="${x}" cy="${y}" r="${r}" fill="#ffc94a" ${S} stroke-width="2.2"/><text x="${x}" y="${y + r * .42}" text-anchor="middle" ${FB} font-size="${r * .75}" fill="#b07800">RM</text>`;
+  return `<rect x="${r1(x - r * 1.5)}" y="${r1(y - r * .85)}" width="${r1(r * 3)}" height="${r1(r * 1.7)}" rx="2" fill="#9fdcb4" ${S} stroke-width="2"/><text x="${x}" y="${r1(y + r * .45)}" text-anchor="middle" ${FB} font-size="${r1(r * 1.1)}" fill="#1f7a4c">đ</text>`;
 }
 function basket(x, y) {
   return `<g transform="translate(${x} ${y})">
@@ -155,17 +156,17 @@ function tank(x, y, label, fish = 3) {
 /* ---------- explore pictures ---------- */
 const stickerSwap = () => {
   const W = 340, H = 192;
-  const g = person(56, 92, { key: 'weiming', name: 'Wei Ming', above: true }) + person(284, 92, { key: 'chloe', name: 'Dayang', above: true }) +
-    curveArrow({ x: 100, y: 82 }, { x: 240, y: 82 }, 34, { label: '① doubles Dayang\'s', col: TEAL, r: 4, lout: 13 }) +
-    curveArrow({ x: 240, y: 122 }, { x: 100, y: 122 }, 30, { label: '② doubles Wei Ming\'s', col: '#7b61ff', r: 4, lout: 13 }) +
+  const g = person(56, 92, { key: 'weiming', name: 'Minh', above: true }) + person(284, 92, { key: 'chloe', name: 'Mỷ', above: true }) +
+    curveArrow({ x: 100, y: 82 }, { x: 240, y: 82 }, 34, { label: '① doubles Mỷ\'s', col: TEAL, r: 4, lout: 13 }) +
+    curveArrow({ x: 240, y: 122 }, { x: 100, y: 122 }, 30, { label: '② doubles Minh\'s', col: '#7b61ff', r: 4, lout: 13 }) +
     tx(W / 2, 184, '40 stickers altogether · end: the same number each', { size: 13, fill: '#56627a' });
-  return svg(`0 0 ${W} ${H}`, panel(W, H, g, '#fffaf0'), 'Wei Ming gives Dayang stickers, then Dayang gives Wei Ming stickers', 'style="max-width:400px"');
+  return svg(`0 0 ${W} ${H}`, panel(W, H, g, '#fffaf0'), 'Minh gives Mỷ stickers, then Mỷ gives Minh stickers', 'style="max-width:400px"');
 };
 const swapRows = (s, m) => [
   { label: 'Start', cells: s },
-  { step: '① Wei Ming doubles Dayang\'s' },
+  { step: '① Minh doubles Mỷ\'s' },
   { label: 'Middle', cells: m },
-  { step: '② Dayang doubles Wei Ming\'s' },
+  { step: '② Mỷ doubles Minh\'s' },
   { label: 'End', cells: [cv(20, '40 ÷ 2'), cv(20, '40 ÷ 2')] },
 ];
 
@@ -175,35 +176,35 @@ const t20 = {
   title: 'Working Backwards with Many Quantities',
   intro: 'You know how the story <i>ends</i>, but not how it began. Rewind it! Start at the end and undo every step, one by one, until you are back at the start.',
   skills: ['Working backwards', 'Inverse operations', 'Reverse tables'],
-  img: { src: 'img/p4/t20-banner.webp', alt: 'A busy hawker centre at lunchtime under a block of flats' },
+  img: { src: 'img/p4/t20-banner.webp', alt: 'A busy food court at lunchtime with a chicken rice (cơm gà) stall and a sugarcane juice stall' },
   art: () => svg('0 0 360 220', panel(360, 220, `
     ${A.cloud(250, 4, .55)}
     ${[[12, 'start'], [134, 'at the market'], [256, 'end']].map(([x, c]) => `<rect x="${x}" y="14" width="92" height="110" rx="14" fill="#fff" ${S}/>` + tx(x + 46, 116, c, { size: 13, fill: '#56627a' })).join('')}
     ${purse(58, 76, 1)}${tx(58, 44, '?', { size: 34, fill: CORAL_D, b: true })}
     ${basket(180, 88)}
-    ${purse(290, 78, .8, '#7b61ff')}${coin(324, 62)}${coin(326, 84)}${tx(296, 50, 'RM9', { size: 24, b: true })}
+    ${purse(290, 78, .8, '#7b61ff')}${coin(324, 62)}${coin(326, 84)}${tx(296, 50, '90,000đ', { size: 16, b: true })}
     ${arrowH(108, 130, 69, TEAL, 4)}${arrowH(230, 252, 69, TEAL, 4)}
-    ${pill(122, 140, 'spend half', { fill: TEAL_L, color: TEAL_D, stroke: TEAL, size: 13 })}${pill(238, 140, 'spend RM5', { fill: TEAL_L, color: TEAL_D, stroke: TEAL, size: 13 })}
+    ${pill(122, 140, 'spend half', { fill: TEAL_L, color: TEAL_D, stroke: TEAL, size: 13 })}${pill(238, 140, 'spend 50,000đ', { fill: TEAL_L, color: TEAL_D, stroke: TEAL, size: 13 })}
     <path d="M302 160 q0 36 -40 36 H98 q-40 0 -40 -36" fill="none" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>
     <path d="M302 160 q0 36 -40 36 H98 q-40 0 -40 -36" fill="none" stroke="${CORAL}" stroke-width="5" stroke-linecap="round"/>
     <path d="M58 146 l-9 15 h18z" fill="${CORAL}" ${S} stroke-width="2.2"/>
-    ${pill(180, 196, 'undo: + RM5, then × 2 = RM28', { fill: '#fff', color: CORAL_D, stroke: CORAL, size: 15 })}`, '#e9f8f1'),
-  'A story in three pictures: a purse with an unknown amount, a market basket bought with half the money, and 9 ringgit left; a rewind arrow goes back from the end to the start'),
+    ${pill(180, 196, 'undo: + 50,000đ, then × 2 = 280,000đ', { fill: '#fff', color: CORAL_D, stroke: CORAL, size: 15 })}`, '#e9f8f1'),
+  'A story in three pictures: a purse with an unknown amount, a market basket bought with half the money, and 90,000 đồng left; a rewind arrow goes back from the end to the start'),
   explore: {
-    setup: 'Saturday lunch at the hawker centre below Arjun\'s block of flats in Shah Alam. Arjun is counting the money in his wallet, while Wei Ming and Dayang swap Hari Merdeka stickers at the next table.',
-    img: { src: 'img/p4/t20-explore.webp', alt: 'Arjun counting his money while Wei Ming and Dayang swap stickers at the hawker centre' },
+    setup: 'Saturday lunch at the food court below Y Đăm\'s apartment block in Buôn Ma Thuột. Y Đăm is counting the money in his wallet, while Minh and Mỷ swap Mid-Autumn Festival stickers at the next table.',
+    img: { src: 'img/p4/t20-explore.webp', alt: 'Y Đăm counting his money while Minh and Mỷ swap stickers at the food court' },
     art: () => svg('0 0 340 300', panel(340, 300, `
       <rect width="340" height="22" fill="#cfd8e6"/>${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<path d="M${i * 44 + 10} 0 v22" stroke="#b3bfd2" stroke-width="3"/>`).join('')}
       <g transform="translate(110 30)"><path d="M0 0 v8" ${S} stroke-width="2"/><circle cy="10" r="4" fill="${INK}"/><path d="M-22 10 h44" stroke="${INK}" stroke-width="3" stroke-linecap="round"/></g>
-      <rect x="12" y="48" width="152" height="30" rx="6" fill="#e1484b" ${S}/>${tx(88, 69, 'CHICKEN RICE', { size: 15, fill: '#fff', b: true })}
-      <rect x="176" y="48" width="152" height="30" rx="6" fill="#3dbb6b" ${S}/>${tx(252, 69, 'SUGAR CANE', { size: 15, fill: '#fff', b: true })}
+      <rect x="12" y="48" width="152" height="30" rx="6" fill="#e1484b" ${S}/>${tx(88, 69, 'CƠM GÀ', { size: 15, fill: '#fff', b: true })}
+      <rect x="176" y="48" width="152" height="30" rx="6" fill="#3dbb6b" ${S}/>${tx(252, 69, 'NƯỚC MÍA', { size: 15, fill: '#fff', b: true })}
       <rect x="12" y="78" width="152" height="62" fill="#fff6e4" ${S}/><rect x="176" y="78" width="152" height="62" fill="#effbf2" ${S}/>
       <rect x="24" y="88" width="84" height="30" rx="4" fill="#dff1ff" ${S} stroke-width="2.4"/>
       <g transform="translate(40 88)"><path d="M0 0 v8" stroke="${INK}" stroke-width="2"/><path d="M-8 8 q8 22 16 0z" fill="#f6c779" ${S} stroke-width="2"/></g>
       <g transform="translate(70 88)"><path d="M0 0 v8" stroke="${INK}" stroke-width="2"/><path d="M-8 8 q8 22 16 0z" fill="#f6c779" ${S} stroke-width="2"/></g>
-      ${tx(136, 108, 'RM6', { size: 16, fill: CORAL_D, b: true })}
+      ${tx(136, 108, '60,000đ', { size: 13, fill: CORAL_D, b: true })}
       ${[200, 210, 220].map((x, i) => `<path d="M${x} 136 l${8 - i * 2} -48" stroke="#5aa95a" stroke-width="6" stroke-linecap="round"/><path d="M${x} 136 l${8 - i * 2} -48" stroke="#9edc8c" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 6"/>`).join('')}
-      <rect x="244" y="94" width="40" height="30" rx="6" fill="#c9cfdc" ${S} stroke-width="2.4"/>${tx(300, 114, 'RM2', { size: 16, fill: CORAL_D, b: true })}
+      <rect x="244" y="94" width="40" height="30" rx="6" fill="#c9cfdc" ${S} stroke-width="2.4"/>${tx(306, 114, '20,000đ', { size: 12, fill: CORAL_D, b: true })}
       <rect y="140" width="340" height="160" fill="#f1ece2"/>${[0, 1, 2, 3, 4, 5, 6].map(i => `<path d="M${i * 56} 140 v160" stroke="#e2dccf" stroke-width="2"/>`).join('')}
       ${kid('arjun', { x: 70, y: 166, s: .74, pose: 'think', mood: 'think' })}
       ${kid('weiming', { x: 196, y: 170, s: .7, pose: 'wave' })}
@@ -211,21 +212,21 @@ const t20 = {
       ${A.table(16, 250, 308)}
       ${plateRice(56, 244, .8)}${A.cup(96, 214, .7, { w: 26, h: 34, color: '#b9e28c' })}${purse(132, 238, .55)}${coin(152, 222, 7)}
       ${stickerSheet(214, 240, -8)}${stickerSheet(266, 240, 6)}`, '#fff7ec'),
-      'Arjun at a hawker centre table with a plate of chicken rice, sugar cane juice and his wallet; Wei Ming and Dayang swap sticker sheets'),
+      'Y Đăm at a food court table with a plate of chicken rice, sugarcane juice and his wallet; Minh and Mỷ swap sticker sheets'),
     steps: [
-      { who: 'arjun', mood: 'think', text: 'I came with some money. I spent <b>half</b> of it on a chicken rice set, then <b>RM2</b> on sugar cane juice. Now I have <b>RM4</b> left. How much did I bring? I forgot!',
-        art: () => flowDiag({ fwd: { nodes: ['?', '', 'RM4'], ops: ['spend half', '− RM2'] }, caps: ['What happened to Arjun\'s money'], label: 'Start unknown, spend half, then take away 2 ringgit, leaves 4 ringgit' }) },
-      { who: 'leo', mood: 'teach', text: 'Dayang tried guessing RM10: half is RM5, and RM5 − RM2 = RM3. Not RM4! Guessing could take ages. Instead, <b>work backwards</b>. Start from the <b>end</b>, RM4, and undo each step in <b>reverse order</b>. The last thing Arjun did was pay RM2, so undo that <b>first</b> by adding RM2 back. Spending half is undone by <b>doubling</b>.',
-        art: () => flowDiag({ fwd: { nodes: ['?', '', 'RM4'], ops: ['spend half', '− RM2'] }, back: { nodes: ['RM12', 'RM6', 'RM4'], ops: ['× 2', '+ RM2'], hi: [0] }, label: 'Forwards: spend half then take away 2 ringgit. Backwards: add 2 ringgit then multiply by 2, giving 12 ringgit' }) },
-      { who: 'arjun', text: 'RM4 + RM2 = RM6, and RM6 × 2 = <b>RM12</b>. Check forwards: half of RM12 is RM6, and RM6 − RM2 = RM4 ✓. I brought RM12!' },
-      { who: 'weiming', mood: 'think', text: 'Now our puzzle! Dayang and I have <b>40</b> stickers altogether. ① I gave Dayang as many stickers as she had, so hers <b>doubled</b>. ② Then she gave me as many as I had, so mine doubled. Now we have the <b>same</b> number. How many did each of us have at the start?',
+      { who: 'arjun', mood: 'think', text: 'I came with some money. I spent <b>half</b> of it on a cơm gà (chicken rice) set, then <b>20,000 đồng</b> on sugarcane juice. Now I have <b>40,000 đồng</b> left. How much did I bring? I forgot!',
+        art: () => flowDiag({ fwd: { nodes: ['?', '', '40,000đ'], ops: ['spend half', '− 20,000đ'] }, caps: ['What happened to Y Đăm\'s money'], label: 'Start unknown, spend half, then take away 20,000 đồng, leaves 40,000 đồng' }) },
+      { who: 'leo', mood: 'teach', text: 'Mỷ tried guessing 100,000 đồng: half is 50,000, and 50,000 − 20,000 = 30,000. Not 40,000! Guessing could take ages. Instead, <b>work backwards</b>. Start from the <b>end</b>, 40,000 đồng, and undo each step in <b>reverse order</b>. The last thing Y Đăm did was pay 20,000 đồng, so undo that <b>first</b> by adding 20,000 đồng back. Spending half is undone by <b>doubling</b>.',
+        art: () => flowDiag({ fwd: { nodes: ['?', '', '40,000đ'], ops: ['spend half', '− 20,000đ'] }, back: { nodes: ['120,000đ', '60,000đ', '40,000đ'], ops: ['× 2', '+ 20,000đ'], hi: [0] }, label: 'Forwards: spend half then take away 20,000 đồng. Backwards: add 20,000 đồng then multiply by 2, giving 120,000 đồng' }) },
+      { who: 'arjun', text: '40,000 + 20,000 = 60,000 đồng, and 60,000 × 2 = <b>120,000 đồng</b>. Check forwards: half of 120,000 is 60,000, and 60,000 − 20,000 = 40,000 ✓. I brought 120,000 đồng!' },
+      { who: 'weiming', mood: 'think', text: 'Now our puzzle! Mỷ and I have <b>40</b> stickers altogether. ① I gave Mỷ as many stickers as she had, so hers <b>doubled</b>. ② Then she gave me as many as I had, so mine doubled. Now we have the <b>same</b> number. How many did each of us have at the start?',
         art: stickerSwap },
       { who: 'leo', mood: 'teach', text: 'With two or more people, use a <b>reverse table</b>. Stickers only move between you, so the total is always <b>40</b>: whatever one person gains, the other loses. Fill the table from the <b>bottom</b>. At the end you have the same number, so each has 40 ÷ 2 = <b>20</b>.',
-        art: () => revTable(['Wei Ming', 'Dayang'], swapRows([null, null], [null, null]), { hi: 4 }) },
-      { who: 'aisyah', text: 'Now go up one row and undo ②. Wei Ming\'s stickers were <b>doubled</b> to 20, so before that he had 20 ÷ 2 = <b>10</b>. Dayang gave him those 10 stickers, so she had 20 + 10 = <b>30</b>.',
-        art: () => revTable(['Wei Ming', 'Dayang'], swapRows([null, null], [cv(10, '20 ÷ 2'), cv(30, '20 + 10')]), { hi: 2 }) },
-      { who: 'chloe', text: 'Last, undo ①. My stickers were doubled to 30, so I started with 30 ÷ 2 = <b>15</b>. Wei Ming gave me those 15, so he started with 10 + 15 = <b>25</b>. Check forwards: Wei Ming gives me 15, so we have 10 and 30. I give him 10, so we have 20 and 20 ✓ Syok!',
-        art: () => revTable(['Wei Ming', 'Dayang'], swapRows([cv(25, '10 + 15'), cv(15, '30 ÷ 2')], [cv(10, '20 ÷ 2'), cv(30, '20 + 10')]), { hi: 0 }) },
+        art: () => revTable(['Minh', 'Mỷ'], swapRows([null, null], [null, null]), { hi: 4 }) },
+      { who: 'aisyah', text: 'Now go up one row and undo ②. Minh\'s stickers were <b>doubled</b> to 20, so before that he had 20 ÷ 2 = <b>10</b>. Mỷ gave him those 10 stickers, so she had 20 + 10 = <b>30</b>.',
+        art: () => revTable(['Minh', 'Mỷ'], swapRows([null, null], [cv(10, '20 ÷ 2'), cv(30, '20 + 10')]), { hi: 2 }) },
+      { who: 'chloe', text: 'Last, undo ①. My stickers were doubled to 30, so I started with 30 ÷ 2 = <b>15</b>. Minh gave me those 15, so he started with 10 + 15 = <b>25</b>. Check forwards: Minh gives me 15, so we have 10 and 30. I give him 10, so we have 20 and 20 ✓ Yay!',
+        art: () => revTable(['Minh', 'Mỷ'], swapRows([cv(25, '10 + 15'), cv(15, '30 ÷ 2')], [cv(10, '20 ÷ 2'), cv(30, '20 + 10')]), { hi: 0 }) },
     ],
   },
   keys: [
@@ -235,75 +236,75 @@ const t20 = {
     { title: 'Many people? Reverse table', text: 'When things are passed around, the <b>total stays the same</b>: whatever one gains, another loses. Fill a table from the bottom row up, then <b>check forwards</b>.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'Puan Rahimah went to the Chow Kit market. She spent <b>half</b> of her money on fish and vegetables. Then she spent <b>RM6</b> on flowers. She had <b>RM15</b> left. How much money did she have at first?',
-      art: flowDiag({ fwd: { nodes: ['?', '', 'RM15'], ops: ['spend half', '− RM6'] }, caps: ['What happened to Puan Rahimah\'s money'], label: 'Start unknown, spend half, take away 6 ringgit, leaves 15 ringgit' }),
-      template: 'She had RM{0} at first.', blanks: [{ answer: 42 }],
-      hint: 'Start from the RM15 at the end. Undo the <b>last</b> step first: she spent RM6 on flowers, so add it back.',
-      solution: ['Undo the flowers: RM15 + RM6 = RM21. This is what she had after the fish and vegetables.', 'Undo "spent half": RM21 is the half that was left, so double it: RM21 × 2 = RM42.', 'Check forwards: half of RM42 is RM21, and RM21 − RM6 = RM15 ✓', 'She had <b>RM42</b> at first.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'At Petrosains, Priya tries a number machine. She puts in a number. The machine <b>multiplies it by 3</b>, then <b>subtracts 7</b>, then <b>divides by 4</b>. The number that comes out is <b>5</b>. What number did Priya put in?',
+    { id: 'a', level: 1, type: 'blanks', prompt: 'Mrs Lan went to Đông Ba market in Huế. She spent <b>half</b> of her money on fish and vegetables. Then she spent <b>60,000 đồng</b> on flowers. She had <b>150,000 đồng</b> left. How much money did she have at first?',
+      art: flowDiag({ fwd: { nodes: ['?', '', '150,000đ'], ops: ['spend half', '− 60,000đ'] }, caps: ['What happened to Mrs Lan\'s money'], label: 'Start unknown, spend half, take away 60,000 đồng, leaves 150,000 đồng' }),
+      template: 'She had {0} đồng at first.', blanks: [{ answer: 420000 }],
+      hint: 'Start from the 150,000 đồng at the end. Undo the <b>last</b> step first: she spent 60,000 đồng on flowers, so add it back.',
+      solution: ['Undo the flowers: 150,000 + 60,000 = 210,000 đồng. This is what she had after the fish and vegetables.', 'Undo "spent half": 210,000 đồng is the half that was left, so double it: 210,000 × 2 = 420,000 đồng.', 'Check forwards: half of 420,000 is 210,000, and 210,000 − 60,000 = 150,000 ✓', 'She had <b>420,000 đồng</b> at first.'] },
+    { id: 'b', level: 1, type: 'blanks', prompt: 'At a science museum in Hà Nội, Linh tries a number machine. She puts in a number. The machine <b>multiplies it by 3</b>, then <b>subtracts 7</b>, then <b>divides by 4</b>. The number that comes out is <b>5</b>. What number did Linh put in?',
       art: flowDiag({ fwd: { nodes: ['?', '', '', '5'], ops: ['× 3', '− 7', '÷ 4'] }, caps: ['The number machine'], label: 'Number machine: times 3, minus 7, divide by 4, gives 5' }),
-      template: 'Priya put in {0}.', blanks: [{ answer: 9 }],
+      template: 'Linh put in {0}.', blanks: [{ answer: 9 }],
       hint: 'Start with 5 and undo the steps from last to first. The last step was ÷ 4, so undo it with × 4.',
-      solution: ['Undo ÷ 4: 5 × 4 = 20', 'Undo − 7: 20 + 7 = 27', 'Undo × 3: 27 ÷ 3 = 9', 'Check forwards: 9 × 3 = 27, 27 − 7 = 20, 20 ÷ 4 = 5 ✓', 'Priya put in <b>9</b>.'] },
-    { id: 'c', level: 1, type: 'mcq', prompt: 'For the class party, Mrs Pillai put some curry puffs on a tray. Then she added <b>8 more</b>. The class ate <b>half</b> of the curry puffs on the tray, and <b>14</b> were left. Which working finds how many curry puffs were on the tray at first?',
-      art: flowDiag({ fwd: { nodes: ['?', '', '14'], ops: ['+ 8', 'eat half'] }, caps: ['What happened to the curry puffs'], label: 'Start unknown, add 8, half eaten, leaves 14' }),
+      solution: ['Undo ÷ 4: 5 × 4 = 20', 'Undo − 7: 20 + 7 = 27', 'Undo × 3: 27 ÷ 3 = 9', 'Check forwards: 9 × 3 = 27, 27 − 7 = 20, 20 ÷ 4 = 5 ✓', 'Linh put in <b>9</b>.'] },
+    { id: 'c', level: 1, type: 'mcq', prompt: 'For the class party, Ms Hạnh put some spring rolls (nem rán) on a tray. Then she added <b>8 more</b>. The class ate <b>half</b> of the spring rolls on the tray, and <b>14</b> were left. Which working finds how many spring rolls were on the tray at first?',
+      art: flowDiag({ fwd: { nodes: ['?', '', '14'], ops: ['+ 8', 'eat half'] }, caps: ['What happened to the spring rolls'], label: 'Start unknown, add 8, half eaten, leaves 14' }),
       options: ['14 × 2 − 8 = 20', '14 ÷ 2 + 8 = 15', '(14 − 8) × 2 = 12', '14 × 2 + 8 = 36'], answer: 0,
       hint: 'The last step was "eat half". Undo that first. Then undo "added 8".',
       solution: ['Undo the last step first. Half were eaten and 14 were left, so before eating there were 14 × 2 = 28.', 'Then undo "added 8": 28 − 8 = 20.', 'So the working is <b>14 × 2 − 8 = 20</b>. Check: 20 + 8 = 28, half of 28 is 14 ✓', '14 ÷ 2 + 8 repeats the steps instead of undoing them. (14 − 8) × 2 undoes them in the wrong order. 14 × 2 + 8 forgets that "added 8" is undone by taking away 8.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Siti borrows a storybook from her neighbourhood library. On Monday she reads <b>half</b> of the pages, and then <b>10 more</b> pages. On Tuesday she reads <b>half</b> of the pages that are left, and then <b>5 more</b> pages. Now she has <b>20</b> pages left to read. How many pages does the book have?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Thảo borrows a storybook from her neighbourhood library. On Monday she reads <b>half</b> of the pages, and then <b>10 more</b> pages. On Tuesday she reads <b>half</b> of the pages that are left, and then <b>5 more</b> pages. Now she has <b>20</b> pages left to read. How many pages does the book have?',
       art: flowTwoRows({ nodes: ['?', '', ''], ops: ['read half', 'read 10'] }, { nodes: ['', '', '20'], ops: ['read half', 'read 5'] }, ['Monday: pages not read yet', 'Tuesday: pages not read yet'], 'Monday: read half then 10 more. Tuesday: read half of the rest then 5 more, leaving 20 pages'),
       template: '{0} pages', blanks: [{ answer: 120 }],
       hint: 'Undo Tuesday first. Before she read the extra 5 pages, she had 20 + 5 pages left. That was the half she had <b>not</b> read on Tuesday.',
       solution: ['Undo "read 5 more": 20 + 5 = 25 pages.', 'Undo "read half": 25 is half of what was left on Tuesday morning, so 25 × 2 = 50 pages.', 'Undo Monday\'s "10 more": 50 + 10 = 60 pages.', 'Undo Monday\'s "half": 60 × 2 = 120 pages.', 'Check forwards: Monday she reads 60 + 10 = 70, leaving 50. Tuesday she reads 25 + 5 = 30, leaving 20 ✓', 'The book has <b>120</b> pages.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'At the playground of their taman in Kuching, Jalong, Farah and Wen Hui have <b>75</b> scented erasers altogether. First, Jalong gives Farah <b>6</b> erasers. Next, Farah gives Wen Hui <b>9</b> erasers. Then Wen Hui gives Jalong <b>4</b> erasers. Now all three have the <b>same</b> number of erasers. How many did each of them have at first?',
+    { id: 'e', level: 2, type: 'blanks', prompt: 'At the playground of their apartment block in Cần Thơ, Bùi Văn Khang, Ngọc and Lâm Gia Hào have <b>75</b> scented erasers altogether. First, Khang gives Ngọc <b>6</b> erasers. Next, Ngọc gives Hào <b>9</b> erasers. Then Hào gives Khang <b>4</b> erasers. Now all three have the <b>same</b> number of erasers. How many did each of them have at first?',
       art: svg('0 0 340 240', panel(340, 240,
-        person(170, 44, { name: 'Jalong', color: '#4aa8ff' }) + person(276, 168, { name: 'Farah', color: '#ff6b5b' }) + person(64, 168, { name: 'Wen Hui', color: '#3dbb6b' }) +
+        person(170, 44, { name: 'Khang', color: '#4aa8ff' }) + person(276, 168, { name: 'Ngọc', color: '#ff6b5b' }) + person(64, 168, { name: 'Hào', color: '#3dbb6b' }) +
         curveArrow({ x: 170, y: 44 }, { x: 276, y: 168 }, 22, { label: '① 6', lsize: 14 }) +
         curveArrow({ x: 276, y: 168 }, { x: 64, y: 168 }, -18, { label: '② 9', lsize: 14, col: '#7b61ff' }) +
         curveArrow({ x: 64, y: 168 }, { x: 170, y: 44 }, 22, { label: '③ 4', lsize: 14, col: TEAL }), '#fffaf0'),
-        'Jalong gives Farah 6, Farah gives Wen Hui 9, Wen Hui gives Jalong 4', 'style="max-width:380px"'),
-      template: 'Jalong: {0} &nbsp;&nbsp; Farah: {1} &nbsp;&nbsp; Wen Hui: {2}', blanks: [{ answer: 27 }, { answer: 28 }, { answer: 20 }],
-      hint: 'At the end, each has 75 ÷ 3 = 25. Undo the <b>last</b> move first: Wen Hui gave Jalong 4, so take 4 back from Jalong and give it back to Wen Hui.',
-      solution: ['At the end each has 75 ÷ 3 = 25.', 'Undo ③ (Wen Hui → Jalong 4): Jalong 25 − 4 = 21, Wen Hui 25 + 4 = 29.', 'Undo ② (Farah → Wen Hui 9): Farah 25 + 9 = 34, Wen Hui 29 − 9 = 20.', 'Undo ① (Jalong → Farah 6): Jalong 21 + 6 = 27, Farah 34 − 6 = 28.',
-        revTable(['Jalong', 'Farah', 'Wen Hui'], [{ label: 'Start', cells: [27, 28, 20].map(v => cv(v)) }, { step: '① Jalong gives Farah 6' }, { label: 'After ①', cells: [21, 34, 20].map(v => cv(v)) }, { step: '② Farah gives Wen Hui 9' }, { label: 'After ②', cells: [21, 25, 29].map(v => cv(v)) }, { step: '③ Wen Hui gives Jalong 4' }, { label: 'End', cells: [25, 25, 25].map(v => cv(v)) }], { hi: 0 }),
-        'Check: 27 + 28 + 20 = 75 ✓', 'At first: Jalong <b>27</b>, Farah <b>28</b>, Wen Hui <b>20</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Aunty Lily\'s drinks stall has two dispensers of barley water, A and B, with <b>30 L</b> altogether. She pours <b>half</b> of the barley water in A into B. Then she pours <b>4 L</b> from B back into A. Now both dispensers hold the same amount. How much barley water was in each dispenser at first?',
+        'Khang gives Ngọc 6, Ngọc gives Hào 9, Hào gives Khang 4', 'style="max-width:380px"'),
+      template: 'Khang: {0} &nbsp;&nbsp; Ngọc: {1} &nbsp;&nbsp; Hào: {2}', blanks: [{ answer: 27 }, { answer: 28 }, { answer: 20 }],
+      hint: 'At the end, each has 75 ÷ 3 = 25. Undo the <b>last</b> move first: Hào gave Khang 4, so take 4 back from Khang and give it back to Hào.',
+      solution: ['At the end each has 75 ÷ 3 = 25.', 'Undo ③ (Hào → Khang 4): Khang 25 − 4 = 21, Hào 25 + 4 = 29.', 'Undo ② (Ngọc → Hào 9): Ngọc 25 + 9 = 34, Hào 29 − 9 = 20.', 'Undo ① (Khang → Ngọc 6): Khang 21 + 6 = 27, Ngọc 34 − 6 = 28.',
+        revTable(['Khang', 'Ngọc', 'Hào'], [{ label: 'Start', cells: [27, 28, 20].map(v => cv(v)) }, { step: '① Khang gives Ngọc 6' }, { label: 'After ①', cells: [21, 34, 20].map(v => cv(v)) }, { step: '② Ngọc gives Hào 9' }, { label: 'After ②', cells: [21, 25, 29].map(v => cv(v)) }, { step: '③ Hào gives Khang 4' }, { label: 'End', cells: [25, 25, 25].map(v => cv(v)) }], { hi: 0 }),
+        'Check: 27 + 28 + 20 = 75 ✓', 'At first: Khang <b>27</b>, Ngọc <b>28</b>, Hào <b>20</b>.'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Auntie Hằng\'s drinks stall has two dispensers of iced tea (trà đá), A and B, with <b>30 L</b> altogether. She pours <b>half</b> of the iced tea in A into B. Then she pours <b>4 L</b> from B back into A. Now both dispensers hold the same amount. How much iced tea was in each dispenser at first?',
       art: svg('0 0 340 214', panel(340, 214,
         dispenser(84, 132, 'A', .5) + dispenser(256, 132, 'B', .5) +
         curveArrow({ x: 100, y: 66 }, { x: 240, y: 66 }, 30, { label: '① half of A', r: 2, col: '#7b61ff', lout: 13 }) +
         curveArrow({ x: 222, y: 112 }, { x: 118, y: 112 }, -0.01, { label: '② 4 L', r: 2, col: TEAL }) +
         tx(170, 204, '30 L altogether · end: the same amount in each', { size: 13, fill: '#56627a' }), '#f6fbff'),
-        'Two barley water dispensers: half of A is poured into B, then 4 litres from B back into A', 'style="max-width:380px"'),
+        'Two iced tea dispensers: half of A is poured into B, then 4 litres from B back into A', 'style="max-width:380px"'),
       template: 'A: {0} L &nbsp;&nbsp; B: {1} L', blanks: [{ answer: 22 }, { answer: 8 }],
       hint: 'At the end each dispenser has 15 L. Undo the 4 L pour first. Then remember: after pouring out half, A kept the <b>other half</b>.',
       solution: ['At the end each has 30 ÷ 2 = 15 L.', 'Undo ② (4 L from B to A): A had 15 − 4 = 11 L, B had 15 + 4 = 19 L.', 'Undo ①: after pouring out half, A kept the other half, 11 L. So A had 11 × 2 = 22 L, and it poured 11 L into B.', 'B had 19 − 11 = 8 L before that.',
         revTable(['A', 'B'], [{ label: 'Start', cells: [cv('22 L', '11 × 2'), cv('8 L', '19 − 11')] }, { step: '① half of A into B' }, { label: 'After ①', cells: [cv('11 L', '15 − 4'), cv('19 L', '15 + 4')] }, { step: '② 4 L from B into A' }, { label: 'End', cells: [cv('15 L'), cv('15 L')] }], { hi: 0 }),
         'Check forwards: half of 22 L is 11 L, so A has 11 L and B has 8 + 11 = 19 L. Then A has 11 + 4 = 15 L and B has 19 − 4 = 15 L ✓', 'At first: A had <b>22 L</b> and B had <b>8 L</b>.'] },
-    { id: 'g', level: 2, type: 'blanks', prompt: 'For Malaysia Day, Mei Ling and Kumar have <b>48</b> ice-cream sticks altogether to build a model kampung house. First, Mei Ling gives Kumar as many sticks as Kumar has. Then Kumar gives Mei Ling as many sticks as Mei Ling has. Now Kumar has <b>8 more</b> sticks than Mei Ling. How many sticks did each of them have at first?',
+    { id: 'g', level: 2, type: 'blanks', prompt: 'For Children\'s Day, Lan and Y Khoa have <b>48</b> ice-cream sticks altogether to build a model stilt house (nhà sàn). First, Lan gives Y Khoa as many sticks as Y Khoa has. Then Y Khoa gives Lan as many sticks as Lan has. Now Y Khoa has <b>8 more</b> sticks than Lan. How many sticks did each of them have at first?',
       art: svg('0 0 340 176', panel(340, 176,
-        person(56, 84, { name: 'Mei Ling', color: '#ff6b5b' }) + person(284, 84, { name: 'Kumar', color: '#4aa8ff' }) +
-        curveArrow({ x: 90, y: 72 }, { x: 250, y: 72 }, 30, { label: '① doubles Kumar\'s', col: TEAL, r: 4, lout: 13 }) +
-        curveArrow({ x: 250, y: 98 }, { x: 90, y: 98 }, 30, { label: '② doubles Mei Ling\'s', col: '#7b61ff', r: 4, lout: 13 }) +
-        tx(170, 166, '48 sticks · end: Kumar has 8 more', { size: 13, fill: '#56627a' }), '#fffaf0'),
-        'Mei Ling doubles Kumar\'s sticks, then Kumar doubles Mei Ling\'s sticks', 'style="max-width:380px"'),
-      template: 'Mei Ling: {0} &nbsp;&nbsp; Kumar: {1}', blanks: [{ answer: 29 }, { answer: 19 }],
+        person(56, 84, { name: 'Lan', color: '#ff6b5b' }) + person(284, 84, { name: 'Y Khoa', color: '#4aa8ff' }) +
+        curveArrow({ x: 90, y: 72 }, { x: 250, y: 72 }, 30, { label: '① doubles Y Khoa\'s', col: TEAL, r: 4, lout: 13 }) +
+        curveArrow({ x: 250, y: 98 }, { x: 90, y: 98 }, 30, { label: '② doubles Lan\'s', col: '#7b61ff', r: 4, lout: 13 }) +
+        tx(170, 166, '48 sticks · end: Y Khoa has 8 more', { size: 13, fill: '#56627a' }), '#fffaf0'),
+        'Lan doubles Y Khoa\'s sticks, then Y Khoa doubles Lan\'s sticks', 'style="max-width:380px"'),
+      template: 'Lan: {0} &nbsp;&nbsp; Y Khoa: {1}', blanks: [{ answer: 29 }, { answer: 19 }],
       hint: 'First find the end amounts: two numbers that add up to 48 and differ by 8. Then undo ② first. A number that was doubled was half as big before.',
-      solution: ['The total stays 48. At the end, Mei Ling has (48 − 8) ÷ 2 = 20 and Kumar has 20 + 8 = 28.', 'Undo ②: Mei Ling\'s sticks were doubled to 20, so she had 10. Kumar gave her 10, so he had 28 + 10 = 38.', 'Undo ①: Kumar\'s sticks were doubled to 38, so he had 19. Mei Ling gave him 19, so she had 10 + 19 = 29.',
-        revTable(['Mei Ling', 'Kumar'], [{ label: 'Start', cells: [cv(29, '10 + 19'), cv(19, '38 ÷ 2')] }, { step: '① Mei Ling doubles Kumar\'s' }, { label: 'Middle', cells: [cv(10, '20 ÷ 2'), cv(38, '28 + 10')] }, { step: '② Kumar doubles Mei Ling\'s' }, { label: 'End', cells: [cv(20, '40 ÷ 2'), cv(28, '20 + 8')] }], { hi: 0 }),
-        'Check forwards: Mei Ling gives 19, leaving 10, and Kumar has 38. Kumar gives 10, leaving 28, and Mei Ling has 20. 28 − 20 = 8 ✓', 'At first: Mei Ling <b>29</b>, Kumar <b>19</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'At the community hall\'s games day, Hafiz, Jun Jie and Ravi play a game with <b>72</b> tokens altogether. In each round, the loser must give each of the other two players <b>as many tokens as that player already has</b>. Hafiz loses Round 1, Jun Jie loses Round 2 and Ravi loses Round 3. After the three rounds, all three boys have the <b>same</b> number of tokens. How many tokens did each boy have at the start?',
+      solution: ['The total stays 48. At the end, Lan has (48 − 8) ÷ 2 = 20 and Y Khoa has 20 + 8 = 28.', 'Undo ②: Lan\'s sticks were doubled to 20, so she had 10. Y Khoa gave her 10, so he had 28 + 10 = 38.', 'Undo ①: Y Khoa\'s sticks were doubled to 38, so he had 19. Lan gave him 19, so she had 10 + 19 = 29.',
+        revTable(['Lan', 'Y Khoa'], [{ label: 'Start', cells: [cv(29, '10 + 19'), cv(19, '38 ÷ 2')] }, { step: '① Lan doubles Y Khoa\'s' }, { label: 'Middle', cells: [cv(10, '20 ÷ 2'), cv(38, '28 + 10')] }, { step: '② Y Khoa doubles Lan\'s' }, { label: 'End', cells: [cv(20, '40 ÷ 2'), cv(28, '20 + 8')] }], { hi: 0 }),
+        'Check forwards: Lan gives 19, leaving 10, and Y Khoa has 38. Y Khoa gives 10, leaving 28, and Lan has 20. 28 − 20 = 8 ✓', 'At first: Lan <b>29</b>, Y Khoa <b>19</b>.'] },
+    { id: 'h', level: 3, type: 'blanks', prompt: 'At the cultural house\'s games day in Pleiku, Hùng, Bảo and Rơ Châm Thuận play a game with <b>72</b> tokens altogether. In each round, the loser must give each of the other two players <b>as many tokens as that player already has</b>. Hùng loses Round 1, Bảo loses Round 2 and Thuận loses Round 3. After the three rounds, all three boys have the <b>same</b> number of tokens. How many tokens did each boy have at the start?',
       art: svg('0 0 340 226', panel(340, 226,
-        person(170, 40, { name: 'Hafiz', color: '#7b61ff' }) + person(56, 146, { name: 'Jun Jie', color: '#ffc94a' }) + person(284, 146, { name: 'Ravi', color: '#3dbb6b' }) +
+        person(170, 40, { name: 'Hùng', color: '#7b61ff' }) + person(56, 146, { name: 'Bảo', color: '#ffc94a' }) + person(284, 146, { name: 'Thuận', color: '#3dbb6b' }) +
         curveArrow({ x: 170, y: 40 }, { x: 56, y: 146 }, -18, { label: 'doubles', lsize: 13, col: CORAL, lout: 16 }) +
         curveArrow({ x: 170, y: 40 }, { x: 284, y: 146 }, 18, { label: 'doubles', lsize: 13, col: CORAL, lout: 16 }) +
-        tx(170, 216, 'Round 1: Hafiz loses. Then Jun Jie, then Ravi.', { size: 13, fill: '#56627a' }), '#fffaf0'),
-        'In Round 1 Hafiz loses and doubles the tokens of Jun Jie and Ravi', 'style="max-width:380px"'),
-      template: 'Hafiz: {0} &nbsp;&nbsp; Jun Jie: {1} &nbsp;&nbsp; Ravi: {2}', blanks: [{ answer: 39 }, { answer: 21 }, { answer: 12 }],
-      hint: 'At the end each boy has 72 ÷ 3 = 24. In Round 3, Ravi doubled Hafiz\'s and Jun Jie\'s tokens, so before Round 3 they had half as many. Ravi had all the rest.',
-      solution: ['At the end each has 72 ÷ 3 = 24.', 'Undo Round 3 (Ravi doubled the other two): Hafiz 24 ÷ 2 = 12, Jun Jie 24 ÷ 2 = 12, Ravi 24 + 12 + 12 = 48.', 'Undo Round 2 (Jun Jie doubled the other two): Hafiz 12 ÷ 2 = 6, Ravi 48 ÷ 2 = 24, Jun Jie 12 + 6 + 24 = 42.', 'Undo Round 1 (Hafiz doubled the other two): Jun Jie 42 ÷ 2 = 21, Ravi 24 ÷ 2 = 12, Hafiz 6 + 21 + 12 = 39.',
-        revTable(['Hafiz', 'Jun Jie', 'Ravi'], [{ label: 'Start', cells: [cv(39, '6 + 21 + 12'), cv(21, '42 ÷ 2'), cv(12, '24 ÷ 2')] }, { step: 'Round 1: Hafiz loses' }, { label: 'After R1', cells: [cv(6, '12 ÷ 2'), cv(42, '12 + 6 + 24'), cv(24, '48 ÷ 2')] }, { step: 'Round 2: Jun Jie loses' }, { label: 'After R2', cells: [cv(12, '24 ÷ 2'), cv(12, '24 ÷ 2'), cv(48, '24 + 12 + 12')] }, { step: 'Round 3: Ravi loses' }, { label: 'End', cells: [cv(24), cv(24), cv(24)] }], { hi: 0 }),
-        'Check: 39 + 21 + 12 = 72 ✓. In Round 1 Hafiz gives 21 and 12, leaving 39 − 33 = 6 ✓', 'At the start: Hafiz <b>39</b>, Jun Jie <b>21</b>, Ravi <b>12</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Uncle Lim\'s aquarium shop in Ipoh has three tanks, A, B and C, with <b>180</b> guppies altogether. First, he moves <b>12</b> guppies from Tank A to Tank B. Next, he moves <b>half</b> of the guppies in Tank B to Tank C. Then he moves <b>a third</b> of the guppies in Tank C to Tank A. Now Tank A has <b>twice</b> as many guppies as Tank B, and Tank C has <b>three times</b> as many as Tank B. How many guppies were in each tank at first?',
+        tx(170, 216, 'Round 1: Hùng loses. Then Bảo, then Thuận.', { size: 13, fill: '#56627a' }), '#fffaf0'),
+        'In Round 1 Hùng loses and doubles the tokens of Bảo and Thuận', 'style="max-width:380px"'),
+      template: 'Hùng: {0} &nbsp;&nbsp; Bảo: {1} &nbsp;&nbsp; Thuận: {2}', blanks: [{ answer: 39 }, { answer: 21 }, { answer: 12 }],
+      hint: 'At the end each boy has 72 ÷ 3 = 24. In Round 3, Thuận doubled Hùng\'s and Bảo\'s tokens, so before Round 3 they had half as many. Thuận had all the rest.',
+      solution: ['At the end each has 72 ÷ 3 = 24.', 'Undo Round 3 (Thuận doubled the other two): Hùng 24 ÷ 2 = 12, Bảo 24 ÷ 2 = 12, Thuận 24 + 12 + 12 = 48.', 'Undo Round 2 (Bảo doubled the other two): Hùng 12 ÷ 2 = 6, Thuận 48 ÷ 2 = 24, Bảo 12 + 6 + 24 = 42.', 'Undo Round 1 (Hùng doubled the other two): Bảo 42 ÷ 2 = 21, Thuận 24 ÷ 2 = 12, Hùng 6 + 21 + 12 = 39.',
+        revTable(['Hùng', 'Bảo', 'Thuận'], [{ label: 'Start', cells: [cv(39, '6 + 21 + 12'), cv(21, '42 ÷ 2'), cv(12, '24 ÷ 2')] }, { step: 'Round 1: Hùng loses' }, { label: 'After R1', cells: [cv(6, '12 ÷ 2'), cv(42, '12 + 6 + 24'), cv(24, '48 ÷ 2')] }, { step: 'Round 2: Bảo loses' }, { label: 'After R2', cells: [cv(12, '24 ÷ 2'), cv(12, '24 ÷ 2'), cv(48, '24 + 12 + 12')] }, { step: 'Round 3: Thuận loses' }, { label: 'End', cells: [cv(24), cv(24), cv(24)] }], { hi: 0 }),
+        'Check: 39 + 21 + 12 = 72 ✓. In Round 1 Hùng gives 21 and 12, leaving 39 − 33 = 6 ✓', 'At the start: Hùng <b>39</b>, Bảo <b>21</b>, Thuận <b>12</b>.'] },
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Uncle Ba\'s aquarium shop in Đà Nẵng has three tanks, A, B and C, with <b>180</b> guppies altogether. First, he moves <b>12</b> guppies from Tank A to Tank B. Next, he moves <b>half</b> of the guppies in Tank B to Tank C. Then he moves <b>a third</b> of the guppies in Tank C to Tank A. Now Tank A has <b>twice</b> as many guppies as Tank B, and Tank C has <b>three times</b> as many as Tank B. How many guppies were in each tank at first?',
       art: svg('0 0 420 256', panel(420, 256,
         tank(70, 100, 'Tank A', 2) + tank(210, 100, 'Tank B', 3) + tank(350, 100, 'Tank C', 4) +
         curveArrow({ x: 96, y: 66 }, { x: 184, y: 66 }, 26, { label: '① 12', r: 2, lout: 14, lsize: 15 }) +
@@ -317,7 +318,7 @@ const t20 = {
         revTable(['A', 'B', 'C'], [{ label: 'Start', cells: [cv(27, '15 + 12'), cv(48, '60 − 12'), cv(105)] }, { step: '① 12 from A to B' }, { label: 'After ①', cells: [cv(15), cv(60, '30 × 2'), cv(105, '135 − 30')] }, { step: '② half of B to C' }, { label: 'After ②', cells: [cv(15, '60 − 45'), cv(30), cv(135, '90 + 45')] }, { step: '③ a third of C to A' }, { label: 'End', cells: [cv(60), cv(30), cv(90)] }], { hi: 0 }),
         'Check: 27 + 48 + 105 = 180 ✓', 'At first: Tank A <b>27</b>, Tank B <b>48</b>, Tank C <b>105</b>.'] },
   ],
-  adult: 'Links to school work: <b>working backwards</b> (bekerja ke belakang) is one of the problem-solving strategies used across KSSR Mathematics (with "act it out", "draw a bar model (model bar)", "make a list or table" and "try and check" (cuba jaya)). Undoing a chain of whole-number operations, including "spent half" and "a third of the rest", is <b>within</b> KSSR Mathematics Year 4 (Whole Numbers and Operations: mixed operations and finding unknowns) and Year 5, and questions 1 to 4 are at that level. Problems where several people pass amounts to each other, especially "give as many as the other already has" (doubling), are <b>enrichment (KBAT)</b>, beyond the KSSR Year 4 content and closer to end-of-Year-6 challenge and olympiad style. Common mistakes: undoing the steps in the original order instead of the reverse order; repeating an operation instead of using its opposite (halving again instead of doubling); and in transfer problems, changing only one person\'s amount, forgetting that whatever one person gains another person loses. Tips: write each step on a separate line and draw an arrow back up the page; in a reverse table, check that every row adds up to the same total; and always finish by checking forwards from the start values you found.',
+  adult: 'Links to school work: <b>working backwards</b> (giải bài toán bằng cách tính ngược từ cuối) is a problem-solving strategy that Vietnamese textbooks use alongside drawing a bar model (sơ đồ đoạn thẳng, the line-segment diagram used in Vietnamese textbooks), making a table and guess and check (thử chọn). Undoing a chain of whole-number operations, including "spent half" and "a third of the rest", is <b>within</b> the GDPT 2018 Grade 4 programme (four operations, expressions and finding an unknown number, which starts in Grade 3), and questions 1 to 4 are at that level. Problems where several people pass amounts to each other, especially "give as many as the other already has" (doubling), are <b>Enrichment</b>: beyond the Grade 4 content and closer to Grade 5 "Toán nâng cao" and olympiad (Violympic) style. Money is in đồng. Common mistakes: undoing the steps in the original order instead of the reverse order; repeating an operation instead of using its opposite (halving again instead of doubling); and in transfer problems, changing only one person\'s amount, forgetting that whatever one person gains another person loses. Tips: write each step on a separate line and draw an arrow back up the page; in a reverse table, check that every row adds up to the same total; and always finish by checking forwards from the start values you found.',
 };
 
 export default { t20 };

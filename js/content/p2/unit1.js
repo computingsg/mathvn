@@ -1,4 +1,4 @@
-// P2 Unit 1 · Number Sense — original content, Malaysian context.
+// P2 Unit 1 · Number Sense — original content, Vietnamese context.
 // Topic: odd and even numbers (pairing, odd/even rules, flipping and switching).
 import { svg, T, INK } from './draw.js';
 
@@ -33,8 +33,8 @@ const t01 = {
   skills: ['Pair them up', 'Look at the ones digit', 'Odd and even rules'],
   img: { src: 'img/p2/t01-banner.webp', alt: 'A class of pupils walks in pairs, holding hands, along a school corridor behind their teacher.' },
   explore: {
-    setup: 'Wei Ming is setting the table for dinner. He finds <b>11</b> chopsticks in the drawer. Can he give every person a <b>pair</b>?',
-    img: { src: 'img/p2/t01-explore.webp', alt: 'In his family\'s flat in Ipoh, Wei Ming sets chopsticks beside four bowls on a round table while his mother brings steamed fish and his grandmother brings a pot of soup.' },
+    setup: 'Minh is setting the table for dinner. He finds <b>11</b> chopsticks in the drawer. Can he give every person a <b>pair</b>?',
+    img: { src: 'img/p2/t01-explore.webp', alt: 'In his family\'s apartment in Hà Nội, Minh sets chopsticks beside four bowls on a round table while his mother brings a plate of fish and his grandmother brings a pot of soup.' },
     art: () => sticks(11, { label: '11 chopsticks: 5 pairs with 1 chopstick left over' }),
     steps: [
       { who: 'weiming', mood: 'think', text: '11 is a lot of chopsticks. Surely that\'s enough?' },
@@ -55,14 +55,14 @@ const t01 = {
       options: ['24', '37', '50', '63', '88'], answer: [0, 2, 4],
       hint: 'Look at the ones digit. Is it 0, 2, 4, 6 or 8?',
       solution: ['24 ends in 4, 50 ends in 0 and 88 ends in 8: they are even.', '37 and 63 end in 7 and 3: they are odd.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Arjun has <b>15</b> socks. He puts them into pairs.',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Y Đăm has <b>15</b> socks. He puts them into pairs.',
       art: sticks(15, { label: '15 sticks standing for socks: 7 pairs with 1 left over' }),
       template: '{0} pairs and {1} left over', blanks: [{ answer: 7 }, { answer: 1 }],
       hint: 'Count in twos: 2, 4, 6, … up to 14.', solution: ['14 socks make 7 pairs.', '15 − 14 = 1 sock is left over. So 15 is odd.'] },
     { id: 'c', level: 1, type: 'blanks', prompt: 'What is the <b>biggest</b> 2-digit odd number?',
       template: '{0}', blanks: [{ answer: 99 }],
       hint: 'The biggest 2-digit number is 99. Is it odd?', solution: ['99 ends in 9, so it is odd. It is the biggest 2-digit number, so the answer is <b>99</b>.'] },
-    { id: 'd', level: 2, type: 'mcq', prompt: 'Aisyah adds two <b>odd</b> numbers. What kind of number does she get?',
+    { id: 'd', level: 2, type: 'mcq', prompt: 'Mai adds two <b>odd</b> numbers. What kind of number does she get?',
       options: ['Always odd', 'Always even', 'Sometimes odd, sometimes even'], answer: 1,
       hint: 'Try 3 + 5 and 7 + 9. Think of the two left-over chopsticks.',
       solution: ['3 + 5 = 8 and 7 + 9 = 16.', 'Each odd number has 1 left over. The two left-over ones make a new pair, so the answer is <b>always even</b>.'] },
@@ -70,7 +70,7 @@ const t01 = {
       template: '{0}', blanks: [{ answer: 13 }],
       hint: '1, 3, 5, … 25. Pair each odd number with the even number just after it.',
       solution: ['1 to 24 has 12 odd and 12 even numbers.', '25 is odd too, so there are 12 + 1 = <b>13</b>.'] },
-    { id: 'f', level: 2, type: 'mcq', prompt: 'The hall lights are <b>off</b>. Dayang presses the switch <b>9</b> times. Are the lights on or off now?',
+    { id: 'f', level: 2, type: 'mcq', prompt: 'The hall lights are <b>off</b>. Mỷ presses the switch <b>9</b> times. Are the lights on or off now?',
       options: ['On', 'Off'], answer: 0,
       hint: 'Press 1: on. Press 2: off. Press 3: on. What happens on odd presses?',
       solution: ['After an odd number of presses the lights are on; after an even number they are off.', '9 is odd, so the lights are <b>on</b>.'] },
@@ -79,16 +79,16 @@ const t01 = {
       options: ['Upside down', 'The right way up'], answer: 1,
       hint: 'After 1 turn it is the right way up. After 2 turns it is upside down again.',
       solution: ['Every 2 turns bring it back to the start.', '27 is odd: 26 turns bring it back to upside down, and 1 more turn makes it <b>the right way up</b>.'] },
-    { id: 'h', level: 3, type: 'mcq', prompt: 'Wei Ming adds <b>three</b> odd numbers together. Can his answer be <b>20</b>?',
+    { id: 'h', level: 3, type: 'mcq', prompt: 'Minh adds <b>three</b> odd numbers together. Can his answer be <b>20</b>?',
       options: ['Yes', 'No'], answer: 1,
       hint: 'odd + odd = even. Then add one more odd number.',
       solution: ['The first two odd numbers make an even number.', 'Even + odd = odd. So three odd numbers always add up to an odd number, and 20 is even: <b>no</b>.'] },
-    { id: 'i', level: 3, type: 'mcq', prompt: 'Dayang has five number cards: <b>1, 2, 3, 4, 5</b>. Can she split them into two groups with the <b>same total</b>?',
+    { id: 'i', level: 3, type: 'mcq', prompt: 'Mỷ has five number cards: <b>1, 2, 3, 4, 5</b>. Can she split them into two groups with the <b>same total</b>?',
       options: ['Yes', 'No'], answer: 1,
       hint: 'Two equal totals add up to an even number. What do all five cards add up to?',
       solution: ['1 + 2 + 3 + 4 + 5 = 15.', 'Two equal totals would make an even number (like 7 + 7 or 8 + 8). 15 is odd, so it is <b>not possible</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> odd and even numbers (nombor ganjil dan genap) are named in KSSR Mathematics Year 4 (Whole Numbers), so for Year 2 this is enrichment (KBAT). It builds on counting in twos and the multiplication table of 2 (KSSR Year 2).<br><b>Common mistakes:</b> looking at the tens digit instead of the ones digit; thinking that adding two odd numbers gives an odd number.<br><b>Tip:</b> pair up real objects (socks, chopsticks, shoes) before moving to the ones-digit rule.',
+  adult: '<b>Syllabus link:</b> odd and even numbers (số chẵn, số lẻ) are not a named topic in the GDPT 2018 primary programme: the test for divisibility by 2 is taught in Grade 6. For Grade 2 this is enrichment, built on counting in twos and the multiplication table of 2 (GDPT 2018 Grade 2).<br><b>Common mistakes:</b> looking at the tens digit instead of the ones digit; thinking that adding two odd numbers gives an odd number.<br><b>Tip:</b> pair up real objects (socks, chopsticks, shoes) before moving to the ones-digit rule.',
 };
 
 export default { p2t01: t01 };

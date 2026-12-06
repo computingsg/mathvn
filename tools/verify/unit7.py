@@ -21,10 +21,12 @@ def half(x):
 res = {}
 
 # ---------- explore ----------
-def arjun(m):            # spend half, then $2 -> $4 left
+def ydam(m):            # spend half, then 20,000 đồng -> 40,000 đồng left (Vietnamese edition, money × 10,000)
     h = half(m)
-    return None if h is None else h - 2
-assert unique([m for m in range(1, 1000) if arjun(m) == 4], 'arjun') == 12
+    return None if h is None else h - 20000
+assert unique([m for m in range(1000, 2000001, 1000) if ydam(m) == 40000], 'arjun') == 120000
+assert unique([m for m in range(1000, 2000001, 1000) if (half(m) or 0) - 50000 == 90000], 'banner') == 280000   # banner: half, then 50,000 -> 90,000
+assert half(100000) - 20000 == 30000   # Mỷ's wrong guess
 
 def double_swap(w, c):   # W doubles C, then C doubles W
     if c > w: return None
@@ -34,13 +36,13 @@ def double_swap(w, c):   # W doubles C, then C doubles W
     return w, c
 ex = unique([(w, 40 - w) for w in range(0, 41) if double_swap(w, 40 - w) == (20, 20)], 'stickers')
 assert ex == (25, 15), ex
-print('explore: Arjun $12, Wei Ming 25, Chloe 15  OK')
+print('explore: Y Đăm 120,000 đồng, banner 280,000 đồng, Minh 25, Mỷ 15  OK')
 
-# ---------- a: spend half, then $6, $15 left ----------
+# ---------- a: spend half, then 60,000 đồng, 150,000 đồng left ----------
 def qa(m):
     h = half(m)
-    return None if h is None else h - 6
-res['t20/a'] = [unique([m for m in range(1, 2000) if qa(m) == 15], 'a')]
+    return None if h is None else h - 60000
+res['t20/a'] = [unique([m for m in range(1000, 2000001, 1000) if qa(m) == 150000], 'a')]
 
 # ---------- b: x3, -7, /4 gives 5 ----------
 res['t20/b'] = [unique([x for x in range(-100, 1000) if Fr(3 * x - 7, 4) == 5], 'b')]

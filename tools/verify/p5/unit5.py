@@ -12,7 +12,7 @@ print('--- p5t15')
 chk('a', (18 - 12, 34), (6, 34)); chk('b', (F(2400, 12), F(2400, 16)), (200, 150))
 sp = [F(d2 - d1, t2 - t1) for (t1, d1), (t2, d2) in zip(BUS, BUS[1:])]; chk('c', sp.index(max(sp)), 0)
 chk('d', F(14) / F(1, 2), 28)
-# e: brute force minute by minute (fractions) where sister catches Wei Ming
+# e: brute force minute by minute (fractions) where sister catches Minh
 t = next(t for t in [F(k, 100) for k in range(801, 2001)] if 180 * (t - 8) >= 60 * t); chk('e', (t, 60 * t), (12, 720))
 chk('e graph pt', 180 * (12 - 8), 720)
 chk('f', (F(1500, 70 + 80), 70 + 80, (14 - 10) * 150), (10, 150, 600))

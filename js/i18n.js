@@ -1,12 +1,12 @@
 // Language: English (default) or Tiếng Việt (Vietnamese).
-//  - The choice is kept in localStorage ('mmt-lang'); ?lang=vi or ?lang=en in the URL sets it once.
-//  - t(english, ...args) returns the Vietnamese version of a UI string in BM mode ({0}, {1} are filled from args).
+//  - The choice is kept in localStorage ('vnmt-lang'); ?lang=vi or ?lang=en in the URL sets it once.
+//  - t(english, ...args) returns the Vietnamese version of a UI string in Vietnamese mode ({0}, {1} are filled from args).
 //  - Catalog titles and blurbs: i18n/vi/catalog.json (English → Vietnamese), applied once at startup.
 //  - Topic content: js/i18n/vi/<level>.json (built by tools/i18n/build.mjs), applied to a topic just before it is shown.
 //    Each entry is "<topicId>|<path>": [hash of the English, Vietnamese]; a stale or missing entry leaves the English in place.
 import { walk, hash } from './walk.js';
 
-const KEY = 'mmt-lang';
+const KEY = 'vnmt-lang';
 const browser = typeof window !== 'undefined' && typeof document !== 'undefined';
 function detect() {
   if (!browser) return 'en';
@@ -38,7 +38,7 @@ const fill = (s, a) => (a.length ? s.replace(/\{(\d+)\}/g, (m, i) => (a[i] !== u
 export function t(s, ...a) { return fill(isVi && VI[s] !== undefined ? VI[s] : s, a); }
 
 // SVG drawings from art.js carry English labels; swap the ones the shell shows.
-const ART = ['Nghé the buffalo calf', 'Pupils and Nghé the buffalo calf in a Vietnamese neighbourhood'];
+const ART = ['Nghé the buffalo calf', 'Nghé and friends', 'Pupils and Nghé the buffalo calf in a Vietnamese neighbourhood'];
 export function artLabel(html) {
   if (!isVi) return html;
   for (const s of ART) html = html.split(`aria-label="${s}"`).join(`aria-label="${VI[s]}"`).split(`<title>${s}</title>`).join(`<title>${VI[s]}</title>`);
@@ -88,172 +88,165 @@ export async function translateTopic(id, topic, level) {
 // ---------- the Vietnamese dictionary for the site shell ----------
 export const VI = {
   // top bar, footer, levels
-  'Skip to content': 'Langkau ke kandungan',
-  'MY Maths Thinkers home': 'Laman utama MY Maths Thinkers',
-  'Home': 'Laman Utama',
-  'My Stars': 'Bintang Saya',
-  'For Adults': 'Untuk Dewasa',
-  'Language': 'Bahasa',
-  'Year 1 to 6': 'Tahun 1 hingga 6',
-  'Year 1': 'Tahun 1', 'Year 2': 'Tahun 2', 'Year 3': 'Tahun 3', 'Year 4': 'Tahun 4', 'Year 5': 'Tahun 5', 'Year 6': 'Tahun 6',
-  'Year 1 to Year 6': 'Tahun 1 hingga Tahun 6',
-  'Free maths-thinking practice for Malaysian pupils from Year 1 to Year 6, built on KSSR. Questions and stories are set in Malaysia. Scene illustrations are AI-generated; Rimau and all maths diagrams are hand-drawn SVG.':
-    'Latihan pemikiran matematik percuma untuk murid Malaysia dari Tahun 1 hingga Tahun 6, berasaskan KSSR. Soalan dan cerita berlatarkan Malaysia. Ilustrasi pemandangan dijana oleh AI; Rimau dan semua rajah matematik dilukis dengan SVG.',
+  'Skip to content': 'Chuyển đến nội dung',
+  'VN Maths Thinkers home': 'Trang chủ VN Maths Thinkers',
+  'Home': 'Trang chủ',
+  'My Stars': 'Sao của em',
+  'For Adults': 'Dành cho người lớn',
+  'Language': 'Ngôn ngữ',
+  'Grade 1 to 6': 'Lớp 1 đến 6',
+  'Grade 1': 'Lớp 1', 'Grade 2': 'Lớp 2', 'Grade 3': 'Lớp 3', 'Grade 4': 'Lớp 4', 'Grade 5': 'Lớp 5', 'Grade 6': 'Lớp 6',
+  'Grade 1 to Grade 6': 'Lớp 1 đến lớp 6',
+  'Free maths-thinking practice for pupils in Vietnam from Grade 1 to Grade 6, built on the 2018 general education programme. Questions and stories are set in Vietnam. Scene illustrations are AI-generated; Nghé and all maths diagrams are hand-drawn SVG.':
+    'Luyện tư duy toán học miễn phí cho học sinh Việt Nam từ lớp 1 đến lớp 6, theo Chương trình giáo dục phổ thông 2018. Câu hỏi và câu chuyện lấy bối cảnh Việt Nam. Tranh cảnh vật được tạo bằng AI; chú nghé Nghé và mọi hình vẽ toán học được vẽ bằng SVG.',
   'Adapted from {0} by ComputingSG · Progress is saved on this device only.':
-    'Diadaptasi daripada {0} oleh ComputingSG · Kemajuan disimpan pada peranti ini sahaja.',
-  'Choose a year': 'Pilih tahun',
-  'All years': 'Semua tahun',
-  'Loading…': 'Sedang dimuatkan…',
+    'Chuyển thể từ {0} của ComputingSG · Tiến độ chỉ được lưu trên thiết bị này.',
+  'Choose a grade': 'Chọn lớp',
+  'All grades': 'Tất cả các lớp',
+  'Loading…': 'Đang tải…',
   // lists
-  'Coming soon': 'Akan datang',
-  '{0} of 3 stars': '{0} daripada 3 bintang',
-  'Unit {0}': 'Unit {0}',
-  'Part {0}': 'Bahagian {0}',
-  'Topic {0}': 'Topik {0}',
-  'Topic {0}: {1}': 'Topik {0}: {1}',
-  'Maths in Life': 'Matematik dalam Kehidupan',
-  'Maths Story': 'Kisah Matematik',
-  'Method': 'Kaedah',
-  'Investigation': 'Penyiasatan',
-  'Challenge': 'Cabaran',
+  'Coming soon': 'Sắp ra mắt',
+  '{0} of 3 stars': '{0} trên 3 sao',
+  'Unit {0}': 'Chương {0}',
+  'Part {0}': 'Phần {0}',
+  'Topic {0}': 'Bài {0}',
+  'Topic {0}: {1}': 'Bài {0}: {1}',
+  'Maths in Life': 'Toán trong cuộc sống',
+  'Maths Story': 'Chuyện toán học',
+  'Method': 'Phương pháp',
+  'Investigation': 'Tìm tòi',
+  'Challenge': 'Thử thách',
   // all-levels index
-  'MY Maths Thinkers · Year 1 to Year 6': 'MY Maths Thinkers · Tahun 1 hingga Tahun 6',
-  'Choose where to ': 'Pilih tempat untuk ',
-  'start.': 'bermula.',
-  'Maths-thinking practice from <b>Year 1</b> to <b>Year 6</b>, set around Malaysia and built on KSSR. Pick any year, then jump straight to any topic: you do not have to begin at Topic 1.':
-    'Latihan pemikiran matematik dari <b>Tahun 1</b> hingga <b>Tahun 6</b>, berlatarkan kehidupan di Malaysia dan berasaskan KSSR. Pilih mana-mana tahun, kemudian terus ke mana-mana topik: kamu tidak perlu bermula dari Topik 1.',
-  'Year': 'Tahun',
-  'Topic': 'Topik',
-  'Start here →': 'Mula di sini →',
-  'For parents & teachers': 'Untuk ibu bapa & guru',
-  '{0} pages': '{0} halaman',
-  'Open': 'Buka',
+  'VN Maths Thinkers · Grade 1 to Grade 6': 'VN Maths Thinkers · Lớp 1 đến lớp 6',
+  'Choose where to ': 'Chọn nơi để ',
+  'start.': 'bắt đầu.',
+  'Maths-thinking practice from <b>Grade 1</b> to <b>Grade 6</b>, set around Vietnam and built on the 2018 programme. Pick any grade, then jump straight to any topic: you do not have to begin at Topic 1.':
+    'Luyện tư duy toán học từ <b>lớp 1</b> đến <b>lớp 6</b>, gắn với cuộc sống ở Việt Nam và theo chương trình 2018. Em hãy chọn một lớp bất kì, rồi đi thẳng tới bài em thích: không cần bắt đầu từ Bài 1.',
+  'Grade': 'Lớp',
+  'Topic': 'Bài',
+  'Start here →': 'Bắt đầu →',
+  'For parents & teachers': 'Dành cho phụ huynh & thầy cô',
+  '{0} pages': '{0} trang',
+  'Open': 'Mở',
   // level homes
-  'Start with Topic {0} →': 'Mula dengan Topik {0} →',
+  'Start with Topic {0} →': 'Bắt đầu với Bài {0} →',
   'Check your answers straight away, get hints, and see worked solutions.':
-    'Semak jawapan kamu serta-merta, dapatkan petunjuk dan lihat penyelesaian langkah demi langkah.',
-  'Rimau the tiger cub': 'Rimau si anak harimau',
-  'Pupils and Rimau the tiger cub in a Malaysian neighbourhood': 'Murid-murid dan Rimau si anak harimau di sebuah kawasan perumahan di Malaysia',
-  "Hello, I'm ": 'Hai, saya ',
-  'Rimau!': 'Rimau!',
-  "Let's think with ": 'Jom berfikir bersama ',
-  'Puzzle time with ': 'Masa teka-teki bersama ',
-  'Think like a ': 'Berfikir seperti ',
-  'maths detective!': 'detektif matematik!',
-  'Level up your ': 'Tingkatkan ',
-  'maths thinking!': 'pemikiran matematik kamu!',
-  'Ready for the ': 'Sedia untuk ',
-  'big leagues?': 'cabaran besar?',
-  'Year 1 is here! Rimau the tiger cub brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Malaysia.':
-    'Tahun 1 sudah tiba! Rimau si anak harimau membawa puluh dan sa, neraca dan perlumbaan, bentuk dan pola, teka-teki membilang dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Year 2 is here! Rimau the tiger cub brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Malaysia.':
-    'Tahun 2 sudah tiba! Rimau si anak harimau membawa nombor ganjil dan genap, segi empat ajaib, teka-teki kubus, masalah menanam pokok, model bar dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Year 3 is here! Rimau the tiger cub brings clever ways to add and multiply, magic number shapes, catch-up races, counting tricks and more, all set around Malaysia.':
-    'Tahun 3 sudah tiba! Rimau si anak harimau membawa cara bijak untuk menambah dan mendarab, bentuk nombor ajaib, perlumbaan kejar-mengejar, helah membilang dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Join Rimau the tiger cub and friends for Year 4 puzzles set around Malaysia: the mamak stall, the LRT, the pasar malam and more.':
-    'Sertai Rimau si anak harimau dan kawan-kawan untuk teka-teki Tahun 4 di sekitar Malaysia: kedai mamak, LRT, pasar malam dan banyak lagi.',
-  'Year 5 is here! Rimau the tiger cub is back with new puzzles about factors, areas, journeys, clever counting and more, all set around Malaysia.':
-    'Tahun 5 sudah tiba! Rimau si anak harimau kembali dengan teka-teki baharu tentang faktor, luas, perjalanan, cara membilang yang bijak dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Year 6 is here! Rimau the tiger cub brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Malaysia.':
-    'Tahun 6 sudah tiba! Rimau si anak harimau membawa nombor di bawah sifar, jalan pintas bulatan yang bijak, susunan, jarum jam, masalah kerja berpasukan dan banyak lagi, semuanya berlatarkan kehidupan di Malaysia.',
-  'Four pupils in school uniform playing hopscotch on a grid of coloured shapes in a park beside blocks of flats':
-    'Empat orang murid berpakaian seragam sekolah bermain ting-ting di atas petak bentuk berwarna di taman berhampiran blok rumah pangsa',
-  'Wei Ming, Aisyah, Arjun and Dayang solving maths puzzles together at a picnic table under a tree near blocks of flats':
-    'Wei Ming, Aisyah, Arjun dan Dayang menyelesaikan teka-teki matematik bersama-sama di meja kayu di bawah pokok berhampiran blok rumah pangsa',
-  'Four pupils in school uniform solving number puzzles at a round stone table on the ground floor of a block of flats':
-    'Empat orang murid berpakaian seragam sekolah menyelesaikan teka-teki nombor di meja batu bulat di tingkat bawah sebuah blok rumah pangsa',
-  'Four pupils in school uniform solving shape puzzles at a round table in a sunny rooftop garden among blocks of flats':
-    'Empat orang murid berpakaian seragam sekolah menyelesaikan teka-teki bentuk di meja bulat di taman atas bumbung yang cerah, dikelilingi blok rumah pangsa',
+    'Kiểm tra đáp án ngay, nhận gợi ý và xem lời giải từng bước.',
+  'Nghé the buffalo calf': 'Chú nghé Nghé',
+  'Nghé and friends': 'Nghé và các bạn',
+  'Pupils and Nghé the buffalo calf in a Vietnamese neighbourhood': 'Các bạn học sinh và chú nghé Nghé ở một khu phố Việt Nam',
+  "Hello, I'm ": 'Xin chào, tớ là ',
+  'Nghé!': 'Nghé!',
+  "Let's think with ": 'Cùng suy nghĩ với ',
+  'Puzzle time with ': 'Giải đố cùng ',
+  'Think like a ': 'Suy nghĩ như một ',
+  'maths detective!': 'thám tử toán học!',
+  'Level up your ': 'Nâng tầm ',
+  'maths thinking!': 'tư duy toán học!',
+  'Ready for the ': 'Sẵn sàng cho ',
+  'big leagues?': 'thử thách lớn?',
+  'Grade 1 is here! Nghé the buffalo calf brings tens and ones, balances and races, shapes and patterns, counting puzzles and more, all set around Vietnam.':
+    'Lớp 1 đây rồi! Chú nghé Nghé mang đến chục và đơn vị, cân thăng bằng và cuộc đua, hình và quy luật, câu đố đếm hình và nhiều điều thú vị nữa, tất cả đều ở Việt Nam.',
+  'Grade 2 is here! Nghé the buffalo calf brings odd and even numbers, magic squares, cube puzzles, tree-planting problems, bar models and more, all set around Vietnam.':
+    'Lớp 2 đây rồi! Chú nghé Nghé mang đến số chẵn và số lẻ, hình vuông kì diệu, câu đố khối lập phương, bài toán trồng cây, sơ đồ đoạn thẳng và nhiều điều thú vị nữa, tất cả đều ở Việt Nam.',
+  'Grade 3 is here! Nghé the buffalo calf brings clever ways to add and multiply, magic number shapes, catch-up races, counting tricks and more, all set around Vietnam.':
+    'Lớp 3 đây rồi! Chú nghé Nghé mang đến những cách cộng và nhân thông minh, hình số kì diệu, cuộc đua đuổi kịp, mẹo đếm và nhiều điều thú vị nữa, tất cả đều ở Việt Nam.',
+  'Join Nghé the buffalo calf and friends for Grade 4 puzzles set around Vietnam: the street-food stall, the metro, the floating market and more.':
+    'Cùng chú nghé Nghé và các bạn giải những câu đố lớp 4 khắp Việt Nam: quán ăn vỉa hè, tàu điện ngầm, chợ nổi và nhiều nơi khác.',
+  'Grade 5 is here! Nghé the buffalo calf is back with new puzzles about factors, areas, journeys, clever counting and more, all set around Vietnam.':
+    'Lớp 5 đây rồi! Chú nghé Nghé trở lại với những câu đố mới về ước số, diện tích, chuyển động, cách đếm thông minh và nhiều điều thú vị nữa, tất cả đều ở Việt Nam.',
+  'Grade 6 is here! Nghé the buffalo calf brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Vietnam.':
+    'Lớp 6 đây rồi! Chú nghé Nghé mang đến số nhỏ hơn 0, mẹo tính nhanh với hình tròn, bài toán sắp xếp, kim đồng hồ, bài toán làm chung công việc và nhiều điều thú vị nữa, tất cả đều ở Việt Nam.',
   // topic page
-  "That page isn't ready yet": 'Halaman itu belum siap',
-  'Back to all years': 'Kembali ke semua tahun',
-  "Let's Explore": 'Jom Teroka',
-  'Remember': 'Ingat',
-  'Practise': 'Latihan',
-  'Next step ▶': 'Langkah seterusnya ▶',
-  'Show all': 'Tunjuk semua',
-  'Step {0} of {1}': 'Langkah {0} daripada {1}',
-  'All done ✓': 'Selesai ✓',
-  'Notes for parents & teachers': 'Nota untuk ibu bapa & guru',
-  'Back to all topics': 'Kembali ke semua topik',
-  '{0} of {1} questions done': '{0} daripada {1} soalan selesai',
+  "That page isn't ready yet": 'Trang này chưa sẵn sàng',
+  'Back to all grades': 'Quay lại tất cả các lớp',
+  "Let's Explore": 'Cùng khám phá',
+  'Remember': 'Ghi nhớ',
+  'Practise': 'Luyện tập',
+  'Next step ▶': 'Bước tiếp theo ▶',
+  'Show all': 'Hiện tất cả',
+  'Step {0} of {1}': 'Bước {0} / {1}',
+  'All done ✓': 'Xong rồi ✓',
+  'Notes for parents & teachers': 'Ghi chú cho phụ huynh & thầy cô',
+  'Back to all topics': 'Quay lại tất cả các bài',
+  '{0} of {1} questions done': 'Đã làm {0} / {1} câu',
   'Get it right on your first try to earn the most stars. ★★★ = 90% or more.':
-    'Jawab dengan betul pada cubaan pertama untuk mendapat paling banyak bintang. ★★★ = 90% atau lebih.',
-  'Start again': 'Mula semula',
-  'Clear your answers for this topic?': 'Padam jawapan kamu untuk topik ini?',
+    'Làm đúng ngay lần đầu để nhận nhiều sao nhất. ★★★ = từ 90% trở lên.',
+  'Start again': 'Làm lại từ đầu',
+  'Clear your answers for this topic?': 'Xóa các câu trả lời của em ở bài này?',
   // progress page
-  'My Stars · MY Maths Thinkers': 'Bintang Saya · MY Maths Thinkers',
-  'You have collected {0} star so far. Keep going!': 'Kamu sudah mengumpul {0} bintang setakat ini. Teruskan usaha!',
-  'You have collected {0} stars so far. Keep going!': 'Kamu sudah mengumpul {0} bintang setakat ini. Teruskan usaha!',
-  'Done': 'Selesai',
-  'Stars': 'Bintang',
-  'Clear all my progress': 'Padam semua kemajuan saya',
-  'Clear ALL progress on this device?': 'Padam SEMUA kemajuan pada peranti ini?',
+  'My Stars · VN Maths Thinkers': 'Sao của em · VN Maths Thinkers',
+  'You have collected {0} star so far. Keep going!': 'Em đã thu được {0} sao. Cố lên nhé!',
+  'You have collected {0} stars so far. Keep going!': 'Em đã thu được {0} sao. Cố lên nhé!',
+  'Done': 'Đã làm',
+  'Stars': 'Sao',
+  'Clear all my progress': 'Xóa toàn bộ tiến độ của em',
+  'Clear ALL progress on this device?': 'Xóa TOÀN BỘ tiến độ trên thiết bị này?',
   // about page title
-  'For Parents & Teachers · MY Maths Thinkers': 'Untuk Ibu Bapa & Guru · MY Maths Thinkers',
+  'For Parents & Teachers · VN Maths Thinkers': 'Dành cho phụ huynh & thầy cô · VN Maths Thinkers',
   // engine.js: questions
-  'Difficulty {0} of 3': 'Tahap kesukaran {0} daripada 3',
-  'answer {0}': 'jawapan {0}',
-  '<b>Choose all</b> that are correct.': '<b>Pilih semua</b> jawapan yang betul.',
-  'is less than': 'kurang daripada',
-  'is equal to': 'sama dengan',
-  'is greater than': 'lebih daripada',
-  'Write your working or proof here': 'Tulis jalan kerja atau bukti kamu di sini',
+  'Difficulty {0} of 3': 'Độ khó {0} / 3',
+  'answer {0}': 'đáp án {0}',
+  '<b>Choose all</b> that are correct.': '<b>Chọn tất cả</b> các đáp án đúng.',
+  'is less than': 'bé hơn',
+  'is equal to': 'bằng',
+  'is greater than': 'lớn hơn',
+  'Write your working or proof here': 'Viết cách làm hoặc lập luận của em ở đây',
   'Write your argument here first. Then reveal the model answer and tick off what you covered.':
-    'Tulis hujah kamu di sini dahulu. Kemudian buka jawapan contoh dan tandakan perkara yang sudah kamu tulis.',
-  'For more than one answer, type them all, e.g. <code>3 or -5</code>.': 'Jika ada lebih daripada satu jawapan, taip semuanya, contohnya <code>3 or -5</code>.',
-  'Type a pair like <code>(2, -1)</code>.': 'Taip pasangan seperti <code>(2, -1)</code>.',
+    'Em hãy viết lập luận của mình ở đây trước. Sau đó mở đáp án mẫu và đánh dấu những ý em đã có.',
+  'For more than one answer, type them all, e.g. <code>3 or -5</code>.': 'Nếu có nhiều đáp án, em hãy gõ tất cả, ví dụ <code>3 và -5</code>.',
+  'Type a pair like <code>(2, -1)</code>.': 'Gõ một cặp số như <code>(2, -1)</code>.',
   'Type an inequality like <code>m &lt; 2</code> or <code>-1 &lt;= x &lt; 3</code> (use &lt;= for ≤).':
-    'Taip ketaksamaan seperti <code>m &lt; 2</code> atau <code>-1 &lt;= x &lt; 3</code> (guna &lt;= untuk ≤).',
-  'Type an expression like <code>3x - 4</code> or <code>a^2 + 2ab</code>.': 'Taip ungkapan seperti <code>3x - 4</code> atau <code>a^2 + 2ab</code>.',
-  'Reveal model answer': 'Tunjukkan jawapan contoh',
-  'Check my answer': 'Semak jawapan saya',
-  'Show me how': 'Tunjukkan caranya',
-  '↻ Try it again': '↻ Cuba sekali lagi',
-  'Finish first!': 'Lengkapkan dahulu!',
-  'Pick an answer, then press <b>Check</b>.': 'Pilih satu jawapan, kemudian tekan <b>Semak</b>.',
-  'Fill in every answer first.': 'Isi semua jawapan dahulu.',
-  'Nearly there!': 'Hampir berjaya!',
+    'Gõ một bất đẳng thức như <code>m &lt; 2</code> hoặc <code>-1 &lt;= x &lt; 3</code> (dùng &lt;= cho ≤).',
+  'Type an expression like <code>3x - 4</code> or <code>a^2 + 2ab</code>.': 'Gõ một biểu thức như <code>3x - 4</code> hoặc <code>a^2 + 2ab</code>.',
+  'Reveal model answer': 'Xem đáp án mẫu',
+  'Check my answer': 'Kiểm tra đáp án',
+  'Show me how': 'Chỉ cho em cách làm',
+  '↻ Try it again': '↻ Làm lại',
+  'Finish first!': 'Làm xong trước đã!',
+  'Pick an answer, then press <b>Check</b>.': 'Chọn một đáp án, rồi bấm <b>Kiểm tra</b>.',
+  'Fill in every answer first.': 'Em hãy điền hết các ô trước.',
+  'Nearly there!': 'Gần đúng rồi!',
   'Your fraction has the right value, but it is not in its <b>simplest form</b>. Divide the numerator and the denominator by a common factor, then check again.':
-    'Nilai pecahan kamu betul, tetapi pecahan itu belum dalam <b>bentuk termudah</b>. Bahagikan pengangka dan penyebut dengan faktor sepunya, kemudian semak sekali lagi.',
-  '<b>Hint:</b> {0}': '<b>Petunjuk:</b> {0}',
-  'Read the question again carefully.': 'Baca soalan sekali lagi dengan teliti.',
-  'Model answer': 'Jawapan contoh',
-  '<b>Check your own answer:</b>': '<b>Semak jawapan kamu sendiri:</b>',
-  'Hide solution': 'Sembunyikan penyelesaian',
-  'Show solution': 'Tunjukkan penyelesaian',
-  "Let's look at it together": 'Jom lihat bersama-sama',
-  "Here's how to do it": 'Begini caranya',
-  'Read the steps, then press <b>Try it again</b> to have another go.': 'Baca langkah-langkahnya, kemudian tekan <b>Cuba sekali lagi</b> untuk mencuba semula.',
-  'Worked solution': 'Penyelesaian',
-  'Self-check': 'Semak sendiri',
-  'Not tried': 'Belum dicuba',
-  '✓ Self-checked': '✓ Sudah disemak sendiri',
-  '✓ First try!': '✓ Cubaan pertama!',
-  '✓ Solved': '✓ Selesai',
-  'Solution seen': 'Penyelesaian dilihat',
+    'Phân số của em có giá trị đúng, nhưng chưa <b>tối giản</b>. Em hãy chia cả tử số và mẫu số cho một ước chung, rồi kiểm tra lại.',
+  '<b>Hint:</b> {0}': '<b>Gợi ý:</b> {0}',
+  'Read the question again carefully.': 'Em hãy đọc kĩ lại đề bài.',
+  'Model answer': 'Đáp án mẫu',
+  '<b>Check your own answer:</b>': '<b>Tự kiểm tra bài của em:</b>',
+  'Hide solution': 'Ẩn lời giải',
+  'Show solution': 'Xem lời giải',
+  "Let's look at it together": 'Cùng xem nhé',
+  "Here's how to do it": 'Cách làm như sau',
+  'Read the steps, then press <b>Try it again</b> to have another go.': 'Em đọc các bước, rồi bấm <b>Làm lại</b> để thử thêm lần nữa.',
+  'Worked solution': 'Lời giải',
+  'Self-check': 'Tự kiểm tra',
+  'Not tried': 'Chưa làm',
+  '✓ Self-checked': '✓ Đã tự kiểm tra',
+  '✓ First try!': '✓ Đúng ngay lần đầu!',
+  '✓ Solved': '✓ Đã giải',
+  'Solution seen': 'Đã xem lời giải',
   // engine.js: thinking-skill labels
-  'Spot the error': 'Cari kesilapan',
-  'Explain your thinking': 'Terangkan pemikiran kamu',
-  'Compare methods': 'Bandingkan kaedah',
-  'Read the data': 'Baca data',
-  'Work it out together': 'Selesaikan bersama-sama',
-  'Around the world': 'Di seluruh dunia',
-  'Invent your own': 'Cipta soalan sendiri',
-  'Does it make sense?': 'Adakah ia munasabah?',
+  'Spot the error': 'Tìm chỗ sai',
+  'Explain your thinking': 'Giải thích cách nghĩ',
+  'Compare methods': 'So sánh các cách',
+  'Read the data': 'Đọc số liệu',
+  'Work it out together': 'Cùng nhau giải',
+  'Around the world': 'Khắp thế giới',
+  'Invent your own': 'Tự đặt đề toán',
+  'Does it make sense?': 'Có hợp lí không?',
   // explorer.js
-  'Explore': 'Teroka',
-  'Play with it': 'Cuba main-main',
-  'Both {0}': 'Kedua-duanya {0}',
-  'School': 'Sekolah',
-  'Graph': 'Graf',
-  'Track': 'Laluan',
-  'Progress bar': 'Bar kemajuan',
+  'Explore': 'Khám phá',
+  'Play with it': 'Thử nghịch xem',
+  'Both {0}': 'Cả hai {0}',
+  'School': 'Trường',
+  'Graph': 'Đồ thị',
+  'Track': 'Đường chạy',
+  'Progress bar': 'Thanh tiến độ',
 };
 // Praise and gentle "try again" lines (engine.js picks one at random).
 export const PRAISE = isVi
-  ? ['Syabas!', 'Tepat sekali!', 'Pemikiran yang hebat!', 'Pandai! Betul!', 'Bagus sekali!', 'Betul, kerja yang hebat!', 'Mantap! Jawapan kamu betul!']
-  : ['Well done!', 'Spot on!', 'Excellent thinking!', 'Shiok! You got it!', 'Brilliant!', 'Correct, great work!', 'Steady lah! Correct!'];
+  ? ['Giỏi lắm!', 'Chính xác!', 'Suy nghĩ tuyệt vời!', 'Đúng rồi, em giỏi quá!', 'Xuất sắc!', 'Đúng rồi, làm tốt lắm!', 'Tuyệt cú mèo! Đúng rồi!']
+  : ['Well done!', 'Spot on!', 'Excellent thinking!', 'Great, you got it!', 'Brilliant!', 'Correct, great work!', 'Super! Correct!'];
 export const TRY = isVi
-  ? ['Belum tepat lagi…', 'Hampir! Cuba sekali lagi.', 'Hmm, semak semula.', 'Cubaan yang baik! Lihat petunjuk.']
+  ? ['Chưa đúng rồi…', 'Gần đúng rồi! Thử lại nhé.', 'Hmm, em kiểm tra lại xem.', 'Cố gắng tốt lắm! Xem gợi ý nhé.']
   : ['Not quite yet…', 'Almost! Have another go.', 'Hmm, check again.', 'Good try! Look at the hint.'];

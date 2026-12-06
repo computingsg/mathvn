@@ -25,8 +25,8 @@ chk('a', [(c, r) for r, c in pairs(15, 4, 2, 48)], [(6, 9)])
 chk('b', pairs(30, 4, 2, 100), [(20, 10)])
 chk('c', pairs(18, 8, 6, 124), [(8, 10)])
 chk('d', [c for c in range(21) if 5*c - 2*(20-c) == 72], [16])
-chk('e', [f for f in range(26) if 50*f + 30*(25-f) == 1050], [15])
-chk('f', [b for b in range(101) if 3*(100-b) - 9*b == 216], [7])
+chk('e', [f for f in range(26) if 5000*f + 3000*(25-f) == 105000], [15])  # đồng
+chk('f', [b for b in range(101) if 30000*(100-b) - 90000*b == 2160000], [7])  # đồng
 chk('g', pairs(30, 3, 2, 72), [(12, 18)])
 chk('h', [(c, b, t) for c in range(19) for b in range(19) for t in range(19) if c+b+t == 18 and 4*c+2*b+3*t == 52 and b == t+1], [(5, 7, 6)])
 chk('i', [r for r in range(16) if 4*r == 2*(15-r) + 6], [6])

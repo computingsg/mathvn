@@ -1,6 +1,6 @@
-// Year 6 course map. The topic list follows the structure of the source workbook (topics only);
-// all questions, stories and art in this site are original and set in Malaysia.
-// Topic ids carry a "p6" prefix so they never clash with Year 4 or Year 5 topics (progress is stored by id).
+// Grade 6 course map. The topic list follows the structure of the source workbook (topics only);
+// all questions, stories and art in this site are original and set in Vietnam.
+// Topic ids carry a "p6" prefix so they never clash with Grade 4 or Grade 5 topics (progress is stored by id).
 export const PARTS = [
   { id: 'A', title: 'Maths Abilities', blurb: 'Stretch your number sense, calculation power, spatial sense, logical thinking and modelling skills.', color: '#0f9d94' },
   { id: 'B', title: 'Maths Methods', blurb: 'Sharpen your methods: name the unknown, write equations and think about the extremes.', color: '#ff6b5b' },
@@ -9,7 +9,7 @@ export const UNITS = [
   { id: 1, part: 'A', title: 'Number Sense', icon: 'number', color: '#0f9d94',
     topics: [
       { id: 'p6t01', n: 1, title: 'Numbers Below Zero' },
-      { id: 'p6S1', n: 'Story', title: 'Maths Story: The Quiz Bee Scoreboard', feature: true },
+      { id: 'p6S1', n: 'Story', title: 'Maths Story: The Maths Quiz Scoreboard', feature: true },
     ] },
   { id: 2, part: 'A', title: 'Calculation Power', icon: 'calc', color: '#4aa8ff',
     topics: [
@@ -34,7 +34,7 @@ export const UNITS = [
     topics: [
       { id: 'p6t13', n: 13, title: 'Arrangements' },
       { id: 'p6t14', n: 14, title: 'Choosing Groups' },
-      { id: 'p6L2', n: 'Life', title: 'Maths in Life: Seats at the Reunion Dinner', feature: true },
+      { id: 'p6L2', n: 'Life', title: 'Maths in Life: Seats at the Tết Reunion Dinner', feature: true },
     ] },
   { id: 5, part: 'A', title: 'Maths Modelling', icon: 'model', color: '#ff6b5b',
     topics: [

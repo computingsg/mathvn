@@ -1,7 +1,8 @@
-// P2 Unit 8 · Draw a Diagram — original content, Malaysian context.
+// P2 Unit 8 · Draw a Diagram — original content, Vietnamese context.
 // Topics: queue problems; sum and times; difference and times; Maths Story: crossing every bridge once;
 // Maths in Life: how many times can you fold paper?
 import { svg, T, INK } from './draw.js';
+import * as A from '../../art.js';
 
 const COLS = ['#ffd27a', '#9fd8ff', '#ffb3a8', '#b8e6c4', '#d9ccff'];
 // bar model: rows of { name, segs: [{ n, text, fill, dash }], right }, braces: { row, from, to, text, top }
@@ -29,6 +30,8 @@ export function bars(rows, { u = 22, braces = [], label = 'bar model', maxw = 44
   const W = Math.max(maxX, ...braces.map(b => x0 + b.to * u)) + 14, H = tops[rows.length - 1] + rh + 30;
   return svg(`0 0 ${W.toFixed(0)} ${H}`, g, label, `style="max-width:${Math.min(maxw, W).toFixed(0)}px"`);
 }
+const booksBanner = () => A.svg('0 0 360 220', `<rect width="360" height="220" rx="16" fill="#fff4e0"/><rect y="176" width="360" height="44" fill="#cdeccf"/>${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(i => `<rect x="190" y="${160 - i * 11}" width="52" height="11" rx="2" fill="${['#ff6b5b', '#4aa8ff', '#ffc94a', '#3dbb6b', '#7b61ff'][i % 5]}" stroke="${A.ink}" stroke-width="2"/>`).join('')}${[0, 1, 2].map(i => `<rect x="262" y="${160 - i * 11}" width="52" height="11" rx="2" fill="${['#0f9d94', '#ff6b5b', '#ffc94a'][i]}" stroke="${A.ink}" stroke-width="2"/>`).join('')}${A.kid('chloe', { x: 130, y: 78, s: 0.82, pose: 'cheer' })}${A.kid('weiming', { x: 330, y: 92, s: 0.7, mood: 'happy', flip: true })}${A.leo({ x: 50, y: 92, s: 0.66, pose: 'wave' })}`, 'Mỷ cheers beside a tall stack of 12 storybooks while Minh sits by his stack of 3, and Nghé the buffalo calf waves');
+const foldBanner = () => A.svg('0 0 360 220', `<rect width="360" height="220" rx="16" fill="#eaf6ff"/><rect y="176" width="360" height="44" fill="#f3e2c3"/>${[[135, 104, 80, 50], [228, 112, 40, 42], [280, 118, 20, 36]].map(([x, y, w, h], i) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff" stroke="${A.ink}" stroke-width="2.5"/><text x="${x + w / 2}" y="${y + h + 22}" font-size="14" font-weight="800" text-anchor="middle" font-family="Nunito, sans-serif" fill="${A.ink}">${2 ** (i + 1)}</text>`).join('')}${A.kid('weiming', { x: 62, y: 84, s: 0.8, pose: 'wave' })}${A.kid('chloe', { x: 330, y: 112, s: 0.6, mood: 'think', pose: 'think' })}`, 'Minh and Mỷ fold a sheet of paper again and again: 2, 4 and then 8 layers');
 const units = (n, fill) => Array.from({ length: n }, () => ({ n: 3, fill }));
 // a queue of people: n figures with one highlighted (1-based from the front)
 export function queue(n, { hl = [], label = '' } = {}) {
@@ -65,14 +68,14 @@ const t20 = {
   skills: ['Draw the queue', 'Count yourself once', 'From the front and from the back'],
   img: { src: 'img/p2/t20-banner.webp', alt: 'Pupils queue with trays at a school canteen stall while a smiling stall assistant serves rice, noodles and fruit; classmates eat at round tables behind.' },
   explore: {
-    setup: 'Pupils queue at the school canteen and wait their turn. Dayang is <b>6th from the front</b> and <b>4th from the back</b>. How many pupils are in the queue?',
-    img: { src: 'img/p2/t20-explore.webp', alt: 'In the school canteen Dayang turns and waves while holding a tray, with classmates in the queue in front of her at the food counter and others behind her.' },
+    setup: 'Pupils queue at the school canteen at lunchtime and wait their turn. Mỷ is <b>6th from the front</b> and <b>4th from the back</b>. How many pupils are in the queue?',
+    img: { src: 'img/p2/t20-explore.webp', alt: 'In the school canteen Mỷ turns and waves while holding a tray, with classmates in the queue in front of her at the food counter and others behind her.' },
     art: () => queue(9, { hl: [6], label: 'A queue of 9 pupils; the 6th from the front, who is also 4th from the back, is highlighted' }),
     steps: [
       { who: 'arjun', mood: 'think', text: '6 + 4 = 10 pupils?' },
-      { who: 'leo', mood: 'teach', text: 'Let\'s draw it. 6th from the front: 5 people in front of Dayang. 4th from the back: 3 people behind her.' },
-      { who: 'aisyah', text: '5 in front + Dayang + 3 behind = 5 + 1 + 3 = <b>9</b>.' },
-      { who: 'leo', mood: 'teach', text: 'When you add 6 + 4, Dayang is counted <b>twice</b>. So it\'s 6 + 4 − 1 = <b>9</b>.' },
+      { who: 'leo', mood: 'teach', text: 'Let\'s draw it. 6th from the front: 5 people in front of Mỷ. 4th from the back: 3 people behind her.' },
+      { who: 'aisyah', text: '5 in front + Mỷ + 3 behind = 5 + 1 + 3 = <b>9</b>.' },
+      { who: 'leo', mood: 'teach', text: 'When you add 6 + 4, Mỷ is counted <b>twice</b>. So it\'s 6 + 4 − 1 = <b>9</b>.' },
       { who: 'chloe', mood: 'happy', text: 'Ah, I was in both counts. Count me only once, please!' },
     ],
   },
@@ -83,27 +86,27 @@ const t20 = {
     { title: 'Draw it', text: 'A quick row of circles makes these questions easy.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'Wei Ming is <b>7th</b> from the front of a queue. How many people are in front of him?',
-      template: '{0}', blanks: [{ answer: 6 }], hint: 'Don\'t count Wei Ming himself.', solution: ['7 − 1 = <b>6</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Aisyah has <b>4</b> people in front of her and <b>5</b> people behind her. How many people are in the queue?',
-      template: '{0}', blanks: [{ answer: 10 }], hint: 'Remember to count Aisyah.', solution: ['4 + 1 + 5 = <b>10</b>.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'Arjun is <b>3rd</b> from the front and <b>3rd</b> from the back. How many people are in the queue?',
+    { id: 'a', level: 1, type: 'blanks', prompt: 'Minh is <b>7th</b> from the front of a queue. How many people are in front of him?',
+      template: '{0}', blanks: [{ answer: 6 }], hint: 'Don\'t count Minh himself.', solution: ['7 − 1 = <b>6</b>.'] },
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Mai has <b>4</b> people in front of her and <b>5</b> people behind her. How many people are in the queue?',
+      template: '{0}', blanks: [{ answer: 10 }], hint: 'Remember to count Mai.', solution: ['4 + 1 + 5 = <b>10</b>.'] },
+    { id: 'c', level: 1, type: 'blanks', prompt: 'Y Đăm is <b>3rd</b> from the front and <b>3rd</b> from the back. How many people are in the queue?',
       art: queue(5, { hl: [3] }), template: '{0}', blanks: [{ answer: 5 }], hint: '3 + 3 − 1.', solution: ['3 + 3 − 1 = <b>5</b>.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: '<b>12</b> pupils stand in a line. Dayang is <b>5th</b> from the front. What is her position from the back?',
+    { id: 'd', level: 2, type: 'blanks', prompt: '<b>12</b> pupils stand in a line. Mỷ is <b>5th</b> from the front. What is her position from the back?',
       template: '{0}th from the back', blanks: [{ answer: 8 }], hint: 'Front position + back position − 1 = 12.', solution: ['5 + back − 1 = 12, so back = <b>8</b>.'] },
     { id: 'e', level: 2, type: 'blanks', prompt: 'In a queue, how many people are between the <b>4th</b> person and the <b>10th</b> person?',
       template: '{0}', blanks: [{ answer: 5 }], hint: 'Count the 5th, 6th, … 9th.', solution: ['10 − 4 − 1 = <b>5</b> people (the 5th to the 9th).'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'Pupils stand in a line. Counting from the left, Wei Ming is <b>8th</b>. Counting from the right, Aisyah is <b>8th</b>. There are <b>3</b> pupils between them, and Wei Ming is to the left of Aisyah. How many pupils are there?',
-      template: '{0}', blanks: [{ answer: 19 }], hint: 'Draw it: 7 people, Wei Ming, 3 people, Aisyah, 7 people.', solution: ['7 + 1 + 3 + 1 + 7 = <b>19</b> pupils.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Pupils stand in a line. Counting from the left, Wei Ming is <b>8th</b>. Counting from the right, Aisyah is <b>8th</b>. There are <b>3</b> pupils between them, but this time Aisyah is to the <b>left</b> of Wei Ming. How many pupils are there?',
-      template: '{0}', blanks: [{ answer: 11 }], hint: 'Now the two counts overlap. Find Aisyah\'s place from the left first.', solution: ['Wei Ming is 8th from the left. Aisyah is to his left with 3 pupils between them, so she is 8 − 4 = 4th from the left.', 'Aisyah is 4th from the left and 8th from the right: 4 + 8 − 1 = <b>11</b> pupils.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: '<b>5</b> rows of pupils stand for assembly, with the same number in each row. Arjun is <b>3rd</b> from the left and <b>4th</b> from the right in his row. How many pupils are there altogether?',
+    { id: 'f', level: 2, type: 'blanks', prompt: 'Pupils stand in a line. Counting from the left, Minh is <b>8th</b>. Counting from the right, Mai is <b>8th</b>. There are <b>3</b> pupils between them, and Minh is to the left of Mai. How many pupils are there?',
+      template: '{0}', blanks: [{ answer: 19 }], hint: 'Draw it: 7 people, Minh, 3 people, Mai, 7 people.', solution: ['7 + 1 + 3 + 1 + 7 = <b>19</b> pupils.'] },
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Pupils stand in a line. Counting from the left, Minh is <b>8th</b>. Counting from the right, Mai is <b>8th</b>. There are <b>3</b> pupils between them, but this time Mai is to the <b>left</b> of Minh. How many pupils are there?',
+      template: '{0}', blanks: [{ answer: 11 }], hint: 'Now the two counts overlap. Find Mai\'s place from the left first.', solution: ['Minh is 8th from the left. Mai is to his left with 3 pupils between them, so she is 8 − 4 = 4th from the left.', 'Mai is 4th from the left and 8th from the right: 4 + 8 − 1 = <b>11</b> pupils.'] },
+    { id: 'h', level: 3, type: 'blanks', prompt: '<b>5</b> rows of pupils stand for the Monday flag ceremony (chào cờ), with the same number in each row. Y Đăm is <b>3rd</b> from the left and <b>4th</b> from the right in his row. How many pupils are there altogether?',
       template: '{0}', blanks: [{ answer: 30 }], hint: 'First find how many are in one row.', solution: ['One row: 3 + 4 − 1 = 6 pupils.', '5 rows: 5 × 6 = <b>30</b> pupils.'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'A queue has <b>15</b> people. Every 3rd person (the 3rd, 6th, 9th, …) wears a red cap. How many red caps are there?',
       art: queue(15, { hl: [3, 6, 9, 12, 15], label: 'A queue of 15 with every 3rd person highlighted' }),
       template: '{0}', blanks: [{ answer: 5 }], hint: '3, 6, 9, 12, 15.', solution: ['15 ÷ 3 = <b>5</b> red caps.'] },
   ],
-  adult: '<b>Syllabus link:</b> ordinal numbers (1st, 2nd, …) are in KSSR Mathematics <b>Year 1</b> (Whole Numbers); these questions use them with the problem-solving strategy "draw a diagram". Enrichment (KBAT).<br><b>Common mistakes:</b> adding the two positions without subtracting the person counted twice; counting "between" including the end people.<br><b>Tip:</b> line up toys and play the questions out.',
+  adult: '<b>Syllabus link:</b> positions and order (thứ nhất, thứ hai, …) are used from <b>Grade 1</b> in the GDPT 2018 programme; these questions use them with the strategy "draw a diagram". Enrichment (the classic "bài toán xếp hàng").<br><b>Common mistakes:</b> adding the two positions without subtracting the person counted twice; counting "between" including the end people.<br><b>Tip:</b> line up toys and play the questions out.',
 };
 
 // ---------- t21 · Sum and times ----------
@@ -114,14 +117,13 @@ const t21 = {
   skills: ['Draw 1 unit', 'Count the units', 'Total ÷ units = 1 unit'],
   img: { src: 'img/p2/t21-banner.webp', alt: 'Four pupils crowd round a classroom table covered in sticker sheets and an open sticker album, pointing and peeling off stickers.' },
   explore: {
-    setup: 'At recess, Arjun and Aisyah count their stickers. They have <b>24</b> stickers altogether. Arjun has <b>3 times</b> as many as Aisyah. How many stickers does each of them have?',
-    img: { src: 'img/p2/t21-explore.webp', alt: 'Arjun and Aisyah sit on a school bench comparing stickers: Arjun holds a big sticker book and Aisyah holds a small sticker sheet.' },
-    art: () => bars([{ name: 'Aisyah', segs: units(1) }, { name: 'Arjun', segs: units(3) }], { braces: [{ row: 1, from: 0, to: 9, text: '24 altogether' }], label: 'Bar model: Aisyah has 1 unit, Arjun has 3 units; together they have 24' }),
+    setup: 'At recess (giờ ra chơi), Y Đăm and Mai count their stickers. They have <b>24</b> stickers altogether. Y Đăm has <b>3 times</b> as many as Mai. How many stickers does each of them have?',
+    art: () => bars([{ name: 'Mai', segs: units(1) }, { name: 'Y Đăm', segs: units(3) }], { braces: [{ row: 1, from: 0, to: 9, text: '24 altogether' }], label: 'Bar model: Mai has 1 unit, Y Đăm has 3 units; together they have 24' }),
     steps: [
-      { who: 'aisyah', mood: 'think', text: 'Arjun has more, but how much more?' },
-      { who: 'leo', mood: 'teach', text: 'Draw Aisyah\'s stickers as <b>1 unit</b>. Arjun has 3 times as many, so he has <b>3 units</b>.' },
+      { who: 'aisyah', mood: 'think', text: 'Y Đăm has more, but how much more?' },
+      { who: 'leo', mood: 'teach', text: 'Draw Mai\'s stickers as a bar model (sơ đồ đoạn thẳng, the line-segment diagram in Vietnamese textbooks): Mai has <b>1 unit</b>. Y Đăm has 3 times as many, so he has <b>3 units</b>.' },
       { who: 'chloe', text: 'Altogether that\'s 1 + 3 = <b>4 units</b>, and 4 units = 24.' },
-      { who: 'leo', mood: 'teach', text: '1 unit = 24 ÷ 4 = <b>6</b>. So Aisyah has 6 and Arjun has 3 × 6 = <b>18</b>.' },
+      { who: 'leo', mood: 'teach', text: '1 unit = 24 ÷ 4 = <b>6</b>. So Mai has 6 and Y Đăm has 3 × 6 = <b>18</b>.' },
       { who: 'arjun', mood: 'happy', text: 'Check: 6 + 18 = 24 ✓ and 18 is 3 times 6 ✓' },
     ],
   },
@@ -132,28 +134,28 @@ const t21 = {
     { title: 'Find 1 unit', text: 'Total ÷ units = 1 unit. Then multiply for the bigger amount.' },
   ],
   practice: [
-    { id: 'a', level: 1, type: 'blanks', prompt: 'Dayang and Wei Ming have <b>15</b> marbles altogether. Wei Ming has <b>2 times</b> as many as Dayang. How many does Dayang have?',
-      art: bars([{ name: 'Dayang', segs: units(1) }, { name: 'Wei Ming', segs: units(2) }], { braces: [{ row: 1, from: 0, to: 6, text: '15 altogether' }], label: 'Dayang 1 unit, Wei Ming 2 units, 15 altogether' }),
+    { id: 'a', level: 1, type: 'blanks', prompt: 'Mỷ and Minh have <b>15</b> marbles altogether. Minh has <b>2 times</b> as many as Mỷ. How many does Mỷ have?',
+      art: bars([{ name: 'Mỷ', segs: units(1) }, { name: 'Minh', segs: units(2) }], { braces: [{ row: 1, from: 0, to: 6, text: '15 altogether' }], label: 'Mỷ 1 unit, Minh 2 units, 15 altogether' }),
       template: '{0}', blanks: [{ answer: 5 }], hint: '3 units = 15.', solution: ['1 unit = 15 ÷ 3 = <b>5</b>.'] },
     { id: 'b', level: 1, type: 'blanks', prompt: 'A red ribbon and a blue ribbon are <b>20 cm</b> long altogether. The blue ribbon is <b>4 times</b> as long as the red one. How long is the blue ribbon?',
       template: '{0} cm', blanks: [{ answer: 16 }], hint: '5 units = 20 cm.', solution: ['1 unit = 20 ÷ 5 = 4 cm.', 'Blue = 4 × 4 = <b>16 cm</b>.'] },
-    { id: 'c', level: 1, type: 'blanks', prompt: 'There are <b>30</b> chickens and ducks on a farm. There are <b>5 times</b> as many chickens as ducks. How many ducks are there?',
+    { id: 'c', level: 1, type: 'blanks', prompt: 'There are <b>30</b> chickens and ducks on Grandma Tư\'s farm in the Mekong Delta. There are <b>5 times</b> as many chickens as ducks. How many ducks are there?',
       template: '{0}', blanks: [{ answer: 5 }], hint: '6 units = 30.', solution: ['1 unit = 30 ÷ 6 = <b>5</b> ducks.'] },
-    { id: 'd', level: 2, type: 'blanks', prompt: 'Aisyah and her mother pick <b>40</b> rambutans altogether. Her mother picks <b>3 times</b> as many as Aisyah. How many <b>more</b> does her mother pick?',
+    { id: 'd', level: 2, type: 'blanks', prompt: 'Mai and her mother pick <b>40</b> rambutans altogether. Her mother picks <b>3 times</b> as many as Mai. How many <b>more</b> does her mother pick?',
       template: '{0}', blanks: [{ answer: 20 }], hint: '4 units = 40. The difference is 2 units.', solution: ['1 unit = 40 ÷ 4 = 10.', 'Mother has 2 units more: 2 × 10 = <b>20</b> more.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'A school bag and a cap cost <b>RM36</b> together. The bag costs <b>2 times</b> as much as the cap. How much does the bag cost?',
-      template: 'RM{0}', blanks: [{ answer: 24 }], hint: '3 units = RM36.', solution: ['1 unit = RM12. Bag = 2 × RM12 = <b>RM24</b>.'] },
+    { id: 'e', level: 2, type: 'blanks', prompt: 'A pencil case and a notebook cost <b>36 thousand đồng</b> together. The pencil case costs <b>2 times</b> as much as the notebook. How much does the pencil case cost?',
+      template: '{0} thousand đồng', blanks: [{ answer: 24 }], hint: '3 units = 36 thousand đồng.', solution: ['1 unit = 12 thousand đồng. Pencil case = 2 × 12 thousand đồng = <b>24 thousand đồng</b> (24,000 đồng).'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'There are <b>3</b> classes. Class A and Class B each have the <b>same</b> number of pupils, and Class C has <b>2 times</b> as many as Class A. Altogether there are <b>80</b> pupils. How many are in Class C?',
       art: bars([{ name: 'Class A', segs: units(1) }, { name: 'Class B', segs: units(1) }, { name: 'Class C', segs: units(2) }], { label: 'Class A 1 unit, Class B 1 unit, Class C 2 units' }),
       template: '{0}', blanks: [{ answer: 40 }], hint: '1 + 1 + 2 = 4 units.', solution: ['4 units = 80, so 1 unit = 20.', 'Class C = 2 × 20 = <b>40</b>.'] },
-    { id: 'g', level: 3, type: 'blanks', prompt: 'Wei Ming has some RM1 notes. His sister has <b>4 times</b> as many. If his sister gives him <b>6</b> notes, they will have the <b>same</b> number. How many notes does Wei Ming have?',
+    { id: 'g', level: 3, type: 'blanks', prompt: 'Minh has some 10,000-đồng notes in his piggy bank (heo đất). His sister has <b>4 times</b> as many. If his sister gives him <b>6</b> notes, they will have the <b>same</b> number. How many notes does Minh have?',
       template: '{0}', blanks: [{ answer: 4 }], hint: 'The difference is 3 units. Giving 6 notes makes them equal, so the difference is 12.', solution: ['Difference = 4 units − 1 unit = 3 units.', 'Giving 6 makes them equal, so the difference was 6 + 6 = 12.', '3 units = 12, 1 unit = <b>4</b>. Check: 4 and 16; after giving 6: 10 and 10 ✓'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'A pencil box and a ruler cost <b>RM12</b>. A pencil box costs <b>3 times</b> as much as a ruler. Dayang buys <b>2</b> pencil boxes. How much does she pay?',
-      template: 'RM{0}', blanks: [{ answer: 18 }], hint: 'Find the cost of one pencil box first.', solution: ['4 units = RM12, so 1 unit = RM3.', 'Pencil box = RM9. Two boxes: <b>RM18</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'Arjun\'s father is <b>4 times</b> as old as Arjun. Their ages add up to <b>40</b>. How old will Arjun be in <b>5</b> years?',
-      template: '{0}', blanks: [{ answer: 13 }], hint: '5 units = 40.', solution: ['1 unit = 8, so Arjun is 8 now.', 'In 5 years: <b>13</b>.'] },
+    { id: 'h', level: 3, type: 'blanks', prompt: 'A pencil box and a ruler cost <b>12 thousand đồng</b>. A pencil box costs <b>3 times</b> as much as a ruler. Mỷ buys <b>2</b> pencil boxes. How much does she pay?',
+      template: '{0} thousand đồng', blanks: [{ answer: 18 }], hint: 'Find the cost of one pencil box first.', solution: ['4 units = 12 thousand đồng, so 1 unit = 3 thousand đồng.', 'Pencil box = 9 thousand đồng. Two boxes: <b>18 thousand đồng</b> (18,000 đồng).'] },
+    { id: 'i', level: 3, type: 'blanks', prompt: 'Y Đăm\'s father is <b>4 times</b> as old as Y Đăm. Their ages add up to <b>40</b>. How old will Y Đăm be in <b>5</b> years?',
+      template: '{0}', blanks: [{ answer: 13 }], hint: '5 units = 40.', solution: ['1 unit = 8, so Y Đăm is 8 now.', 'In 5 years: <b>13</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> within KSSR Mathematics <b>Year 2–3</b> (Whole Numbers and Basic Operations: multiplication and division problem solving), drawn as a bar model (model bar). "Sum and multiple" models are core preparation for ratio in Years 4–6.<br><b>Common mistakes:</b> dividing the total by the "times" number (24 ÷ 3) instead of by the total number of units (24 ÷ 4).<br><b>Tip:</b> always draw the bars, label them, and write the total with a bracket.',
+  adult: '<b>Syllabus link:</b> uses the meaning of × and ÷ (GDPT 2018 <b>Grade 2</b>) and "times as many" problems (gấp một số lên nhiều lần, <b>Grade 3</b>), drawn as a bar model (sơ đồ đoạn thẳng, the line-segment diagram used in Vietnamese textbooks). Finding two numbers from their sum and ratio (tổng và tỉ) is formally <b>Grade 5</b>, so this is Enrichment that prepares for it.<br><b>Common mistakes:</b> dividing the total by the "times" number (24 ÷ 3) instead of by the total number of units (24 ÷ 4).<br><b>Tip:</b> always draw the bars, label them, and write the total with a bracket.',
 };
 
 // ---------- t22 · Difference and times ----------
@@ -162,16 +164,16 @@ const t22 = {
   title: 'Difference and Times',
   intro: 'If one amount is a few times another and you know the <b>difference</b>, draw units again. Bigger − smaller is a number of units: for "3 times", the difference is <b>3 − 1 = 2 units</b>. Find 1 unit: <b>difference ÷ (times − 1)</b>.',
   skills: ['Draw units', 'Difference in units', 'Difference ÷ units = 1 unit'],
-  img: { src: 'img/p2/t22-banner.webp', alt: 'In the reading corner, four pupils sit on beanbags comparing stacks of storybooks of different heights.' },
+  art: booksBanner,
   explore: {
-    setup: 'Dayang has <b>4 times</b> as many storybooks as Wei Ming. She has <b>9 more</b> than he does. How many storybooks does each of them have?',
-    img: { src: 'img/p2/t22-explore.webp', alt: 'Dayang raises her hand beside a tall stack of twelve storybooks while Wei Ming laughs next to his small stack of three.' },
-    art: () => bars([{ name: 'Wei Ming', segs: units(1) }, { name: 'Dayang', segs: units(4) }], { braces: [{ row: 1, from: 3, to: 12, text: '9 more' }], label: 'Bar model: Wei Ming 1 unit, Dayang 4 units; the extra 3 units are 9' }),
+    setup: 'Mỷ has <b>4 times</b> as many storybooks as Minh. She has <b>9 more</b> than he does. How many storybooks does each of them have?',
+    img: { src: 'img/p2/t22-explore.webp', alt: 'Mỷ raises her hand beside a tall stack of twelve storybooks while Minh laughs next to his small stack of three.' },
+    art: () => bars([{ name: 'Minh', segs: units(1) }, { name: 'Mỷ', segs: units(4) }], { braces: [{ row: 1, from: 3, to: 12, text: '9 more' }], label: 'Bar model: Minh 1 unit, Mỷ 4 units; the extra 3 units are 9' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I don\'t know the total this time. Only the difference.' },
-      { who: 'leo', mood: 'teach', text: 'Draw it the same way: Wei Ming 1 unit, Dayang 4 units. Dayang\'s extra part is <b>3 units</b>.' },
+      { who: 'leo', mood: 'teach', text: 'Draw it the same way: Minh 1 unit, Mỷ 4 units. Mỷ\'s extra part is <b>3 units</b>.' },
       { who: 'aisyah', text: 'And her extra part is 9 books. So 3 units = 9, and 1 unit = <b>3</b>.' },
-      { who: 'leo', mood: 'teach', text: 'Wei Ming has <b>3</b> books and Dayang has 4 × 3 = <b>12</b>.' },
+      { who: 'leo', mood: 'teach', text: 'Minh has <b>3</b> books and Mỷ has 4 × 3 = <b>12</b>.' },
       { who: 'chloe', mood: 'happy', text: 'Check: 12 − 3 = 9 ✓' },
     ],
   },
@@ -185,24 +187,24 @@ const t22 = {
     { id: 'a', level: 1, type: 'blanks', prompt: 'A watermelon is <b>2 times</b> as heavy as a papaya. It is <b>3 kg</b> heavier. How heavy is the papaya?',
       art: bars([{ name: 'papaya', segs: units(1) }, { name: 'watermelon', segs: units(2) }], { nameW: 92, braces: [{ row: 1, from: 3, to: 6, text: '3 kg more' }], label: 'Papaya 1 unit, watermelon 2 units; the extra unit is 3 kg' }),
       template: '{0} kg', blanks: [{ answer: 3 }], hint: 'The difference is 1 unit.', solution: ['2 − 1 = 1 unit = 3 kg. The papaya is <b>3 kg</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'Arjun has <b>4 times</b> as many cards as Aisyah. He has <b>15</b> more. How many does Aisyah have?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'Y Đăm has <b>4 times</b> as many cards as Mai. He has <b>15</b> more. How many does Mai have?',
       template: '{0}', blanks: [{ answer: 5 }], hint: 'The difference is 3 units.', solution: ['3 units = 15, so 1 unit = <b>5</b>.'] },
     { id: 'c', level: 1, type: 'blanks', prompt: 'A tree is <b>5 times</b> as tall as a bush. It is <b>8 m</b> taller. How tall is the tree?',
       template: '{0} m', blanks: [{ answer: 10 }], hint: '4 units = 8 m.', solution: ['1 unit = 2 m.', 'The tree = 5 × 2 = <b>10 m</b>.'] },
     { id: 'd', level: 2, type: 'blanks', prompt: 'There are <b>3 times</b> as many girls as boys in a choir. There are <b>16</b> more girls than boys. How many children are in the choir?',
       template: '{0}', blanks: [{ answer: 32 }], hint: '2 units = 16. The choir has 4 units.', solution: ['1 unit = 8.', 'Choir = 4 units = <b>32</b> children.'] },
-    { id: 'e', level: 2, type: 'blanks', prompt: 'Mum is <b>4 times</b> as old as Dayang. Mum is <b>24</b> years older. How old is Mum?',
-      template: '{0}', blanks: [{ answer: 32 }], hint: '3 units = 24.', solution: ['1 unit = 8 (Dayang\'s age).', 'Mum = 4 × 8 = <b>32</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: 'A box of tissue costs <b>3 times</b> as much as a pen. The box costs <b>RM4</b> more than the pen. How much do they cost together?',
-      template: 'RM{0}', blanks: [{ answer: 8 }], hint: '2 units = RM4.', solution: ['1 unit = RM2 (the pen). The box is RM6.', 'Together: RM2 + RM6 = <b>RM8</b>.'] },
+    { id: 'e', level: 2, type: 'blanks', prompt: 'Mum is <b>4 times</b> as old as Mỷ. Mum is <b>24</b> years older. How old is Mum?',
+      template: '{0}', blanks: [{ answer: 32 }], hint: '3 units = 24.', solution: ['1 unit = 8 (Mỷ\'s age).', 'Mum = 4 × 8 = <b>32</b>.'] },
+    { id: 'f', level: 2, type: 'blanks', prompt: 'A box of tissues costs <b>3 times</b> as much as a pen. The box costs <b>4 thousand đồng</b> more than the pen. How much do they cost together?',
+      template: '{0} thousand đồng', blanks: [{ answer: 8 }], hint: '2 units = 4 thousand đồng.', solution: ['1 unit = 2 thousand đồng (the pen). The box is 6 thousand đồng.', 'Together: 2 thousand + 6 thousand = <b>8 thousand đồng</b> (8,000 đồng).'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'Basket A has <b>2 times</b> as many eggs as Basket B. After <b>10</b> eggs are moved from A to B, they have the <b>same</b> number. How many eggs were in Basket A?',
       template: '{0}', blanks: [{ answer: 40 }], hint: 'Moving 10 makes them equal, so the difference was 20.', solution: ['Difference = 10 + 10 = 20 = 1 unit (2 units − 1 unit).', 'Basket A = 2 × 20 = <b>40</b>.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'Wei Ming\'s savings are <b>5 times</b> Arjun\'s. If Wei Ming spends <b>RM12</b>, they will have the same amount. How much does Arjun have?',
-      template: 'RM{0}', blanks: [{ answer: 3 }], hint: 'The difference is RM12 = 4 units.', solution: ['4 units = RM12, so 1 unit = <b>RM3</b>.'] },
-    { id: 'i', level: 3, type: 'blanks', prompt: 'There are some red and blue beads. There are <b>3 times</b> as many red beads as blue beads. After Aisyah adds <b>6</b> blue beads, there are <b>10</b> more red beads than blue beads. How many red beads are there?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'Minh\'s piggy-bank savings are <b>5 times</b> Y Đăm\'s. If Minh spends <b>12 thousand đồng</b>, they will have the same amount. How much does Y Đăm have?',
+      template: '{0} thousand đồng', blanks: [{ answer: 3 }], hint: 'The difference is 12 thousand đồng = 4 units.', solution: ['4 units = 12 thousand đồng, so 1 unit = <b>3 thousand đồng</b> (3,000 đồng).'] },
+    { id: 'i', level: 3, type: 'blanks', prompt: 'There are some red and blue beads. There are <b>3 times</b> as many red beads as blue beads. After Mai adds <b>6</b> blue beads, there are <b>10</b> more red beads than blue beads. How many red beads are there?',
       template: '{0}', blanks: [{ answer: 24 }], hint: 'Before adding, the difference was 10 + 6 = 16.', solution: ['Before: difference = 16 = 2 units, so 1 unit = 8 blue beads.', 'Red = 3 × 8 = <b>24</b>. Check: blue becomes 14, and 24 − 14 = 10 ✓'] },
   ],
-  adult: '<b>Syllabus link:</b> KSSR Mathematics <b>Year 3</b> problem solving with multiplication and division, using a comparison bar model (model bar). These "difference and multiple" problems are KBAT enrichment that prepares for ratio in Years 4–6.<br><b>Common mistakes:</b> dividing the difference by the "times" number (12 ÷ 3) instead of by times − 1 (12 ÷ 2).<br><b>Tip:</b> shade the extra part of the longer bar and label it with the difference.',
+  adult: '<b>Syllabus link:</b> uses GDPT 2018 <b>Grade 3</b> multiplication and division ("times as many", gấp một số lên nhiều lần), with a comparison bar model (sơ đồ đoạn thẳng, the line-segment diagram used in Vietnamese textbooks). Finding two numbers from their difference and ratio (hiệu và tỉ) is formally <b>Grade 5</b>, so this is Enrichment that prepares for it.<br><b>Common mistakes:</b> dividing the difference by the "times" number (12 ÷ 3) instead of by times − 1 (12 ÷ 2).<br><b>Tip:</b> shade the extra part of the longer bar and label it with the difference.',
 };
 
 // ---------- S3 · Maths Story: crossing every bridge once ----------
@@ -212,10 +214,9 @@ const S3 = {
   title: 'Crossing Every Bridge Once',
   intro: 'About 300 years ago, in the city of Königsberg, people tried to take a walk that crosses each of the city\'s <b>seven bridges</b> exactly <b>once</b>. Nobody could. The mathematician Leonhard Euler showed why: count how many bridges touch each piece of land. If <b>more than two</b> pieces of land have an <b>odd</b> number of bridges, the walk is impossible.',
   skills: ['Count bridges at each place', 'Odd and even', 'Plan a route'],
-  img: { src: 'img/p2/s3-banner.webp', alt: 'An old town by a lake, with two garden islands joined to the shores and to each other by seven stone bridges, and people strolling and boating.' },
+  img: { src: 'img/p2/s3-banner.webp', alt: 'An old European town like Königsberg, by a river, with two garden islands joined to the shores and to each other by seven stone bridges, and people strolling and boating.' },
   explore: {
-    setup: 'On a family walk at the Taiping Lake Gardens, Arjun looks at a map of one part of the park. There are four places, North, South, the Isle and East, joined by <b>7</b> bridges, just like old Königsberg. Can he cross every bridge exactly once?',
-    img: { src: 'img/p2/s3-explore.webp', alt: 'On a family walk, Arjun points at a park map board showing a lake with bridges, while his father points across the real lake to an island and its wooden bridges.' },
+    setup: 'On a family walk around a lake park in Đà Lạt, Y Đăm looks at a map of one part of the park. There are four places, North, South, the Isle and East, joined by <b>7</b> bridges, just like old Königsberg. Can he cross every bridge exactly once?',
     art: () => bridges(KB, [['N', 'I', 14], ['N', 'I', -14], ['S', 'I', 14], ['S', 'I', -14], ['I', 'E', 0], ['N', 'E', 0], ['S', 'E', 0]], { label: 'A map with four places: North, South, Isle and East. North and the Isle are joined by 2 bridges, South and the Isle by 2 bridges, and East is joined to the Isle, North and South by 1 bridge each.' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'I tried three times and always missed a bridge!' },
@@ -243,7 +244,7 @@ const S3 = {
       options: ['Yes', 'No'], answer: 0,
       hint: 'Count again: North and the Isle each lose one bridge.', solution: ['Now North has 2, the Isle has 4, South has 3 and East has 3.', 'Only two places are odd (South and East), so <b>yes</b>: start at South and finish at East (or the other way).'] },
     { id: 'e', level: 2, type: 'blanks', prompt: 'In question 4, the walk must start at one odd place and end at the other. If it starts at South, where must it end?',
-      template: '{0}', blanks: [{ answer: ['east', 'timur'], kind: 'text' }], hint: 'The two odd places are South and East.', solution: ['It must end at <b>East</b>.'] },
+      template: '{0}', blanks: [{ answer: ['east', 'đông', 'dong', 'phía đông', 'phia dong'], kind: 'text' }], hint: 'The two odd places are South and East.', solution: ['It must end at <b>East</b>.'] },
     { id: 'f', level: 2, type: 'mcq', prompt: 'Four islands each have exactly <b>2</b> bridges. Which is true?',
       options: ['You can cross every bridge once and end where you started.', 'You must start and end at different islands.', 'It is impossible.'], answer: 0,
       hint: 'All the numbers are even.', solution: ['All even: you can start anywhere and <b>come back to the start</b> (if every island is joined up).'] },
@@ -255,7 +256,7 @@ const S3 = {
       options: ['Yes', 'No'], answer: 1,
       hint: 'Every bridge has two ends. Add up all the numbers of bridges at all the places.', solution: ['Every bridge is counted twice (once at each end), so the total is even.', 'If only one number were odd, the total would be odd. So <b>no</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> not in KSSR: Enrichment (KBAT). It uses odd and even numbers (Topic 1) and is a first taste of graph theory.<br><b>Where the idea comes from:</b> Leonhard Euler solved the Seven Bridges of Königsberg problem in 1736; it is often called the start of graph theory. Königsberg is now Kaliningrad.<br><b>Common mistakes:</b> trying random routes instead of counting; thinking it depends on the shape of the land.<br><b>Tip:</b> draw the places as dots and the bridges as lines, then trace with a finger without lifting it.',
+  adult: '<b>Syllabus link:</b> not in the GDPT 2018 programme: Enrichment. It uses odd and even numbers (số chẵn, số lẻ) and is a first taste of graph theory, a favourite of Vietnamese maths clubs and olympiads.<br><b>Where the idea comes from:</b> Leonhard Euler solved the Seven Bridges of Königsberg problem in 1736; it is often called the start of graph theory. Königsberg is now Kaliningrad.<br><b>Common mistakes:</b> trying random routes instead of counting; thinking it depends on the shape of the land.<br><b>Tip:</b> draw the places as dots and the bridges as lines, then trace with a finger without lifting it.',
 };
 
 // ---------- L5 · Maths in Life: how many times can you fold paper? ----------
@@ -264,10 +265,10 @@ const L5 = {
   title: 'How Many Times Can You Fold Paper?',
   intro: 'Fold a sheet of paper in half and it is <b>2</b> layers thick. Fold again: <b>4</b>. Then <b>8</b>, <b>16</b>, <b>32</b>… The thickness <b>doubles</b> every time, so it grows very fast. Most people cannot fold a normal sheet more than about <b>7</b> times!',
   skills: ['Doubling', 'Count the folds', 'Very fast growth'],
-  img: { src: 'img/p2/l5-banner.webp', alt: 'Four pupils fold coloured paper in a craft lesson: a paper plane, a frog, a crane and a fox, with stacks of paper and scissors on the table.' },
+  art: foldBanner,
   explore: {
-    setup: 'Wei Ming and Dayang take turns folding a sheet of paper in half. After each fold they count the layers. It gets harder each time, but they keep trying. How many layers are there after <b>5</b> folds?',
-    img: { src: 'img/p2/l5-explore.webp', alt: 'Wei Ming and Dayang press down a sheet of white paper folded many times on a round table, with coloured paper squares and a paper crane and boat nearby.' },
+    setup: 'Minh and Mỷ take turns folding a sheet of paper in half. After each fold they count the layers. It gets harder each time, but they keep trying. How many layers are there after <b>5</b> folds?',
+    img: { src: 'img/p2/l5-explore.webp', alt: 'Minh and Mỷ press down a sheet of white paper folded many times on a round table, with coloured paper squares and a paper crane and boat nearby.' },
     steps: [
       { who: 'weiming', text: 'One fold: 2 layers. Two folds: 4 layers.' },
       { who: 'leo', mood: 'teach', text: 'Each fold puts one half on top of the other, so the layers <b>double</b>: 2, 4, 8, 16, <b>32</b>.' },
@@ -297,13 +298,13 @@ const L5 = {
       template: '{0} folds', blanks: [{ answer: 7 }], hint: '2, 4, 8, 16, 32, 64, …', solution: ['6 folds give 64, which is not enough.', '7 folds give 128: <b>7</b> folds.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'Which is bigger: <b>doubling</b> 1 six times (1 → 2 → 4 → …), or <b>adding 10</b> to 1 six times (1 → 11 → 21 → …)? Give the bigger answer.',
       template: '{0}', blanks: [{ answer: 64 }], hint: 'Doubling: 2, 4, 8, 16, 32, 64. Adding 10: 11, 21, 31, 41, 51, 61.', solution: ['Doubling six times gives 64; adding 10 six times gives 61.', 'The bigger answer is <b>64</b>, and doubling pulls further ahead after that.'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: 'A square of paper is <b>32 cm</b> wide. Wei Ming folds it in half again and again, always across the longer side. After <b>4</b> folds, what are the length and width of the folded paper?',
+    { id: 'h', level: 3, type: 'blanks', prompt: 'A square of paper is <b>32 cm</b> wide. Minh folds it in half again and again, always across the longer side. After <b>4</b> folds, what are the length and width of the folded paper?',
       template: '{0} cm by {1} cm', blanks: [{ answer: 8, label: 'length' }, { answer: 8, label: 'width' }],
       hint: 'Each fold halves the longer side: 32 × 32 → 32 × 16 → …', solution: ['32 × 32 → 32 × 16 → 16 × 16 → 16 × 8 → 8 × 8.', 'After 4 folds: <b>8 cm by 8 cm</b>.'] },
     { id: 'i', level: 3, type: 'blanks', prompt: 'A water lily patch doubles in size every day. On day <b>10</b> it covers the whole pond. On which day did it cover <b>a quarter</b> of the pond?',
       template: 'day {0}', blanks: [{ answer: 8 }], hint: 'Go backwards: half on day 9.', solution: ['Day 10: whole. Day 9: half. Day 8: a quarter.', 'So <b>day 8</b>.'] },
   ],
-  adult: '<b>Syllabus link:</b> doubling and halving use KSSR <b>Year 2</b> multiplication and division by 2; exponential growth (indices) is a secondary-school (Form 1 and up) idea, so this is Enrichment (KBAT).<br><b>Where the idea comes from:</b> the "you can\'t fold paper more than 7 times" claim was famously beaten in 2002 by Britney Gallivan, a high-school student, who folded a 1.2 km strip of paper 12 times and worked out a formula for it.<br><b>Tip:</b> try it! Use a big, thin sheet such as newspaper.',
+  adult: '<b>Syllabus link:</b> doubling and halving use GDPT 2018 <b>Grade 2</b> multiplication and division (the table of 2); powers (lũy thừa) are taught in <b>Grade 6</b> (lower secondary), so this is Enrichment.<br><b>Where the idea comes from:</b> the "you can\'t fold paper more than 7 times" claim was famously beaten in 2002 by Britney Gallivan, a high-school student, who folded a 1.2 km strip of paper 12 times and worked out a formula for it.<br><b>Tip:</b> try it! Use a big, thin sheet such as newspaper.',
 };
 
 export default { p2t20: t20, p2t21: t21, p2t22: t22, p2S3: S3, p2L5: L5 };

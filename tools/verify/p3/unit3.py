@@ -5,6 +5,7 @@ def chk(name, got, want):
     global ok
     good = got == want; ok &= good
     print(f"{'OK ' if good else 'BAD'} {name}: computed {got}, stored {want}")
+# t05 explore and e: money in thousands of đồng (small-number rule), so the numbers are unchanged
 chk('t05 explore', (37 + 26 + 63 + 74 + 45, 85 - 27 + 15 - 13), (245, 60))
 chk('t05 a', 143 + 18 + 57 + 82, 300); chk('t05 b', 357 + 42 - 57 + 58, 400); chk('t05 c', 500 - 46 - 54, 400)
 chk('t05 d', 15 - 14 + 13 - 12 + 11 - 10 + 9 - 8 + 7 - 6, 5); chk('t05 e', 452 + 189 - 97 + 211 - 103, 652)
