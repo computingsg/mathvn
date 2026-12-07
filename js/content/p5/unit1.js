@@ -57,6 +57,7 @@ const t01 = {
   img: { src: 'img/p5/t01-banner.webp', alt: 'Pupils queuing to board yellow school buses for an excursion while a teacher counts them' },
   explore: {
     setup: 'The Mid-Autumn Festival is coming! Mai\'s grandmother, Grandma Tư, has baked <b>50 mooncakes</b>. Each gift box holds exactly <b>6</b>. Mai and Minh are packing them.',
+    img: { src: 'img/p5/t01-explore.webp', alt: 'Grandma Tư, Mai and Minh pack mooncakes into gift boxes at the kitchen table, with star lanterns by the window' },
     art: mooncakeTable,
     steps: [
       { who: 'aisyah', text: '50 ÷ 6 = 8.333… So how many boxes can we <b>fill completely</b>?' },

@@ -59,6 +59,7 @@ const t01 = {
   skills: ['Tenths and hundredths', 'Place-value table', 'Compare from the left'],
   img: { src: 'img/p3/t01-banner.webp', alt: 'Four pupils racing on a school running track at the Phù Đổng sports festival while classmates cheer from the stands and a scoreboard stands beside the track' },
   explore: {
+    img: { src: 'img/p3/t01-explore.webp', alt: 'At the finish line of the school sports festival, Y Đăm, Mai and Minh look up at the big scoreboard while Mỷ cheers.' },
     setup: 'At the school\'s Phù Đổng sports festival (Hội khỏe Phù Đổng), three friends check their 100 m times on the scoreboard: Minh <b>18.59 s</b>, Mai <b>18.61 s</b> and Y Đăm <b>17.50 s</b>. The <b>shortest</b> time wins. Who won? (Whoever it is, the other two will cheer for them!)',
     art: () => scoreboard([['Minh', '18.59 s'], ['Mai', '18.61 s'], ['Y Đăm', '17.50 s']], { label: 'A scoreboard for the 100 m race: Minh 18.59 s, Mai 18.61 s, Y Đăm 17.50 s' }),
     steps: [
@@ -193,6 +194,7 @@ const L1 = {
   intro: 'Computers, phones and even the metro signals in Hà Nội store everything using just two signals: <b>off (0)</b> and <b>on (1)</b>. Counting with only 0 and 1 is called <b>binary</b>. Instead of "full at ten", binary is <b>full at two</b>.',
   skills: ['On and off', 'Place values 1, 2, 4, 8, 16', 'Change to and from binary'],
   art: () => bulbs('10110', { label: 'Five light bulbs worth 16, 8, 4, 2 and 1: the 16, 4 and 2 bulbs are on, showing 22' }),
+  img: { src: 'img/p3/l1-banner.webp', alt: 'At a science museum, a guide flips a switch on a row of light bulbs, some lit and some off, as pupils gather round.' },
   explore: {
     setup: 'At a science museum in Hà Nội, Minh sees a row of <b>4</b> light bulbs. A sign says: "Each bulb is worth a number: <b>8, 4, 2, 1</b>. Add the bulbs that are ON." Which number do the bulbs show?',
     art: () => bulbs('1101', { label: 'Four bulbs worth 8, 4, 2 and 1: the 8, 4 and 1 bulbs are on, the 2 bulb is off' }),

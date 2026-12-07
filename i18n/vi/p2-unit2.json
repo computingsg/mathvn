@@ -82,6 +82,7 @@
  "p2t03|skills.2": "Thay các vật cân bằng nhau",
  "p2t03|img.alt": "Một bác bán hoa quả tươi cười sau sạp hàng có chiếc cân đĩa, cam, xoài, đu đủ và dứa.",
  "p2t03|explore.setup": "Ở chợ sáng tại Cần Thơ, Mai nhìn thấy một chiếc cân đĩa. <b>3 quả cam</b> cân bằng với <b>1 quả xoài</b>, và <b>2 quả xoài</b> cân bằng với <b>1 quả đu đủ</b>. Bao nhiêu quả cam thì cân bằng với quả đu đủ?",
+ "p2t03|explore.img.alt": "Ở chợ sáng ven sông tại Cần Thơ, Mai, Minh và Mỷ xem cô bán hàng đội nón lá cân trái cây, bên những rổ cam và xoài.",
  "p2t03|explore.steps.0.text": "Chẳng có quả cam nào đặt cạnh quả đu đủ. Làm sao tớ biết được?",
  "p2t03|explore.steps.1.text": "Những vật cân bằng nhau thì nặng bằng nhau, nên ta có thể <b>thay</b> chúng cho nhau. Quả đu đủ cân bằng với 2 quả xoài.",
  "p2t03|explore.steps.2.text": "Và mỗi quả xoài cân bằng với 3 quả cam. Vậy thay mỗi quả xoài bằng 3 quả cam: 3 + 3 = <b>6 quả cam</b>!",

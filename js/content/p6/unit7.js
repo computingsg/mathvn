@@ -52,6 +52,7 @@ const t20 = {
   img: { src: 'img/p6/t20-banner.webp', alt: 'Pupils browse tables of storybooks and stationery at the school book fair in the hall, with a parent volunteer at the cashier table.' },
   explore: {
     setup: 'At the school book fair, Mai spends ' + F(2, 5) + ' of her Tết lì xì money on storybooks. Then she spends ' + F(1, 3) + ' of the <b>remaining</b> money on stationery. She has <b>240,000 đồng</b> left. How much money did she have at first?',
+    img: { src: 'img/p6/t20-explore.webp', alt: 'Mai holds some storybooks and takes money from her lì xì envelope beside a tray of pens and notebooks at the school book fair' },
     art: () => partsBar([{ f: 0.4, label: 'storybooks', color: '#ffd3cc' }, { f: 0.6, label: 'remaining: 1/3 on stationery, 240,000đ left', color: '#fff' }], { top: 'Mai\'s money at first: ?', label: 'A bar for Mai\'s money: two fifths on storybooks; of the rest, one third goes on stationery and 240,000 đồng is left' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Working backwards gets messy. Is there a straighter way?' },
@@ -117,6 +118,7 @@ const L4 = {
   title: 'Measuring Volume with Water',
   intro: 'How do you find the volume of a stone, a toy or a key? You can\'t measure its length, breadth and height. But you can put it in water and measure how much the water <b>rises</b>. This is the <b>displacement</b> method.',
   skills: ['Rise in water level', 'Overflow', 'Objects taller than the water'],
+  img: { src: 'img/p6/l4-banner.webp', alt: 'Pupils lower a stone into a clear tank of water in the science lab while their teacher watches' },
   art: () => tanks({ H: 16, d0: 9, d1: 11, W: 22, obj: 'cube', objH: 5, objW: 5, s: 8, label: 'Two tanks seen from the front: water 9 cm deep before, 11 cm deep after a cube is put in' }),
   explore: {
     setup: 'For a science project, Y Đăm has a glass tank with a base of <b>20 cm by 15 cm</b>. The water is <b>10 cm</b> deep. He drops in a pebble from his fish tank (pebbles and shells are left on the beach for everyone), and the water rises to <b>12.4 cm</b>. What is the volume of the pebble?',

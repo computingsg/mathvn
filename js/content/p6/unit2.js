@@ -18,6 +18,7 @@ const t02 = {
   img: { src: 'img/p6/t02-banner.webp', alt: 'Three excited pupils watch a long curving line of colourful dominoes topple across a classroom floor' },
   explore: {
     setup: 'It is Maths Week. Ms Hạnh pins a speed challenge on the class noticeboard: work out ' + F(1, '1 × 2') + ' + ' + F(1, '2 × 3') + ' + ' + F(1, '3 × 4') + ' + … + ' + F(1, '9 × 10') + ' without a calculator.',
+    img: { src: 'img/p6/t02-explore.webp', alt: 'Minh, Mai, Y Đăm and Mỷ look up at the challenge sheet on the class noticeboard while Ms Hạnh smiles beside it' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'Nine fractions with different denominators? Finding a common denominator will take forever!' },
       { who: 'leo', mood: 'think', text: 'Look closely at one piece. ' + F(1, '2 × 3') + ' = ' + F(1, 6) + '. Now try ' + F(1, 2) + ' − ' + F(1, 3) + ' = ' + F(3, 6) + ' − ' + F(2, 6) + ' = ' + F(1, 6) + '. The same! When the two numbers below differ by 1, ' + F(1, 'n × (n + 1)') + ' = ' + F(1, 'n') + ' − ' + F(1, 'n + 1') + '.' },
@@ -85,8 +86,10 @@ const t03 = {
   title: 'Recurring Decimals to Fractions',
   intro: 'Some decimals never end: 0.272727… goes on forever. Yet every recurring decimal is secretly a fraction. Learn the multiply-and-subtract trick that makes the endless tail vanish.',
   skills: ['Recurring decimals', 'Multiply and subtract', 'Simplest form'],
+  img: { src: 'img/p6/t03-banner.webp', alt: 'Mai at a table in the ground-floor lobby of her apartment block, delighted as a never-ending ribbon streams out of her calculator' },
   explore: {
     setup: 'Mai is doing homework at the study corner in the ground-floor lobby of her apartment block in TP. Hồ Chí Minh. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
+    img: { src: 'img/p6/t03-explore.webp', alt: 'Mai and Y Đăm doing homework with a calculator at the study corner in the lobby of her apartment block' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'If someone just showed me 0.272727…, could I find the fraction it came from?' },
       { who: 'leo', mood: 'teach', text: 'Yes! Call the number N. The repeating block "27" has <b>2 digits</b>, so multiply by 100 to shift the decimal point one whole block: N = 0.2727…, and 100 × N = 27.2727…' },
@@ -157,6 +160,7 @@ const t04 = {
   img: { src: 'img/p6/t04-banner.webp', alt: 'Three pupils try to open a treasure chest with a lock made of shape buttons, matching it against shape clue cards on the table' },
   explore: {
     setup: 'At the after-school Coding Club, Nghé writes two new rules on the whiteboard.<br><b>a ◆ b</b> = 2 × (the larger number) − (the smaller number)<br><b>a ● b</b> = 3 × a + 2 × b<br>Then he asks: <b>x</b> is a positive whole number and (5 ◆ x) ● 4 = 47. What is x?',
+    img: { src: 'img/p6/t04-explore.webp', alt: 'Minh points at a whiteboard of coloured shapes at the Coding Club while Y Đăm, Mai and Mỷ think at their laptops' },
     steps: [
       { who: 'arjun', mood: 'think', text: 'Let\'s just try x = 1, 2, 3, … until it works?' },
       { who: 'leo', mood: 'teach', text: 'That could take a while. Smarter: treat the whole bracket as one block. Call (5 ◆ x) = <b>A</b>. Then the puzzle is just A ● 4 = 47, which means 3 × A + 2 × 4 = 47.' },
@@ -291,6 +295,7 @@ const t06 = {
   img: { src: 'img/p6/t06-banner.webp', alt: 'A sheet of paper shown folded again and again into smaller, thicker stacks, surrounded by origami cranes, boats and frogs' },
   explore: {
     setup: 'At an origami workshop at the public library in Hà Giang, Mỷ folds a sheet of paper in half, then in half again, five times. How many layers thick is the paper now?',
+    img: { src: 'img/p6/t06-explore.webp', alt: 'Mỷ folds a sheet of paper in half at a library origami workshop in Hà Giang while Mai and Y Đăm fold their own' },
     steps: [
       { who: 'chloe', text: 'Each fold doubles the layers: 2, 4, 8, 16, 32. That is 2 × 2 × 2 × 2 × 2 = <b>32 layers</b>.' },
       { who: 'leo', mood: 'teach', text: 'Writing 2 × 2 × 2 × 2 × 2 is long. Mathematicians write ' + P(2, 5) + ', read "2 to the power of 5". The <b>2</b> is the <b>base</b> (the number being multiplied) and the small <b>5</b> is the <b>index</b> (how many 2s are multiplied).' },
@@ -389,6 +394,7 @@ const S2 = {
   img: { src: 'img/p6/s2-banner.webp', alt: 'Residents of all ages tend chilli, vegetables and climbing gourds in raised planter beds at the foot of an apartment block' },
   explore: {
     setup: 'Uncle Ba is building a new rectangular planter bed at the community garden of their apartment block in Đà Nẵng. Its corners must be perfect right angles, but no set square is big enough. Nghé hands Mai and Minh a rope with knots tied at <b>12 equal gaps</b>.',
+    img: { src: 'img/p6/s2-explore.webp', alt: 'Uncle Ba, Mai and Minh stretch a knotted rope into a triangle beside a new planter bed in the community garden' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'How can a rope make a right angle?' },
       { who: 'leo', mood: 'teach', text: 'Stretch it tight into a triangle with sides of <b>3 gaps, 4 gaps and 5 gaps</b> (3 + 4 + 5 = 12). The corner between the 3-side and the 4-side is exactly a right angle!',

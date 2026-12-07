@@ -157,6 +157,18 @@ export const VI = {
     'Lớp 5 đây rồi! Chú nghé Nghé trở lại với những câu đố mới về ước số, diện tích, chuyển động, cách đếm thông minh và nhiều điều thú vị nữa, tất cả đều ở Việt Nam.',
   'Grade 6 is here! Nghé the buffalo calf brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Vietnam.':
     'Lớp 6 đây rồi! Chú nghé Nghé mang đến số nhỏ hơn 0, mẹo tính nhanh với hình tròn, bài toán sắp xếp, kim đồng hồ, bài toán làm chung công việc và nhiều điều thú vị nữa, tất cả đều ở Việt Nam.',
+  'Minh, Mai, Y Đăm and Mỷ sort colourful shape blocks on a mat beside Hoàn Kiếm Lake, with the red Thê Húc Bridge behind.':
+    'Minh, Mai, Y Đăm và Mỷ phân loại những khối hình nhiều màu trên tấm thảm bên hồ Hoàn Kiếm, phía sau là cầu Thê Húc đỏ.',
+  'Minh, Mai, Y Đăm and Mỷ spot the colour pattern in the rows of lanterns along a street in Hội An.':
+    'Minh, Mai, Y Đăm và Mỷ tìm quy luật màu sắc của những dãy đèn lồng trên một con phố ở Hội An.',
+  'Minh, Mai, Y Đăm and Mỷ sort fruit into baskets on a little boat at the Cái Răng floating market in Cần Thơ.':
+    'Minh, Mai, Y Đăm và Mỷ xếp trái cây vào rổ trên một chiếc xuồng nhỏ ở chợ nổi Cái Răng, Cần Thơ.',
+  'By the Hàn River in Đà Nẵng, with the Dragon Bridge behind, Minh, Mai, Y Đăm and Mỷ measure their shadows with a tape measure.':
+    'Bên sông Hàn ở Đà Nẵng, phía sau là cầu Rồng, Minh, Mai, Y Đăm và Mỷ đo bóng của mình bằng thước dây.',
+  'Minh, Mai, Y Đăm and Mỷ look out over the terraced rice fields of Hoàng Su Phì in Hà Giang, estimating with a clipboard.':
+    'Minh, Mai, Y Đăm và Mỷ ngắm những thửa ruộng bậc thang ở Hoàng Su Phì, Hà Giang, cầm bảng kẹp giấy để ước lượng.',
+  'In a riverside park in Ho Chi Minh City, Minh, Mai, Y Đăm and Mỷ look towards Landmark 81 and sketch in a notebook to estimate its height.':
+    'Trong công viên ven sông ở TP. Hồ Chí Minh, Minh, Mai, Y Đăm và Mỷ nhìn về phía tòa Landmark 81 và vẽ phác vào sổ để ước lượng chiều cao của nó.',
   // topic page
   "That page isn't ready yet": 'Trang này chưa sẵn sàng',
   'Back to all grades': 'Quay lại tất cả các lớp',

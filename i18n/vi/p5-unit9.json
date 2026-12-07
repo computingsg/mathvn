@@ -6,6 +6,7 @@
  "p5t22|skills.2": "Lưới ô vuông",
  "p5t22|img.alt": "Nhìn từ trên cao: mạng lưới đường phố giữa các khu chung cư nhiều màu, một trường học và những công viên nhỏ trong thành phố",
  "p5t22|explore.setup": "Mai đi bộ từ khu chung cư nhà bạn ở điểm <b>A</b> đến ga tàu điện ở điểm <b>B</b> tại TP. Hồ Chí Minh. Các lối đi tạo thành một lưới rộng 4 ô, cao 2 ô. Mai luôn đi sang <b>phải</b> hoặc đi <b>lên</b>, nên mọi đường đi đều là đường ngắn nhất. Có bao nhiêu đường đi ngắn nhất khác nhau?",
+ "p5t22|explore.img.alt": "Mai đi bộ trên những con phố rợp bóng cây từ tòa chung cư nhà mình tới ga tàu điện ở Thành phố Hồ Chí Minh",
  "p5t22|explore.steps.0.text": "Tớ thử vẽ hết từng đường và đến 9 thì đếm lẫn mất rồi!",
  "p5t22|explore.steps.1.text": "Thay vào đó, em hãy đếm cho từng góc. Dọc theo cạnh dưới và cạnh trái, mỗi góc chỉ có <b>1</b> cách đến: đi thẳng.",
  "p5t22|explore.steps.2.text": "Để đến bất kì góc nào khác, bước cuối cùng hoặc đến từ <b>bên trái</b>, hoặc đến từ <b>bên dưới</b>. Vậy số ở góc đó là <b>tổng</b> của hai số kia.",

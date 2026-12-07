@@ -17,9 +17,11 @@ const cz = {
   title: 'Mixed Challenge Problems',
   intro: 'You have learnt a whole toolbox this year: patterns, diagrams, supposition, equations, counting routes, colouring, overlapping and the worst case. Now the problems don\'t tell you which tool to use!',
   skills: ['Choosing a strategy', 'Spotting patterns', 'Checking'],
+  img: { src: 'img/p5/cz-banner.webp', alt: 'Pupils helping each other climb a staircase of giant puzzle blocks towards a golden trophy' },
   explore: {
     title: 'How to Tackle a Tough Problem',
     setup: 'Mai climbs the <b>5</b> steps up to the lift lobby of her apartment block in Hồ Chí Minh City. Each time she climbs <b>1</b> step or <b>2</b> steps. In how many different ways can she reach the top?',
+    img: { src: 'img/p5/cz-explore.webp', alt: 'Mai in her school uniform climbs the steps up to the lift lobby of her apartment block' },
     art: () => stairs(5),
     steps: [
       { who: 'leo', text: '<b>1. Understand.</b> "1, 2, 2" and "2, 2, 1" are different ways (the order matters). We need every possible order.' },

@@ -89,6 +89,7 @@
  "p3t07|skills.0": "Chọn số gốc",
  "p3t07|skills.1": "Phần hơn, phần kém",
  "p3t07|skills.2": "Tìm trung bình cộng",
+ "p3t07|img.alt": "Các bạn nhỏ nhảy dây trong sân một khu chung cư ở Hà Nội: một bạn trai áo đỏ đang nhảy, các bạn khác quay dây và cổ vũ.",
  "p3t07|explore.setup": "Khang tập nhảy dây mỗi ngày trong một tuần để chuẩn bị cho Hội khỏe Phù Đổng. Số lần nhảy là <b>152, 148, 151, 149, 153, 147</b> và <b>150</b>. Bạn ấy ghi lại trung thực mọi lần đếm, kể cả những ngày nhảy được ít hơn. Tất cả là bao nhiêu lần nhảy?",
  "p3t07|explore.steps.0.text": "Bảy số có ba chữ số. Phải nhớ nhiều lắm!",
  "p3t07|explore.steps.1.text": "Các số đều <b>gần 150</b>. Lấy 150 làm số gốc. 7 ngày × 150 = 1050.",

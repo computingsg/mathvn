@@ -104,6 +104,7 @@ const t03 = {
   skills: ['Choose g or kg', '1 kg = 1000 g', 'Swap things that balance'],
   img: { src: 'img/p2/t03-banner.webp', alt: 'A smiling uncle behind a fruit stall with a pan balance, oranges, mangoes, papayas and pineapples.' },
   explore: {
+    img: { src: 'img/p2/t03-explore.webp', alt: 'At the riverside morning market in Cần Thơ, Mai, Minh and Mỷ watch a fruit seller in a conical hat weigh fruit, beside baskets of oranges and mangoes.' },
     setup: 'At the morning market (chợ sáng) in Cần Thơ, Mai sees a balance. <b>3 oranges</b> balance <b>1 mango</b>, and <b>2 mangoes</b> balance <b>1 papaya</b>. How many oranges would balance the papaya?',
     art: () => balance(many('orange', 3), many('mango', 1), { label: 'A balance with 3 oranges on the left and 1 mango on the right, level' }) + balance(many('mango', 2), many('papaya', 1), { label: 'A balance with 2 mangoes on the left and 1 papaya on the right, level' }),
     steps: [

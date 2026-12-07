@@ -6,6 +6,7 @@
  "t26|skills.2": "Tìm các \"chuồng\"",
  "t26|img.alt": "Chim bồ câu đậu trên lan can hành lang của một chung cư",
  "t26|explore.setup": "Ở tầng 9 chung cư nhà Mai tại TP. Hồ Chí Minh, Y Đăm và Mai đang đợi thang máy. Các cột chia lan can hành lang thành <b>3 đoạn</b> A, B và C, và chim bồ câu rất thích đậu ở đó. (Nhớ nhé: không được cho chim bồ câu ăn ở đây!)",
+ "t26|explore.img.alt": "Y Đăm và Mai chờ thang máy ở hành lang tầng cao của chung cư, những chú chim bồ câu đậu trên lan can",
  "t26|explore.steps.0.text": "Nhìn kìa, <b>4</b> chú bồ câu vừa đáp xuống lan can, mà hai chú phải chen nhau ở đoạn C. Chỉ là do hai chú ấy xui thôi sao?",
  "t26|explore.steps.1.text": "Mình thử xếp cho chúng đứng xa nhau nhé. Mỗi đoạn <b>1</b> chú: thế là hết 3 chú. Chú thứ 4 không còn đoạn trống nào, nên <b>bắt buộc</b> phải đứng chung với một chú khác!",
  "t26|explore.steps.2.text": "Đó chính là <b>nguyên lí Dirichlet</b> (nguyên lí chuồng chim bồ câu): nếu số vật <b>nhiều hơn số chuồng</b> thì <b>chắc chắn</b> có ít nhất một chuồng chứa từ 2 vật trở lên. Ta không nói được đó là chuồng <i>nào</i>, nhưng chắc chắn 100% điều đó xảy ra, lần nào cũng vậy.",

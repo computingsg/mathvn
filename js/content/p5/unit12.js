@@ -89,6 +89,7 @@ const s4 = {
   img: { src: 'img/p5/s4-banner.webp', alt: 'A busy school canteen at recess with pupils queueing at four stalls' },
   explore: {
     setup: 'Auntie Hằng has <b>8</b> steamed buns and <b>3</b> plates. Mỷ claims that <b>however</b> they are placed, some plate gets at least 3. How can she be so sure?',
+    img: { src: 'img/p5/s4-explore.webp', alt: 'The canteen auntie lifts the lid of a steamer full of bánh bao while three pupils watch eagerly at the counter' },
     art: () => drawers(['● ● ●', '● ● ●', '● ●'], { w: 84, size: 20, label: 'Three plates with 3, 3 and 2 steamed buns' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'Auntie Hằng could put 6 on one plate… then it definitely has at least 3.' },

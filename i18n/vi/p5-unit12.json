@@ -71,6 +71,7 @@
  "p5S4|skills.2": "Làm tròn lên",
  "p5S4|img.alt": "Căng-tin trường đông vui giờ ra chơi, học sinh xếp hàng ở bốn quầy",
  "p5S4|explore.setup": "Cô Hằng có <b>8</b> chiếc bánh bao và <b>3</b> cái đĩa. Mỷ khẳng định rằng <b>dù</b> xếp thế nào thì cũng có một đĩa có ít nhất 3 chiếc. Sao Mỷ chắc chắn thế?",
+ "p5S4|explore.img.alt": "Cô cấp dưỡng mở nắp xửng hấp đầy bánh bao, ba bạn học sinh háo hức đứng xem bên quầy",
  "p5S4|explore.steps.0.text": "Cô Hằng có thể xếp 6 chiếc vào một đĩa… khi đó đĩa ấy chắc chắn có ít nhất 3 chiếc rồi.",
  "p5S4|explore.steps.1.text": "Cậu thử <b>bác bỏ</b> lời tớ xem: xếp thật đều vào. Mỗi đĩa 2 chiếc là hết 6. Còn thừa 2 chiếc…",
  "p5S4|explore.steps.2.text": "2 chiếc đó phải đặt vào đâu đó, nên có một đĩa nhận chiếc bánh thứ 3. Mỷ thắng rồi!",

@@ -20,8 +20,10 @@ const t21 = {
   title: 'Biggest and Smallest',
   intro: 'What is the biggest area you can fence with a fixed length? Which split of a number gives the largest product? Look at the <b>extremes</b>: when two numbers have a fixed <b>sum</b>, their product is biggest when they are <b>as close as possible</b>; when they have a fixed <b>product</b>, their sum is smallest when they are close and biggest when they are far apart.',
   skills: ['Fixed sum, biggest product', 'Fixed product, smallest sum', 'Arranging digits'],
+  img: { src: 'img/p6/t21-banner.webp', alt: 'Uncle Ba and children peg out a chicken run with posts and string in a village garden as hens peck around them' },
   explore: {
     setup: 'Uncle Ba has <b>36 m</b> of fencing for a rectangular chicken run in his garden in a village in Bắc Ninh. The sides must be whole numbers of metres. Which rectangle gives the chickens the <b>most</b> space?',
+    img: { src: 'img/p6/t21-explore.webp', alt: 'Y Đăm and Mai kneel on the grass tying string to pegs, laying out a long thin rectangle and a square while chickens watch' },
     steps: [
       { who: 'arjun', mood: 'think', text: 'The perimeter is 36 m, so length + width = 18 m. Let\'s try some.' },
       { who: 'aisyah', text: '17 × 1 = 17 m². 14 × 4 = 56 m². 12 × 6 = 72 m². 10 × 8 = 80 m². 9 × 9 = <b>81 m²</b>!',

@@ -118,6 +118,7 @@ const t13 = {
   skills: ['Turn ÷ into ×', 'Try the times table', 'Check by dividing'],
   img: { src: 'img/p2/t13-banner.webp', alt: 'A teacher gestures at a blank whiteboard while her pupils sit at their desks, thinking hard.' },
   explore: {
+    img: { src: 'img/p2/t13-explore.webp', alt: 'Ms Hạnh points to the whiteboard while Mai holds a marker and thinks.' },
     setup: 'Mai\'s teacher, Ms Hạnh, writes a puzzle on the board: <b>4A ÷ 3 = 1B</b>. A and B are digits. What could they be? There is more than one answer!',
     steps: [
       { who: 'aisyah', mood: 'think', text: '4A is a number in the 40s. It must divide exactly by 3.' },
@@ -165,6 +166,7 @@ const t14 = {
   skills: ['Look at the size of the answer', 'Try and adjust', 'Use the odd/even rule'],
   img: { src: 'img/p2/t14-banner.webp', alt: 'Four pupils sit cross-legged on a round rug playing a card game, with blank cards laid out between them.' },
   explore: {
+    img: { src: 'img/p2/t14-explore.webp', alt: 'Y Đăm stands at the whiteboard with a marker and grins, while Minh, Mai and Mỷ think hard at their table.' },
     setup: 'Y Đăm writes <b>1 2 3 4 5</b> on the whiteboard and asks: "Put + or − between the numbers to make <b>5</b>." How can it be done?',
     steps: [
       { who: 'chloe', mood: 'think', text: 'If I put + everywhere: 1 + 2 + 3 + 4 + 5 = 15. That\'s 10 too much.' },
@@ -325,6 +327,7 @@ const L3 = {
   skills: ['Height ≈ foot × 7', 'Estimate and check', 'Work backwards'],
   img: { src: 'img/p2/l3-banner.webp', alt: 'Three young detectives with magnifying glasses study a trail of paw prints in the sand on a beach, with a bucket of shells and a hermit crab nearby.' },
   explore: {
+    img: { src: 'img/p2/l3-explore.webp', alt: 'On the beach at Vũng Tàu, Mai points ahead as she, Minh and Mỷ follow a trail of footprints towards a treasure chest under the coconut palms.' },
     setup: 'On a class trip to the beach at Vũng Tàu, Mai\'s group plays a detective game. A trail of footprints in the sand leads to a hidden treasure box. Each footprint is <b>23 cm</b> long. About how tall is the person who hid the box?',
     art: () => footprint(23, { label: 'A footprint marked 23 cm long' }),
     steps: [

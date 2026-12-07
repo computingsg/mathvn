@@ -139,7 +139,7 @@ const t12 = {
   title: 'Multiplication Digit Puzzles',
   intro: 'Some digits in a multiplication have gone missing! Use the <b>last digit</b> and some smart <b>estimating</b> to track them down, like a maths detective.',
   skills: ['Multiplication', 'Last-digit clues', 'Estimation'],
-  img: { src: 'img/p4/t12-banner.webp', alt: 'Minh doing his homework at a marble table in an old-style café, beside a cup of coffee' },
+  img: { src: 'img/p4/t12-banner.webp', alt: 'Minh doing his homework at a pavement café in a Hà Nội alley while Auntie Hằng serves tea and coffee to the neighbours' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#fff6e4"/>
     ${paper(26, 18, 170, 188, -4)}
     ${placed(mulInner({ a: 'a6', b: '7', p: 'b52' }), 52, 30, .95)}
@@ -149,6 +149,7 @@ const t12 = {
     <text x="286" y="30" text-anchor="middle" ${HEAD} font-size="19" fill="#d6453a">Find the</text><text x="286" y="52" text-anchor="middle" ${HEAD} font-size="19" fill="#d6453a">missing digits!</text>`, 'A multiplication with missing digits, a magnifying glass and Nghé pointing'),
   explore: {
     setup: 'Minh was doing his homework at Auntie Hằng\'s café at the end of his alley in Hà Nội when a cup of cà phê sữa tipped over! Auntie Hằng brings a cloth, and Minh thanks her and helps to wipe the table. He decides to rescue his work instead of giving up. Three digits in one multiplication are now hidden under the stain. Each lettered box hides one digit.',
+    img: { src: 'img/p4/t12-explore.webp', alt: 'Minh looks at the coffee spilt on his homework at a pavement café in a Hà Nội alley while Auntie Hằng hurries over with a cloth' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff1dc"/>
       <rect x="0" y="0" width="340" height="56" rx="20" fill="#ffd8a8"/><path d="M0 40 h340" stroke="#0f9d94" stroke-width="10" stroke-dasharray="26 14"/>
       ${kid('weiming', { x: 74, y: 104, s: .86, mood: 'think', pose: 'think' })}
@@ -234,6 +235,7 @@ const t13 = {
   title: 'Division Digit Puzzles',
   intro: 'A long division has lost some of its digits. Every row is a clue: the products, the bring-downs and the remainders. Can you rebuild it?',
   skills: ['Long division', 'Remainders', 'Working backwards'],
+  img: { src: 'img/p4/t13-banner.webp', alt: 'Children with umbrellas at a bus stop in a Sài Gòn rainstorm as a city bus arrives and motorbike riders pass in ponchos' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#eaf6ff"/>
     <rect x="18" y="14" width="214" height="194" rx="12" fill="#c98b55" stroke="${A.ink}" stroke-width="3"/>
     <rect x="28" y="24" width="194" height="174" rx="6" fill="#2f6f5e"/>
@@ -244,6 +246,7 @@ const t13 = {
     <rect x="252" y="196" width="88" height="8" rx="4" fill="#9edcaa"/>`, 'A chalkboard with a long division puzzle and Y Đăm waving'),
   explore: {
     setup: 'Mai\'s long division worksheet got caught in a sudden Sài Gòn rainstorm at the bus stop. Some digits were washed away! Each lettered box hides one digit.',
+    img: { src: 'img/p4/t13-explore.webp', alt: 'Mai at a sheltered bus stop in the Sài Gòn rain, looking worried at her damp worksheet' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e2efff"/>
       ${A.cloud(20, 18, .9)}${A.cloud(230, 28, .8)}${rain(20, 60, 300, 150, 22)}
       <rect x="150" y="84" width="176" height="16" rx="6" fill="#4aa8ff" stroke="${A.ink}" stroke-width="3"/>

@@ -139,6 +139,7 @@ const t12 = {
   skills: ['Name the solids', 'Roll or stack?', 'Spot solids around you'],
   img: { src: 'img/p1/t12-banner.webp', alt: 'A family shops in a supermarket aisle: Mum and Dad push a trolley and a boy points at the oranges, near cans, juice cartons and party hats.' },
   explore: {
+    img: { src: 'img/p1/t12-explore.webp', alt: 'In the kitchen, Minh unpacks a juice box, a can and a party hat from a shopping bag. An orange lies on the table and Mai watches.' },
     setup: 'Back home from the supermarket, Minh unpacks the shopping while Mai watches: a box of orange juice, a can of soup, an orange and a party hat. Which ones will <b>roll</b> off the table? Which ones can he <b>stack</b>?',
     art: () => solids(['cuboid', 'cylinder', 'sphere', 'cone'], { names: true, label: 'A cuboid, a cylinder, a sphere and a cone' }),
     steps: [
@@ -230,6 +231,7 @@ const t14 = {
   skills: ['Sides and corners', 'Square or rectangle?', 'Faces of solids'],
   img: { src: 'img/p1/t14-banner.webp', alt: 'Children in the art room print rings, squares and stars on a long sheet of paper with paint, tins and blocks.' },
   explore: {
+    img: { src: 'img/p1/t14-explore.webp', alt: 'In art class, Mai presses a tin into paint to print rings while Minh stamps squares beside her, with wooden blocks and paint trays on the table.' },
     setup: 'In art class, Mai dips the ends of different blocks into paint and stamps them on paper. The cube makes one shape, the milk tin another, and the cuboid another. What shapes appear?',
     art: () => flats(['square', 'circle', 'rectangle', 'triangle'], { label: 'A square, a circle, a rectangle and a triangle' }),
     steps: [
@@ -321,7 +323,7 @@ const L2 = {
   title: 'Maths in Life: Why Are Wheels Round?',
   intro: 'Every point on the edge of a circle is the <b>same distance</b> from its centre. So when a round wheel rolls, its centre (where the axle is) stays at the <b>same height</b>, and the ride is smooth. A square wheel\'s centre would bump up and down at every corner!',
   skills: ['The centre of a circle', 'Same distance all round', 'Shapes that roll'],
-  img: { src: 'img/p1/l2-banner.webp', alt: 'Children ride bikes and scooters along a riverside cycling path near their apartment blocks, where otters swim and kingfishers perch.' },
+  img: { src: 'img/p1/l2-banner.webp', alt: 'Children in helmets ride bicycles and scooters along a shady lakeside path in a Hà Nội park, past a grandpa doing tai chi.' },
   explore: {
     setup: 'Y Đăm draws a bicycle with <b>square</b> wheels for fun. "Why not?" he asks. "A square has 4 equal sides!" Why are real wheels round?',
     img: { src: 'img/p1/l2-explore.webp', alt: 'Y Đăm holds up his drawing of a bicycle with square wheels and Mỷ laughs beside him. A real bicycle with round wheels stands nearby.' },
@@ -368,7 +370,9 @@ const L3 = {
   intro: 'Make a square frame from 4 sticks and push a corner: it <b>leans over</b>. Make a triangle from 3 sticks and push: it <b>stays firm</b>. Once its 3 sides are fixed, a triangle cannot change shape. That is why bridges, cranes and roofs are full of triangles.',
   skills: ['Triangles stay firm', 'A brace makes triangles', 'Count triangles in frames'],
   art: () => truss(6),
+  img: { src: 'img/p1/l3-banner.webp', alt: 'Long Biên Bridge in Hà Nội, its steel frame full of triangles, crosses the Red River beside banana groves.' },
   explore: {
+    img: { src: 'img/p1/l3-explore.webp', alt: 'Minh frowns at his wobbly square frame of ice-cream sticks while Mai smiles and holds up a firm triangle frame.' },
     setup: 'Minh and Mai build frames with ice-cream sticks and split pins. Minh\'s square frame wobbles and leans over. Mai\'s triangle frame stays firm. How can Minh fix his square?',
     art: () => frames(),
     steps: [

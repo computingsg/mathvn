@@ -53,6 +53,7 @@ const t19 = {
   skills: ['Count 1-piece, 2-piece, 3-piece shapes', 'Don\'t forget the biggest one', 'Use a pattern'],
   img: { src: 'img/p1/t19-banner.webp', alt: 'In class, pupils point at triangles and squares drawn on a whiteboard, with shape tiles on the floor mat.' },
   explore: {
+    img: { src: 'img/p1/t19-explore.webp', alt: 'Minh holds up his drawing of a big triangle and Mai points at it, smiling.' },
     setup: 'Minh draws a big triangle and two lines from the top. "I see 3 triangles," he says. Mai says there are more. How many triangles are there?',
     art: () => fan(4, { label: 'A big triangle split by 2 lines from the top into 3 small triangles side by side' }),
     steps: [
@@ -144,6 +145,7 @@ const t21 = {
   skills: ['Fill the biggest place first', 'Zero can\'t go first', 'List in order'],
   img: { src: 'img/p1/t21-banner.webp', alt: 'Four children sit on a round rug, sorting coloured paper squares into piles.' },
   explore: {
+    img: { src: 'img/p1/t21-explore.webp', alt: 'Mai thinks hard over three blank cards on a low table while Y Đăm and Mỷ lean in to watch.' },
     setup: 'Mai has three digit cards: <b>0</b>, <b>4</b> and <b>5</b>. How many different <b>3-digit</b> numbers can she make, using each card once?',
     art: () => cards([0, 4, 5], { label: 'Three digit cards: 0, 4 and 5' }),
     steps: [

@@ -6,6 +6,7 @@
  "p2t04|skills.2": "Chia đều và chia nhóm",
  "p2t04|img.alt": "Một cô trong bếp dùng kẹp gắp những chiếc bánh gối giòn rụm từ chiếc rổ lớn vào các hộp giấy.",
  "p2t04|explore.setup": "Cô của Mỷ xếp bánh gối giòn vào hộp để biếu hàng xóm dịp Tết. Có <b>4</b> hộp, mỗi hộp đựng <b>3</b> chiếc bánh. Có tất cả bao nhiêu chiếc bánh? Rồi <b>12</b> chiếc bánh được chia đều cho <b>4</b> bạn nhỏ. Mỗi bạn được mấy chiếc?",
+ "p2t04|explore.img.alt": "Ngày Tết, cô của Mỷ xếp bánh gối giòn vào những hộp quà, Mỷ, Mai và Y Đăm háo hức chờ quanh bàn.",
  "p2t04|explore.steps.0.text": "Tớ đếm được: 3, 6, 9, 12. Tức là 3 + 3 + 3 + 3.",
  "p2t04|explore.steps.1.text": "Cộng <b>cùng một số</b> nhiều lần chính là lúc dùng phép <b>×</b>: 4 nhóm, mỗi nhóm 3 = <b>4 × 3 = 12</b>.",
  "p2t04|explore.steps.2.text": "Nếu tớ xoay hình sang ngang thì sao? Khi đó là 3 hàng, mỗi hàng 4.",

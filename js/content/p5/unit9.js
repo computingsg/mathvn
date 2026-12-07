@@ -67,6 +67,7 @@ const t22 = {
   img: { src: 'img/p5/t22-banner.webp', alt: 'A grid of streets between colourful apartment blocks, a school and small parks in a city neighbourhood, seen from above' },
   explore: {
     setup: 'Mai walks from her apartment block <b>A</b> to the metro station <b>B</b> in Hồ Chí Minh City. The paths make a grid, 4 blocks across and 2 blocks up. She always walks <b>right</b> or <b>up</b>, so every route is a shortest route. How many different shortest routes are there?',
+    img: { src: 'img/p5/t22-explore.webp', alt: 'Mai walks along tree-lined streets from her apartment block towards a metro station in Ho Chi Minh City' },
     art: () => routeMap(rect(4, 2), { to: [4, 2] }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'I tried drawing them all and lost count after 9!' },

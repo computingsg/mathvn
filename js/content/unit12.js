@@ -294,6 +294,7 @@ const t26 = {
   art: bannerArt,
   explore: {
     setup: 'On the 9th floor of Mai\'s apartment block in TP. Hồ Chí Minh, Y Đăm and Mai are waiting for the lift. Pillars split the corridor railing into <b>3 sections</b>, A, B and C, and pigeons like to rest there. (Remember: feeding pigeons is not allowed!)',
+    img: { src: 'img/p4/t26-explore.webp', alt: 'Y Đăm and Mai wait for the lift in an open corridor high up in their apartment block while pigeons perch on the railing' },
     art: exploreArt,
     steps: [
       { who: 'arjun', mood: 'think', text: 'Look, <b>4</b> pigeons have landed on the railing, and two of them are squeezed into section C. Was that just bad luck for them?' },

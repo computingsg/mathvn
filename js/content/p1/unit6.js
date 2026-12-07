@@ -63,7 +63,9 @@ const t16 = {
   intro: 'In a number pattern, look at how each number <b>changes</b> to the next one. Does it go up by the same amount each time? Down? Does the jump get bigger? Write the jumps between the numbers, and the rule will pop out.',
   skills: ['Find the jump', 'Jumps that grow', 'Two patterns mixed together'],
   art: () => tubeHouses([1, 4, 7, 10, 13, '?']),
+  img: { src: 'img/p1/t16-banner.webp', alt: 'A sunny street of colourful tube houses (nhà ống) with flowery balconies, motorbikes and a street-food cart.' },
   explore: {
+    img: { src: 'img/p1/t16-explore.webp', alt: 'Y Đăm and Mỷ walk along a street of tube houses in Buôn Ma Thuột, past pots of plants on the red earth.' },
     setup: 'Y Đăm walks along a street of tube houses (nhà ống) in Buôn Ma Thuột. The door numbers on his side go <b>1, 4, 7, 10, …</b> What is the number on the <b>next</b> door?',
     art: () => svg('0 0 330 70', [1, 4, 7, 10].map((n, i) => `<rect x="${10 + i * 64}" y="12" width="48" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/>` + T(34 + i * 64, 40, n, { size: 20, font: 'Baloo 2, sans-serif' })).join('') + `<rect x="266" y="12" width="48" height="40" rx="6" fill="#fff4d1" stroke="#ff6b5b" stroke-width="2" stroke-dasharray="5 4"/>` + T(290, 40, '?', { size: 20, fill: '#ff6b5b' }), 'Door numbers 1, 4, 7, 10 and a missing next number', 'style="max-width:340px"'),
     steps: [
@@ -110,6 +112,7 @@ const t17 = {
   intro: 'A <b>repeating</b> pattern has a part that repeats again and again, like ○ △ ○ △. Find the part that repeats, and you can say what comes at <b>any</b> place. A <b>growing</b> pattern gets bigger each step; count how much is added each time.',
   skills: ['Find the repeating part', 'What is in the 10th place?', 'Growing patterns'],
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="18" fill="#fff4d1"/><path d="M20 70 Q180 150 340 70" fill="none" stroke="${INK}" stroke-width="2"/>` + [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(i => { const x = 30 + i * 30, y = 70 + 80 * (1 - ((x - 180) / 160) ** 2) / 2; return `<circle cx="${x}" cy="${y.toFixed(1)}" r="11" fill="${i % 3 === 0 ? '#ff6b5b' : '#4aa8ff'}" stroke="${INK}" stroke-width="1.8"/>`; }).join('') + [0, 1, 2, 3, 4, 5, 6, 7].map(i => TOK['ctsh'[i % 4]](54 + i * 36, 178)).join(''), 'A string of red and blue beads in a repeating pattern, above a row of shapes: circle, triangle, square, heart, again and again'),
+  img: { src: 'img/p1/t17-banner.webp', alt: 'On a house porch in Hà Giang, a H\'Mông grandmother shows embroidery with repeating patterns while children thread beads into patterns.' },
   explore: {
     setup: 'Mỷ makes a bead bracelet to wear at the Bắc Hà market fair, with colours like the H\'Mông patterns her grandmother sews: red, blue, blue, red, blue, blue, … What colour is the <b>10th</b> bead?',
     img: { src: 'img/p1/t17-explore.webp', alt: 'At home in Hà Giang, Mỷ threads red and blue beads onto a string at a table, with bowls of beads beside her.' },

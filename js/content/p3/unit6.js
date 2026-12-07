@@ -114,7 +114,7 @@ const t15 = {
   title: 'Catching Up',
   intro: 'When a faster person <b>chases</b> a slower one in the same direction, the gap shrinks by the <b>difference</b> in their distances each minute. So: time to catch up = head start ÷ (difference each minute).',
   skills: ['Find the head start', 'Take away the two distances per minute', 'Time to catch up'],
-  img: { src: 'img/p3/t15-banner.webp', alt: 'A school sports day (Hội khỏe Phù Đổng) on a running track, with a boy in a yellow vest pulling ahead of a girl in blue on the bend while classmates cheer with flags' },
+  img: { src: 'img/p3/t15-banner.webp', alt: 'A boy in a yellow vest pulls ahead of a girl in blue on the school running track at the Phù Đổng sports festival, while classmates in red scarves cheer with pom-poms.' },
   explore: {
     setup: 'Minh leaves home for school, walking <b>60 m</b> each minute. <b>5 minutes</b> later, his sister sees his water bottle on the table. She cycles after him at <b>160 m</b> each minute. How long does she take to catch him?',
     img: { src: 'img/p3/t15-explore.webp', alt: 'Minh\'s sister cycling along a covered walkway between apartment blocks holding out his water bottle, as Minh walks ahead with his school bag' },

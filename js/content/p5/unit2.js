@@ -43,6 +43,7 @@ const t02 = {
     ${kid('arjun', { x: 70, y: 96, s: .8, pose: 'wave' })}`, 'Y Đăm beside 12 potted plants arranged in 3 rows of 4 at a rooftop garden'),
   explore: {
     setup: 'It\'s the school\'s concert for Vietnamese Teachers\' Day (20 November)! Ms Hạnh needs <b>36 chairs</b> in the school hall for the parents watching the dances. She wants <b>equal rows</b>, with no chair left over.',
+    img: { src: 'img/p5/t02-explore.webp', alt: 'Ms Hạnh in an áo dài and her pupils set out chairs in rows in the school hall for the Teachers\' Day concert' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       ${[0, 1, 2, 3].map(r => [0, 1, 2, 3, 4, 5, 6, 7, 8].map(c => chair(60 + c * 30, 40 + r * 34, ['#ff6b5b', '#4aa8ff', '#ffc94a', '#3dbb6b'][r])).join('')).join('')}
       ${kid('chloe', { x: 90, y: 190, s: .7, pose: 'think', mood: 'think' })}${leo({ x: 240, y: 196, s: .66, pose: 'point' })}`, 'Mỷ and Nghé with 36 chairs in 4 rows of 9'),
@@ -148,6 +149,7 @@ const t03 = {
     ${T(180, 188, 0, 'Together again in … minutes?', { size: 16, font: 'Baloo 2, sans-serif' })}`, 'Two buses at a bus terminal with different departure intervals'),
   explore: {
     setup: 'At a brocade (thổ cẩm) class in the village cultural house in Hà Giang, Auntie Triệu Thị Xuân has a piece of cloth <b>42 cm</b> long and <b>30 cm</b> wide. She wants to cut it into <b>squares that are as big as possible</b>, all the same size, with no cloth wasted.',
+    img: { src: 'img/p5/t03-explore.webp', alt: 'Auntie Xuân holds up a piece of hand-woven brocade for Minh, Mai, Y Đăm and Mỷ at the village cultural house in Hà Giang' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff0f5"/>
       <g transform="translate(44 44)">${(() => { let g = ''; const k = 6; g += `<rect width="${42 * k}" height="${30 * k}" fill="#ffc94a" stroke="${INK}" stroke-width="3"/>`; for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) if ((i + j) % 2 === 0) g += `<rect x="${i * 36}" y="${j * 36}" width="36" height="36" fill="#ff8a7a" opacity=".55"/>`; for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) g += `<circle cx="${i * 36 + 18}" cy="${j * 36 + 18}" r="7" fill="none" stroke="#7b61ff" stroke-width="2"/>`; return g; })()}</g>
       ${T(170, 32, 0, '42 cm × 30 cm brocade cloth', { size: 16, font: 'Baloo 2, sans-serif' })}
@@ -241,7 +243,7 @@ const t04 = {
     <g transform="translate(22 140)">${kuehArray(1, 7, '7: only 1 row!', '#3dbb6b')}</g>
     ${leo({ x: 286, y: 92, s: .72, pose: 'point', mood: 'happy' })}`, 'Twelve cakes in a 3 by 4 rectangle and seven cakes that only fit in one row'),
   explore: {
-    img: { src: 'img/p5/t04-explore.webp', alt: 'A grandmother and her granddaughter at a night-market cake stall, with trays of layer cakes (bánh da lợn) and other cakes arranged in rectangles' },
+    img: { src: 'img/p5/t04-explore.webp', alt: 'Mỷ and her grandmother at their night-market cake stall in Hà Giang, with trays of bánh da lợn and other cakes cut into neat rectangles' },
     setup: 'Mỷ is helping at her grandma\'s cake stall at the night market in Hà Giang. Grandma likes every tray to be a <b>rectangle with at least 2 rows</b>, and every row the same length.',
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef8ff"/>
       <rect x="20" y="22" width="300" height="118" rx="12" fill="#fff" stroke="${INK}" stroke-width="2.5"/>
@@ -336,10 +338,12 @@ const t05 = {
   title: 'Breaking Numbers into Prime Factors',
   intro: 'Every whole number bigger than 1 can be built by multiplying primes, and there is only one way to do it! Learn to draw <b>factor trees</b> and use prime factors to crack puzzles about ages, products and factors.',
   skills: ['Factor trees', 'Prime factors', 'Counting factors'],
+  img: { src: 'img/p5/t05-banner.webp', alt: 'Pupils building a big paper tree with leaves and fruits on their classroom wall with their teacher' },
   art: () => factorTree([84, 2, [42, 2, [21, 3, 7]]]),
   explore: {
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff0f5"/>${[0, 1, 2].map(i => `<g transform="translate(${40 + i * 95} ${70 + i * 18})"><rect width="70" height="${110 - i * 18}" rx="10" fill="${['#ffc94a', '#7fd4cf', '#ff8fb1'][i]}" stroke="${INK}" stroke-width="2.5"/>${T(35, 66 - i * 9, 0, '?', { size: 34, font: 'Baloo 2, sans-serif' })}</g>`).join('')}${T(170, 250, 0, '? × ? × ? = 1001', { size: 26, font: 'Baloo 2, sans-serif', fill: '#d6453a' })}`, 'Three cards for three ages, each showing a question mark: ? × ? × ? = 1001'),
     setup: 'At a family party at Grandma\'s stilt house in Buôn Ma Thuột, Cousin H\'Linh says: "Our three ages multiplied together make <b>1001</b>. We are all older than 1." How old are the cousins?',
+    img: { src: 'img/p5/t05-explore.webp', alt: 'Y Đăm with his cousins of different ages at a family party on the veranda of a stilt longhouse in Buôn Ma Thuột' },
     steps: [
       { who: 'arjun', mood: 'think', text: '1001 is big… where do I even start? Guessing will take forever.' },
       { who: 'leo', text: 'Break it into <b>prime factors</b>. Try the small primes one by one: 1001 is odd (not ÷ 2), its digits add to 2 (not ÷ 3), it does not end in 0 or 5 (not ÷ 5). Try 7: 1001 ÷ 7 = <b>143</b>. Then 143 ÷ 11 = <b>13</b>.', art: () => factorTree([1001, 7, [143, 11, 13]]) },
@@ -478,6 +482,7 @@ const t07 = {
   explore: {
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e6f3ff"/><path d="M0 210 h340 v70 a20 20 0 0 1 -20 20 h-300 a20 20 0 0 1 -20 -20z" fill="#8fd0e8"/>${[...Array(10)].map((_, i) => `<g transform="translate(${22 + (i % 5) * 62} ${40 + Math.floor(i / 5) * 84})"><path d="M0 20 h52 l-6 34 h-40z" fill="${i < 8 ? '#f2a516' : '#3dbb6b'}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><ellipse cx="18" cy="16" rx="10" ry="8" fill="#ffc94a" stroke="${INK}" stroke-width="1.8"/><ellipse cx="34" cy="15" rx="10" ry="8" fill="#ffd86b" stroke="${INK}" stroke-width="1.8"/>${T(26, 72, 0, '4.25 kg', { size: 12 })}</g>`).join('')}${T(170, 250, 0, '8 baskets + 2 baskets', { size: 18, font: 'Baloo 2, sans-serif' })}`, 'Ten baskets of mangoes, each 4.25 kg: 8 for Auntie Hằng and 2 for Uncle Ba'),
     setup: 'At Cái Răng floating market in Cần Thơ, Auntie Hằng buys <b>8</b> baskets of mangoes, each weighing <b>4.25 kg</b>, and Uncle Ba buys <b>2</b> more baskets of the same weight. Mỷ and Mai try to find the total weight in their heads.',
+    img: { src: 'img/p5/t07-explore.webp', alt: 'Mỷ and Mai in a boat at Cái Răng floating market as an auntie hands up a basket of mangoes' },
     steps: [
       { who: 'chloe', mood: 'think', text: '8 × 4.25 = … and then 2 × 4.25 = … and then add them. That\'s a lot of steps!' },
       { who: 'leo', text: 'Both use <b>4.25 kg</b>. Take it out as a <b>common factor</b>: 8 × 4.25 + 2 × 4.25 = (8 + 2) × 4.25 = 10 × 4.25 = <b>42.5 kg</b>. One easy step!' },
@@ -553,6 +558,7 @@ const t08 = {
   title: 'Make-Your-Own Operations',
   intro: '+, −, × and ÷ are not the only operations! Mathematicians invent new symbols with their own rules. Learn to read a new rule carefully and follow it exactly, even when it is backwards or nested.',
   skills: ['Following rules', 'Order of operations', 'Working backwards'],
+  img: { src: 'img/p5/t08-banner.webp', alt: 'Four pupils drawing their own invented symbols on a classroom whiteboard' },
   art: () => machine('a', 'b', 'a ☆ b = ?', '?'),
   explore: {
     img: { src: 'img/p5/t08-explore.webp', alt: 'Children pressing buttons on a colourful code machine exhibit at a science museum' },
@@ -635,6 +641,7 @@ const S1 = {
   explore: {
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef8ff"/>${[...Array(10)].map((_, k) => `<rect x="${30 + k * 28}" y="${270 - (k + 1) * 22}" width="28" height="${(k + 1) * 22}" fill="${k % 2 ? '#e3e9f2' : '#f1f4f9'}" stroke="${INK}" stroke-width="2"/>${T(44 + k * 28, 266 - (k + 1) * 22, 0, k + 1, { size: 12, fill: '#56627a' })}`).join('')}<path d="M44 246 Q58 214 72 224 Q100 180 128 180 Q142 150 156 158" fill="none" stroke="#ff6b5b" stroke-width="3" stroke-dasharray="5 4"/>${T(90, 60, 0, '1 or 2 steps', { size: 18, font: 'Baloo 2, sans-serif', fill: '#d6453a' })}${kid('weiming', { x: 60, y: 168, s: .5, pose: 'think', mood: 'think' })}`, 'A staircase of 10 steps with a dotted path hopping 1 or 2 steps at a time, and Minh thinking'),
     setup: 'The lift in Block B of Minh\'s apartment building in Hà Nội is under repair, so Minh walks up. Each time, he climbs either <b>1 step</b> or <b>2 steps</b>. Mai wonders: "How many different ways can you climb a flight of <b>10 steps</b>?"',
+    img: { src: 'img/p5/s1-explore.webp', alt: 'Minh climbs the stairs of his apartment block two steps at a time while Mai cheers from the landing' },
     steps: [
       { who: 'weiming', mood: 'think', text: 'Ten steps is too many to list. Let me start small. 1 step: only (1). 2 steps: (1,1) or (2), which is 2 ways. 3 steps: (1,1,1), (1,2), (2,1): 3 ways.' },
       { who: 'aisyah', text: '4 steps: 1+1+1+1, 1+1+2, 1+2+1, 2+1+1, 2+2. That makes <b>5 ways</b>. So far it goes 1, 2, 3, 5…' },

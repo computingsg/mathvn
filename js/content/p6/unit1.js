@@ -30,6 +30,7 @@ const t01 = {
   img: { src: 'img/p6/t01-banner.webp', alt: 'A cut-away view: two pupils walk along a tree-lined street, and deep below the soil a metro train waits at an underground platform in Hồ Chí Minh City' },
   explore: {
     setup: 'Mai and Mỷ are helping Mai\'s mum at a supermarket in Hồ Chí Minh City. The chiller for milk and tofu shows <b>4 °C</b>. The ice-cream freezer shows <b>−18 °C</b> (we say "negative eighteen" or "minus eighteen").',
+    img: { src: 'img/p6/t01-explore.webp', alt: 'Mỷ points at the frosty ice-cream freezer while Mai and her mum, pushing a trolley, stand by the milk chiller in a supermarket' },
     steps: [
       { who: 'chloe', mood: 'think', text: '18 is bigger than 4, so is −18 bigger than 4?' },
       { who: 'leo', mood: 'think', text: 'Which one is <b>colder</b>? The freezer! So −18 °C is the <b>lower</b> temperature. On a number line, numbers get bigger as you go <b>right</b>. Numbers below zero sit to the <b>left</b> of 0.',
@@ -108,6 +109,7 @@ const S1 = {
   img: { src: 'img/p6/s1-banner.webp', alt: 'Teams of pupils at tables in a decorated school hall raise blank answer boards while a teacher at a lectern runs the quiz' },
   explore: {
     setup: 'It is the Grade 6 inter-class maths quiz in the school hall. A correct answer scores <b>+10</b>, a wrong answer scores <b>−5</b> and a pass scores 0. Every team starts at 0. Class 6A1 (Y Đăm, Mai, Minh and Mỷ) has a shaky start, but they stay calm and keep going.',
+    img: { src: 'img/p6/s1-explore.webp', alt: 'Y Đăm, Mai, Minh and Mỷ think hard at their team table during the inter-class maths quiz while a teacher reads a question on the stage' },
     steps: [
       { who: 'arjun', mood: 'think', text: 'We got the first two questions wrong! 0 + (−5) + (−5) = <b>−10</b>. We are 10 points below zero!',
         art: () => board([['1', 'wrong', '−5', '−5'], ['2', 'wrong', '−5', '−10']]) },

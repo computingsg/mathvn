@@ -106,6 +106,7 @@ const l3 = {
   img: { src: 'img/p5/l3-banner.webp', alt: 'A train running along the coast past a city skyline' },
   explore: {
     setup: 'The (make-believe) <b>Coastal Scenic Train</b> runs one way from <b>A</b> Harbour to <b>D</b> Forest, stopping at <b>B</b> Bay and <b>C</b> Garden. A ticket shows where you get on and where you get off. How many kinds of ticket are there?',
+    img: { src: 'img/p5/l3-explore.webp', alt: 'A family buys tickets at a seaside station counter while a little scenic train waits by the bay' },
     art: () => line(STNS),
     steps: [
       { who: 'weiming', text: 'From A there are 3 tickets: A→B, A→C, A→D. From B: B→C, B→D. From C: C→D. That is 3 + 2 + 1 = <b>6</b> kinds.' },

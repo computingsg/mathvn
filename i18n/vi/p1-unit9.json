@@ -6,6 +6,7 @@
  "p1t25|skills.2": "Kiểm tra bằng cách tính xuôi",
  "p1t25|img.alt": "Các bạn nhỏ chơi với các mảnh ghép tangram và những bức tranh con vật ghép từ các hình.",
  "p1t25|explore.setup": "Minh nghĩ ra một số. Bạn ấy <b>cộng thêm 5</b>, rồi <b>bớt đi 3</b>, và được <b>10</b>. Minh đã nghĩ ra số nào?",
+ "p1t25|explore.img.alt": "Buổi tối, Minh gãi đầu bên quyển vở bài tập, Mai chỉ vào một trang.",
  "p1t25|explore.steps.0.text": "Thử và kiểm tra nhé? Có lẽ là 6? 6 + 5 = 11, 11 − 3 = 8. Không phải rồi…",
  "p1t25|explore.steps.1.text": "Em hãy bắt đầu từ <b>cuối</b>: 10. Bước cuối cùng là \"bớt đi 3\". Làm ngược lại: <b>cộng thêm 3</b>. 10 + 3 = 13.",
  "p1t25|explore.steps.2.text": "Trước đó Minh cộng thêm 5. Làm ngược lại: <b>bớt đi 5</b>. 13 − 5 = <b>8</b>.",

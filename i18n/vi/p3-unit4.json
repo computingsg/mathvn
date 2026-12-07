@@ -76,6 +76,7 @@
  "p3t09|skills.0": "Bù vào rồi trừ đi",
  "p3t09|skills.1": "Cắt ra rồi cộng lại",
  "p3t09|skills.2": "Phần chung triệt tiêu",
+ "p3t09|img.alt": "Mai và bố lát những tấm sàn vân gỗ trong phòng khách căn hộ ở TP. Hồ Chí Minh, đồ đạc được kê sang một bên.",
  "p3t09|explore.setup": "Gia đình Mai đang lát sàn nhựa mới cho phòng khách của căn hộ ở TP. Hồ Chí Minh. Căn phòng có kích thước <b>10 m × 6 m</b>, nhưng một nhà kho <b>3 m × 2 m</b> chiếm mất một góc. Cần lát bao nhiêu mét vuông sàn?",
  "p3t09|explore.steps.0.text": "Nó không còn là hình chữ nhật nữa. Làm sao tính diện tích đây?",
  "p3t09|explore.steps.1.text": "<b>Bù</b> góc còn thiếu để được cả căn phòng 10 m × 6 m: 10 × 6 = 60 m². Rồi trừ đi phần đã bù: 3 × 2 = 6 m².",

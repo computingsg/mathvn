@@ -235,6 +235,7 @@ const L2 = {
   skills: ['Folding changes shapes', 'Fold and cut', 'Count the layers'],
   img: { src: 'img/p2/l2-banner.webp', alt: 'On the school stage at a talent show, Y Đăm holds up a sheet of paper with a dragon drawing while classmates in the audience clap and cheer.' },
   explore: {
+    img: { src: 'img/p2/l2-explore.webp', alt: 'On the school stage, Y Đăm holds up a metal ring and a sheet of paper with a small square hole, while Mai and Mỷ watch from the front row, puzzled.' },
     setup: 'At a school talent show, Y Đăm cuts a <b>square hole</b> in a sheet of paper. He holds up a metal ring that is <b>wider</b> than the hole. "I will pass this ring through the hole without tearing the paper!" How can he do it?',
     steps: [
       { who: 'aisyah', mood: 'think', text: 'The ring is wider than every side of the hole. It can\'t possibly fit!' },

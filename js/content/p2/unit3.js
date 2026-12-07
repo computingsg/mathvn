@@ -32,6 +32,7 @@ const t04 = {
   skills: ['Equal groups', 'Rows and columns', 'Sharing and grouping'],
   img: { src: 'img/p2/t04-banner.webp', alt: 'An auntie in her kitchen uses tongs to pack crispy fried pastries (bánh gối) from a big basket into paper boxes.' },
   explore: {
+    img: { src: 'img/p2/t04-explore.webp', alt: 'At Tết, Mỷ\'s aunt packs crispy pastries into gift boxes while Mỷ, Mai and Y Đăm wait excitedly round the table.' },
     setup: 'Mỷ\'s aunt packs crispy fried pastries (bánh gối) into boxes to share with the neighbours at Tết. There are <b>4</b> boxes and each box holds <b>3</b> pastries. How many pastries are there? Then the <b>12</b> pastries are shared equally by <b>4</b> children. How many does each child get?',
     art: () => dots(4, 3, { label: '4 rows of 3 dots standing for 4 boxes of 3 pastries' }),
     steps: [

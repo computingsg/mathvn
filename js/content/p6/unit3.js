@@ -223,6 +223,7 @@ const t07 = {
   img: { src: 'img/p6/t07-banner.webp', alt: 'Runners in coloured T-shirts crouch at staggered starting lines on a curved school running track while classmates cheer' },
   explore: {
     setup: 'The school round of the Phù Đổng sports festival (Hội khỏe Phù Đổng) is coming! Minh\'s school track has two straights of <b>85 m</b> and two semicircular ends with diameter <b>50 m</b> (π = 3.14). Why do runners in the outer lane start further ahead?',
+    img: { src: 'img/p6/t07-explore.webp', alt: 'Minh, Mai, Y Đăm and Mỷ in sports clothes on the curved end of the running track, pointing at the staggered lane lines' },
     art: () => track(85, 50),
     steps: [
       { who: 'weiming', mood: 'think', text: 'One lap: two straights is 2 × 85 = 170 m. And the curved ends?' },
@@ -290,6 +291,7 @@ const t08 = {
   img: { src: 'img/p6/t08-banner.webp', alt: 'Shelves in a tạp hóa (corner grocery) stacked with plain tins tied together with string, beside rolls of string on the counter' },
   explore: {
     setup: 'Mr Tuấn at the tạp hóa (corner grocery) ties tins of milk powder together with string for a promotion. Each tin has a diameter of <b>10 cm</b>. How much string does he need to go once round a row of <b>4 tins</b>? (π = 3.14, ignore the knot)',
+    img: { src: 'img/p6/t08-explore.webp', alt: 'Mr Tuấn ties a row of milk-powder tins together with string at his corner grocery while Mỷ watches' },
     art: () => bundle([[0, 0], [1, 0], [2, 0], [3, 0]], 10, 'Four tins in a row with a string tied tightly round them'),
     steps: [
       { who: 'chloe', mood: 'think', text: 'The string has straight bits along the top and bottom, and curvy bits at the two ends.' },
@@ -357,6 +359,7 @@ const t09 = {
   img: { src: 'img/p6/t09-banner.webp', alt: 'Four patterned cloths with circle, petal, ring and leaf patterns hang on a line in a school art room' },
   explore: {
     setup: 'For Vietnamese Teachers\' Day (20 November), Mỷ is designing a tile inspired by the beeswax batik patterns of her H\'Mông village in Hà Giang. It is a <b>10 cm</b> square with two quarter circles, centred at opposite corners. Where they overlap is a leaf shape, which she will paint green. What is the area of the leaf? (π = 3.14)',
+    img: { src: 'img/p6/t09-explore.webp', alt: 'Mỷ paints a green leaf shape on a square tile at an art lesson, with H\'Mông batik cloth beside her' },
     art: () => leaf(10),
     steps: [
       { who: 'chloe', mood: 'think', text: 'The leaf is curvy on both sides. There is no formula for a leaf!' },
@@ -491,6 +494,7 @@ const t11 = {
   img: { src: 'img/p6/t11-banner.webp', alt: 'A drum, pillars, tins and a party hat on a table, with one tin\'s label unrolled flat into a rectangle' },
   explore: {
     setup: 'At the corner grocery, Mai peels the paper label off a tin of milk powder. The tin has a diameter of <b>10 cm</b> and a height of <b>12 cm</b>. How big is the label, and how much metal is the whole tin made of? (π = 3.14)',
+    img: { src: 'img/p6/t11-explore.webp', alt: 'Mai peels the paper label off a tin at the corner grocery while the shopkeeper watches with a smile' },
     art: () => cylFig(10, 12, { show: 'd' }),
     steps: [
       { who: 'aisyah', text: 'Unrolled, the label is a rectangle! Its height is the tin\'s height, 12 cm.' },
@@ -623,6 +627,7 @@ const L1 = {
   img: { src: 'img/p6/l1-banner.webp', alt: 'Rows of raised vegetable beds with spinning sprinklers on top of a multi-storey car park among apartment blocks' },
   explore: {
     setup: 'A rooftop farm on top of a multi-storey car park is a <b>20 m</b> by <b>10 m</b> rectangle. Uncle Hùng has two sprinklers that each water a circle of radius <b>5 m</b>. (π = 3.14)',
+    img: { src: 'img/p6/l1-explore.webp', alt: 'Uncle Hùng in a conical hat adjusts a sprinkler between vegetable beds on a rooftop farm while Minh and Mai watch' },
     art: () => farm(20, 10, [[5, 5, 5], [15, 5, 5]], { label: 'A 20 m by 10 m rooftop farm with two sprinklers, each watering a circle of radius 5 m that fits inside one half of the farm' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'Where should the sprinklers go so that the circles stay on the farm and don\'t waste water?' },

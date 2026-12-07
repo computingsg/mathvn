@@ -6,6 +6,7 @@
  "p2CZ|skills.2": "Kiểm tra",
  "p2CZ|explore.title": "Dùng công cụ nào?",
  "p2CZ|explore.setup": "Dọc một bên lối đi có mái che ở một <b>ga tàu điện</b> trên tuyến Cát Linh–Hà Đông ở Hà Nội, có một chiếc ghế ở <b>cả hai đầu</b> và cứ <b>6 m</b> lại có một chiếc ghế. Có tất cả <b>8</b> chiếc ghế. Mai đi từ chiếc ghế đầu tiên đến chiếc ghế cuối cùng. Rồi bạn ấy đi ngược lại đến <b>chính giữa</b> lối đi. Mai đã đi tất cả bao nhiêu mét?",
+ "p2CZ|explore.img.alt": "Mai đi dọc lối đi có mái che với những hàng ghế dài cạnh một ga tàu điện ở Hà Nội, trong khi đoàn tàu chạy trên cao.",
  "p2CZ|explore.steps.0.text": "1. Tìm hiểu đề. Ta cần tìm chiều dài lối đi trước, rồi cộng thêm quãng đi ngược lại đến chính giữa.",
  "p2CZ|explore.steps.1.text": "2. Lập kế hoạch. Có ghế ở cả hai đầu: đây là bài toán khoảng cách! 8 chiếc ghế có <b>7</b> khoảng.",
  "p2CZ|explore.steps.2.text": "3. Giải. Lối đi dài 7 × 6 = <b>42 m</b>. Đi ngược lại đến chính giữa là một nửa của 42 = <b>21 m</b>.",

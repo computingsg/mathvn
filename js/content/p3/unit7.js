@@ -121,6 +121,7 @@ const t18 = {
   skills: ['Smaller = 1 unit', 'Total ÷ units altogether', 'Difference ÷ units more'],
   img: { src: 'img/p3/t18-banner.webp', alt: 'A recycling corner on the ground floor of an apartment block: an auntie holds up a hanging scale while children bring bags of cans and bundles of newspapers to the blue recycling bins' },
   explore: {
+    img: { src: 'img/p3/t18-explore.webp', alt: 'Beside a blue recycling bin in the schoolyard, Mai and Minh hold their bags of cans and Mỷ gives a thumbs-up.' },
     setup: 'Mai and Minh collect <b>96</b> cans for recycling altogether. Minh collects <b>3 times</b> as many as Mai. How many cans does each of them collect?',
     art: () => bars([{ name: 'Mai', segs: parts(1, '', '#ffd27a') }, { name: 'Minh', segs: parts(3, '', '#9fd8ff') }], { u: 46, braces: [{ row: 1, from: 0, to: 3, text: '96 cans altogether' }], label: 'Bar model: Mai has 1 unit and Minh has 3 units; together 96 cans' }),
     steps: [
@@ -238,6 +239,7 @@ const t20 = {
   intro: 'In a pattern that <b>repeats</b>, find one <b>group</b> (one full repeat). Then divide by the size of the group: the <b>remainder</b> tells you where you are inside the next group.',
   skills: ['Find one repeat', 'Divide and look at the remainder', 'Remainder 0 means the end of a group'],
   art: () => beads(['#ff6b5b', '#ffd27a', '#3dbb6b', '#4aa8ff'], 12, { mark: true, label: 'A string of beads repeating red, yellow, green, blue' }),
+  img: { src: 'img/p3/t20-banner.webp', alt: 'Pupils make Mid-Autumn crafts under rows of lanterns: bead strings, paper chains, paper flowers and star lanterns.' },
   explore: {
     setup: 'For the Mid-Autumn Festival (Tết Trung Thu), Mai strings beads in the pattern <b>red, yellow, blue, red, yellow, blue, …</b> What colour is the <b>50th</b> bead?',
     art: () => beads(RYB, 12, { mark: true, label: 'A string of beads repeating red, yellow, blue, with dashed lines after every group of 3' }),

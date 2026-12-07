@@ -179,6 +179,7 @@ const t07 = {
   intro: 'When numbers are all <b>close to one round number</b>, pick that number as a <b>base</b>. Add up the base many times, then fix the small differences above and below it.',
   skills: ['Choose a base', 'Ups and downs', 'Finding an average'],
   art: skipBanner,
+  img: { src: 'img/p3/t07-banner.webp', alt: 'Children skip rope in the courtyard of an apartment block in Hà Nội: a boy in a red T-shirt jumps while friends turn the rope and cheer.' },
   explore: {
     setup: 'Khang practises skipping rope every day for a week, ready for the Phù Đổng sports festival. His counts are <b>152, 148, 151, 149, 153, 147</b> and <b>150</b>. He writes down every count honestly, even on the days he did fewer. How many skips is that altogether?',
     steps: [

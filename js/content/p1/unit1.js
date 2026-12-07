@@ -120,6 +120,7 @@ const t02 = {
   intro: 'To write a number, start from the <b>biggest</b> place and work right. If a place has <b>nothing</b> in it, write a <b>0</b> there to hold the place. Without the 0, 1 hundred and 5 ones would look like 15 instead of <b>105</b>!',
   skills: ['Write from the biggest place', 'Zero holds a place', 'Numbers from an abacus'],
   art: () => abacus(['hundreds', 'tens', 'ones'], [1, 2, 5], { label: 'Abacus with 1 bead on the hundreds rod, 2 on the tens rod and 5 on the ones rod' }),
+  img: { src: 'img/p1/t02-banner.webp', alt: 'At a bank in Hà Nội, Minh hugs his piggy bank while his mum talks to a smiling teller at the counter.' },
   explore: {
     setup: 'At the bank, Minh\'s mum changes money. She gets <b>1</b> note of 100 thousand đồng, <b>no</b> notes of 10 thousand đồng and <b>4</b> notes of 1 thousand đồng. Minh writes the amount as <b>14</b> thousand đồng. Is he right?',
     art: () => pvChart(['hundreds', 'tens', 'ones'], [1, '?', 4], { label: 'Place-value chart: 1 hundred, a missing tens digit, 4 ones' }),
@@ -169,7 +170,9 @@ const t03 = {
   intro: 'We read numbers from the <b>left</b>: hundreds, then tens, then ones. Say "hundred", then "<b>and</b>", then the rest: <b>245</b> is "two hundred and forty-five". A <b>0</b> is not read out: <b>307</b> is "three hundred and seven", and <b>50</b> is just "fifty".',
   skills: ['Read from the left', 'Zeros are silent', 'Number words'],
   art: () => pvChart(['hundreds', 'tens', 'ones'], [2, 4, 5], { label: 'Place-value chart: 2 hundreds, 4 tens, 5 ones' }),
+  img: { src: 'img/p1/t03-banner.webp', alt: 'Children on a yellow city bus in Hà Nội wave out of the window at another bus pulling into a shady bus stop.' },
   explore: {
+    img: { src: 'img/p1/t03-explore.webp', alt: 'Mai and Y Đăm sit on a city bus. Mai points out of the window at another yellow bus while Y Đăm thinks.' },
     setup: 'On a city bus in Hà Nội, Mai sees the number <b>170</b> on the front of another bus. Y Đăm reads it as "one seven zero". Mai reads it as "one hundred and seventy". Who is reading it the right way?',
     art: () => pvChart(['hundreds', 'tens', 'ones'], [1, 7, 0], { label: 'Place-value chart: 1 hundred, 7 tens, 0 ones' }),
     steps: [

@@ -6,6 +6,7 @@
  "t23|skills.2": "Tính ngược từ cuối",
  "t23|img.alt": "Các dãy hộp thư ở sảnh tầng trệt của một khu chung cư",
  "t23|explore.setup": "Ở một khu chung cư tại Đà Nẵng, sảnh tầng trệt có <b>128</b> hộp thư mới, đánh số từ 1 đến 128. Bác Ba, tổ trưởng tổ dân phố, sẽ đánh số các hộp thư bằng miếng dán chữ số, mỗi chữ số một miếng dán. Như vậy hộp thư số 7 cần 1 miếng dán, còn hộp thư số 25 cần 2 miếng dán.",
+ "t23|explore.img.alt": "Bác Ba dán số lên những hộp thư mới ở sảnh, Y Đăm và Mai cầm tờ giấy dán đứng xem",
  "t23|explore.steps.0.text": "Bác Ba phải mua bao nhiêu miếng dán? Chẳng lẽ mình phải viết 1, 2, 3, … đến tận 128 rồi đếm từng chữ số?",
  "t23|explore.steps.1.text": "Không cần đâu! Em hãy dùng <b>quy tắc cộng</b>: chia các số thành các nhóm <b>không trùng nhau</b> và <b>không bỏ sót</b>. Đếm từng nhóm, rồi cộng lại. Ở đây, các nhóm tự nhiên là số có một chữ số, số có hai chữ số và số có ba chữ số.",
  "t23|explore.steps.2.text": "Mỗi nhóm có bao nhiêu số? Từ 10 đến 99 <b>không phải</b> là 99 − 10 = 89 số. Cả 10 và 99 đều được tính, nên có 99 − 10 + 1 = <b>90</b> số. Tương tự, từ 100 đến 128 có 128 − 100 + 1 = <b>29</b> số.",

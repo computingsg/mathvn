@@ -40,6 +40,7 @@ const t23 = {
   skills: ['Ways after each pass', 'Add the ways from everyone else', 'Watch the rules'],
   img: { src: 'img/p3/t23-banner.webp', alt: 'Pupils pass balls to each other in a school sports hall while a PE teacher with a whistle and clipboard looks on' },
   explore: {
+    img: { src: 'img/p3/t23-explore.webp', alt: 'On the school field, Minh throws a red ball while Mai and Mỷ stand ready to catch, the three of them in a triangle.' },
     setup: 'Minh, Mai and Mỷ pass a ball in PE. Nobody may keep the ball, so each pass goes to one of the other two. Minh starts. In how many ways can the ball be back with <b>Minh</b> after <b>4</b> passes?',
     art: () => wayTable(['Minh', 'Mai', 'Mỷ'], [[1, 0, 0], [0, 1, 1], [2, 1, 1], [2, 3, 3], [6, 5, 5]], { label: 'Table of ways: before any pass Minh 1; after pass 1: 0, 1, 1; pass 2: 2, 1, 1; pass 3: 2, 3, 3; pass 4: 6, 5, 5' }),
     steps: [
@@ -98,6 +99,7 @@ const L4 = {
   intro: 'A postman must walk along <b>every</b> street at least once and come back to the post office. Can he do it without walking any street twice? Count the streets meeting at each corner. If every corner has an <b>even</b> number, yes! Each <b>odd</b> corner needs to be joined to another odd corner by walking a street again — choose the <b>shortest</b> way.',
   skills: ['Odd and even corners', 'One-stroke drawings', 'Repeat the shortest streets'],
   art: () => graph({ a: [0, 3], b: [2, 3], c: [2, 1], d: [0, 1], e: [1, 0] }, [['a', 'b'], ['b', 'c'], ['c', 'd'], ['d', 'a'], ['c', 'e'], ['e', 'd'], ['a', 'c']], { odd: true, s: 46, label: 'A house shape drawn with lines, with its odd corners marked in yellow' }),
+  img: { src: 'img/p3/l4-banner.webp', alt: 'A postman in green with a bicycle hands a letter to a grandmother at her gate in a leafy alley of Hà Nội.' },
   explore: {
     setup: 'Postman Mr Hùng starts at the post office. He must walk along all five streets on the map (lengths in hundreds of metres) and return to the post office. What is the shortest total distance?',
     art: () => graph(PO, POE, { start: 'P', odd: true, hl: [4], label: 'A map: post office to A 4, A to B 3, B to C 4, C to the post office 3, and a diagonal A to C 5. Corners A and C are odd and the diagonal is shown dashed, walked twice' }),

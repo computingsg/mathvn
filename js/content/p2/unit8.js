@@ -117,6 +117,7 @@ const t21 = {
   skills: ['Draw 1 unit', 'Count the units', 'Total ÷ units = 1 unit'],
   img: { src: 'img/p2/t21-banner.webp', alt: 'Four pupils crowd round a classroom table covered in sticker sheets and an open sticker album, pointing and peeling off stickers.' },
   explore: {
+    img: { src: 'img/p2/t21-explore.webp', alt: 'At recess, Y Đăm holds a big sticker book and Mai a small sticker sheet on a bench under a tree, while Mỷ looks on.' },
     setup: 'At recess (giờ ra chơi), Y Đăm and Mai count their stickers. They have <b>24</b> stickers altogether. Y Đăm has <b>3 times</b> as many as Mai. How many stickers does each of them have?',
     art: () => bars([{ name: 'Mai', segs: units(1) }, { name: 'Y Đăm', segs: units(3) }], { braces: [{ row: 1, from: 0, to: 9, text: '24 altogether' }], label: 'Bar model: Mai has 1 unit, Y Đăm has 3 units; together they have 24' }),
     steps: [
@@ -165,6 +166,7 @@ const t22 = {
   intro: 'If one amount is a few times another and you know the <b>difference</b>, draw units again. Bigger − smaller is a number of units: for "3 times", the difference is <b>3 − 1 = 2 units</b>. Find 1 unit: <b>difference ÷ (times − 1)</b>.',
   skills: ['Draw units', 'Difference in units', 'Difference ÷ units = 1 unit'],
   art: booksBanner,
+  img: { src: 'img/p2/t22-banner.webp', alt: 'In the library reading corner, four friends sit on cushions comparing tall and short stacks of storybooks.' },
   explore: {
     setup: 'Mỷ has <b>4 times</b> as many storybooks as Minh. She has <b>9 more</b> than he does. How many storybooks does each of them have?',
     img: { src: 'img/p2/t22-explore.webp', alt: 'Mỷ raises her hand beside a tall stack of twelve storybooks while Minh laughs next to his small stack of three.' },
@@ -216,6 +218,7 @@ const S3 = {
   skills: ['Count bridges at each place', 'Odd and even', 'Plan a route'],
   img: { src: 'img/p2/s3-banner.webp', alt: 'An old European town like Königsberg, by a river, with two garden islands joined to the shores and to each other by seven stone bridges, and people strolling and boating.' },
   explore: {
+    img: { src: 'img/p2/s3-explore.webp', alt: 'On a walk by a lake in Đà Lạt, Y Đăm points at the park map while his father points across the water to an island and its wooden bridges.' },
     setup: 'On a family walk around a lake park in Đà Lạt, Y Đăm looks at a map of one part of the park. There are four places, North, South, the Isle and East, joined by <b>7</b> bridges, just like old Königsberg. Can he cross every bridge exactly once?',
     art: () => bridges(KB, [['N', 'I', 14], ['N', 'I', -14], ['S', 'I', 14], ['S', 'I', -14], ['I', 'E', 0], ['N', 'E', 0], ['S', 'E', 0]], { label: 'A map with four places: North, South, Isle and East. North and the Isle are joined by 2 bridges, South and the Isle by 2 bridges, and East is joined to the Isle, North and South by 1 bridge each.' }),
     steps: [
@@ -266,6 +269,7 @@ const L5 = {
   intro: 'Fold a sheet of paper in half and it is <b>2</b> layers thick. Fold again: <b>4</b>. Then <b>8</b>, <b>16</b>, <b>32</b>… The thickness <b>doubles</b> every time, so it grows very fast. Most people cannot fold a normal sheet more than about <b>7</b> times!',
   skills: ['Doubling', 'Count the folds', 'Very fast growth'],
   art: foldBanner,
+  img: { src: 'img/p2/l5-banner.webp', alt: 'In a craft lesson, four friends fold coloured paper into frogs, planes and other shapes, with stacks of paper on the table.' },
   explore: {
     setup: 'Minh and Mỷ take turns folding a sheet of paper in half. After each fold they count the layers. It gets harder each time, but they keep trying. How many layers are there after <b>5</b> folds?',
     img: { src: 'img/p2/l5-explore.webp', alt: 'Minh and Mỷ press down a sheet of white paper folded many times on a round table, with coloured paper squares and a paper crane and boat nearby.' },

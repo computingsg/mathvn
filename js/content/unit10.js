@@ -178,6 +178,7 @@ const t24 = {
     ${kid('chloe', { x: 296, y: 128, s: .55, pose: 'wave', flip: true })}`, 'Four friends lining up for a photo by the river in front of the Landmark 81 tower and a big wheel, with Mai and Y Đăm glued together in one block'),
   explore: {
     setup: 'After a morning at the Saigon Zoo (Thảo Cầm Viên) in TP. Hồ Chí Minh, Minh, Mai, Y Đăm and Mỷ stop at a <b>food court</b> nearby. One stall sells a <b>50,000 đồng lunch set</b>: choose 1 main (phở, cơm tấm or bún chả) and 1 drink (iced tea or soy milk).',
+    img: { src: 'img/p4/t24-explore.webp', alt: 'Minh, Mai, Y Đăm and Mỷ in sun hats choosing lunch of phở, cơm tấm, bún chả and drinks at a food court' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
       <path d="M0 20 q0 -20 20 -20 h300 q20 0 20 20 v34 h-340z" fill="${TEAL}"/><path d="M0 54 h340" stroke="${INK}" stroke-width="3"/>
       ${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<path d="M${i * 44 + 4} 54 q22 18 44 0" fill="#fff" ${S} stroke-width="2.5"/>`).join('')}

@@ -40,6 +40,7 @@ const t01 = {
     <text x="262" y="190" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#d6453a">0.333… L ∞</text>`, 'A 1-litre bottle of dragon-fruit juice shared among 4 cups and among 3 cups'),
   explore: {
     setup: 'Mrs Lan makes <b>1 litre</b> of dragon-fruit juice (nước ép thanh long) and shares it equally among her children.',
+    img: { src: 'img/p4/t01-explore.webp', alt: 'Mrs Lan sets a jug of pink dragon-fruit juice and empty glasses on the table while Mai and Minh watch' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef8ff"/>
       ${A.bottle(150, 40, { label: '1 L' })}
       ${kid('aisyah', { x: 70, y: 150, s: .8, pose: 'wave' })}${kid('weiming', { x: 270, y: 150, s: .8, mood: 'think', pose: 'think' })}`, 'Mai and Minh with the bottle of dragon-fruit juice'),
@@ -178,9 +179,11 @@ const t03 = {
   title: 'Proper Fractions, Improper Fractions and Mixed Numbers',
   intro: 'At the street-food stall, every bánh xèo (crispy pancake) is cut into equal pieces. What happens when you eat <i>more</i> than one whole bánh xèo? Meet improper fractions and mixed numbers!',
   skills: ['Fractions', 'Mixed numbers', 'Converting'],
+  img: { src: 'img/p4/t03-banner.webp', alt: 'A cook pouring batter into sizzling pans at a riverside bánh xèo stall in Cần Thơ, with crispy pancakes and fresh herbs' },
   art: prataArt,
   explore: {
     setup: 'At a bánh xèo stall in Cần Thơ, Auntie Hằng cuts every bánh xèo into <b>4 equal pieces</b>. Each piece is [[f:1/4]] of a bánh xèo.',
+    img: { src: 'img/p4/t03-explore.webp', alt: 'Auntie Hằng cuts a crispy bánh xèo into equal pieces for Mai and Minh at her stall in Cần Thơ' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff4dd"/>
       <rect x="0" y="0" width="340" height="60" rx="20" fill="#ffd8a8"/><path d="M0 40 h340" stroke="#ff6b5b" stroke-width="10" stroke-dasharray="26 14"/>
       ${kid('aisyah', { x: 85, y: 110, s: .9, pose: 'wave' })}${kid('weiming', { x: 255, y: 110, s: .9, pose: 'cheer' })}
@@ -255,9 +258,11 @@ const t04 = {
   title: 'Using Letters to Stand for Numbers',
   intro: 'What if you don\'t know a number yet? Give it a letter! Letters let us write rules that work for <i>any</i> number.',
   skills: ['Patterns', 'Expressions', 'Substitution'],
+  img: { src: 'img/p4/t04-banner.webp', alt: 'Pupils queue at the school canteen for breakfast sets of bánh mì, fried eggs and soy milk' },
   art: toastArt,
   explore: {
     setup: 'At the school canteen, one breakfast set (a bánh mì, fried eggs and a soy milk) costs <b>40,000 đồng</b>, that is <b>40 thousand đồng</b>.',
+    img: { src: 'img/p4/t04-explore.webp', alt: 'Minh thinks with his notebook at a canteen table with friends and their breakfast sets of bánh mì, eggs and soy milk' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eafaf0"/>
       <rect x="40" y="18" width="260" height="56" rx="12" fill="#fff" stroke="${A.ink}" stroke-width="3"/>
       <text x="170" y="44" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="18" fill="#0f9d94">CANTEEN MENU</text>
@@ -338,6 +343,7 @@ const L1 = {
   art: L1art,
   explore: {
     setup: 'After a cake-making class at the community hall (nhà văn hóa), Minh, Mai and Y Đăm have made <b>12 bánh trôi</b> (sticky rice balls), <b>12 pieces of bánh da lợn</b> (layer cake) and <b>12 bánh pía</b> (round filled cakes). They will share them equally among their <b>3 families</b>. It has just rained (it is the rainy season), and the path home is slippery!',
+    img: { src: 'img/p4/l1-explore.webp', alt: 'Minh, Mai and Y Đăm carry cake boxes along a wet path between apartment blocks just after the rain' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e2f3ff"/>
       ${A.cloud(30, 20, .9)}${A.cloud(220, 34, .7)}
       <path d="M0 200 q170 -30 340 0 v100 h-340z" fill="#9edcaa"/><path d="M60 300 q60 -80 140 -100 q60 -10 140 -4 v104z" fill="#e9d8b8"/>

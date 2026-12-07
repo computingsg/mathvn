@@ -78,6 +78,7 @@ const t18 = {
     ${tx(180, 204, '3 more pens cost 36,000đ more!', { size: 17, fill: '#d6453a', b: true })}`, '#fff8e6'), 'Two sets of pens and notebooks: 3 extra pens cost 36,000 đồng more'),
   explore: {
     setup: 'It rained during recess (giờ ra chơi) and the price list at the canteen snack counter got smudged! Four friends still have their receipts. Can they work out the price of <b>one bánh gối</b> (a crescent-shaped fried pastry) and <b>one carton of soy milk</b>?',
+    img: { src: 'img/p4/t18-explore.webp', alt: 'Mai and Y Đăm compare their receipts at a canteen table on a rainy day, with pastries and soy milk on the snack counter behind' },
     art: () => svg('0 0 340 300', panel(340, 300, `
       <rect x="0" y="0" width="340" height="40" fill="${CORAL}"/>
       ${tx(170, 28, 'SNACKS &amp; DRINKS', { size: 19, fill: '#fff', b: true })}

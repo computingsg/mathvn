@@ -84,6 +84,7 @@ const t12 = {
   title: 'Spreading the News Fastest',
   intro: 'When everyone who hears the news passes it on, the number who know <b>doubles</b> every round! Find out how fast news can spread, and how to work out the shortest time.',
   skills: ['Doubling', 'Rounds', 'Patterns in tables'],
+  img: { src: 'img/p5/t12-banner.webp', alt: 'Ms Hạnh phones her pupils from her desk as typhoon winds bend the palm trees outside' },
   explore: {
     img: { src: 'img/p5/t12-explore.webp', alt: 'Ms Hạnh making a phone call in the staff room with a branching phone-tree chart on the wall' },
     setup: 'The school\'s Phù Đổng sports day has moved because a typhoon is coming! Ms Hạnh must tell <b>30 pupils</b> in her class. Each phone call takes <b>1 minute</b>, and nobody can make two calls at once. What is the <b>shortest</b> time needed for everyone to know?',
@@ -149,6 +150,7 @@ const t13 = {
   title: 'Winning Strategies',
   intro: 'Some games can be won <b>every single time</b>, if you know the secret! Learn to work backwards from the end of a game and always stay in control.',
   skills: ['Working backwards', 'Remainders', 'Key positions'],
+  img: { src: 'img/p5/t13-banner.webp', alt: 'Two pupils play a game with a pile of ice-cream sticks at a school-fair stall raising money for flood-hit children' },
   explore: {
     img: { src: 'img/p5/t13-explore.webp', alt: 'Two children playing a take-away game with a pile of sweets at a school fair booth' },
     setup: 'At the school fair, Bảo runs a game stall to raise money for children in flood-hit areas. There are <b>30 ice-cream sticks</b>. Two players take turns removing <b>1, 2 or 3</b> sticks. Whoever takes the <b>last stick</b> wins a prize. Bảo always seems to win… what is his secret?',
@@ -216,6 +218,7 @@ const t14 = {
   img: { src: 'img/p5/t14-banner.webp', alt: 'Pupils building growing patterns of triangles and squares with ice-cream sticks on the classroom floor' },
   explore: {
     setup: 'For the village\'s year-end Tết party (tiệc tất niên) at the cultural house (nhà văn hóa), square tables are joined in a row. Each side of a table seats <b>2</b> people. How many guests can sit at <b>15</b> tables joined in a row?',
+    img: { src: 'img/p5/t14-explore.webp', alt: 'Families sit along a long row of joined tables at a year-end Tết party in the village cultural house' },
     steps: [
       { who: 'chloe', text: 'Let me draw 1, 2 and 3 tables and count the seats.', art: () => `<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:end">${tables(1)}${tables(2)}${tables(3)}</div>` },
       { who: 'arjun', text: '1 table: 8 seats. 2 tables: 12 seats. 3 tables: 16 seats. Each extra table adds <b>4</b> seats.',

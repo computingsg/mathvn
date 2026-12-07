@@ -10,6 +10,7 @@ const t25 = {
   skills: ['Start at the end', '+ undoes −, − undoes +', 'Check forwards'],
   img: { src: 'img/p1/t25-banner.webp', alt: 'Children work with tangram pieces and pictures of animals made from shapes.' },
   explore: {
+    img: { src: 'img/p1/t25-explore.webp', alt: 'In the evening, Minh scratches his head over his workbook while Mai points to a page.' },
     setup: 'Minh thinks of a number. He <b>adds 5</b>, then <b>takes away 3</b>, and gets <b>10</b>. What number did he think of?',
     art: () => flow([['+ 5', '− 5'], ['− 3', '+ 3']], 10, { label: 'Flow chart: a number, add 5, take away 3, gives 10; undo by adding 3 then taking away 5' }),
     steps: [

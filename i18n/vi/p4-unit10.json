@@ -5,6 +5,7 @@
  "t24|skills.1": "Ô trống và sơ đồ hình cây",
  "t24|skills.2": "Sắp xếp có điều kiện",
  "t24|explore.setup": "Sau một buổi sáng tham quan Thảo Cầm Viên ở TP. Hồ Chí Minh, Minh, Mai, Y Đăm và Mỷ ghé vào một <b>khu ẩm thực</b> gần đó. Một quầy bán <b>suất ăn trưa 50 000 đồng</b>: chọn 1 món chính (phở, cơm tấm hoặc bún chả) và 1 đồ uống (trà đá hoặc sữa đậu nành).",
+ "t24|explore.img.alt": "Minh, Mai, Y Đăm và Mỷ đội mũ chống nắng, chọn bữa trưa phở, cơm tấm, bún chả và đồ uống ở khu ẩm thực",
  "t24|explore.steps.0.text": "Có 3 món chính và 2 loại đồ uống. Tớ có thể chọn bao nhiêu suất ăn <b>khác nhau</b>? Phở với trà đá, phở với sữa đậu nành, cơm tấm với…",
  "t24|explore.steps.1.text": "Chúng mình hãy vẽ <b>sơ đồ hình cây</b> để không bỏ sót cách nào. Đầu tiên chọn món chính: 3 nhánh. Từ <b>mỗi</b> món chính, chọn đồ uống: thêm 2 nhánh. Rồi đếm các đầu nhánh.",
  "t24|explore.steps.2.text": "Món chính nào cũng đi được với <b>cùng</b> 2 loại đồ uống, nên có 3 lần 2: <b>3 × 2 = 6</b> suất. Đây là <b>quy tắc nhân</b>: khi một công việc được làm qua nhiều bước, ta nhân số cách chọn ở mỗi bước.",

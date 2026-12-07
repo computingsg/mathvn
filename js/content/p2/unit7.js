@@ -155,6 +155,7 @@ const t19 = {
   skills: ['Pieces = cuts + 1', 'Time per cut', 'Draw the log'],
   img: { src: 'img/p2/t19-banner.webp', alt: 'Children at a Young Pioneer camp (trại Đội) set up tents in a green park: one hammers in a tent peg, one carries firewood to a stone fire ring, and a stack of logs waits nearby.' },
   explore: {
+    img: { src: 'img/p2/t19-explore.webp', alt: 'At the Young Pioneers\' camp, a camp leader saws a log on a sawhorse while Mai, Y Đăm and Mỷ, in red scarves, watch.' },
     setup: 'For the Young Pioneers\' (Đội Thiếu niên) campfire night, a camp leader saws a log into <b>4</b> pieces. Each cut takes <b>3</b> minutes. How long does she spend sawing?',
     art: () => logCuts(3, { label: 'A log with 3 cut lines, making 4 pieces' }),
     steps: [

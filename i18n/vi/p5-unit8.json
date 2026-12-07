@@ -77,6 +77,7 @@
  "p5t21|skills.2": "Kiểm tra cả hai tổng",
  "p5t21|img.alt": "Bãi đỗ xe cạnh các khu chung cư với nhiều ô tô và một hàng xe máy",
  "p5t21|explore.setup": "Ở một trang trại tại Đà Lạt, trong chuồng có cả gà và thỏ. Mai đếm được <b>20 cái đầu</b>. Y Đăm đếm được <b>56 cái chân</b>. Mỗi loại có bao nhiêu con?",
+ "p5t21|explore.img.alt": "Mai, Y Đăm và Minh tựa vào hàng rào đếm gà và thỏ trong chuồng ở một trang trại tại Đà Lạt",
  "p5t21|explore.steps.0.text": "Con nào cũng có một cái đầu, nhưng gà có 2 chân còn thỏ có 4 chân.",
  "p5t21|explore.steps.1.text": "Cách 1, giả thiết tạm: nếu cả 20 con đều là gà thì có 40 chân. Thực tế có thêm 16 chân. Mỗi con thỏ có thêm 2 chân, nên 16 ÷ 2 = <b>8 con thỏ</b>.",
  "p5t21|explore.steps.2.text": "Cách 2, phương trình: gọi số thỏ là <b>r</b>. Khi đó có 20 − r con gà. Số chân: 4 × r + 2 × (20 − r) = 56.",

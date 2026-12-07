@@ -204,6 +204,7 @@ const t16 = {
   art: t16art,
   explore: {
     setup: 'After a recycling drive on the ground floor of their apartment block (chung cư), four friends count the drink cans each of them collected: Mai <b>12</b>, Y Đăm <b>7</b>, Mỷ <b>9</b> and Lan <b>8</b>.',
+    img: { src: 'img/p4/t16-explore.webp', alt: 'Mai, Y Đăm, Mỷ and Lan hold up bags of drink cans beside the recycling bins on the ground floor of their apartment block' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef3f8"/>
       <path d="M20 0 h300 q20 0 20 20 v24 h-340 v-24 q0 -20 20 -20z" fill="#cdd6e3"/>
       <rect x="70" y="10" width="200" height="28" rx="8" fill="${LEAF}" ${S} stroke-width="2.5"/><text x="170" y="30" text-anchor="middle" ${HEAD} font-size="16" fill="#fff">RECYCLING DRIVE</text>
@@ -305,11 +306,11 @@ const t17 = {
   title: 'Excess and Shortage',
   intro: 'Share things one way and some are left over. Share another way and there aren\'t enough! From just these two clues, a model lets you find how many people <i>and</i> how many things there are.',
   skills: ['Sharing', 'Bar models', 'Checking both plans'],
-  img: { src: 'img/p4/t17-banner.webp', alt: 'A family visiting grandparents at Tết with red lanterns, a kumquat tree, mandarin oranges and lì xì envelopes' },
+  img: { src: 'img/p4/t17-banner.webp', alt: 'Grandparents give lì xì envelopes to the children at Tết, with peach blossom, a kumquat tree and bánh chưng on the table' },
   art: t17art,
   explore: {
     setup: 'On the second day of Tết, Mỷ visits her neighbour Grandma Tư in Hà Giang town. She brings a jar of home-made coconut cookies to share with Grandma Tư\'s grandchildren. "If each child gets <b>3</b> cookies, there are <b>10</b> left over. If each child gets <b>5</b> cookies, I am <b>6</b> cookies short!"',
-    img: { src: 'img/p4/t17-explore.webp', alt: 'Mỷ sharing coconut cookies with young children during a Tết visit, while Grandma Tư brings tea' },
+    img: { src: 'img/p4/t17-explore.webp', alt: 'Mỷ shares coconut cookies with young children during a Tết visit while Grandma Tư brings tea' },
     svgArt: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff0ea"/>
       <path d="M0 20 q170 34 340 0" fill="none" stroke="#c98b55" stroke-width="3"/>
       ${lantern(70, 52, .9)}${lantern(270, 52, .9)}${lantern(170, 64, .7)}

@@ -12,6 +12,7 @@ const CZ = {
   skills: ['Choosing a strategy', 'Drawing a picture', 'Checking'],
   art: czBanner,
   explore: {
+    img: { src: 'img/p2/cz-explore.webp', alt: 'Mai walks along a covered walkway lined with benches beside a Hà Nội metro station, as a train passes on the track above.' },
     title: 'Which Tool?',
     setup: 'Along one side of the covered walkway at a <b>metro station</b> on the Cát Linh–Hà Đông line in Hà Nội, there is a bench at <b>both ends</b> and a bench every <b>6 m</b>. There are <b>8</b> benches. Mai walks from the first bench to the last. Then she walks back to the <b>middle</b> of the walkway. How far does she walk altogether?',
     art: () => treeRow(8, { ends: 'both', gapText: '6 m', label: '8 benches along a walkway with 7 gaps of 6 m' }),

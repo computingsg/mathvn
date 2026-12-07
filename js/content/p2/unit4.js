@@ -52,6 +52,7 @@ const t06 = {
   skills: ['Split into hundreds, tens and ones', 'Round, then fix', 'Make tens'],
   img: { src: 'img/p2/t06-banner.webp', alt: 'In a bright school library a man carries in a box of new books to the librarian while pupils read on beanbags.' },
   explore: {
+    img: { src: 'img/p2/t06-explore.webp', alt: 'In the school library, Minh unpacks a box of new picture books, Mỷ holds a stack and Mai puts books on the shelf.' },
     setup: 'The school library has <b>438</b> books. A parent donates <b>98</b> more. How many books are there now? Can you do it in your head?',
     art: () => split(98, ['100', '− 2'], { label: '98 shown as 100 take away 2' }),
     steps: [
@@ -108,6 +109,7 @@ const t07 = {
   skills: ['Split into tens and ones', 'Multiply each part', 'Add the parts'],
   img: { src: 'img/p2/t07-banner.webp', alt: 'A teacher with a clipboard waves as pupils with backpacks queue and climb aboard yellow school buses at the school gate.' },
   explore: {
+    img: { src: 'img/p2/t07-explore.webp', alt: 'Outside school, Mai holds a clipboard and checks the line of pupils waiting beside the buses for the trip to Saigon Zoo.' },
     setup: 'Mai\'s class is going to Saigon Zoo (Thảo Cầm Viên). <b>3</b> buses each carry <b>14</b> pupils. How many pupils are going? She only knows her tables up to 10 × 3.',
     art: () => areaSplit(10, 4, 3, { label: 'A rectangle 14 wide and 3 tall split into a 10 by 3 part making 30 and a 4 by 3 part making 12' }),
     steps: [
@@ -164,6 +166,7 @@ const t08 = {
   skills: ['Split into easy parts', 'Divide each part', 'Check by multiplying'],
   img: { src: 'img/p2/t08-banner.webp', alt: 'Pupils in PE shirts skip with ropes on the school field while their PE teacher watches.' },
   explore: {
+    img: { src: 'img/p2/t08-explore.webp', alt: 'In the school sports hall, Mỷ hands out skipping ropes from a big basket to Minh and Y Đăm while classmates start skipping.' },
     setup: '<b>2</b> classes share <b>48</b> skipping ropes equally for PE. How many ropes does each class get?',
     art: () => split(48, ['40', '8'], { label: '48 split into 40 and 8' }),
     steps: [
@@ -218,7 +221,7 @@ const S1 = {
   title: 'The Magic Square Lantern',
   intro: 'A <b>magic square</b> is a grid of numbers where every <b>row</b>, every <b>column</b> and both <b>diagonals</b> add up to the <b>same total</b>. People have loved them for more than 2000 years. In a 3 × 3 square using 1 to 9, the magic total is <b>15</b> and the middle number is <b>5</b>.',
   skills: ['Find the magic total', 'Fill in missing numbers', 'Check every line'],
-  img: { src: 'img/p2/s1-banner.webp', alt: 'A Mid-Autumn night street of old shophouses, like Hội An or Hàng Mã Street in Hà Nội, hung with lanterns and a big glowing carp lantern; families stroll past a mooncake stall carrying rabbit and dragon lanterns.' },
+  img: { src: 'img/p2/s1-banner.webp', alt: 'A Mid-Autumn evening on Hàng Mã Street in Hà Nội, hung with star lanterns and a big glowing carp lantern; families stroll past a mooncake stall with children carrying lanterns.' },
   explore: {
     setup: 'At the Mid-Autumn Festival (Tết Trung Thu), Minh\'s grandpa hangs a lantern with a number puzzle on it. "Put 1 to 9 in the grid so that every row, column and diagonal adds up to the same number." Some numbers are already there. What are A, B and C?',
     img: { src: 'img/p2/s1-explore.webp', alt: 'On the corridor of an apartment block at night, Minh\'s grandpa points up at a round paper lantern marked with a 3 by 3 grid of squares while Minh\'s little cousin looks up, with mooncakes and tea on a small table and a full moon above.' },
@@ -283,7 +286,9 @@ const L1 = {
   title: 'Did Uncle Really Earn 15 Thousand Đồng?',
   intro: 'When someone buys and sells the same thing several times, it is easy to get muddled. The trick is to add up <b>all the money that came in</b> and take away <b>all the money that went out</b>. Then the answer is clear.',
   skills: ['Money in, money out', 'Count each trade', 'Check with a table'],
+  img: { src: 'img/p2/l1-banner.webp', alt: 'A weekend second-hand market in Hà Nội: an old uncle shows a boy a toy, and families browse old books, bowls and bicycles under the trees.' },
   explore: {
+    img: { src: 'img/p2/l1-explore.webp', alt: 'At his stall, Uncle Ba proudly holds up an old toy robot while Auntie Hằng frowns at the money in her hand, and Y Đăm, Mai and Mỷ look up, puzzled.' },
     setup: 'At a weekend second-hand market (chợ đồ cũ) in Hà Nội, Uncle Ba <b>buys</b> an old toy robot for <b>30 thousand đồng</b> and <b>sells</b> it for <b>35 thousand đồng</b>. Then he wants it back, so he <b>buys</b> it again for <b>40 thousand đồng</b> and finally <b>sells</b> it for <b>45 thousand đồng</b>. Uncle Ba says he earned 15 thousand đồng. Auntie Hằng says he only earned 5 thousand đồng. Who is right?',
     art: () => trades([['buy', 30], ['sell', 35], ['buy', 40], ['sell', 45]], { label: 'Uncle buys for 30 thousand, sells for 35 thousand, buys for 40 thousand, sells for 45 thousand' }),
     steps: [

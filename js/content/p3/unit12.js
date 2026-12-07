@@ -26,6 +26,7 @@ const CZ = {
   skills: ['Choosing a strategy', 'Pairing numbers', 'Checking'],
   art: czBanner,
   explore: {
+    img: { src: 'img/p3/cz-explore.webp', alt: 'In the courtyard of the neighbourhood cultural house, Mai, Minh and Mỷ look up past a flame tree in bloom; Mỷ points up.' },
     title: 'Pair Them Up',
     setup: 'The old clock at the community hall (nhà văn hóa) in our neighbourhood strikes <b>once</b> at 1 o\'clock, <b>twice</b> at 2 o\'clock, and so on, up to <b>12</b> times at 12 o\'clock. How many times does it strike from 1 o\'clock to 12 o\'clock?',
     art: pairArt,

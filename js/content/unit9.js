@@ -133,6 +133,7 @@ const t23 = {
   art: t23art,
   explore: {
     setup: 'At an apartment block (chung cư) in Đà Nẵng, the ground-floor lobby has <b>128</b> new letterboxes, numbered 1 to 128. Uncle Ba (bác Ba), the head of the residents\' group, will number them with digit stickers, one sticker for each digit. So letterbox 7 needs 1 sticker, and letterbox 25 needs 2 stickers.',
+    img: { src: 'img/p4/t23-explore.webp', alt: 'Uncle Ba sticks labels on the new letterboxes in the lobby while Y Đăm and Mai watch with a sheet of stickers' },
     art: exploreArt,
     steps: [
       { who: 'arjun', mood: 'think', text: 'How many stickers must Uncle Ba buy? Do we have to write 1, 2, 3, … all the way to 128 and count every digit?' },

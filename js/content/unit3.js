@@ -211,9 +211,11 @@ const t07 = {
   title: 'Cutting Up Shapes',
   intro: 'Can you cut a shape into pieces that are exactly the same? It\'s like a puzzle in reverse! You\'ll also learn to find areas by cutting a shape up and moving the pieces.',
   skills: ['Identical pieces', 'Area', 'Spatial sense'],
+  img: { src: 'img/p4/t07-banner.webp', alt: 'Children cutting coloured card at a craft table under paper lanterns for the Mid-Autumn Festival' },
   art: t07banner,
   explore: {
     setup: 'At the craft corner of the neighbourhood cultural house (nhà văn hóa), Mrs Lan gives Minh, Mai, Y Đăm and Mỷ <b>one</b> piece of card made of small squares. They must cut it along the lines into <b>4 identical pieces</b>, one each, to decorate for the Mid-Autumn Festival (Tết Trung Thu) party.',
+    img: { src: 'img/p4/t07-explore.webp', alt: 'Minh, Mai, Y Đăm and Mỷ gather round a sheet of squared card at the craft table while Mrs Lan watches' },
     art: () => {
       const g = grid(STAIR, { u: 26, pad: 0, ox: 118, oy: 46 });
       return svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
@@ -502,9 +504,11 @@ const L2 = {
   title: 'Beautiful Tessellations',
   intro: 'Look down at the floor of a phở shop, an apartment lobby or an old tube house. The tiles fit together perfectly, with no gaps! What is the secret? It\'s all about angles.',
   skills: ['Tiling patterns', 'Angles at a point', 'Real life'],
+  img: { src: 'img/p4/l2-banner.webp', alt: 'An old Hội An house with yellow walls, silk lanterns and a floor of colourful patterned cement tiles' },
   art: L2banner,
   explore: {
     setup: 'Mai visits her grandmother\'s old house in Hội An, which has beautiful <b>gạch bông</b> (patterned cement tiles). On the way home, she notices that the ground-floor lobby of her apartment block has <b>hexagon</b> tiles.',
+    img: { src: 'img/p4/l2-explore.webp', alt: 'Mai crouches to admire the patterned cement tiles in her grandmother\'s old house in Hội An' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef4ff"/>
       <rect x="0" y="0" width="340" height="40" rx="20" fill="#d4dbe8"/><rect x="0" y="28" width="340" height="14" fill="#c2cadb" ${S}/>
       <rect x="22" y="42" width="34" height="168" fill="#f3e3c3" ${S}/><rect x="284" y="42" width="34" height="168" fill="#f3e3c3" ${S}/>

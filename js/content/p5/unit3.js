@@ -120,8 +120,10 @@ const t10 = {
   title: 'Same Area, New Shape',
   intro: 'Slide the tip of a triangle along a line parallel to its base and its area <b>never changes</b>! Use this magic to find areas that look impossible.',
   skills: ['Same base, same height', 'Parallel lines', 'Half of a rectangle'],
+  img: { src: 'img/p5/t10-banner.webp', alt: 'A school courtyard decorated with triangular bunting and lanterns for the Mid-Autumn Festival' },
   explore: {
     setup: 'For the Mid-Autumn Festival (Tết Trung Thu), H\'Linh\'s class is making triangular bunting. Every flag must be sewn onto the same string, so every flag\'s base lies along the bottom line, and every tip just touches the same <b>dotted line</b>, which is parallel to it.',
+    img: { src: 'img/p5/t10-explore.webp', alt: 'Y Đăm and Mỷ hold up the triangular flags they sewed for the Mid-Autumn Festival bunting' },
     steps: [
       { who: 'arjun', mood: 'think', text: 'Flag A is a fat triangle and flag B leans over a lot. Surely B uses more cloth?', art: () => parallelFlags() },
       { who: 'leo', text: 'Area of a triangle = base × height ÷ 2. A and B have the <b>same base (4 cm)</b>, and since both tips are on the dotted line, which is <b>parallel</b> to the base, they have the <b>same height (3 cm)</b>. So A and B have exactly the same area: 4 × 3 ÷ 2 = 6 cm².' },
@@ -198,6 +200,7 @@ const t11 = {
   skills: ['Surface area', 'Three views', 'Hidden faces'],
   explore: {
     setup: 'For the school art corner, Mai glues <b>6 cubes</b> (each 1 cm) into a staircase standing on the table. She wants to paint <b>every outside face</b>, including the bottom. How many square centimetres must she paint?',
+    img: { src: 'img/p5/t11-explore.webp', alt: 'Mai paints a little staircase of wooden cubes at the class art corner while Minh and Mỷ watch' },
     steps: [
       { who: 'aisyah', mood: 'think', text: '6 cubes have 6 × 6 = 36 faces, but where cubes touch, the faces are hidden. Counting them one by one is confusing!', art: () => isoCubes(stair3, { label: 'Staircase of 6 cubes' }) },
       { who: 'leo', text: 'Look from <b>three directions</b>. From the <b>front</b> you see 6 squares (the staircase shape). From the <b>top</b> you see 3 squares. From the <b>side</b> you see 3 squares.' },
@@ -264,6 +267,7 @@ const L1 = {
   title: 'Maths in Life: Packing with the Least Material',
   intro: 'Delivery riders, shops and families all wrap parcels. Stack the boxes the smart way and you save paper, tape and money, and help the environment too!',
   skills: ['Surface area', 'Comparing arrangements', 'Real-life saving'],
+  img: { src: 'img/p5/l1-banner.webp', alt: 'Children help to wrap gift boxes in brown paper as a delivery rider loads parcels onto his motorbike' },
   explore: {
     img: { src: 'img/p5/l1-explore.webp', alt: 'A boy and his mother wrapping three stacked gift boxes in brown paper at home' },
     setup: 'Y Khoa is sending three identical gift boxes to his cousins in Đà Nẵng. Each box is <b>8 cm × 5 cm × 2 cm</b>. He will stack them into one block and wrap it in brown paper. Which way uses the <b>least</b> paper?',

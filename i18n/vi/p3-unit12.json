@@ -6,6 +6,7 @@
  "p3CZ|skills.2": "Kiểm tra lại",
  "p3CZ|explore.title": "Ghép thành cặp",
  "p3CZ|explore.setup": "Chiếc đồng hồ cũ ở nhà văn hóa khu phố em đánh chuông <b>1 tiếng</b> lúc 1 giờ, <b>2 tiếng</b> lúc 2 giờ, cứ thế cho đến <b>12</b> tiếng lúc 12 giờ. Từ 1 giờ đến 12 giờ, đồng hồ đánh tất cả bao nhiêu tiếng chuông?",
+ "p3CZ|explore.img.alt": "Trong sân nhà văn hóa của khu phố, Mai, Minh và Mỷ ngước nhìn lên qua tán phượng đỏ rực, Mỷ chỉ tay lên cao.",
  "p3CZ|explore.steps.0.text": "<b>1. Tìm hiểu đề.</b> Ta cần tính 1 + 2 + 3 + … + 12.",
  "p3CZ|explore.steps.1.text": "<b>2. Lập kế hoạch.</b> Cộng lần lượt từng số thì lâu lắm. Mình ghép các số thành cặp được không?",
  "p3CZ|explore.steps.2.text": "<b>3. Giải.</b> 1 + 12 = 13, 2 + 11 = 13, 3 + 10 = 13… Có 6 cặp, mỗi cặp bằng 13.",

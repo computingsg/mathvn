@@ -49,6 +49,7 @@ const t13 = {
   title: 'Arrangements',
   intro: 'How many ways can 5 friends line up for a photo? When the <b>order matters</b>, fill the places one at a time and multiply. Then learn two clever tricks: <b>tie together</b> things that must stay side by side, and <b>use the gaps</b> for things that must stay apart.',
   skills: ['Order matters', 'Tie together', 'Use the gaps'],
+  img: { src: 'img/p6/t13-banner.webp', alt: 'A teacher sets up a camera on a tripod as pupils line up in a row for a class photo in the school courtyard' },
   art: () => slots(['Minh', 'Mai', 'Y Đăm', 'Mỷ', 'Nghé'], { w: 74, label: 'Minh, Mai, Y Đăm, Mỷ and Nghé standing in a row of 5 places for a class photo' }),
   explore: {
     setup: 'For the Vietnam Book and Reading Culture Day display (21 April) at the school library, Mỷ must arrange <b>5 different books</b> on a shelf in a row. <b>2</b> of them are Vietnamese picture books, and the librarian wants those two <b>next to each other</b>.',
@@ -188,10 +189,10 @@ const L2 = {
   title: 'Seats at the Tết Reunion Dinner',
   intro: 'On the last evening before Tết, Minh\'s family gathers round a <b>round</b> table for the reunion dinner (bữa cơm tất niên). A round table has no "first" seat, so seating plans that are just turned round count as the <b>same</b>.',
   skills: ['Round tables', 'Fix one person', 'Together and apart around a circle'],
-  img: { src: 'img/p6/l2-banner.webp', alt: 'Three generations of a family share a Tết reunion dinner at a round table with a hot pot in the middle, under red lanterns.' },
+  img: { src: 'img/p6/l2-banner.webp', alt: 'Three generations share a Tết reunion dinner of bánh chưng, giò lụa, chicken and xôi gấc at a round table, with peach blossom nearby' },
   explore: {
     setup: '<b>6</b> members of Minh\'s family sit at a round table for the reunion dinner. Two plans are the <b>same</b> if one is just the other turned round. How many different seating plans are there?',
-    img: { src: 'img/p6/l2-explore.webp', alt: 'Minh and his little cousin help their grandmother to her seat at an empty round dining table with six chairs and a bowl of mandarin oranges, in an apartment decorated for Tết with red lanterns.' },
+    img: { src: 'img/p6/l2-explore.webp', alt: 'Minh and his little cousin help their grandmother to her seat at an empty round table with six chairs, in an apartment decorated for Tết with peach blossom' },
     art: () => roundTable(6, ['A', 'B', 'C', 'D', 'E', 'F']),
     steps: [
       { who: 'weiming', mood: 'think', text: 'In a row, 6 people can sit in 6 × 5 × 4 × 3 × 2 × 1 = 720 ways. Is it the same round a table?' },

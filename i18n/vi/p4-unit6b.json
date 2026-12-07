@@ -6,6 +6,7 @@
  "t18|skills.2": "Sơ đồ đoạn thẳng",
  "t18|img.alt": "Học sinh xếp hàng ở quầy đồ ăn nhẹ của căng tin trường, có bánh gối và hộp sữa đậu nành",
  "t18|explore.setup": "Giờ ra chơi trời mưa, bảng giá ở quầy đồ ăn nhẹ của căng tin bị nhòe hết! Bốn bạn vẫn còn giữ hóa đơn. Các bạn có tìm được giá của <b>một chiếc bánh gối</b> (bánh hình bán nguyệt rán giòn) và <b>một hộp sữa đậu nành</b> không?",
+ "t18|explore.img.alt": "Mai và Y Đăm so sánh hóa đơn bên bàn căng tin trong ngày mưa, phía sau là quầy bánh gối và sữa đậu nành",
  "t18|explore.steps.0.text": "Hóa đơn của tớ ghi <b>2 bánh gối và 1 sữa đậu nành: 37 000 đồng</b>. Hóa đơn của Y Đăm ghi <b>2 bánh gối và 3 sữa đậu nành: 55 000 đồng</b>. Mình xếp hai hóa đơn thẳng hàng, cái này dưới cái kia nhé.",
  "t18|explore.steps.1.text": "Phần màu xanh giống hệt nhau. Tớ chỉ mua <b>nhiều hơn 2 hộp sữa đậu nành</b> và trả <b>nhiều hơn 18 000 đồng</b>. Vậy số sữa mua thêm phải bằng đúng số tiền trả thêm!",
  "t18|explore.steps.2.text": "Đó là cách <b>so sánh hai lần mua</b>: phần chênh lệch về <b>số lượng</b> ứng với phần chênh lệch về <b>số tiền</b>. 2 hộp sữa đậu nành giá 18 000 đồng, nên 1 hộp giá 18 000 ÷ 2 = <b>9 000 đồng</b>. Khi đó 2 bánh gối giá 37 000 − 9 000 = 28 000 đồng, nên 1 bánh gối giá <b>14 000 đồng</b>.",

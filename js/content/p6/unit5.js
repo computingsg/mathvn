@@ -70,6 +70,7 @@ const t15 = {
   title: 'Clock Hands on the Move',
   intro: 'The two hands of a clock are like two runners on a round track. The minute hand is faster, so it keeps <b>catching up</b> with the hour hand. Use speed, distance and time to find exactly when the hands meet, form a right angle or make a straight line.',
   skills: ['Speeds of the hands', 'Catching up', 'Overlap, right angle, straight line'],
+  img: { src: 'img/p6/t15-banner.webp', alt: 'Pupils doing football drills with cones and balls on the school field while their coach blows a whistle' },
   art: () => clock(10, 10, { shade: true, label: 'A school clock at 10:10, with the angle between the hour hand and the minute hand shaded' }),
   explore: {
     setup: 'Y Đăm\'s football training starts at <b>3 o\'clock</b>. Mr Long, the coach, says, "We stop for a drink when the two hands of the clock <b>first overlap</b>." At exactly what time is the drink break?',
@@ -276,9 +277,11 @@ const t18 = {
   title: 'Work Problems with Ratios',
   intro: 'Sometimes we know how much faster one worker is than another: a <b>ratio</b> of their rates. Then we can give each worker a number of <b>units of work per day</b>, and count the whole job in units, often without any fractions.',
   skills: ['Rates as units', 'Total units of work', 'Time ratio is the rate ratio turned round'],
+  img: { src: 'img/p6/t18-banner.webp', alt: 'A family bakery busy before the Mid-Autumn Festival, with trays of mooncakes, gift boxes and star lanterns' },
   art: () => workBar([{ f: 0.4, label: 'Mai 2 units', color: '#cdeffd' }, { f: 0.6, label: 'Bảo 3 units', color: '#ffd3cc' }], { top: 'one hour working together = 5 units', label: 'A bar for one hour of work together: Mai packs 2 units and Bảo packs 3 units, 5 units in all' }),
   explore: {
     setup: 'Mai and her older brother Bảo pack mooncakes into boxes for Mid-Autumn Festival orders at their family\'s bakery. Bảo packs at a rate of <b>3 boxes</b> for every <b>2</b> that Mai packs. Mai packs alone for <b>2 hours</b>, then Bảo joins, and after <b>4 more hours</b> together, <b>half</b> the order is packed. How long would Bảo take to pack the whole order alone?',
+    img: { src: 'img/p6/t18-explore.webp', alt: 'Mai and her older brother Bảo pack mooncakes into boxes at their family\'s bakery' },
     art: () => workBar([{ f: 1 / 3, label: 'Mai alone 2 h', color: '#cdeffd' }, { f: 2 / 3, label: 'Mai + Bảo 4 h', color: '#d8f5e1' }], { top: 'first 6 hours: half the order packed', w: 360, label: 'A timeline of the first 6 hours: Mai packs alone for 2 hours, then Mai and Bảo pack together for 4 hours, and half the order is done' }),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'We don\'t know how many boxes there are. Can we still do it?' },
@@ -343,6 +346,7 @@ const S3 = {
   title: 'The Golden Rectangle Poster',
   intro: 'Why do some rectangles just look "right"? Mỷ is designing a poster for the school art exhibition and finds a special shape, connected to a famous number pattern, that artists and architects have used for centuries.',
   skills: ['Fibonacci numbers', 'Ratios close to 1.618', 'Cut off a square'],
+  img: { src: 'img/p6/s3-banner.webp', alt: 'Pupils and parents looking at posters and paintings at a school art exhibition in the hall' },
   art: () => fibTiles(7, { s: 10, label: 'Squares of sides 1, 1, 2, 3, 5, 8 and 13 fitted together into a 13 by 21 golden rectangle' }),
   explore: {
     setup: 'Mỷ has some sheets of card for her art-exhibition poster. Some look too long and thin, some too square. She asks Nghé which shape looks best.',

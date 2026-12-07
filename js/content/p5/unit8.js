@@ -100,6 +100,7 @@ const t21 = {
   img: { src: 'img/p5/t21-banner.webp', alt: 'A car park beside apartment blocks with cars and a row of motorbikes' },
   explore: {
     setup: 'At a farm in Đà Lạt, a pen holds chickens and rabbits. Mai counts <b>20 heads</b>. Y Đăm counts <b>56 legs</b>. How many of each animal are there?',
+    img: { src: 'img/p5/t21-explore.webp', alt: 'Mai, Y Đăm and Minh lean on a fence to count the chickens and rabbits in a farm pen in Đà Lạt' },
     steps: [
       { who: 'aisyah', mood: 'think', text: 'Every animal has one head, but chickens have 2 legs and rabbits have 4.' },
       { who: 'leo', text: 'Way 1, suppose: if all 20 were chickens, there would be 40 legs. We have 16 more. Each rabbit adds 2 legs, so 16 ÷ 2 = <b>8 rabbits</b>.', art: () => bars([['20 chickens?', [[10, Y, '40 legs']]], ['real pen', [[10, Y, '40 legs'], [4, P, '+16']]]], { u: 16, label: 'Comparing 40 legs with 56 legs' }) },

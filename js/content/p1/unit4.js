@@ -56,6 +56,7 @@ const t09 = {
   skills: ['Split into tens and ones', 'Line up the places', 'Start from the ones'],
   img: { src: 'img/p1/t09-banner.webp', alt: 'In the school garden, pupils put plastic bottles into blue recycling bins beside the vegetable beds.' },
   explore: {
+    img: { src: 'img/p1/t09-explore.webp', alt: 'Mai and Y Đăm carry bags of plastic bottles across the schoolyard towards a blue recycling bin, under a flame tree.' },
     setup: 'Mai\'s class collects <b>35</b> plastic bottles for recycling on Monday and <b>22</b> on Tuesday. How many bottles is that altogether?',
     art: () => blocks(0, 3, 5, { label: '35 as 3 tens and 5 ones' }) + blocks(0, 2, 2, { label: '22 as 2 tens and 2 ones' }),
     steps: [

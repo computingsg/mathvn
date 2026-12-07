@@ -59,6 +59,7 @@ const t04 = {
   skills: ['Line up one end', 'Count squares', 'Taller than, shorter than'],
   img: { src: 'img/p1/t04-banner.webp', alt: 'Four children at a table compare the lengths of pencils, rulers, paper strips and a ribbon.' },
   explore: {
+    img: { src: 'img/p1/t04-explore.webp', alt: 'Minh, Mai and Y Đăm stand in their classroom, laughing, each holding a pencil up high.' },
     setup: 'Minh, Mai and Y Đăm each think their own pencil is the <b>longest</b>. Each of them holds the pencil up high. How can they find out fairly, without quarrelling?',
     art: () => rods([{ name: 'Minh', len: 8 }, { name: 'Mai', len: 10 }, { name: 'Y Đăm', len: 7 }], { n: 11, label: 'Three pencils on squared paper, lined up at the left: Minh 8 squares, Mai 10 squares, Y Đăm 7 squares' }),
     steps: [
@@ -106,6 +107,7 @@ const t05 = {
   skills: ['Heavier side goes down', 'Level means equal', 'Swap equal things'],
   img: { src: 'img/p1/t05-banner.webp', alt: 'A smiling fruit seller at a Vietnamese market stands behind a balance scale, with durians, mangoes, pineapples, apples, mangosteens and rambutans.' },
   explore: {
+    img: { src: 'img/p1/t05-explore.webp', alt: 'At a fruit stall in Bến Thành Market, Mai and Mỷ watch the seller set fruit on a pan balance, beside piles of durians, pineapples and apples.' },
     setup: 'At Bến Thành Market, Mai sees a balance. <b>1 pineapple</b> balances <b>3 apples</b>. Then <b>1 durian</b> balances <b>2 pineapples</b>. How many apples would balance the durian?',
     art: () => balance([IT.pine], many('apple', 3), { label: 'A level balance: 1 pineapple on the left, 3 apples on the right' }) + balance([IT.durian], many('pine', 2), { label: 'A level balance: 1 durian on the left, 2 pineapples on the right' }),
     steps: [

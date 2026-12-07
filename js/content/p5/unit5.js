@@ -40,6 +40,7 @@ const t15 = {
   title: 'Reading Journey Graphs',
   intro: 'A journey graph tells a whole story: when you set off, how fast you went, when you stopped and when you came home. Learn to read it like a pro!',
   skills: ['Line graphs', 'Speed from a graph', 'Two journeys'],
+  img: { src: 'img/p5/t15-banner.webp', alt: 'A boy cycling along the riverside path by the Hàn River in Đà Nẵng, with the Dragon Bridge behind' },
   explore: {
     img: { src: 'img/p5/t15-explore.webp', alt: 'Huy cycling along a riverside park path in Đà Nẵng with his father jogging behind' },
     setup: 'Huy cycles along the riverside park path by the Hàn River in Đà Nẵng from home to the city library to return a book, then cycles home. The graph shows his <b>distance from home</b> during the trip.',

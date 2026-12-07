@@ -73,6 +73,7 @@
  "p5L3|skills.2": "Hệ thống trong đời sống",
  "p5L3|img.alt": "Một đoàn tàu chạy dọc bờ biển, phía sau là các tòa nhà cao tầng của thành phố",
  "p5L3|explore.setup": "<b>Tàu Ngắm Biển</b> (một đoàn tàu tưởng tượng) chạy một chiều từ ga <b>A</b> Bến Cảng đến ga <b>D</b> Rừng Thông, dừng ở ga <b>B</b> Vịnh và ga <b>C</b> Vườn Hoa. Mỗi vé ghi ga lên tàu và ga xuống tàu. Có bao nhiêu loại vé?",
+ "p5L3|explore.img.alt": "Một gia đình mua vé ở quầy của nhà ga ven biển, đoàn tàu ngắm cảnh nhỏ đang chờ bên vịnh",
  "p5L3|explore.steps.0.text": "Từ A có 3 loại vé: A→B, A→C, A→D. Từ B: B→C, B→D. Từ C: C→D. Vậy có 3 + 2 + 1 = <b>6</b> loại.",
  "p5L3|explore.steps.1.text": "Cách khác: chọn 2 trong 4 ga. Ga đứng trước là ga lên tàu. 4 × 3 ÷ 2 = <b>6</b> cặp.",
  "p5L3|explore.steps.2.text": "Cô Hoa mua vé A→B và chú Tuấn mua vé B→D. Hai người có thể ngồi <b>cùng một ghế</b> không?",

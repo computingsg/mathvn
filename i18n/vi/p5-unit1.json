@@ -6,6 +6,7 @@
  "p5t01|skills.2": "Phần thập phân {x}",
  "p5t01|img.alt": "Các bạn học sinh xếp hàng lên những chiếc xe buýt màu vàng đi dã ngoại, cô giáo đứng đếm số bạn",
  "p5t01|explore.setup": "Sắp đến Tết Trung Thu rồi! Bà Tư, bà của Mai, đã nướng <b>50 chiếc bánh trung thu</b>. Mỗi hộp quà đựng được đúng <b>6</b> chiếc. Mai và Minh đang xếp bánh vào hộp.",
+ "p5t01|explore.img.alt": "Bà Tư, Mai và Minh xếp bánh trung thu vào hộp quà bên bàn bếp, cạnh cửa sổ treo đèn ông sao",
  "p5t01|explore.steps.0.text": "50 ÷ 6 = 8,333… Vậy tụi mình xếp <b>đầy</b> được bao nhiêu hộp nhỉ?",
  "p5t01|explore.steps.1.text": "Chỉ có <b>phần nguyên</b> của 8,333… là được tính: <b>8 hộp đầy</b>. Các nhà toán học có một loại ngoặc riêng cho việc này. Ta viết <span class=\"gx gw\">[</span>8,333…<span class=\"gx gw\">]</span> = 8 và đọc là \"phần nguyên của 8,333… bằng 8\".",
  "p5t01|explore.steps.2.text": "Thế chẳng phải là làm tròn sao? 8,333… làm tròn cũng được 8 mà.",
