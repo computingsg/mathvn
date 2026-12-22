@@ -100,7 +100,7 @@ const t20 = {
   img: { src: 'img/p1/t20-banner.webp', alt: 'A yellow minibus full of children drives past a bus shelter, colourful houses and two people on motorbikes.' },
   explore: {
     setup: 'A shuttle bus runs along a straight road beside the beach in Đà Nẵng with <b>4</b> stops: A, B, C and D. The driver needs one fare card for every trip <b>between two stops</b> (A to B is the same as B to A). How many different trips are there?',
-    img: { src: 'img/p1/t20-explore.webp', alt: 'Y Đăm and Mỷ wait at a bus shelter beside a long, straight road lined with trees.' },
+    img: { src: 'img/p1/t20-explore.webp', alt: 'Y Đăm and Mỷ wait at a bus shelter on a long road beside the beach, lined with coconut palms.' },
     art: () => pointsLine(4, { label: '4 bus stops A, B, C, D on a straight road' }),
     steps: [
       { who: 'arjun', mood: 'think', text: 'A to B, B to C, C to D… only 3 trips?' },

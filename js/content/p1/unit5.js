@@ -279,7 +279,7 @@ const t15 = {
   img: { src: 'img/p1/t15-banner.webp', alt: 'Three children make paper crafts at a round table: a frog, a boat and a star are folded from coloured squares.' },
   explore: {
     setup: 'Mỷ has a square piece of origami paper. She cuts it in half from corner to corner. What shapes does she get? What new shapes can she make by joining them again?',
-    img: { src: 'img/p1/t15-explore.webp', alt: 'Mỷ cuts an orange square of paper from corner to corner while Y Đăm holds up a blue triangle and a yellow triangle.' },
+    img: { src: 'img/p1/t15-explore.webp', alt: 'Mỷ cuts a red square of paper from corner to corner while Y Đăm holds up a blue triangle and a yellow triangle.' },
     art: () => gridShape([], 6, 2, { s: 44, half: [tri(0, 0, 'tl'), tri(0, 0, 'br'), tri(2, 0, 'tr'), tri(3, 0, 'tl'), tri(5, 0, 'bl'), tri(5, 1, 'tl')], label: 'A square cut into two triangles, then the same two triangles joined in two other ways to make a bigger triangle' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'Corner to corner… I get 2 <b>triangles</b>, the same size!' },
