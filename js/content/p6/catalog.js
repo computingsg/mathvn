@@ -42,6 +42,7 @@ export const UNITS = [
       { id: 'p6t16', n: 16, title: 'Work Done Separately, Think Together' },
       { id: 'p6t17', n: 17, title: 'Work Done Together, Think Separately' },
       { id: 'p6t18', n: 18, title: 'Work Problems with Ratios' },
+      { id: 'p6L5', n: 'Life', title: 'Maths in Life: Throwing the Còn Ball', feature: true },
       { id: 'p6S3', n: 'Story', title: 'Maths Story: The Golden Rectangle Poster', feature: true },
     ] },
   { id: 6, part: 'B', title: 'Let a Part Be Unknown', icon: 'suppose', color: '#0f9d94',

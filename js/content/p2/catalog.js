@@ -49,6 +49,7 @@ export const UNITS = [
       { id: 'p2t17', n: 17, title: 'Planting Trees in a Row' },
       { id: 'p2t18', n: 18, title: 'Climbing Stairs' },
       { id: 'p2t19', n: 19, title: 'Cutting Logs' },
+      { id: 'p2L7', n: 'Life', title: 'Maths in Life: Rain or Shine in Huế?', feature: true },
       { id: 'p2S2', n: 'Story', title: 'Maths Story: Counting Oranges in 3s, 5s and 7s', feature: true },
     ] },
   { id: 8, part: 'B', title: 'Draw a Diagram', icon: 'bar', color: '#0f9d94',

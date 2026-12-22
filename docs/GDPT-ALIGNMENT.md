@@ -37,9 +37,8 @@ The site is a problem-solving supplement, not a textbook: most pages are enrichm
   clock hands, defined operations) are not in the programme at any primary grade; they are standard enrichment.
 
 **In the programme but thin or missing on the site** (good candidates for new pages)
-- Statistics and probability strand: collecting and classifying data, pictographs (Grade 2), data tables (Grade 3),
-  bar charts (Grade 4), pie charts (Grade 5), "certain / possible / impossible" and counting outcomes of repeated
-  experiments (Grades 2–5). The site has almost no data-handling pages.
+- Statistics and probability strand: there is now one data and chance page for each grade (p1L6, p2L7, p3L5, L5, p5L5,
+  p6L5). The strand starts in Grade 2, so the Grade 1 page is preparation. One page per grade is still thin.
 - Roman numerals (Grade 3).
 - Vietnamese units: yến, tạ, tấn (Grade 4), hectare and km² (Grade 5), °C (Grade 3), centuries (Grade 4).
 - Money as its own topic: recognising Vietnamese banknotes (Grade 2). Money appears only inside word problems.
@@ -112,6 +111,7 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 | p1t20 | Counting Line Segments | Grade 2: points, line segments (điểm, đoạn thẳng); Grade 1 addition within 100 | Enrichment | Line segments are named in Grade 2; counting all segments (đếm đoạn thẳng) is enrichment. |
 | p1t21 | Making Numbers with Cards | Grade 1: numbers to 100, tens and ones, comparing; Grade 2: 3-digit numbers | Partly | 2-digit biggest/smallest fit Grade 1; 3-digit numbers are Grade 2; listing all arrangements is enrichment. Question g uses even numbers, which are not a named primary topic. |
 | p1L4 | Maths in Life: How Many Games? | Grade 1: addition within 100 | Enrichment | Round robin and handshake counting (bài toán bắt tay) are enrichment; 6 × 5 in the explore is Grade 2–3 content, used only as a mistaken idea. |
+| p1L6 | Maths in Life: Sorting Fruit from the Market | Preparation for Grade 2 statistics: sorting, counting and comparing within 20 | Partly | GDPT 2018 has no statistics strand in Grade 1. Question g (two ways of sorting) is enrichment. |
 | p1L5 | Maths in Life: The Ô Ăn Quan Game | Grade 1: counting, + and − within 100 | Partly | Folk game; scoring (quan = 10) and rules vary by region. The sum-and-difference question is enrichment. |
 
 ### P1 Unit 8 (Grade 1): Draw a Diagram — GDPT 2018 fit
@@ -193,6 +193,7 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 | p2t17 | Planting Trees in a Row | Enrichment ("bài toán trồng cây"); uses Grade 2 × and ÷ (tables of 2 and 5) | Enrichment | Classic Vietnamese enrichment type; not named in the programme. Some divisions (36 ÷ 3, 24 ÷ 4) use Grade 3 tables. |
 | p2t18 | Climbing Stairs | Enrichment; Grade 2–3 × and ÷ | Enrichment | Same "gaps" model. Vietnamese floors count from tầng 1 = ground floor, which matches "level 1". |
 | p2t19 | Cutting Logs | Enrichment ("bài toán cưa gỗ"); Grade 2 × and ÷ | Enrichment | Third gaps model. |
+| p2L7 | Maths in Life: Rain or Shine in Huế? | Grade 2: thu thập, phân loại, kiểm đếm số liệu; biểu đồ tranh; chắc chắn, có thể, không thể | Core | Questions g and h are enrichment. Weather counts are invented for the lesson. |
 | p2S2 | Counting Oranges in 3s, 5s and 7s | Enrichment; division with remainder is Grade 3 (phép chia có dư) | Enrichment | Remainders come one grade later in Vietnam than the story assumes; Sunzi / Chinese Remainder Theorem is history enrichment. |
 
 ### P2 Unit 8 · Draw a Diagram (Grade 2 / Lớp 2): GDPT 2018 mapping
@@ -361,6 +362,7 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 |---|---|---|---|---|
 | t14 | Boats Going Upstream and Downstream | Enrichment; speed, distance and time (chuyển động đều) are Grade 5 content | Enrichment | Speed is taught in Grade 5 in Vietnam, not Grade 4. Upstream/downstream problems (toán chuyển động trên dòng nước) are classic Grade 5 enrichment ("Toán nâng cao 5", Violympic). The arithmetic is Grade 4 whole numbers plus the sum-and-difference line-segment diagram (sơ đồ đoạn thẳng). q5 and q8 use Grade 5 "moving towards each other"; q9 (lost bottle) is olympiad style. |
 | t15 | Trains Crossing Bridges | Enrichment; speed, distance and time are Grade 5 content | Enrichment | Trains crossing bridges/tunnels and passing each other (toán tàu hỏa qua cầu) are classic Grade 5 enrichment. Units m/s (m/giây) are used; Grade 5 textbooks mostly use km/giờ and m/phút. Overtaking (q8, cùng chiều) and meeting (q7, q9, ngược chiều) match Grade 5 "two objects" problems. |
+| L5 | Maths in Life: The Mid-Autumn Lantern Stall | Grade 4: dãy số liệu, biểu đồ cột, số trung bình cộng, số lần lặp lại của một sự kiện | Core | Question f (a scale that does not start at 0) is enrichment. |
 
 ### Grade 4 · Unit 6 (Draw a Model): fit with GDPT 2018
 
@@ -466,6 +468,7 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 |---|---|---|---|---|
 | p5t15 | Reading Journey Graphs | Grade 5: speed, distance, time (vận tốc, quãng đường, thời gian), two objects moving towards each other or catching up; distance–time line graphs are lower secondary | Partly | The speed calculations (b, d, e, h) are core Grade 5. Reading a line graph of a journey (biểu đồ đoạn thẳng) is not in the primary programme (primary uses pictographs, bar charts, pie charts), so the graph-reading is enrichment. Question i (back-and-forth meetings) is olympiad style. |
 | p5t16 | Catching Up | Grade 5: chuyển động cùng chiều (đuổi kịp) and ngược chiều (gặp nhau) | Core | In Malaysia this was enrichment (speed is Form 2); in Vietnam catch-up problems are core Grade 5. Laps on a circular track (c, d, f, i), the three-vans puzzle (h) and the bus-interval puzzle (j) are enrichment. |
+| p5L5 | Maths in Life: What Did You Have for Breakfast? | Grade 5: biểu đồ hình quạt tròn, tỉ số phần trăm, tỉ số mô tả số lần lặp lại | Core | Question g (combining percentages of different totals) is enrichment. |
 
 ### Grade 5 · Unit 6 (Draw a Diagram): fit with GDPT 2018
 
@@ -570,6 +573,7 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 | p6t16 | Work Done Separately, Think Together | Enrichment (work problems, làm chung một công việc); fraction operations Grades 4–5, revised Grade 6 | Enrichment | Very common in Vietnamese olympiad practice. |
 | p6t17 | Work Done Together, Think Separately | Enrichment; fraction × and ÷ (Grade 4, revised Grade 6) | Enrichment | Same family as p6t16. |
 | p6t18 | Work Problems with Ratios | Grade 5 ratio and percentages, revised in Grade 6 (tỉ số, tỉ số phần trăm); work setting is enrichment | Partly | "Units" method matches the line-segment diagram (sơ đồ đoạn thẳng). |
+| p6L5 | Maths in Life: Throwing the Còn Ball | Grade 6 (THCS): biểu đồ cột kép, xác suất thực nghiệm | Core | Question h (estimating the beads in a bag) is enrichment. |
 | p6S3 | The Golden Rectangle Poster | Enrichment; ratio (Grades 5–6), rounding decimals (Grades 5–6), area | Enrichment | Fibonacci sequence and golden ratio are not in the programme; √5 needs square roots (Grade 7). |
 
 ### Grade 6 (Lớp 6), Unit 6: Let a Part Be Unknown

@@ -54,6 +54,7 @@ export const UNITS = [
       { id: 'p1t20', n: 20, title: 'Counting Line Segments' },
       { id: 'p1t21', n: 21, title: 'Making Numbers with Cards' },
       { id: 'p1L4', n: 'Life', title: 'Maths in Life: How Many Games?', feature: true },
+      { id: 'p1L6', n: 'Life', title: 'Maths in Life: Sorting Fruit from the Market', feature: true },
     ] },
   { id: 8, part: 'B', title: 'Draw a Diagram', icon: 'bar', color: '#0f9d94',
     topics: [

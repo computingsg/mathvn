@@ -3,7 +3,7 @@
 import { T, INK, svg } from './p5/draw.js';
 
 const S = `stroke="${INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"`;
-const wide = px => `style="max-width:${px}px"`;
+export const wide = px => `style="max-width:${px}px"`;
 
 /* ---------- drawings ---------- */
 // Ô ăn quan board: five squares a side and a half-circle "mandarin" square at each end.
@@ -34,7 +34,7 @@ const crosses = rows => {
   for (let r = 0; r < rows; r++) for (let c = 0; c < 2 * r + 1; c++) g += `<path d="M${120 + (c - r) * 24 - 7} ${20 + r * 24 - 7} l14 14 m0 -14 l-14 14" stroke="#ff5c8a" stroke-width="4" stroke-linecap="round"/>`;
   return svg(`0 0 240 ${rows * 24 + 16}`, g, `Rows of cross-stitches: ${Array.from({ length: rows }, (_, r) => 2 * r + 1).join(', ')}`, wide(240));
 };
-function tally(n) {
+export function tally(n) {
   let g = '', x = 12;
   for (let k = 0; k < n; k++) { if (k % 5 === 4) { g += `<path d="M${x - 52} 48 L${x - 4} 14" ${S}/>`; x += 16; } else { g += `<path d="M${x} 12 V50" ${S}/>`; x += 13; } }
   return svg(`0 0 ${x + 8} 62`, g, `Tally marks in groups of five: ${n}`, wide(x + 8));
@@ -47,7 +47,7 @@ function pictograph(rows, each) {
     + `<g transform="translate(0 ${34 + rows.length * 36})">${wheel(88)}${T(108, 6, `= ${each} motorbikes`, { size: 15, anchor: 'start' })}</g>`;
   return svg(`0 0 300 ${54 + rows.length * 36}`, g, `Pictograph, one wheel for ${each} motorbikes: ${rows.map(([d, n]) => `${d} ${n} wheels`).join(', ')}`, wide(340));
 }
-function columns(data, max, step) {
+export function columns(data, max, step) {
   const H = 150, y = v => 170 - v / max * H, w = 74; let g = '';
   for (let v = 0; v <= max; v += step) g += `<path d="M44 ${y(v)} H${52 + data.length * w}" stroke="#c9d2de" stroke-width="1.5"/>${T(38, y(v) + 5, v, { size: 13, anchor: 'end' })}`;
   data.forEach(([n, v, c], i) => { g += `<rect x="${60 + i * w}" y="${y(v)}" width="48" height="${170 - y(v)}" fill="${c}" ${S}/>${T(84 + i * w, 190, n, { size: 13 })}`; });

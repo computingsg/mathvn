@@ -38,6 +38,7 @@ export const UNITS = [
     topics: [
       { id: 't14', n: 14, title: 'Boats Going Upstream and Downstream' },
       { id: 't15', n: 15, title: 'Trains Crossing Bridges' },
+      { id: 'L5', n: 'Life', title: 'Maths in Life: The Mid-Autumn Lantern Stall', feature: true },
     ] },
   { id: 6, part: 'B', title: 'Draw a Model', icon: 'bar', color: '#0f9d94',
     topics: [

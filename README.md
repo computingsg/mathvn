@@ -25,7 +25,7 @@ AI picture did not fit Vietnam (the original cast, Singapore or Malaysian settin
 an SVG drawing instead.
 
 ## Contents
-Routes keep the original level keys (`#/p1` … `#/p6`): 202 topics and 1,772 practice questions. Each grade ends with a
+Routes keep the original level keys (`#/p1` … `#/p6`): 207 topics and 1,812 practice questions. Each grade ends with a
 Challenge Zone, and has Maths Stories and Maths in Life pages along the way.
 
 **Fit with the 2018 programme.** Vietnamese primary school is Grades 1 to 5; **Grade 6 here is the first year of lower
