@@ -6,7 +6,7 @@ import { svg, T, INK } from './draw.js';
 function flow(ops, result, { label = '', back = true, start = '?' } = {}) {
   const bw = 58, aw = 70, h = 34, W = (ops.length + 1) * bw + ops.length * aw + 16;
   let g = '', x = 8;
-  const box = (x, t, hl) => `<rect x="${x}" y="18" width="${bw}" height="${h}" rx="8" fill="${hl ? '#fff4d1' : '#fff'}" stroke="${INK}" stroke-width="2"/>` + T(x + bw / 2, 40, t, { size: 16, fill: hl ? '#ff6b5b' : INK, font: 'Baloo 2, sans-serif' });
+  const box = (x, t, hl) => `<rect x="${x}" y="18" width="${bw}" height="${h}" rx="8" fill="${hl ? '#fff4d1' : '#fff'}" stroke="${INK}" stroke-width="2"/>` + T(x + bw / 2, 40, t, { size: 16, fill: hl ? '#ff6b5b' : INK, font: 'Signika, sans-serif' });
   g += box(x, start, true);
   ops.forEach(([f, b], i) => {
     const a = x + bw, c = a + aw;

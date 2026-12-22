@@ -4,8 +4,8 @@ const { svg, kid, leo } = A;
 const ink = A.ink, S = A.stroke;
 
 /* ===================== shared drawing helpers ===================== */
-const HF = 'font-family="Baloo 2, sans-serif" font-weight="800"';
-const NF = 'font-family="Nunito, sans-serif" font-weight="800"';
+const HF = 'font-family="Signika, sans-serif" font-weight="800"';
+const NF = 'font-family="Signika, sans-serif" font-weight="800"';
 const COL = { teal: '#0f9d94', coral: '#ff6b5b', sun: '#ffc94a', grape: '#7b61ff', leaf: '#3dbb6b', sky: '#4aa8ff' };
 const FILL = { '#': '#fff3cf', a: '#ffd66b', b: '#8fc8ff', c: '#ff9d92', d: '#86dca0', e: '#b9a8ff', f: '#7fd6cf', '?': '#ffe0ea' };
 let uidN = 0;
@@ -118,7 +118,7 @@ function triPatch(x, y, w, h, s, cols = ['#8fc8ff', '#e3f1ff']) {
     const p = [x + a * e1[0] + b * e2[0], y + h + a * e1[1] + b * e2[1]];
     if (p[0] < x - 2 * s || p[0] > x + w + s || p[1] < y - s || p[1] > y + h + 2 * s) continue;
     const q = [p[0] + e1[0], p[1]], r = [p[0] + e2[0], p[1] + e2[1]], t = [q[0] + e2[0], q[1] + e2[1]];
-    g += poly([p, q, r], cols[0], 'stroke="#23304a" stroke-width="2"') + poly([q, t, r], cols[1], 'stroke="#23304a" stroke-width="2"');
+    g += poly([p, q, r], cols[0], 'stroke="#2b211b" stroke-width="2"') + poly([q, t, r], cols[1], 'stroke="#2b211b" stroke-width="2"');
   }
   return clipBox(x, y, w, h, g);
 }
@@ -133,7 +133,7 @@ function hexPatch(x, y, w, h, s, cols = ['#86dca0', '#c9f0d4', '#e9f9ee'], ox = 
   for (let i = -1; i * 1.5 * s < w + 2 * s; i++) for (let j = -1; j * Math.sqrt(3) * s < h + 2 * s; j++) {
     const cx = x + ox + i * 1.5 * s, cy = y + oy + Math.sqrt(3) * s * (j + (i & 1) / 2);
     const pts = [0, 60, 120, 180, 240, 300].map(d => P(cx, cy, s, d));
-    g += poly(pts, cols[((i % 3) + 3 + 2 * j) % 3], 'stroke="#23304a" stroke-width="2"');
+    g += poly(pts, cols[((i % 3) + 3 + 2 * j) % 3], 'stroke="#2b211b" stroke-width="2"');
   }
   return clipBox(x, y, w, h, g);
 }
@@ -142,9 +142,9 @@ function octPatch(x, y, w, h, s, cols = ['#ffd66b', '#7fd6cf']) {
   let g = '';
   for (let i = -1; i * d < w + d; i++) for (let j = -1; j * d < h + d; j++) {
     const cx = x + i * d, cy = y + j * d;
-    g += poly([0, 1, 2, 3, 4, 5, 6, 7].map(k => P(cx, cy, R, 22.5 + 45 * k)), cols[0], 'stroke="#23304a" stroke-width="2"');
+    g += poly([0, 1, 2, 3, 4, 5, 6, 7].map(k => P(cx, cy, R, 22.5 + 45 * k)), cols[0], 'stroke="#2b211b" stroke-width="2"');
     const qx = cx + d / 2, qy = cy + d / 2, hd = s / Math.SQRT2;
-    g += poly([[qx, qy - hd], [qx + hd, qy], [qx, qy + hd], [qx - hd, qy]], cols[1], 'stroke="#23304a" stroke-width="2"');
+    g += poly([[qx, qy - hd], [qx + hd, qy], [qx, qy + hd], [qx - hd, qy]], cols[1], 'stroke="#2b211b" stroke-width="2"');
   }
   return clipBox(x, y, w, h, g);
 }
@@ -174,8 +174,8 @@ function bigTri(x0, y0, n, s, { fills = ['#fff3cf', '#ffd66b'] } = {}) {
   let g = '';
   for (let r = 0; r < n; r++) for (let i = 0; i < n - r; i++) {
     const bx = x0 + (i + r / 2) * s, by = y0 - r * h;
-    g += poly([[bx, by], [bx + s, by], [bx + s / 2, by - h]], fills[0], 'stroke="#23304a" stroke-width="2.5"');
-    if (i < n - r - 1) g += poly([[bx + s, by], [bx + s / 2, by - h], [bx + 1.5 * s, by - h]], fills[1], 'stroke="#23304a" stroke-width="2.5"');
+    g += poly([[bx, by], [bx + s, by], [bx + s / 2, by - h]], fills[0], 'stroke="#2b211b" stroke-width="2.5"');
+    if (i < n - r - 1) g += poly([[bx + s, by], [bx + s / 2, by - h], [bx + 1.5 * s, by - h]], fills[1], 'stroke="#2b211b" stroke-width="2.5"');
   }
   return g + poly([[x0, y0], [x0 + n * s, y0], [x0 + n * s / 2, y0 - n * h]], 'none', `${S} stroke-width="3.5"`);
 }
@@ -602,8 +602,8 @@ const L2 = {
         let g = '';
         for (let a = -4; a <= 4; a++) for (let b = -4; b <= 4; b++) {
           const p = [O[0] + a * e1[0] + b * e2[0], O[1] + b * e2[1]], q = [p[0] + s, p[1]], r = [p[0] + e2[0], p[1] + e2[1]], t = [q[0] + e2[0], q[1] + e2[1]];
-          if (inside((p[0] + q[0] + r[0]) / 3, (p[1] + q[1] + r[1]) / 3)) g += poly([p, q, r], '#ffd66b', 'stroke="#23304a" stroke-width="2"');
-          if (inside((q[0] + t[0] + r[0]) / 3, (q[1] + t[1] + r[1]) / 3)) g += poly([q, t, r], '#ff9d92', 'stroke="#23304a" stroke-width="2"');
+          if (inside((p[0] + q[0] + r[0]) / 3, (p[1] + q[1] + r[1]) / 3)) g += poly([p, q, r], '#ffd66b', 'stroke="#2b211b" stroke-width="2"');
+          if (inside((q[0] + t[0] + r[0]) / 3, (q[1] + t[1] + r[1]) / 3)) g += poly([q, t, r], '#ff9d92', 'stroke="#2b211b" stroke-width="2"');
         }
         return svg('0 0 220 200', g + poly([0, 60, 120, 180, 240, 300].map(d => P(O[0], O[1], 2 * s, d)), 'none', `${S} stroke-width="3.5"`), 'A large hexagon made of small equilateral triangles', 'style="max-width:220px"');
       })(),

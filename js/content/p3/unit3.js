@@ -9,8 +9,8 @@ function sudoku(rows, { box = [2, 2], mark = [], s = 44, label = '' } = {}) {
   let g = `<rect x="6" y="6" width="${n * s}" height="${n * s}" fill="#fff"/>`;
   rows.forEach((row, r) => [...row].forEach((ch, c) => {
     const m = mark.find(q => q.r === r && q.c === c), x = 6 + c * s, y = 6 + r * s;
-    if (m) g += `<rect x="${x + 2}" y="${y + 2}" width="${s - 4}" height="${s - 4}" rx="6" fill="#fff4d1"/>` + T(x + s / 2, y + s / 2 + 7, m.label, { size: 20, fill: '#ff6b5b', font: 'Baloo 2, sans-serif' });
-    else if (ch !== '.') g += T(x + s / 2, y + s / 2 + 8, ch, { size: 22, font: 'Baloo 2, sans-serif' });
+    if (m) g += `<rect x="${x + 2}" y="${y + 2}" width="${s - 4}" height="${s - 4}" rx="6" fill="#fff4d1"/>` + T(x + s / 2, y + s / 2 + 7, m.label, { size: 20, fill: '#ff6b5b', font: 'Signika, sans-serif' });
+    else if (ch !== '.') g += T(x + s / 2, y + s / 2 + 8, ch, { size: 22, font: 'Signika, sans-serif' });
   }));
   for (let i = 0; i <= n; i++) {
     const thickR = i % box[0] === 0, thickC = i % box[1] === 0;
@@ -26,7 +26,7 @@ function skipBanner() {
   g += `<ellipse cx="118" cy="112" rx="46" ry="66" fill="none" stroke="#ff6b5b" stroke-width="3"/>` + kid('weiming', { x: 118, y: 58, s: 0.78, pose: 'cheer' });
   g += `<rect x="190" y="52" width="158" height="128" rx="10" fill="#fff" stroke="${INK}" stroke-width="2.5"/>`;
   counts.forEach((v, i) => { const h = 60 + (v - 150) * 8, x = 200 + i * 20; g += `<rect x="${x}" y="${base - h}" width="14" height="${h}" rx="3" fill="${v >= 150 ? '#0f9d94' : '#ffc94a'}" stroke="${INK}" stroke-width="1.5"/>`; });
-  g += `<line x1="196" y1="${base - 60}" x2="342" y2="${base - 60}" stroke="#ff6b5b" stroke-width="2.5" stroke-dasharray="6 4"/>` + T(270, 72, '150', { size: 15, fill: '#ff6b5b', font: 'Baloo 2, sans-serif' });
+  g += `<line x1="196" y1="${base - 60}" x2="342" y2="${base - 60}" stroke="#ff6b5b" stroke-width="2.5" stroke-dasharray="6 4"/>` + T(270, 72, '150', { size: 15, fill: '#ff6b5b', font: 'Signika, sans-serif' });
   return svg('0 0 360 220', g, 'A child skipping rope beside a bar chart of seven daily skip counts, all close to a dashed base line at 150');
 }
 // "friend pairs": numbers with arcs joining pairs
@@ -37,7 +37,7 @@ function pairArcs(nums, pairs, { label = '', ops = null } = {}) {
     const x1 = 10 + i * w + w / 2, x2 = 10 + j * w + w / 2, h = 16 + 10 * k;
     g += `<path d="M${x1} 52 V${52 - 8} Q${(x1 + x2) / 2} ${52 - 8 - h} ${x2} ${52 - 8} V52" fill="none" stroke="${['#ff6b5b', '#4aa8ff', '#3dbb6b', '#7b61ff'][k % 4]}" stroke-width="3"/>`;
   });
-  nums.forEach((t, i) => { g += T(10 + i * w + w / 2, 76, String(t), { size: 18, font: 'Baloo 2, sans-serif' }); if (ops && i < nums.length - 1) g += T(10 + (i + 1) * w, 76, ops[i], { size: 18, fill: '#4a5670' }); });
+  nums.forEach((t, i) => { g += T(10 + i * w + w / 2, 76, String(t), { size: 18, font: 'Signika, sans-serif' }); if (ops && i < nums.length - 1) g += T(10 + (i + 1) * w, 76, ops[i], { size: 18, fill: '#4a5670' }); });
   return svg(`0 0 ${W} 88`, g, label || `The numbers ${nums.join(', ')} with arcs joining friendly pairs`, `style="max-width:${Math.min(W, 440)}px"`);
 }
 

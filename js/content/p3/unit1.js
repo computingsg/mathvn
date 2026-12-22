@@ -16,7 +16,7 @@ function pvTable(rows, { label = '' } = {}) {
     const [whole, dec = ''] = r.split('.'), y = 40 + k * rh;
     g += `<rect x="${x0}" y="${y}" width="${W - 16}" height="${rh}" fill="${k % 2 ? '#fff' : '#fffaf0'}" stroke="${INK}" stroke-width="1"/>`;
     const w = whole.padStart(2, ' ');
-    [w[0], w[1], '.', dec[0] || '', dec[1] || ''].forEach((d, i) => { if (d.trim()) g += T(xs[i] + cw[i] / 2, y + 23, d, { size: 18, font: 'Baloo 2, sans-serif' }); });
+    [w[0], w[1], '.', dec[0] || '', dec[1] || ''].forEach((d, i) => { if (d.trim()) g += T(xs[i] + cw[i] / 2, y + 23, d, { size: 18, font: 'Signika, sans-serif' }); });
   });
   return svg(`0 0 ${W} ${H}`, g, label || `A place-value table showing ${rows.join(', ')}`, `style="max-width:${W}px"`);
 }
@@ -37,7 +37,7 @@ function bulbs(bits, { label = '', places = true } = {}) {
     g += `<circle cx="${cx}" cy="32" r="20" fill="${on ? '#ffd84a' : '#e5e7eb'}" stroke="${INK}" stroke-width="2.5"/>`;
     if (on) g += `<circle cx="${cx}" cy="32" r="27" fill="none" stroke="#ffc94a" stroke-width="3" stroke-dasharray="4 5"/>`;
     g += `<rect x="${cx - 9}" y="52" width="18" height="10" rx="2" fill="#9aa3b2" stroke="${INK}" stroke-width="2"/>`;
-    g += T(cx, 84, b, { size: 18, font: 'Baloo 2, sans-serif' });
+    g += T(cx, 84, b, { size: 18, font: 'Signika, sans-serif' });
     if (places) g += T(cx, 104, String(2 ** (n - 1 - i)), { size: 12, fill: '#4a5670' });
   });
   return svg(`0 0 ${W} ${places ? 112 : 92}`, g, label || `${n} light bulbs: ${[...bits].map(b => (b === '1' ? 'on' : 'off')).join(', ')}`, `style="max-width:${Math.min(W, 360)}px"`);
@@ -46,8 +46,8 @@ function bulbs(bits, { label = '', places = true } = {}) {
 // a race scoreboard: rows of [name, time]
 function scoreboard(rows, { label = '' } = {}) {
   const W = 300, H = 44 + rows.length * 38;
-  let g = `<rect x="6" y="6" width="${W - 12}" height="${H - 12}" rx="12" fill="#23304a" stroke="${INK}" stroke-width="3"/>` + T(W / 2, 32, '100 m', { size: 16, fill: '#ffc94a', font: 'Baloo 2, sans-serif' });
-  rows.forEach(([n, t], i) => { g += T(30, 66 + i * 38, n, { size: 17, anchor: 'start', fill: '#ffffff' }) + T(W - 30, 66 + i * 38, t, { size: 18, anchor: 'end', fill: '#7fe3a0', font: 'Baloo 2, sans-serif' }); });
+  let g = `<rect x="6" y="6" width="${W - 12}" height="${H - 12}" rx="12" fill="#2b211b" stroke="${INK}" stroke-width="3"/>` + T(W / 2, 32, '100 m', { size: 16, fill: '#ffc94a', font: 'Signika, sans-serif' });
+  rows.forEach(([n, t], i) => { g += T(30, 66 + i * 38, n, { size: 17, anchor: 'start', fill: '#ffffff' }) + T(W - 30, 66 + i * 38, t, { size: 18, anchor: 'end', fill: '#7fe3a0', font: 'Signika, sans-serif' }); });
   return svg(`0 0 ${W} ${H}`, g, label, `style="max-width:${W}px"`);
 }
 

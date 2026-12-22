@@ -2,8 +2,8 @@
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const INK = A.ink, S = A.stroke;
-const F = 'font-family="Nunito, sans-serif" font-weight="800"';
-const FB = 'font-family="Baloo 2, sans-serif" font-weight="800"';
+const F = 'font-family="Signika, sans-serif" font-weight="800"';
+const FB = 'font-family="Signika, sans-serif" font-weight="800"';
 const tx = (x, y, t, { size = 14, fill = INK, anchor = 'middle', b = false } = {}) =>
   `<text x="${x}" y="${y}" text-anchor="${anchor}" ${b ? FB : F} font-size="${size}" fill="${fill}">${t}</text>`;
 const r1 = v => Math.round(v * 10) / 10;

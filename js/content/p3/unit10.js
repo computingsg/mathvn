@@ -23,7 +23,7 @@ function pts(n, { label = '' } = {}) {
 function cards(list, { label = '' } = {}) {
   const w = 44, W = list.length * (w + 10) + 8;
   let g = '';
-  list.forEach((c, i) => { const x = 8 + i * (w + 10); g += `<rect x="${x}" y="6" width="${w}" height="58" rx="8" fill="#fff" stroke="${INK}" stroke-width="2.5"/>` + T(x + w / 2, 45, String(c), { size: 26, font: 'Baloo 2, sans-serif' }); });
+  list.forEach((c, i) => { const x = 8 + i * (w + 10); g += `<rect x="${x}" y="6" width="${w}" height="58" rx="8" fill="#fff" stroke="${INK}" stroke-width="2.5"/>` + T(x + w / 2, 45, String(c), { size: 26, font: 'Signika, sans-serif' }); });
   return svg(`0 0 ${W} 70`, g, label || `Number cards ${list.join(', ')}`, `style="max-width:${Math.min(W, 300)}px"`);
 }
 

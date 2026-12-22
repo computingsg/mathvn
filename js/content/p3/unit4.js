@@ -103,10 +103,10 @@ const t08 = {
 
 // banner for t09: a room floor being covered with wood planks, with a storeroom in one corner
 function floorBanner() {
-  let g = `<rect width="360" height="220" fill="#fdf3e4"/><rect x="20" y="30" width="220" height="150" fill="#f6e2c4" stroke="#23304a" stroke-width="3"/>`;
+  let g = `<rect width="360" height="220" fill="#fdf3e4"/><rect x="20" y="30" width="220" height="150" fill="#f6e2c4" stroke="#2b211b" stroke-width="3"/>`;
   for (let i = 0; i < 7; i++) g += `<rect x="20" y="${30 + i * 21.4}" width="${i < 3 ? 160 : 220}" height="21.4" fill="${i % 2 ? '#d9a066' : '#e5b27a'}" stroke="#a8713f" stroke-width="1.5"/>`;
-  g += `<rect x="180" y="30" width="60" height="64" fill="#e4e8f0" stroke="#23304a" stroke-width="3"/><rect x="196" y="48" width="28" height="46" rx="3" fill="#fff" stroke="#23304a" stroke-width="2"/>`;
-  g += `<rect x="20" y="30" width="220" height="150" fill="none" stroke="#23304a" stroke-width="3"/>` + kid('aisyah', { x: 300, y: 64, s: 0.82, pose: 'wave' });
+  g += `<rect x="180" y="30" width="60" height="64" fill="#e4e8f0" stroke="#2b211b" stroke-width="3"/><rect x="196" y="48" width="28" height="46" rx="3" fill="#fff" stroke="#2b211b" stroke-width="2"/>`;
+  g += `<rect x="20" y="30" width="220" height="150" fill="none" stroke="#2b211b" stroke-width="3"/>` + kid('aisyah', { x: 300, y: 64, s: 0.82, pose: 'wave' });
   return svg('0 0 360 220', g, 'A living-room floor half covered with wood planks, with a small storeroom in one corner, and Mai waving beside it');
 }
 

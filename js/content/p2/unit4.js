@@ -6,10 +6,10 @@ import { svg, T, INK } from './draw.js';
 // a number split into parts: top number, then branches to parts
 export function split(n, parts, { label = '' } = {}) {
   const W = Math.max(140, parts.length * 70 + 20), cx = W / 2;
-  let g = `<rect x="${cx - 34}" y="6" width="68" height="30" rx="8" fill="#fff4d1" stroke="${INK}" stroke-width="2"/>` + T(cx, 27, n, { size: 17, font: 'Baloo 2, sans-serif' });
+  let g = `<rect x="${cx - 34}" y="6" width="68" height="30" rx="8" fill="#fff4d1" stroke="${INK}" stroke-width="2"/>` + T(cx, 27, n, { size: 17, font: 'Signika, sans-serif' });
   parts.forEach((p, i) => {
     const x = (W / (parts.length + 1)) * (i + 1);
-    g += `<line x1="${cx}" y1="36" x2="${x}" y2="58" stroke="${INK}" stroke-width="2"/><rect x="${x - 28}" y="58" width="56" height="28" rx="8" fill="#e2f6ff" stroke="${INK}" stroke-width="2"/>` + T(x, 78, p, { size: 16, font: 'Baloo 2, sans-serif' });
+    g += `<line x1="${cx}" y1="36" x2="${x}" y2="58" stroke="${INK}" stroke-width="2"/><rect x="${x - 28}" y="58" width="56" height="28" rx="8" fill="#e2f6ff" stroke="${INK}" stroke-width="2"/>` + T(x, 78, p, { size: 16, font: 'Signika, sans-serif' });
   });
   return svg(`0 0 ${W} 92`, g, label || `${n} split into ${parts.join(' and ')}`, `style="max-width:${W}px"`);
 }
@@ -28,7 +28,7 @@ export function magic(cells, { label = '', hl = [] } = {}) {
   cells.forEach((v, i) => {
     const x = 8 + (i % 3) * s, y = 8 + Math.floor(i / 3) * s, blank = v === null || typeof v === 'string';
     g += `<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="${hl.includes(i) ? '#fff4d1' : blank ? '#f3f6fb' : '#fff'}" stroke="${INK}" stroke-width="2.5"/>`;
-    if (v !== null) g += T(x + s / 2, y + s / 2 + 8, v, { size: 22, font: 'Baloo 2, sans-serif', fill: typeof v === 'string' ? '#ff6b5b' : INK });
+    if (v !== null) g += T(x + s / 2, y + s / 2 + 8, v, { size: 22, font: 'Signika, sans-serif', fill: typeof v === 'string' ? '#ff6b5b' : INK });
   });
   return svg(`0 0 ${W} ${W}`, g, label || `A 3 by 3 square with the numbers ${cells.map(v => (v === null ? 'blank' : v)).join(', ')}`, `style="max-width:${W + 20}px"`);
 }
@@ -39,7 +39,7 @@ function trades(rows, { label = '' } = {}) {
   rows.forEach(([kind, amt], i) => {
     const y = 6 + i * h, buy = kind === 'buy';
     g += `<rect x="8" y="${y}" width="90" height="${h - 6}" rx="8" fill="${buy ? '#ffe3ec' : '#e3fbf4'}" stroke="${INK}" stroke-width="1.6"/>` + T(53, y + 19, buy ? 'buys for' : 'sells for', { size: 13, fill: buy ? '#d8473a' : '#1a9e5a' });
-    g += T(130, y + 20, `${amt},000đ`, { size: 17, font: 'Baloo 2, sans-serif', anchor: 'start' });
+    g += T(130, y + 20, `${amt},000đ`, { size: 17, font: 'Signika, sans-serif', anchor: 'start' });
   });
   return svg(`0 0 ${W} ${rows.length * h + 8}`, g, label, 'style="max-width:260px"');
 }

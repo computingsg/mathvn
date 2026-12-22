@@ -51,7 +51,7 @@ function tubeHouses(nums) {
     const x = 14 + i * 56, top = 40 + (i % 2) * 14;
     g += `<rect x="${x}" y="${top}" width="52" height="${196 - top}" fill="${cols[i % 6]}" stroke="${INK}" stroke-width="2"/>`;
     g += `<rect x="${x + 10}" y="${top + 14}" width="32" height="22" rx="3" fill="#fff" stroke="${INK}" stroke-width="1.6"/><rect x="${x + 14}" y="148" width="24" height="48" fill="#c98b4a" stroke="${INK}" stroke-width="1.8"/>`;
-    g += `<rect x="${x + 12}" y="118" width="28" height="22" rx="4" fill="${n === '?' ? '#fff4d1' : '#fff'}" stroke="${n === '?' ? '#ff6b5b' : INK}" stroke-width="1.6"/>` + T(x + 26, 135, n, { size: 15, fill: n === '?' ? '#ff6b5b' : INK, font: 'Baloo 2, sans-serif' });
+    g += `<rect x="${x + 12}" y="118" width="28" height="22" rx="4" fill="${n === '?' ? '#fff4d1' : '#fff'}" stroke="${n === '?' ? '#ff6b5b' : INK}" stroke-width="1.6"/>` + T(x + 26, 135, n, { size: 15, fill: n === '?' ? '#ff6b5b' : INK, font: 'Signika, sans-serif' });
   });
   return svg('0 0 360 220', g, 'A row of narrow tube houses with door numbers 1, 4, 7, 10, 13 and a missing number on the last door');
 }
@@ -67,7 +67,7 @@ const t16 = {
   explore: {
     img: { src: 'img/p1/t16-explore.webp', alt: 'Y Đăm and Mỷ walk along a street of tube houses in Buôn Ma Thuột, past pots of plants on the red earth.' },
     setup: 'Y Đăm walks along a street of tube houses (nhà ống) in Buôn Ma Thuột. The door numbers on his side go <b>1, 4, 7, 10, …</b> What is the number on the <b>next</b> door?',
-    art: () => svg('0 0 330 70', [1, 4, 7, 10].map((n, i) => `<rect x="${10 + i * 64}" y="12" width="48" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/>` + T(34 + i * 64, 40, n, { size: 20, font: 'Baloo 2, sans-serif' })).join('') + `<rect x="266" y="12" width="48" height="40" rx="6" fill="#fff4d1" stroke="#ff6b5b" stroke-width="2" stroke-dasharray="5 4"/>` + T(290, 40, '?', { size: 20, fill: '#ff6b5b' }), 'Door numbers 1, 4, 7, 10 and a missing next number', 'style="max-width:340px"'),
+    art: () => svg('0 0 330 70', [1, 4, 7, 10].map((n, i) => `<rect x="${10 + i * 64}" y="12" width="48" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/>` + T(34 + i * 64, 40, n, { size: 20, font: 'Signika, sans-serif' })).join('') + `<rect x="266" y="12" width="48" height="40" rx="6" fill="#fff4d1" stroke="#ff6b5b" stroke-width="2" stroke-dasharray="5 4"/>` + T(290, 40, '?', { size: 20, fill: '#ff6b5b' }), 'Door numbers 1, 4, 7, 10 and a missing next number', 'style="max-width:340px"'),
     steps: [
       { who: 'arjun', mood: 'think', text: '1, 4, 7, 10… they skip some numbers.' },
       { who: 'leo', mood: 'teach', text: 'Find the <b>jump</b> between neighbours: 1 to 4 is +3. 4 to 7 is +3. 7 to 10 is +3.' },

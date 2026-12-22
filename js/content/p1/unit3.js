@@ -11,11 +11,11 @@ export function cards(items, { label = '' } = {}) {
       g += `<circle cx="${x + 18}" cy="34" r="15" fill="#fff4d1" stroke="#ff6b5b" stroke-width="2" stroke-dasharray="4 3"/>`;
       x += 40;
     } else if (/^[=+−<>]$/.test(s)) {
-      g += T(x + 12, 42, s, { size: 24, font: 'Baloo 2, sans-serif' });
+      g += T(x + 12, 42, s, { size: 24, font: 'Signika, sans-serif' });
       x += 28;
     } else {
       const w = 22 + s.length * 14;
-      g += `<rect x="${x}" y="12" width="${w}" height="44" rx="8" fill="#fff" stroke="${INK}" stroke-width="2"/>` + T(x + w / 2, 43, s, { size: 24, font: 'Baloo 2, sans-serif' });
+      g += `<rect x="${x}" y="12" width="${w}" height="44" rx="8" fill="#fff" stroke="${INK}" stroke-width="2"/>` + T(x + w / 2, 43, s, { size: 24, font: 'Signika, sans-serif' });
       x += w + 8;
     }
   });

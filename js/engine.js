@@ -286,7 +286,7 @@ export function renderQuestion(q, n, topicId, onChange) {
 function burst() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const c = h('div', { class: 'confetti' });
-  const cols = ['#ff6b5b', '#ffc94a', '#3dbb6b', '#4aa8ff', '#7b61ff', '#0f9d94'];
+  const cols = ['#bf3565', '#e9ae2e', '#2f6f3e', '#2c5577', '#b03a26'];
   for (let i = 0; i < 40; i++) {
     const p = document.createElement('i');
     p.style.left = Math.random() * 100 + 'vw';

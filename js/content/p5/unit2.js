@@ -3,7 +3,7 @@ import * as A from '../../art.js';
 import { frac } from '../../format.js';
 const { svg, kid, leo } = A;
 const INK = A.ink;
-const T = (x, y, s, txt, { size = 16, fill = INK, anchor = 'middle', font = 'Nunito, sans-serif', weight = 800 } = {}) =>
+const T = (x, y, s, txt, { size = 16, fill = INK, anchor = 'middle', font = 'Signika, sans-serif', weight = 800 } = {}) =>
   `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" fill="${fill}">${txt}</text>`;
 
 /* ---------- shared drawing helpers for this unit ---------- */
@@ -39,7 +39,7 @@ const t02 = {
     <rect x="132" y="66" width="214" height="146" rx="14" fill="#fff8ea" stroke="${INK}" stroke-width="2.5"/>
     ${[0, 1, 2].map(r => [0, 1, 2, 3].map(c => pot(166 + c * 48, 98 + r * 40, ['#3dbb6b', '#2fa35b', '#58c97c'][r])).join('')).join('')}
     <rect x="150" y="16" width="190" height="36" rx="18" fill="#0f9d94"/>
-    ${T(245, 40, 0, '3 rows of 4 = 12', { size: 18, fill: '#fff', font: 'Baloo 2, sans-serif' })}
+    ${T(245, 40, 0, '3 rows of 4 = 12', { size: 18, fill: '#fff', font: 'Signika, sans-serif' })}
     ${kid('arjun', { x: 70, y: 96, s: .8, pose: 'wave' })}`, 'Y Đăm beside 12 potted plants arranged in 3 rows of 4 at a rooftop garden'),
   explore: {
     setup: 'It\'s the school\'s concert for Vietnamese Teachers\' Day (20 November)! Ms Hạnh needs <b>36 chairs</b> in the school hall for the parents watching the dances. She wants <b>equal rows</b>, with no chair left over.',
@@ -142,17 +142,17 @@ const t03 = {
   skills: ['HCF', 'LCM', 'Ladder method'],
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e6f3ff"/>
     <rect x="18" y="150" width="324" height="48" rx="10" fill="#c9cfdc" stroke="${INK}" stroke-width="2.5"/>
-    <rect x="16" y="16" width="328" height="44" rx="10" fill="#23304a"/>
+    <rect x="16" y="16" width="328" height="44" rx="10" fill="#2b211b"/>
     ${T(180, 35, 0, 'Bus 10 · every 12 min', { size: 13, fill: '#ffc94a' })}${T(180, 53, 0, 'Bus 63 · every 15 min', { size: 13, fill: '#c9b8ff' })}
     <g transform="translate(40 78)"><rect width="128" height="62" rx="12" fill="#3dbb6b" stroke="${INK}" stroke-width="2.5"/><rect x="10" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="42" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="74" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="104" y="10" width="18" height="34" rx="4" fill="#cfefff"/><circle cx="28" cy="64" r="10" fill="${INK}"/><circle cx="100" cy="64" r="10" fill="${INK}"/>${T(56, 52, 0, '10', { size: 16, fill: '#fff' })}</g>
     <g transform="translate(196 78)"><rect width="128" height="62" rx="12" fill="#7b61ff" stroke="${INK}" stroke-width="2.5"/><rect x="10" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="42" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="74" y="10" width="26" height="20" rx="4" fill="#cfefff"/><rect x="104" y="10" width="18" height="34" rx="4" fill="#cfefff"/><circle cx="28" cy="64" r="10" fill="${INK}"/><circle cx="100" cy="64" r="10" fill="${INK}"/>${T(56, 52, 0, '63', { size: 16, fill: '#fff' })}</g>
-    ${T(180, 188, 0, 'Together again in … minutes?', { size: 16, font: 'Baloo 2, sans-serif' })}`, 'Two buses at a bus terminal with different departure intervals'),
+    ${T(180, 188, 0, 'Together again in … minutes?', { size: 16, font: 'Signika, sans-serif' })}`, 'Two buses at a bus terminal with different departure intervals'),
   explore: {
     setup: 'At a brocade (thổ cẩm) class in the village cultural house in Hà Giang, Auntie Triệu Thị Xuân has a piece of cloth <b>42 cm</b> long and <b>30 cm</b> wide. She wants to cut it into <b>squares that are as big as possible</b>, all the same size, with no cloth wasted.',
     img: { src: 'img/p5/t03-explore.webp', alt: 'Auntie Xuân holds up a piece of hand-woven brocade for Minh, Mai, Y Đăm and Mỷ at the village cultural house in Hà Giang' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff0f5"/>
       <g transform="translate(44 44)">${(() => { let g = ''; const k = 6; g += `<rect width="${42 * k}" height="${30 * k}" fill="#ffc94a" stroke="${INK}" stroke-width="3"/>`; for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) if ((i + j) % 2 === 0) g += `<rect x="${i * 36}" y="${j * 36}" width="36" height="36" fill="#ff8a7a" opacity=".55"/>`; for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) g += `<circle cx="${i * 36 + 18}" cy="${j * 36 + 18}" r="7" fill="none" stroke="#7b61ff" stroke-width="2"/>`; return g; })()}</g>
-      ${T(170, 32, 0, '42 cm × 30 cm brocade cloth', { size: 16, font: 'Baloo 2, sans-serif' })}
+      ${T(170, 32, 0, '42 cm × 30 cm brocade cloth', { size: 16, font: 'Signika, sans-serif' })}
       ${kid('aisyah', { x: 110, y: 238, s: .44, pose: 'wave' })}${kid('weiming', { x: 230, y: 238, s: .44, pose: 'think', mood: 'think' })}`, 'A 42 cm by 30 cm piece of brocade cloth with a pattern of squares'),
     steps: [
       { who: 'aisyah', mood: 'think', text: 'The side of each square must fit <b>exactly</b> into 42 cm <b>and</b> into 30 cm. So it must be a factor of both numbers: a <b>common factor</b>.' },
@@ -341,7 +341,7 @@ const t05 = {
   img: { src: 'img/p5/t05-banner.webp', alt: 'Pupils building a big paper tree with leaves and fruits on their classroom wall with their teacher' },
   art: () => factorTree([84, 2, [42, 2, [21, 3, 7]]]),
   explore: {
-    art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff0f5"/>${[0, 1, 2].map(i => `<g transform="translate(${40 + i * 95} ${70 + i * 18})"><rect width="70" height="${110 - i * 18}" rx="10" fill="${['#ffc94a', '#7fd4cf', '#ff8fb1'][i]}" stroke="${INK}" stroke-width="2.5"/>${T(35, 66 - i * 9, 0, '?', { size: 34, font: 'Baloo 2, sans-serif' })}</g>`).join('')}${T(170, 250, 0, '? × ? × ? = 1001', { size: 26, font: 'Baloo 2, sans-serif', fill: '#d6453a' })}`, 'Three cards for three ages, each showing a question mark: ? × ? × ? = 1001'),
+    art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff0f5"/>${[0, 1, 2].map(i => `<g transform="translate(${40 + i * 95} ${70 + i * 18})"><rect width="70" height="${110 - i * 18}" rx="10" fill="${['#ffc94a', '#7fd4cf', '#ff8fb1'][i]}" stroke="${INK}" stroke-width="2.5"/>${T(35, 66 - i * 9, 0, '?', { size: 34, font: 'Signika, sans-serif' })}</g>`).join('')}${T(170, 250, 0, '? × ? × ? = 1001', { size: 26, font: 'Signika, sans-serif', fill: '#d6453a' })}`, 'Three cards for three ages, each showing a question mark: ? × ? × ? = 1001'),
     setup: 'At a family party at Grandma\'s stilt house in Buôn Ma Thuột, Cousin H\'Linh says: "Our three ages multiplied together make <b>1001</b>. We are all older than 1." How old are the cousins?',
     img: { src: 'img/p5/t05-explore.webp', alt: 'Y Đăm with his cousins of different ages at a family party on the veranda of a stilt longhouse in Buôn Ma Thuột' },
     steps: [
@@ -480,7 +480,7 @@ const t07 = {
   skills: ['Friendly pairs', 'Distributive law', 'Rounding and adjusting'],
   img: { src: 'img/p5/t07-banner.webp', alt: 'A boy racing a calculator in mental sums at a school maths fair while classmates cheer' },
   explore: {
-    art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e6f3ff"/><path d="M0 210 h340 v70 a20 20 0 0 1 -20 20 h-300 a20 20 0 0 1 -20 -20z" fill="#8fd0e8"/>${[...Array(10)].map((_, i) => `<g transform="translate(${22 + (i % 5) * 62} ${40 + Math.floor(i / 5) * 84})"><path d="M0 20 h52 l-6 34 h-40z" fill="${i < 8 ? '#f2a516' : '#3dbb6b'}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><ellipse cx="18" cy="16" rx="10" ry="8" fill="#ffc94a" stroke="${INK}" stroke-width="1.8"/><ellipse cx="34" cy="15" rx="10" ry="8" fill="#ffd86b" stroke="${INK}" stroke-width="1.8"/>${T(26, 72, 0, '4.25 kg', { size: 12 })}</g>`).join('')}${T(170, 250, 0, '8 baskets + 2 baskets', { size: 18, font: 'Baloo 2, sans-serif' })}`, 'Ten baskets of mangoes, each 4.25 kg: 8 for Auntie Hằng and 2 for Uncle Ba'),
+    art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e6f3ff"/><path d="M0 210 h340 v70 a20 20 0 0 1 -20 20 h-300 a20 20 0 0 1 -20 -20z" fill="#8fd0e8"/>${[...Array(10)].map((_, i) => `<g transform="translate(${22 + (i % 5) * 62} ${40 + Math.floor(i / 5) * 84})"><path d="M0 20 h52 l-6 34 h-40z" fill="${i < 8 ? '#f2a516' : '#3dbb6b'}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><ellipse cx="18" cy="16" rx="10" ry="8" fill="#ffc94a" stroke="${INK}" stroke-width="1.8"/><ellipse cx="34" cy="15" rx="10" ry="8" fill="#ffd86b" stroke="${INK}" stroke-width="1.8"/>${T(26, 72, 0, '4.25 kg', { size: 12 })}</g>`).join('')}${T(170, 250, 0, '8 baskets + 2 baskets', { size: 18, font: 'Signika, sans-serif' })}`, 'Ten baskets of mangoes, each 4.25 kg: 8 for Auntie Hằng and 2 for Uncle Ba'),
     setup: 'At Cái Răng floating market in Cần Thơ, Auntie Hằng buys <b>8</b> baskets of mangoes, each weighing <b>4.25 kg</b>, and Uncle Ba buys <b>2</b> more baskets of the same weight. Mỷ and Mai try to find the total weight in their heads.',
     img: { src: 'img/p5/t07-explore.webp', alt: 'Mỷ and Mai in a boat at Cái Răng floating market as an auntie hands up a basket of mangoes' },
     steps: [
@@ -639,7 +639,7 @@ const S1 = {
   skills: ['Patterns', 'Counting ways', 'Fibonacci numbers'],
   img: { src: 'img/p5/s1-banner.webp', alt: 'Pupils and their teacher admiring the spiral pattern of a giant sunflower and pine cones in a flower greenhouse in Đà Lạt' },
   explore: {
-    art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef8ff"/>${[...Array(10)].map((_, k) => `<rect x="${30 + k * 28}" y="${270 - (k + 1) * 22}" width="28" height="${(k + 1) * 22}" fill="${k % 2 ? '#e3e9f2' : '#f1f4f9'}" stroke="${INK}" stroke-width="2"/>${T(44 + k * 28, 266 - (k + 1) * 22, 0, k + 1, { size: 12, fill: '#56627a' })}`).join('')}<path d="M44 246 Q58 214 72 224 Q100 180 128 180 Q142 150 156 158" fill="none" stroke="#ff6b5b" stroke-width="3" stroke-dasharray="5 4"/>${T(90, 60, 0, '1 or 2 steps', { size: 18, font: 'Baloo 2, sans-serif', fill: '#d6453a' })}${kid('weiming', { x: 60, y: 168, s: .5, pose: 'think', mood: 'think' })}`, 'A staircase of 10 steps with a dotted path hopping 1 or 2 steps at a time, and Minh thinking'),
+    art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eef8ff"/>${[...Array(10)].map((_, k) => `<rect x="${30 + k * 28}" y="${270 - (k + 1) * 22}" width="28" height="${(k + 1) * 22}" fill="${k % 2 ? '#e3e9f2' : '#f1f4f9'}" stroke="${INK}" stroke-width="2"/>${T(44 + k * 28, 266 - (k + 1) * 22, 0, k + 1, { size: 12, fill: '#56627a' })}`).join('')}<path d="M44 246 Q58 214 72 224 Q100 180 128 180 Q142 150 156 158" fill="none" stroke="#ff6b5b" stroke-width="3" stroke-dasharray="5 4"/>${T(90, 60, 0, '1 or 2 steps', { size: 18, font: 'Signika, sans-serif', fill: '#d6453a' })}${kid('weiming', { x: 60, y: 168, s: .5, pose: 'think', mood: 'think' })}`, 'A staircase of 10 steps with a dotted path hopping 1 or 2 steps at a time, and Minh thinking'),
     setup: 'The lift in Block B of Minh\'s apartment building in Hà Nội is under repair, so Minh walks up. Each time, he climbs either <b>1 step</b> or <b>2 steps</b>. Mai wonders: "How many different ways can you climb a flight of <b>10 steps</b>?"',
     img: { src: 'img/p5/s1-explore.webp', alt: 'Minh climbs the stairs of his apartment block two steps at a time while Mai cheers from the landing' },
     steps: [

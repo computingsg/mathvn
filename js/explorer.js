@@ -4,8 +4,8 @@
 // view() returns HTML strings; `note` (optional) is a short message shown when x hits something worth noticing.
 // The drawing helpers below (lineGraph, track, fillBar) keep every explorer in the site's flat style.
 import { t } from './i18n.js';
-const INK = '#23304a';
-const F = 'font-family="Nunito, sans-serif" font-weight="800"';
+const INK = '#2b211b';
+const F = 'font-family="Signika, sans-serif" font-weight="800"';
 const txt = (x, y, s, { size = 14, fill = INK, anchor = 'middle' } = {}) =>
   `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" ${F}>${s}</text>`;
 const round = v => Math.round(v * 100) / 100;

@@ -32,12 +32,12 @@ const t01 = {
   art: () => svg('0 0 360 210', `
     <rect width="360" height="210" rx="20" fill="#fff0f5"/>
     ${A.bottle(24, 50, { label: '1 L' })}
-    <text x="100" y="40" font-family="Baloo 2, sans-serif" font-weight="800" font-size="17" fill="${A.ink}">4 friends</text>
+    <text x="100" y="40" font-family="Signika, sans-serif" font-weight="800" font-size="17" fill="${A.ink}">4 friends</text>
     ${[0, 1, 2, 3].map(i => A.cup(98 + i * 50, 52, .5)).join('')}
-    <text x="100" y="135" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#0f7a73">0.25 L each ✓ stops</text>
-    <text x="100" y="158" font-family="Baloo 2, sans-serif" font-weight="800" font-size="17" fill="${A.ink}">3 friends</text>
+    <text x="100" y="135" font-family="Signika, sans-serif" font-weight="800" font-size="15" fill="#0f7a73">0.25 L each ✓ stops</text>
+    <text x="100" y="158" font-family="Signika, sans-serif" font-weight="800" font-size="17" fill="${A.ink}">3 friends</text>
     ${[0, 1, 2].map(i => A.cup(98 + i * 50, 165, .66, { h: 34, w: 34 })).join('')}
-    <text x="262" y="190" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#d6453a">0.333… L ∞</text>`, 'A 1-litre bottle of dragon-fruit juice shared among 4 cups and among 3 cups'),
+    <text x="262" y="190" font-family="Signika, sans-serif" font-weight="800" font-size="15" fill="#d6453a">0.333… L ∞</text>`, 'A 1-litre bottle of dragon-fruit juice shared among 4 cups and among 3 cups'),
   explore: {
     setup: 'Mrs Lan makes <b>1 litre</b> of dragon-fruit juice (nước ép thanh long) and shares it equally among her children.',
     img: { src: 'img/p4/t01-explore.webp', alt: 'Mrs Lan sets a jug of pink dragon-fruit juice and empty glasses on the table while Mai and Minh watch' },
@@ -112,8 +112,8 @@ const t02 = {
     setup: 'In a class game, each pupil draws a number card. <b>The bigger number wins!</b> Mỷ draws [[r:0.(3)]] and Y Đăm draws 0.33.',
     img: { src: 'img/p4/t02-explore.webp', alt: 'Mỷ and Y Đăm each holding up a card in a classroom game' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff6e4"/>
-      <g transform="translate(40 20) rotate(-6)"><rect width="110" height="70" rx="12" fill="#fff" stroke="${A.ink}" stroke-width="3"/><text x="55" y="48" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="30" fill="#ff6b5b">0.3̇</text></g>
-      <g transform="translate(190 20) rotate(5)"><rect width="110" height="70" rx="12" fill="#fff" stroke="${A.ink}" stroke-width="3"/><text x="55" y="48" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="30" fill="#0f9d94">0.33</text></g>
+      <g transform="translate(40 20) rotate(-6)"><rect width="110" height="70" rx="12" fill="#fff" stroke="${A.ink}" stroke-width="3"/><text x="55" y="48" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="30" fill="#ff6b5b">0.3̇</text></g>
+      <g transform="translate(190 20) rotate(5)"><rect width="110" height="70" rx="12" fill="#fff" stroke="${A.ink}" stroke-width="3"/><text x="55" y="48" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="30" fill="#0f9d94">0.33</text></g>
       ${kid('chloe', { x: 95, y: 150, s: .85, pose: 'think', mood: 'think' })}${kid('arjun', { x: 245, y: 150, s: .85, pose: 'wave' })}`, 'Mỷ and Y Đăm holding number cards'),
     steps: [
       { who: 'chloe', mood: 'think', text: 'They look almost the same… Who wins?' },
@@ -172,7 +172,7 @@ const t02 = {
 /* ===================== Topic 3 ===================== */
 const prataArt = () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#fff4dd"/>
   ${A.prata(95, 105, 4, 0)}${A.prata(240, 105, 4, 1)}
-  <text x="168" y="200" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="20" fill="${A.ink}">7 quarters = 1¾ bánh xèo</text>
+  <text x="168" y="200" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="20" fill="${A.ink}">7 quarters = 1¾ bánh xèo</text>
   ${A.kopi(300, 20, .7)}`, 'Two bánh xèo pancakes cut into quarters, with 7 pieces left');
 const t03 = {
   id: 't03',
@@ -249,10 +249,10 @@ const t03 = {
 /* ===================== Topic 4 ===================== */
 const toastArt = () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#eafaf0"/>
   ${A.kayaToast(30, 120, 1)}${A.kopi(140, 80, .9)}${A.eggs(70, 170, 1)}
-  <text x="40" y="40" font-family="Baloo 2, sans-serif" font-weight="800" font-size="20" fill="${A.ink}">1 set = 40,000đ</text>
+  <text x="40" y="40" font-family="Signika, sans-serif" font-weight="800" font-size="20" fill="${A.ink}">1 set = 40,000đ</text>
   ${A.mysteryBox(230, 70, 'n', 1.05)}
-  <text x="272" y="185" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="20" fill="#7b61ff">cost = 40n</text>
-  <text x="272" y="206" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="12" fill="#7b61ff">thousand đồng</text>`, 'A bánh mì breakfast set costs 40,000 đồng; a mystery box labelled n');
+  <text x="272" y="185" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="20" fill="#7b61ff">cost = 40n</text>
+  <text x="272" y="206" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="12" fill="#7b61ff">thousand đồng</text>`, 'A bánh mì breakfast set costs 40,000 đồng; a mystery box labelled n');
 const t04 = {
   id: 't04',
   title: 'Using Letters to Stand for Numbers',
@@ -265,8 +265,8 @@ const t04 = {
     img: { src: 'img/p4/t04-explore.webp', alt: 'Minh thinks with his notebook at a canteen table with friends and their breakfast sets of bánh mì, eggs and soy milk' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eafaf0"/>
       <rect x="40" y="18" width="260" height="56" rx="12" fill="#fff" stroke="${A.ink}" stroke-width="3"/>
-      <text x="170" y="44" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="18" fill="#0f9d94">CANTEEN MENU</text>
-      <text x="170" y="64" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="14" fill="${A.ink}">Breakfast set ........ 40,000đ</text>
+      <text x="170" y="44" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="18" fill="#0f9d94">CANTEEN MENU</text>
+      <text x="170" y="64" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="14" fill="${A.ink}">Breakfast set ........ 40,000đ</text>
       ${kid('chloe', { x: 80, y: 120, s: .85, pose: 'think', mood: 'think' })}
       ${leo({ x: 250, y: 130, s: .72, pose: 'point' })}
       ${A.table(20, 232, 300)}${A.kayaToast(40, 226, .7)}${A.kopi(130, 186, .7)}${A.mysteryBox(220, 162, 'n', .8)}`, 'Mỷ and Nghé at the school canteen with a mystery box labelled n'),
@@ -329,8 +329,8 @@ const t04 = {
 
 /* ===================== Maths in Life: Spread the Risk ===================== */
 const L1art = () => svg('0 0 400 230', `<rect width="400" height="230" rx="20" fill="#e9f7ff"/>
-  <text x="38" y="66" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="20" fill="#d6453a">Plan</text><text x="38" y="88" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="26" fill="#d6453a">A</text>
-  <text x="38" y="166" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="20" fill="#0f7a73">Plan</text><text x="38" y="188" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="26" fill="#0f7a73">B</text>
+  <text x="38" y="66" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="20" fill="#d6453a">Plan</text><text x="38" y="88" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="26" fill="#d6453a">A</text>
+  <text x="38" y="166" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="20" fill="#0f7a73">Plan</text><text x="38" y="188" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="26" fill="#0f7a73">B</text>
   ${A.kuehBox(76, 30, { ondeh: 12 }, { w: 98, h: 66 })}${A.kuehBox(184, 30, { lapis: 12 }, { w: 98, h: 66 })}${A.kuehBox(292, 30, { tart: 12 }, { w: 98, h: 66 })}
   <path d="M70 116 h320" stroke="#b9d7ee" stroke-width="3" stroke-dasharray="8 8"/>
   ${[0, 1, 2].map(i => A.kuehBox(76 + i * 108, 134, { ondeh: 4, lapis: 4, tart: 4 }, { w: 98, h: 66 })).join('')}`, 'Plan A: one kind of cake per box. Plan B: every box has all three kinds');

@@ -13,12 +13,12 @@ export function colAdd(rows, { ans = null, label = '', heads = null } = {}) {
   H.forEach((h, i) => { g += T(40 + i * cw + cw / 2, 18, h, { size: 12, fill: '#0b7a73' }); });
   rows.forEach((r, k) => {
     const s = String(r).padStart(digits, ' ');
-    [...s].forEach((d, i) => { if (d !== ' ') g += T(40 + i * cw + cw / 2, 46 + k * 30, d, { size: 22, font: 'Baloo 2, sans-serif' }); });
+    [...s].forEach((d, i) => { if (d !== ' ') g += T(40 + i * cw + cw / 2, 46 + k * 30, d, { size: 22, font: 'Signika, sans-serif' }); });
   });
   const ly = 30 + rows.length * 30 + 4;
-  g += T(20, 46 + (rows.length - 1) * 30, '+', { size: 22, font: 'Baloo 2, sans-serif' });
+  g += T(20, 46 + (rows.length - 1) * 30, '+', { size: 22, font: 'Signika, sans-serif' });
   g += `<line x1="12" y1="${ly}" x2="${W - 6}" y2="${ly}" stroke="${INK}" stroke-width="2.5"/>`;
-  if (ans !== null) [...String(ans).padStart(digits, ' ')].forEach((d, i) => { if (d !== ' ') g += T(40 + i * cw + cw / 2, ly + 28, d, { size: 22, font: 'Baloo 2, sans-serif', fill: '#ff6b5b' }); });
+  if (ans !== null) [...String(ans).padStart(digits, ' ')].forEach((d, i) => { if (d !== ' ') g += T(40 + i * cw + cw / 2, ly + 28, d, { size: 22, font: 'Signika, sans-serif', fill: '#ff6b5b' }); });
   else for (let i = 0; i < digits; i++) g += `<rect x="${40 + i * cw + 5}" y="${ly + 8}" width="${cw - 10}" height="26" rx="5" fill="#fff4d1" stroke="#ff6b5b" stroke-width="1.5" stroke-dasharray="4 3"/>`;
   return svg(`0 0 ${W} ${ly + 40}`, g, label || `Column addition of ${rows.join(' and ')}`, `style="max-width:${Math.min(W * 1.4, 220)}px"`);
 }

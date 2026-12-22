@@ -130,7 +130,7 @@ computed['t26/i'] = [len(pats), i2, min_fullest(20, len(pats))]
 art = subprocess.run(['node', '--input-type=module', '-e', """
 import u from './js/content/unit12.js';
 const t = u.t26;
-const count = s => { const m = {}; for (const x of s.matchAll(/font-size="[\\d.]+" fill="#23304a">([SOL])<\\/text>/g)) m[x[1]] = (m[x[1]] || 0) + 1; return m; };
+const count = s => { const m = {}; for (const x of s.matchAll(/font-size="[\\d.]+" fill="#2b211b">([SOL])<\\/text>/g)) m[x[1]] = (m[x[1]] || 0) + 1; return m; };
 console.log(JSON.stringify({ explore: count(t.explore.steps[4].art()), g: count(t.practice[6].art) }));
 """], cwd=ROOT, capture_output=True, text=True, check=True).stdout
 pic = json.loads(art)

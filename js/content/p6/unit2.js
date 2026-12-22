@@ -79,7 +79,7 @@ const t02 = {
 
 // ---------- t03 · Recurring decimals to fractions ----------
 // Aligned subtraction for the explore.
-const align = (rows) => `<table class="tbl" style="font-family:Nunito,sans-serif;text-align:right">${rows.map(r => `<tr>${r.map(c => `<td style="text-align:right">${c}</td>`).join('')}</tr>`).join('')}</table>`;
+const align = (rows) => `<table class="tbl" style="font-family:Signika,sans-serif;text-align:right">${rows.map(r => `<tr>${r.map(c => `<td style="text-align:right">${c}</td>`).join('')}</tr>`).join('')}</table>`;
 
 const t03 = {
   id: 'p6t03',
@@ -366,7 +366,7 @@ function pythSquares(a, b, { s = 18, grid = true, hideC = false } = {}) {
     for (let i = 1; i < b; i++) { f.line([-i, 0], [-i, b], { stroke: '#d9b45a', sw: 1 }); f.line([0, i], [-b, i], { stroke: '#d9b45a', sw: 1 }); }
   }
   f.poly([[0, 0], [a, 0], [0, b]], { fill: '#fff' }).right([0, 0], [a, 0], [0, b]);
-  const lab = (p, area, side) => { f.text(p, area, { size: 18, font: 'Baloo 2, sans-serif', dy: -6 }); f.text(p, side, { size: 12, fill: '#4a5670', dy: 12 }); };
+  const lab = (p, area, side) => { f.text(p, area, { size: 18, font: 'Signika, sans-serif', dy: -6 }); f.text(p, side, { size: 12, fill: '#4a5670', dy: 12 }); };
   lab([a / 2, -a / 2], String(a * a), `side ${a}`);
   lab([-b / 2, b / 2], String(b * b), `side ${b}`);
   lab([(a + b) / 2, (a + b) / 2], hideC ? '?' : String(cc), hideC ? 'side ?' : `side ${+c.toFixed(2)}`);

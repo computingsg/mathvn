@@ -8,7 +8,7 @@ function venn({ A = 'A', B = 'B', a = '', both = '', b = '', out = '', label = '
   g += `<circle cx="132" cy="108" r="72" fill="#ffb3a8" fill-opacity="0.55" stroke="${INK}" stroke-width="2.5"/>`;
   g += `<circle cx="208" cy="108" r="72" fill="#9fd8ff" fill-opacity="0.55" stroke="${INK}" stroke-width="2.5"/>`;
   g += T(110, 30, A, { size: 14 }) + T(232, 30, B, { size: 14 });
-  g += T(100, 115, String(a), { size: 20, font: 'Baloo 2, sans-serif' }) + T(170, 115, String(both), { size: 20, font: 'Baloo 2, sans-serif', fill: '#7b2a7a' }) + T(240, 115, String(b), { size: 20, font: 'Baloo 2, sans-serif' });
+  g += T(100, 115, String(a), { size: 20, font: 'Signika, sans-serif' }) + T(170, 115, String(both), { size: 20, font: 'Signika, sans-serif', fill: '#7b2a7a' }) + T(240, 115, String(b), { size: 20, font: 'Signika, sans-serif' });
   if (out !== '') g += T(306, 184, String(out), { size: 16 });
   return svg(`0 0 ${W} ${H}`, g, label, `style="max-width:${W}px"`);
 }

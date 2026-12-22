@@ -33,7 +33,7 @@ export function numberLine(a, b, { step = 1, width = 400, points = [], arrows = 
   points.forEach(({ v, label: lb = '', color = '#ff6b5b', below = false, dy = 0 }) => {
     const x = sx(v);
     g += `<circle cx="${x.toFixed(1)}" cy="${y}" r="7" fill="${color}" stroke="${INK}" stroke-width="2.5"/>`;
-    if (lb) g += below ? T(x, y + 52 + dy, lb, { size: 16, font: 'Baloo 2, sans-serif' }) : T(x, y - 18 - dy, lb, { size: 16, font: 'Baloo 2, sans-serif' });
+    if (lb) g += below ? T(x, y + 52 + dy, lb, { size: 16, font: 'Signika, sans-serif' }) : T(x, y - 18 - dy, lb, { size: 16, font: 'Signika, sans-serif' });
   });
   const top = Math.min(0, ...arrows.map(a => 78 - 30 - 2 * (26 + (a.lift || 0)) - 10));
   const H = 126 + (points.some(p => p.below) ? 16 : 0);

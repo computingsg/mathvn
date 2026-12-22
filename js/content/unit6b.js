@@ -2,8 +2,8 @@
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const INK = A.ink, S = A.stroke;
-const F = 'font-family="Nunito, sans-serif" font-weight="800"';
-const FB = 'font-family="Baloo 2, sans-serif" font-weight="800"';
+const F = 'font-family="Signika, sans-serif" font-weight="800"';
+const FB = 'font-family="Signika, sans-serif" font-weight="800"';
 const tx = (x, y, t, { size = 14, fill = INK, anchor = 'middle', b = false } = {}) =>
   `<text x="${x}" y="${y}" text-anchor="${anchor}" ${b ? FB : F} font-size="${size}" fill="${fill}">${t}</text>`;
 let uid = 0;
@@ -363,7 +363,7 @@ const UNI = {
   npcc: { uni: '#2f4a7a', beret: '#1c2a4a', trim: '#ffc94a', tud: '#2f4a7a' },
   scout: { uni: '#c9a66b', beret: '#3b5d3a', trim: '#e1484b', tud: '#3b5d3a', scarf: true },
   redcross: { uni: '#f4f6fb', beret: '#e1484b', trim: '#e1484b', tud: '#ffffff' },
-  brigade: { uni: '#4a5d8c', beret: '#23304a', trim: '#ffffff', tud: '#23304a' },
+  brigade: { uni: '#4a5d8c', beret: '#2b211b', trim: '#ffffff', tud: '#2b211b' },
 };
 const SKIN = ['#f6d2b0', '#d9a77d', '#a8714f', '#f3cfae', '#8a5a3c'];
 // a parade pupil, about 50 units tall at s = 1 (head centre at y = -5, shoes at y = 32)

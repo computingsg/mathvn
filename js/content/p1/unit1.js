@@ -36,7 +36,7 @@ export function pvChart(heads, cells, { label = '' } = {}) {
     g += `<rect x="${x}" y="38" width="${cw}" height="40" fill="#fff" stroke="${INK}" stroke-width="1.6"/>`;
     const c = cells[i];
     if (c === '?') g += `<rect x="${x + 18}" y="46" width="28" height="26" rx="5" fill="#fff4d1" stroke="#ff6b5b" stroke-width="1.6" stroke-dasharray="4 3"/>` + T(x + cw / 2, 66, '?', { size: 18, fill: '#ff6b5b' });
-    else if (c !== '') g += T(x + cw / 2, 68, String(c), { size: 24, font: 'Baloo 2, sans-serif' });
+    else if (c !== '') g += T(x + cw / 2, 68, String(c), { size: 24, font: 'Signika, sans-serif' });
   });
   return svg(`0 0 ${W} 86`, g, label || 'place-value chart', `style="max-width:${Math.min(W * 1.2, 360)}px"`);
 }

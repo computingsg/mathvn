@@ -2,7 +2,7 @@
 import * as A from '../../art.js';
 export const INK = A.ink;
 export const { svg } = A;
-export const T = (x, y, txt, { size = 15, fill = INK, anchor = 'middle', font = 'Nunito, sans-serif', weight = 800 } = {}) =>
+export const T = (x, y, txt, { size = 15, fill = INK, anchor = 'middle', font = 'Signika, sans-serif', weight = 800 } = {}) =>
   `<text x="${(+x).toFixed(1)}" y="${(+y).toFixed(1)}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" fill="${fill}">${txt}</text>`;
 
 // A figure in "unit" coordinates (y up, like maths). Build with shapes, then render to SVG at a scale.

@@ -3,8 +3,8 @@ import * as A from '../art.js';
 const { svg, kid } = A;
 const INK = A.ink, S = A.stroke;
 const S2 = `stroke="${INK}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"`;
-const HEAD = 'font-family="Baloo 2, sans-serif" font-weight="800"';
-const BODY = 'font-family="Nunito, sans-serif" font-weight="800"';
+const HEAD = 'font-family="Signika, sans-serif" font-weight="800"';
+const BODY = 'font-family="Signika, sans-serif" font-weight="800"';
 const TEAL = '#0f9d94', CORAL = '#ff6b5b', SUN = '#ffc94a', GRAPE = '#7b61ff', LEAF = '#3dbb6b', SKY = '#4aa8ff';
 
 const nb = t => t.replace(/ /g, '&nbsp;');   // keep a short sum on one line
@@ -238,7 +238,7 @@ const stickArt = (() => {
 const boardArt = (() => {
   const bag = (x, y, c) => `<path d="M${x - 11} ${y - 8} q11 -6 22 0 q4 8 0 16 q-11 6 -22 0 q-4 -8 0 -16z" fill="${c}" ${S2}/>`;
   return svg('0 0 350 130', `<rect x="10" y="10" width="262" height="104" rx="12" fill="${SKY}" ${S}/>
-    ${[1, 2, 3].map((p, i) => `<circle cx="${54 + i * 87}" cy="52" r="24" fill="#23304a"/><circle cx="${54 + i * 87}" cy="52" r="24" fill="none" stroke="#fff" stroke-width="3"/>
+    ${[1, 2, 3].map((p, i) => `<circle cx="${54 + i * 87}" cy="52" r="24" fill="#2b211b"/><circle cx="${54 + i * 87}" cy="52" r="24" fill="none" stroke="#fff" stroke-width="3"/>
       <text x="${54 + i * 87}" y="100" text-anchor="middle" ${HEAD} font-size="17" fill="#fff">${p} point${p > 1 ? 's' : ''}</text>`).join('')}
     ${bag(306, 40, CORAL)}${bag(322, 70, SUN)}${bag(300, 96, LEAF)}
     <text x="310" y="126" text-anchor="middle" ${BODY} font-size="13" fill="#55607a">3 bean bags</text>`,

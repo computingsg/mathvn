@@ -12,8 +12,8 @@ export function column(rows, op, { label = '' } = {}) {
     [...r.padStart(w, ' ')].forEach((ch, j) => {
       const x = 14 + (j + 1) * cw;
       if (ch === ' ') return;
-      if (ch === '□' || /[A-Z]/.test(ch)) g += `<rect x="${x}" y="${y}" width="${cw - 4}" height="${rh - 8}" rx="4" fill="#fff4d1" stroke="${INK}" stroke-width="1.8"/>` + (ch === '□' ? '' : T(x + cw / 2 - 2, y + 21, ch, { size: 17, fill: '#ff6b5b', font: 'Baloo 2, sans-serif' }));
-      else g += T(x + cw / 2 - 2, y + 22, ch, { size: 22, font: 'Baloo 2, sans-serif' });
+      if (ch === '□' || /[A-Z]/.test(ch)) g += `<rect x="${x}" y="${y}" width="${cw - 4}" height="${rh - 8}" rx="4" fill="#fff4d1" stroke="${INK}" stroke-width="1.8"/>` + (ch === '□' ? '' : T(x + cw / 2 - 2, y + 21, ch, { size: 17, fill: '#ff6b5b', font: 'Signika, sans-serif' }));
+      else g += T(x + cw / 2 - 2, y + 22, ch, { size: 22, font: 'Signika, sans-serif' });
     });
     if (i === rows.length - 2) g += T(22, y + 22, op, { size: 22 }) + `<line x1="12" y1="${y + rh + 2}" x2="${W - 6}" y2="${y + rh + 2}" stroke="${INK}" stroke-width="2.4"/>`;
   });
@@ -35,7 +35,7 @@ export function shapeSum(lines, { label = '' } = {}) {
       if (k) { g += T(x - 2, y + 6, it.op || '+', { size: 18 }); x += 16; }
       g += SHAPE[it.s](x + 6, y); x += 34;
     });
-    g += T(x + 4, y + 7, '= ' + res, { size: 18, anchor: 'start', font: 'Baloo 2, sans-serif' }); W = Math.max(W, x + 60);
+    g += T(x + 4, y + 7, '= ' + res, { size: 18, anchor: 'start', font: 'Signika, sans-serif' }); W = Math.max(W, x + 60);
   });
   return svg(`0 0 ${W} ${lines.length * rh + 8}`, g, label, `style="max-width:${Math.min(W, 380)}px"`);
 }

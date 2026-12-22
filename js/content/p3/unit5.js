@@ -16,7 +16,7 @@ function numShape(nodes, lines, vals, { s = 62, r = 21, label = 'number shape', 
   nodes.forEach((p, i) => {
     const [x, y] = P(p), v = vals[i] ?? '', letter = /^[A-Z?]$/.test(v);
     g += `<circle cx="${x}" cy="${y}" r="${r}" fill="${letter ? SUN : '#fff'}" stroke="${INK}" stroke-width="2.5"/>`;
-    if (v !== '') g += T(x, y + 7, v, { size: 19, fill: letter ? CORAL : INK, font: 'Baloo 2, sans-serif' });
+    if (v !== '') g += T(x, y + 7, v, { size: 19, fill: letter ? CORAL : INK, font: 'Signika, sans-serif' });
   });
   return svg(`0 0 ${W.toFixed(0)} ${H.toFixed(0)}`, g, label, `style="max-width:${Math.min(maxw, W).toFixed(0)}px"`);
 }
@@ -34,7 +34,7 @@ function cells(rows, { s = 48, label = 'grid', maxw = 240 } = {}) {
     if (v === null) return;
     const x = 6 + c * s, y = 6 + r * s, letter = /^[A-Z?]$/.test(v);
     g += `<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="${letter ? SUN : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
-    if (v !== '') g += T(x + s / 2, y + s / 2 + 7, v, { size: 20, fill: letter ? CORAL : INK, font: 'Baloo 2, sans-serif' });
+    if (v !== '') g += T(x + s / 2, y + s / 2 + 7, v, { size: 20, fill: letter ? CORAL : INK, font: 'Signika, sans-serif' });
   }));
   return svg(`0 0 ${W} ${H}`, g, label, `style="max-width:${Math.min(maxw, W)}px"`);
 }
@@ -45,7 +45,7 @@ function seq(list, { label = '' } = {}) {
   list.forEach((v, i) => {
     const x = 6 + i * s, q = v === '?';
     g += `<rect x="${x}" y="6" width="${s}" height="${s}" fill="${q ? SUN : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
-    g += T(x + s / 2, 6 + s / 2 + 7, String(v), { size: 18, fill: q ? CORAL : INK, font: 'Baloo 2, sans-serif' });
+    g += T(x + s / 2, 6 + s / 2 + 7, String(v), { size: 18, fill: q ? CORAL : INK, font: 'Signika, sans-serif' });
   });
   return svg(`0 0 ${W} ${s + 12}`, g, label || `The pattern ${list.join(', ')}`, `style="max-width:${Math.min(W, 470)}px"`);
 }

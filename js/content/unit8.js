@@ -2,8 +2,8 @@
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const INK = A.ink, S = A.stroke;
-const HF = 'font-family="Baloo 2, sans-serif" font-weight="800"';
-const NF = 'font-family="Nunito, sans-serif" font-weight="800"';
+const HF = 'font-family="Signika, sans-serif" font-weight="800"';
+const NF = 'font-family="Signika, sans-serif" font-weight="800"';
 
 /* ===================== shared helpers ===================== */
 function tbl(head, rows, caption = '', compact = false) {
@@ -325,8 +325,8 @@ function grid(W, Hh, { u = 38, pts = [], rects = [], path = null, guides = [], l
   // axes
   g += `<line x1="${X(0)}" y1="${Y(0)}" x2="${X(W) + 16}" y2="${Y(0)}" stroke="${INK}" stroke-width="3"/><path d="M${X(W) + 24} ${Y(0)} l-11 -6 v12z" fill="${INK}"/>
     <line x1="${X(0)}" y1="${Y(0)}" x2="${X(0)}" y2="${Y(Hh) - 16}" stroke="${INK}" stroke-width="3"/><path d="M${X(0)} ${Y(Hh) - 24} l-6 11 h12z" fill="${INK}"/>
-    <text x="${X(W) + 22}" y="${Y(0) + 24}" text-anchor="middle" font-family="Nunito, sans-serif" font-style="italic" font-weight="800" font-size="17" fill="${INK}">x</text>
-    <text x="${X(0) + 16}" y="${Y(Hh) - 12}" text-anchor="middle" font-family="Nunito, sans-serif" font-style="italic" font-weight="800" font-size="17" fill="${INK}">y</text>`;
+    <text x="${X(W) + 22}" y="${Y(0) + 24}" text-anchor="middle" font-family="Signika, sans-serif" font-style="italic" font-weight="800" font-size="17" fill="${INK}">x</text>
+    <text x="${X(0) + 16}" y="${Y(Hh) - 12}" text-anchor="middle" font-family="Signika, sans-serif" font-style="italic" font-weight="800" font-size="17" fill="${INK}">y</text>`;
   for (let i = 0; i <= W; i++) g += `<text x="${X(i)}" y="${Y(0) + 22}" text-anchor="middle" ${NF} font-size="15" fill="${INK}">${i}</text>`;
   for (let j = 1; j <= Hh; j++) g += `<text x="${X(0) - 12}" y="${Y(j) + 5}" text-anchor="end" ${NF} font-size="15" fill="${INK}">${j}</text>`;
   for (const [a, b] of guides) g += `<path d="M${X(a)} ${Y(0)} V${Y(b)} H${X(0)}" fill="none" stroke="#d6453a" stroke-width="2.4" stroke-dasharray="6 5"/>`;

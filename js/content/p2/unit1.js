@@ -21,7 +21,7 @@ function cupFlip(k, { label = '' } = {}) {
     : `<path d="M${x + 6} 20 h28 l6 44 h-40 z" fill="#4aa8ff" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>`;
   const g = cup(14, false) + T(34, 84, 'start', { size: 12 }) +
     `<path d="M66 42 H196 m-8 -6 l8 6 l-8 6" fill="none" stroke="#ff6b5b" stroke-width="2.5" stroke-linecap="round"/>` + T(131, 32, `turned over ${k} times`, { size: 12, fill: '#ff6b5b' }) +
-    `<rect x="208" y="20" width="40" height="44" rx="6" fill="#fff4d1" stroke="${INK}" stroke-width="2" stroke-dasharray="5 4"/>` + T(228, 50, '?', { size: 22, font: 'Baloo 2, sans-serif' }) + T(228, 84, 'end', { size: 12 });
+    `<rect x="208" y="20" width="40" height="44" rx="6" fill="#fff4d1" stroke="${INK}" stroke-width="2" stroke-dasharray="5 4"/>` + T(228, 50, '?', { size: 22, font: 'Signika, sans-serif' }) + T(228, 84, 'end', { size: 12 });
   return svg('0 0 262 92', g, label || `A cup that starts upside down and is turned over ${k} times`, 'style="max-width:300px"');
 }
 

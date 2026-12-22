@@ -14,16 +14,16 @@ function wholeDecLine(x, a, b, label = '') {
   const L = 30, R = 330, sx = v => L + (v - a) * (R - L) / (b - a);
   const n = Math.floor(x), px = sx(x), pn = sx(n);
   let ticks = '';
-  for (let v = a; v <= b; v++) ticks += `<path d="M${sx(v)} 62 v16" stroke="${A.ink}" stroke-width="3"/><text x="${sx(v)}" y="100" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="16" fill="${A.ink}">${v}</text>`;
+  for (let v = a; v <= b; v++) ticks += `<path d="M${sx(v)} 62 v16" stroke="${A.ink}" stroke-width="3"/><text x="${sx(v)}" y="100" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="16" fill="${A.ink}">${v}</text>`;
   for (let v = a; v < b; v += .1) { const t = sx(v); if (Math.abs(v - Math.round(v)) > 1e-6) ticks += `<path d="M${t.toFixed(1)} 66 v8" stroke="${A.ink}" stroke-width="1.5" opacity=".5"/>`; }
   return svg('0 0 360 150', `
     <path d="M${L - 12} 70 H${R + 14}" stroke="${A.ink}" stroke-width="3" stroke-linecap="round"/>${ticks}
     <path d="M${pn} 48 H${px}" stroke="#ff6b5b" stroke-width="7" stroke-linecap="round"/>
-    <text x="${(pn + px) / 2}" y="40" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#d6453a">decimal part ${label ? '{' + label + '}' : ''}</text>
+    <text x="${(pn + px) / 2}" y="40" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="15" fill="#d6453a">decimal part ${label ? '{' + label + '}' : ''}</text>
     <circle cx="${pn}" cy="70" r="9" fill="#0f9d94" stroke="${A.ink}" stroke-width="3"/>
-    <text x="${pn}" y="128" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#0b7a73">whole part [${label}]</text>
+    <text x="${pn}" y="128" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="15" fill="#0b7a73">whole part [${label}]</text>
     <path d="M${px} 56 v26" stroke="#ff6b5b" stroke-width="3"/><circle cx="${px}" cy="70" r="7" fill="#ff6b5b" stroke="${A.ink}" stroke-width="2.5"/>
-    <text x="${px}" y="22" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="18" fill="${A.ink}">${label} = ${x}</text>`,
+    <text x="${px}" y="22" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="18" fill="${A.ink}">${label} = ${x}</text>`,
   `Number line: ${x} lies between ${n} and ${n + 1}`, 'style="max-width:420px"');
 }
 
@@ -35,8 +35,8 @@ function mooncakeTable() {
   return svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#fff4e0"/>
     <rect x="24" y="132" width="292" height="138" rx="14" fill="#fbe3c0" stroke="${A.ink}" stroke-width="2.5"/>${g}
     <path d="M70 20 v26" stroke="${A.ink}" stroke-width="3"/><polygon points="70,46 78,66 100,66 82,79 89,100 70,87 51,100 58,79 40,66 62,66" fill="#ff6b5b" stroke="${A.ink}" stroke-width="2.5" stroke-linejoin="round"/>
-    <text x="210" y="70" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="22" fill="${A.ink}">50 ÷ 6 = ?</text>
-    <text x="210" y="100" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#d6453a">boxes of 6</text>`,
+    <text x="210" y="70" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="22" fill="${A.ink}">50 ÷ 6 = ?</text>
+    <text x="210" y="100" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="15" fill="#d6453a">boxes of 6</text>`,
     'Fifty mooncakes on a table under a red star lantern, to be packed in boxes of six');
 }
 function kuehBoxes(full, left) {
@@ -45,7 +45,7 @@ function kuehBoxes(full, left) {
   for (let i = 0; i < full; i++) g += box(10 + (i % 4) * 80, 10 + Math.floor(i / 4) * 58);
   const rows = Math.ceil(full / 4);
   for (let j = 0; j < left; j++) g += `<circle cx="${30 + j * 22}" cy="${30 + rows * 58}" r="8" fill="#e0a040" stroke="${A.ink}" stroke-width="2"/>`;
-  return svg(`0 0 340 ${48 + rows * 58}`, g + `<text x="${40 + left * 22}" y="${36 + rows * 58}" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#d6453a">${left} left over</text>`,
+  return svg(`0 0 340 ${48 + rows * 58}`, g + `<text x="${40 + left * 22}" y="${36 + rows * 58}" font-family="Signika, sans-serif" font-weight="800" font-size="15" fill="#d6453a">${left} left over</text>`,
     `${full} full boxes of 6 mooncakes and ${left} left over`, 'style="max-width:380px"');
 }
 

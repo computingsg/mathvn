@@ -2,8 +2,8 @@
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const INK = A.ink, S = A.stroke;
-const HEAD = 'font-family="Baloo 2, sans-serif" font-weight="800"';
-const BODY = 'font-family="Nunito, sans-serif" font-weight="800"';
+const HEAD = 'font-family="Signika, sans-serif" font-weight="800"';
+const BODY = 'font-family="Signika, sans-serif" font-weight="800"';
 const TEAL = '#0f9d94', CORAL = '#ff6b5b', SUN = '#ffc94a', GRAPE = '#7b61ff', LEAF = '#3dbb6b', SKY = '#4aa8ff';
 const GROUP_C = [SUN, SKY, GRAPE];          // 1-digit, 2-digit, 3-digit groups
 const GROUP_L = ['#fff1c7', '#d9ecff', '#e6e0ff'];

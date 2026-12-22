@@ -203,7 +203,7 @@ const p5L5 = {
   title: 'Maths in Life: What Did You Have for Breakfast?',
   intro: 'Phở, bánh mì, <i>xôi</i> (sticky rice) or <i>cháo</i> (rice porridge)? In Vietnam, breakfast often comes from a stall on the way to school. A <b>pie chart</b> shows how a whole class is shared out, using <b>percentages</b>.',
   skills: ['Read a pie chart', 'Find a percentage of a total', 'Compare how often'],
-  img: { src: 'img/p5/l5-banner.webp', alt: 'Early morning at a street food stall, where a woman ladles steaming noodle soup and pupils eat on low plastic stools.' },
+  img: { src: 'img/p5/l5-banner.webp', alt: 'Early morning at a street food stall, where a cook ladles steaming noodle soup and pupils eat on low plastic stools.' },
   explore: {
     setup: 'Class 5A has <b>40</b> pupils. Each one names one breakfast. Mỷ draws the pie chart. How many pupils had each breakfast?',
     img: { src: 'img/p5/l5-explore.webp', alt: 'A wooden table with a bowl of phở, a bánh mì, sticky rice in a banana leaf and a bowl of rice porridge.' },

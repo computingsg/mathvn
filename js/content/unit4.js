@@ -2,8 +2,8 @@
 import * as A from '../art.js';
 const { svg, kid, leo } = A;
 const INK = A.ink, S = A.stroke;
-const HF = 'font-family="Baloo 2, sans-serif" font-weight="800"';
-const NF = 'font-family="Nunito, sans-serif" font-weight="800"';
+const HF = 'font-family="Signika, sans-serif" font-weight="800"';
+const NF = 'font-family="Signika, sans-serif" font-weight="800"';
 
 /* ===================== shared helpers ===================== */
 // Simple HTML table. head: [..], rows: [[..],..]; cells may be {v, cls}

@@ -9,7 +9,7 @@ function slots(labels, { w = 54, h = 46, gap = 10, colors = null, caption = '', 
   let g = '';
   labels.forEach((t, i) => {
     const x = 10 + i * (w + gap);
-    g += `<rect x="${x}" y="10" width="${w}" height="${h}" rx="10" fill="${colors ? colors[i] : (t ? '#fff4d1' : '#fff')}" stroke="${INK}" stroke-width="2.5" ${t ? '' : 'stroke-dasharray="5 4"'}/>` + T(x + w / 2, 10 + h / 2 + 6, t, { size: 17, font: 'Baloo 2, sans-serif' });
+    g += `<rect x="${x}" y="10" width="${w}" height="${h}" rx="10" fill="${colors ? colors[i] : (t ? '#fff4d1' : '#fff')}" stroke="${INK}" stroke-width="2.5" ${t ? '' : 'stroke-dasharray="5 4"'}/>` + T(x + w / 2, 10 + h / 2 + 6, t, { size: 17, font: 'Signika, sans-serif' });
   });
   if (caption) g += T(W / 2, h + 34, caption, { size: 14, fill: '#4a5670' });
   return svg(`0 0 ${W} ${h + (caption ? 44 : 22)}`, g, label || `A row of ${n} slots: ${labels.map(x => x || 'empty').join(', ')}`, `style="max-width:${Math.min(W, 460)}px"`);
@@ -19,7 +19,7 @@ function gapsFig(items, mark = '^') {
   const n = items.length, w = 46, gap = 34, W = n * w + (n + 1) * gap;
   let g = '';
   for (let i = 0; i <= n; i++) { const x = i * (w + gap) + gap / 2; g += `<path d="M${x - 9} 66 L${x} 50 L${x + 9} 66" fill="none" stroke="#ff6b5b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`; }
-  items.forEach((t, i) => { const x = gap + i * (w + gap); g += `<rect x="${x}" y="10" width="${w}" height="40" rx="9" fill="#cdeffd" stroke="${INK}" stroke-width="2.5"/>` + T(x + w / 2, 36, t, { size: 15, font: 'Baloo 2, sans-serif' }); });
+  items.forEach((t, i) => { const x = gap + i * (w + gap); g += `<rect x="${x}" y="10" width="${w}" height="40" rx="9" fill="#cdeffd" stroke="${INK}" stroke-width="2.5"/>` + T(x + w / 2, 36, t, { size: 15, font: 'Signika, sans-serif' }); });
   return svg(`0 0 ${W} 76`, g, `${n} items in a row with ${n + 1} gaps marked (between them and at both ends)`, `style="max-width:${Math.min(W, 440)}px"`);
 }
 // round table with n seats; labels optional

@@ -10,7 +10,7 @@ export function graph(series, { xmax, ymax, xstep, ystep, xlab = 'Time (min)', y
   for (let t = 0; t <= xmax + 1e-9; t += xstep) g += `<line x1="${X(t)}" y1="${Y(0)}" x2="${X(t)}" y2="${Y(ymax)}" stroke="#e3e9f2" stroke-width="1"/>` + T(X(t), H - B + 16, +t.toFixed(2), { size: 11, weight: 700, fill: '#56627a' });
   for (let d = 0; d <= ymax + 1e-9; d += ystep) g += `<line x1="${X(0)}" y1="${Y(d)}" x2="${X(xmax)}" y2="${Y(d)}" stroke="#e3e9f2" stroke-width="1"/>` + T(L - 6, Y(d) + 4, +d.toFixed(2), { size: 11, weight: 700, fill: '#56627a', anchor: 'end' });
   g += `<line x1="${X(0)}" y1="${Y(0)}" x2="${X(xmax)}" y2="${Y(0)}" stroke="${INK}" stroke-width="2.5"/><line x1="${X(0)}" y1="${Y(0)}" x2="${X(0)}" y2="${Y(ymax)}" stroke="${INK}" stroke-width="2.5"/>`;
-  g += T((L + W - R) / 2, H - 6, xlab, { size: 12 }) + `<text x="14" y="${(Tp + H - B) / 2}" transform="rotate(-90 14 ${(Tp + H - B) / 2})" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="12" fill="${INK}">${ylab}</text>`;
+  g += T((L + W - R) / 2, H - 6, xlab, { size: 12 }) + `<text x="14" y="${(Tp + H - B) / 2}" transform="rotate(-90 14 ${(Tp + H - B) / 2})" text-anchor="middle" font-family="Signika, sans-serif" font-weight="800" font-size="12" fill="${INK}">${ylab}</text>`;
   series.forEach((s, i) => {
     g += `<polyline points="${s.pts.map(([t, d]) => `${X(t).toFixed(1)},${Y(d).toFixed(1)}`).join(' ')}" fill="none" stroke="${s.color}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>`;
     if (s.label) { const [t, d] = s.pts[s.lp ?? 1]; g += T(X(t) + (s.dx ?? 8), Y(d) + (s.dy ?? -8), s.label, { size: 12, fill: s.color, anchor: 'start' }); }
