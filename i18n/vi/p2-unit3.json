@@ -59,7 +59,7 @@
  "p2t04|practice.7.prompt": "Viết thành <b>một</b> phép nhân: 8 + 8 + 8 + 8 + 8 − 8",
  "p2t04|practice.7.hint": "Năm số 8, rồi bớt đi một số 8.",
  "p2t04|practice.7.solution.0": "Năm số 8 bớt đi một số 8 còn bốn số 8: <b>4</b> × 8 = 32.",
- "p2t04|practice.8.prompt": "Hội trường của trường có <b>30</b> cái ghế xếp thành các hàng, mỗi hàng <b>6</b> cái. Bác bảo vệ cất đi <b>2</b> hàng. Còn lại bao nhiêu cái ghế?",
+ "p2t04|practice.8.prompt": "Trong buổi diễn <i>múa rối nước</i>, có <b>30</b> cái ghế xếp bên ao làng, mỗi hàng <b>6</b> cái. Một chú cất đi <b>2</b> hàng. Còn lại bao nhiêu cái ghế?",
  "p2t04|practice.8.template": "{0} cái ghế",
  "p2t04|practice.8.hint": "Trước hết tìm số hàng: 30 ÷ 6.",
  "p2t04|practice.8.solution.0": "30 ÷ 6 = 5 hàng.",

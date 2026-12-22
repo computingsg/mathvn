@@ -146,7 +146,7 @@ const t13 = {
     { id: 'e', level: 2, type: 'blanks', prompt: 'Find the missing digit.',
       template: 'A6 ÷ 4 = 14 &nbsp;&nbsp; A = {0}', blanks: [{ answer: 5 }], hint: 'Turn it into a multiplication: 14 × 4.',
       solution: ['14 × 4 = 40 + 16 = 56.', 'So A6 = 56 and A = <b>5</b>.'] },
-    { id: 'f', level: 2, type: 'blanks', prompt: '<b>3</b> friends share some marbles equally. Each gets <b>15</b>, and <b>none</b> are left. How many marbles were there?',
+    { id: 'f', level: 2, type: 'blanks', prompt: '<b>3</b> friends share some roasted peanuts equally. Each gets <b>15</b>, and <b>none</b> are left. How many peanuts were there?',
       template: '{0}', blanks: [{ answer: 45 }], hint: '□ ÷ 3 = 15.', solution: ['15 × 3 = <b>45</b>.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'A 2-digit number divided by <b>4</b> gives <b>2A</b>, with nothing left over. The number ends in <b>2</b>. Find the number.',
       template: '{0}', blanks: [{ answer: 92 }], hint: 'List 20 × 4, 21 × 4, 22 × 4, … and stop at 2 digits.', solution: ['20 × 4 = 80, 21 × 4 = 84, 22 × 4 = 88, 23 × 4 = 92, 24 × 4 = 96. 25 × 4 = 100 has 3 digits.', 'Only <b>92</b> ends in 2.'] },

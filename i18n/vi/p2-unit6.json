@@ -90,7 +90,7 @@
  "p2t13|practice.4.template": "A6 ÷ 4 = 14 &nbsp;&nbsp; A = {0}",
  "p2t13|practice.4.hint": "Đổi thành phép nhân: 14 × 4.",
  "p2t13|practice.4.solution.1": "Vậy A6 = 56 và A = <b>5</b>.",
- "p2t13|practice.5.prompt": "<b>3</b> bạn chia đều một số viên bi. Mỗi bạn được <b>15</b> viên, và <b>không</b> còn thừa viên nào. Lúc đầu có bao nhiêu viên bi?",
+ "p2t13|practice.5.prompt": "<b>3</b> bạn chia đều một số hạt lạc rang. Mỗi bạn được <b>15</b> hạt, và <b>không</b> còn thừa hạt nào. Lúc đầu có bao nhiêu hạt lạc?",
  "p2t13|practice.6.prompt": "Một số có 2 chữ số chia cho <b>4</b> được <b>2A</b> và không có dư. Số đó có tận cùng là <b>2</b>. Tìm số đó.",
  "p2t13|practice.6.hint": "Liệt kê 20 × 4, 21 × 4, 22 × 4, … và dừng lại khi hết số có 2 chữ số.",
  "p2t13|practice.6.solution.0": "20 × 4 = 80, 21 × 4 = 84, 22 × 4 = 88, 23 × 4 = 92, 24 × 4 = 96. 25 × 4 = 100 là số có 3 chữ số.",

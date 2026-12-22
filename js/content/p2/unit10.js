@@ -33,7 +33,7 @@ const CZ = {
   practice: [
     { id: 'a', level: 1, type: 'blanks', prompt: 'What is the sum of all the <b>even</b> numbers from 2 to 10?',
       template: '{0}', blanks: [{ answer: 30 }], hint: '2 + 4 + 6 + 8 + 10. Pair them up!', solution: ['(2 + 8) + (4 + 6) + 10 = 10 + 10 + 10 = <b>30</b>.'] },
-    { id: 'b', level: 1, type: 'blanks', prompt: 'A ribbon <b>1 m</b> long is cut into pieces of <b>20 cm</b>. How many cuts are needed?',
+    { id: 'b', level: 1, type: 'blanks', prompt: 'A strip of brocade <b>1 m</b> long is cut into pieces of <b>20 cm</b>. How many cuts are needed?',
       template: '{0} cuts', blanks: [{ answer: 4 }], hint: '1 m = 100 cm. How many pieces?', solution: ['100 ÷ 20 = 5 pieces.', '5 − 1 = <b>4</b> cuts.'] },
     { id: 'c', level: 1, type: 'blanks', prompt: 'Work it out.',
       template: '(25 − 5) ÷ 4 + 3 × 2 = {0}', blanks: [{ answer: 11 }], hint: 'Brackets first, then × and ÷, then +.', solution: ['(20) ÷ 4 = 5 and 3 × 2 = 6.', '5 + 6 = <b>11</b>.'] },

@@ -40,6 +40,7 @@ export const UNITS = [
       { id: 'p2t14', n: 14, title: 'Fill in the Signs' },
       { id: 'p2t15', n: 15, title: 'Number and Shape Patterns' },
       { id: 'p2t16', n: 16, title: 'Shapes That Stand for Numbers' },
+      { id: 'p2L6', n: 'Life', title: 'Maths in Life: Patterns on Brocade', feature: true },
       { id: 'p2L3', n: 'Life', title: 'Maths in Life: Footprint Detectives', feature: true },
       { id: 'p2L4', n: 'Life', title: 'Maths in Life: The Hundred Birds Rhyme', feature: true },
     ] },

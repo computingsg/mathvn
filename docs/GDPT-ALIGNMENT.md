@@ -112,6 +112,7 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 | p1t20 | Counting Line Segments | Grade 2: points, line segments (điểm, đoạn thẳng); Grade 1 addition within 100 | Enrichment | Line segments are named in Grade 2; counting all segments (đếm đoạn thẳng) is enrichment. |
 | p1t21 | Making Numbers with Cards | Grade 1: numbers to 100, tens and ones, comparing; Grade 2: 3-digit numbers | Partly | 2-digit biggest/smallest fit Grade 1; 3-digit numbers are Grade 2; listing all arrangements is enrichment. Question g uses even numbers, which are not a named primary topic. |
 | p1L4 | Maths in Life: How Many Games? | Grade 1: addition within 100 | Enrichment | Round robin and handshake counting (bài toán bắt tay) are enrichment; 6 × 5 in the explore is Grade 2–3 content, used only as a mistaken idea. |
+| p1L5 | Maths in Life: The Ô Ăn Quan Game | Grade 1: counting, + and − within 100 | Partly | Folk game; scoring (quan = 10) and rules vary by region. The sum-and-difference question is enrichment. |
 
 ### P1 Unit 8 (Grade 1): Draw a Diagram — GDPT 2018 fit
 
@@ -183,6 +184,7 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 | p2t16 | Shapes That Stand for Numbers | Grade 2–3: finding an unknown term/factor; Grade 7: algebraic expressions | Enrichment | Early algebra by substitution. Question i (money) uses thousand đồng (mango 30 thousand, 3 durians 270 thousand). |
 | p2L3 | Footprint Detectives | Grade 2: length in cm, dm, m; Grade 3: tables 6–9, 2-digit × 1-digit | Partly | Estimating with height ≈ 7 × foot; most products are Grade 3. Question h (10 footprints, 9 gaps) is a bài toán trồng cây idea. |
 | p2L4 | The Hundred Birds Rhyme | Grade 2: × as equal groups; Grade 3: tables 3–9 | Partly | Historical puzzle (Lun Wenxu, Ming dynasty); the Vietnamese rhyme uses "tốp" (groups) so "ba tốp bốn con" reads unambiguously as 3 × 4. |
+| p2L6 | Maths in Life: Patterns on Brocade | Grade 2: × as equal groups, flat shapes | Partly | Repeating units are enrichment (division with remainder is Grade 3). The drawn motifs are generic, not real H'Mông or Ê Đê designs. |
 
 ### P2 Unit 7 · Maths Modelling (Grade 2 / Lớp 2): GDPT 2018 mapping
 
@@ -290,6 +292,8 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 |---|---|---|---|---|
 | p3t23 | Passing the Ball | Enrichment: addition principle in counting (quy tắc cộng), using Grade 3 addition | Enrichment | Counting rules are taught formally only in upper secondary (Grade 10). |
 | p3L4 | The Postman's Route | Enrichment: Euler paths, one-stroke drawings (vẽ bằng một nét); uses odd/even numbers (Grades 2–3) and addition | Enrichment | Graph theory is not in the programme; one-stroke puzzles are popular Vietnamese enrichment. |
+| p3L5 | Maths in Life: How Many Motorbikes? | Grades 2–3: kiểm đếm, biểu đồ tranh, bảng số liệu, khả năng xảy ra; Grade 4: biểu đồ cột | Core | First data and chance page. Counts are invented for the lesson. |
+| p3L6 | Maths in Life: Which Animal Is Your Year? | Grade 3: division with remainder | Partly | Dividing by 12 can be done by counting in twelves; the pigeonhole question is enrichment. |
 
 ### P3 Unit 10 · Multiplying Choices: GDPT 2018 fit
 
@@ -385,6 +389,8 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 |---|---|---|---|---|
 | t21 | Chickens and Rabbits | Enrichment; uses Grade 4 whole-number operations and Grade 3 money (đồng) | Enrichment | Supposition (giả thiết tạm, "gà và thỏ") is classic Vietnamese enrichment ("Toán nâng cao", Violympic), not in the programme. Money questions c and g rescaled ×10,000 to đồng. |
 | t22 | Trying Out Specific Numbers | Grade 4: four operations, fraction of a quantity, adding fractions, average (trung bình cộng) | Enrichment | Work-rate problems (làm chung một công việc) and "moving towards each other" are not in Grade 4 (motion problems come in Grade 5; work-rate is enrichment only). Money questions a, b, f, g rescaled ×10,000. |
+| L3 | Maths in Life: Bánh Chưng for Tết | Grade 4: × and ÷ by two-digit numbers, g and kg, time | Core | Recipe amounts are typical for a medium cake. |
+| L4 | Maths in Life: The Chickens and Dogs Rhyme | Enrichment (giả thiết tạm) with the four operations | Enrichment | Uses the folk rhyme "Vừa gà vừa chó" itself. |
 | S3 | Two Numbers, One Place | Grade 3–4: perimeter and area of rectangles (cm², dm², m²); coordinates on a grid are Grade 7 | Partly | Grid coordinates (across first, then up) are taught only in Grade 7 (mặt phẳng tọa độ); here they need only counting squares. Flat codes changed from Malaysian B-05-12 to the Vietnamese condo style B-05.12 (tòa-tầng.căn). |
 
 ### Grade 4 · Unit 9 (Addition Principle): fit with GDPT 2018
@@ -509,6 +515,8 @@ for division. Labels inside the drawings (SVG) stay in English in both languages
 |---|---|---|---|---|
 | p5t26 | Planning for the Worst Case | Enrichment (trường hợp xấu nhất; uses Grade 3 division with remainder) | Enrichment | Not in the programme; common in Toán nâng cao and Violympic. Question g uses a Grade 5 decimal (33,6). |
 | p5S4 | Maths Story: The Pigeonhole Principle at Recess | Enrichment (nguyên lí Dirichlet; Grade 3 division with remainder) | Enrichment | Pigeonhole is not in the programme at any level of primary or lower secondary; a favourite of olympiad papers. Question h (distance 1,42 cm) touches Grade 8 Pythagoras informally. |
+| p5L4 | Maths in Life: Harvest on the Terraces | Grade 4: yến, tạ, tấn; Grade 5: héc-ta, decimals, percentages | Core | Sào = 360 m² is the northern unit. Yields are rounded. |
+| p5S5 | Maths Story: A Hundred Buffaloes, a Hundred Bundles | Enrichment (four operations, divisibility by 3) | Enrichment | Folk verse "Trăm trâu trăm cỏ"; the page finds all three answers. |
 
 ### P5 Unit 13 · Challenge Zone (Lớp 5)
 

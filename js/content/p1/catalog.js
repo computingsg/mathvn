@@ -30,6 +30,7 @@ export const UNITS = [
       { id: 'p1t09', n: 9, title: 'How Adding Works' },
       { id: 'p1t10', n: 10, title: 'Making Tens' },
       { id: 'p1L1', n: 'Life', title: 'Maths in Life: Why Is There No 3,000-đồng Note?', feature: true },
+      { id: 'p1L5', n: 'Life', title: 'Maths in Life: The Ô Ăn Quan Game', feature: true },
     ] },
   { id: 5, part: 'A', title: 'Shape Sense', icon: 'geometry', color: '#f2a516',
     topics: [

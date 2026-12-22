@@ -43,7 +43,7 @@
  "p2t01|practice.4.hint": "1, 3, 5, … 25. Ghép mỗi số lẻ với số chẵn đứng ngay sau nó.",
  "p2t01|practice.4.solution.0": "Từ 1 đến 24 có 12 số lẻ và 12 số chẵn.",
  "p2t01|practice.4.solution.1": "25 cũng là số lẻ, nên có 12 + 1 = <b>13</b> số lẻ.",
- "p2t01|practice.5.prompt": "Đèn hội trường đang <b>tắt</b>. Mỷ bấm công tắc <b>9</b> lần. Bây giờ đèn bật hay tắt?",
+ "p2t01|practice.5.prompt": "Dây đèn trên cây quất ngày Tết đang <b>tắt</b>. Mỷ bấm công tắc <b>9</b> lần. Bây giờ đèn bật hay tắt?",
  "p2t01|practice.5.options.0": "Bật",
  "p2t01|practice.5.options.1": "Tắt",
  "p2t01|practice.5.hint": "Bấm lần 1: bật. Lần 2: tắt. Lần 3: bật. Sau một số lẻ lần bấm thì sao?",

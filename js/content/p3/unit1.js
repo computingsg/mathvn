@@ -99,7 +99,7 @@ const t01 = {
       template: '{0}', blanks: [{ answer: 5 }],
       hint: 'Try 4 first: is 5.42 bigger than 5.46?',
       solution: ['5.42 &lt; 5.46, so 4 is too small.', '5.52 &gt; 5.46, so the smallest digit is <b>5</b>.'] },
-    { id: 'f', level: 2, type: 'mcq', prompt: 'Four pieces of ribbon measure 4.09 m, 4.90 m, 4.19 m and 4.1 m. Put them in order from <b>shortest</b> to <b>longest</b>.',
+    { id: 'f', level: 2, type: 'mcq', prompt: 'A tailor in Hội An has four pieces of silk: 4.09 m, 4.90 m, 4.19 m and 4.1 m. Put them in order from <b>shortest</b> to <b>longest</b>.',
       options: ['4.09 m, 4.1 m, 4.19 m, 4.90 m', '4.1 m, 4.09 m, 4.19 m, 4.90 m', '4.09 m, 4.19 m, 4.1 m, 4.90 m', '4.90 m, 4.19 m, 4.1 m, 4.09 m'], answer: [0],
       hint: '4.1 m is the same as 4.10 m.',
       solution: ['Write each with two decimal places: 4.09, 4.90, 4.19, 4.10.', 'Order: <b>4.09 m, 4.1 m, 4.19 m, 4.90 m</b>'] },

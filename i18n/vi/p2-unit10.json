@@ -22,7 +22,7 @@
  "p2CZ|keys.3.text": "Thay đáp số trở lại vào đề bài.",
  "p2CZ|practice.0.prompt": "Tổng của tất cả các số <b>chẵn</b> từ 2 đến 10 là bao nhiêu?",
  "p2CZ|practice.0.hint": "2 + 4 + 6 + 8 + 10. Ghép thành từng cặp!",
- "p2CZ|practice.1.prompt": "Một sợi ruy băng dài <b>1 m</b> được cắt thành các đoạn dài <b>20 cm</b>. Cần cắt bao nhiêu lần?",
+ "p2CZ|practice.1.prompt": "Một dải thổ cẩm dài <b>1 m</b> được cắt thành các đoạn dài <b>20 cm</b>. Cần cắt bao nhiêu lần?",
  "p2CZ|practice.1.template": "{0} lần cắt",
  "p2CZ|practice.1.hint": "1 m = 100 cm. Được bao nhiêu đoạn?",
  "p2CZ|practice.1.solution.0": "100 ÷ 20 = 5 đoạn.",

@@ -45,7 +45,7 @@
  "p3t01|practice.4.hint": "Thử số 4 trước: 5,42 có lớn hơn 5,46 không?",
  "p3t01|practice.4.solution.0": "5,42 &lt; 5,46, nên 4 là quá bé.",
  "p3t01|practice.4.solution.1": "5,52 &gt; 5,46, nên chữ số bé nhất là <b>5</b>.",
- "p3t01|practice.5.prompt": "Bốn đoạn ruy băng dài 4,09 m, 4,90 m, 4,19 m và 4,1 m. Em hãy xếp chúng theo thứ tự từ <b>ngắn nhất</b> đến <b>dài nhất</b>.",
+ "p3t01|practice.5.prompt": "Một thợ may ở Hội An có bốn mảnh lụa dài 4,09 m, 4,90 m, 4,19 m và 4,1 m. Em hãy xếp chúng theo thứ tự từ <b>ngắn nhất</b> đến <b>dài nhất</b>.",
  "p3t01|practice.5.hint": "4,1 m cũng bằng 4,10 m.",
  "p3t01|practice.5.solution.0": "Viết mỗi số với hai chữ số ở phần thập phân: 4,09; 4,90; 4,19; 4,10.",
  "p3t01|practice.5.solution.1": "Thứ tự: <b>4,09 m; 4,1 m; 4,19 m; 4,90 m</b>",

@@ -17,6 +17,7 @@ export const UNITS = [
     topics: [
       { id: 't05', n: 5, title: 'Smart Multiplication with the Distributive Law' },
       { id: 't06', n: 6, title: 'Place Value Puzzles' },
+      { id: 'L3', n: 'Life', title: 'Maths in Life: Bánh Chưng for Tết', feature: true },
     ] },
   { id: 3, part: 'A', title: 'Seeing Shapes', icon: 'geometry', color: '#7b61ff',
     topics: [
@@ -52,6 +53,7 @@ export const UNITS = [
     topics: [
       { id: 't21', n: 21, title: 'Chickens and Rabbits' },
       { id: 't22', n: 22, title: 'Trying Out Specific Numbers' },
+      { id: 'L4', n: 'Life', title: 'Maths in Life: The Chickens and Dogs Rhyme', feature: true },
       { id: 'S3', n: 'Story', title: 'Maths Story: Two Numbers, One Place', feature: true },
     ] },
   { id: 9, part: 'B', title: 'Addition Principle', icon: 'add', color: '#3dbb6b',

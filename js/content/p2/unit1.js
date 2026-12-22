@@ -70,7 +70,7 @@ const t01 = {
       template: '{0}', blanks: [{ answer: 13 }],
       hint: '1, 3, 5, … 25. Pair each odd number with the even number just after it.',
       solution: ['1 to 24 has 12 odd and 12 even numbers.', '25 is odd too, so there are 12 + 1 = <b>13</b>.'] },
-    { id: 'f', level: 2, type: 'mcq', prompt: 'The hall lights are <b>off</b>. Mỷ presses the switch <b>9</b> times. Are the lights on or off now?',
+    { id: 'f', level: 2, type: 'mcq', prompt: 'The string of lights on the Tết kumquat tree is <b>off</b>. Mỷ presses the switch <b>9</b> times. Are the lights on or off now?',
       options: ['On', 'Off'], answer: 0,
       hint: 'Press 1: on. Press 2: off. Press 3: on. What happens on odd presses?',
       solution: ['After an odd number of presses the lights are on; after an even number they are off.', '9 is odd, so the lights are <b>on</b>.'] },

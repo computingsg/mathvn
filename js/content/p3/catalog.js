@@ -37,6 +37,7 @@ export const UNITS = [
       { id: 'p3t12', n: 12, title: 'Number Patterns' },
       { id: 'p3t13', n: 13, title: 'Number Tables and Calendars' },
       { id: 'p3L2', n: 'Life', title: 'Maths in Life: The Question You Can\'t Say No To', feature: true },
+      { id: 'p3L5', n: 'Life', title: 'Maths in Life: How Many Motorbikes?', feature: true },
     ] },
   { id: 6, part: 'A', title: 'Maths Modelling', icon: 'model', color: '#3dbb6b',
     topics: [
@@ -44,6 +45,7 @@ export const UNITS = [
       { id: 'p3t15', n: 15, title: 'Catching Up' },
       { id: 'p3t16', n: 16, title: 'Overlapping Lengths' },
       { id: 'p3L3', n: 'Life', title: 'Maths in Life: The Counting-Off Game', feature: true },
+      { id: 'p3L6', n: 'Life', title: 'Maths in Life: Which Animal Is Your Year?', feature: true },
     ] },
   { id: 7, part: 'B', title: 'Draw a Diagram', icon: 'bar', color: '#0f9d94',
     topics: [

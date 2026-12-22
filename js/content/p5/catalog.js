@@ -27,6 +27,7 @@ export const UNITS = [
       { id: 'p5t10', n: 10, title: 'Same Area, New Shape' },
       { id: 'p5t11', n: 11, title: 'Surface Area Shortcuts' },
       { id: 'p5L1', n: 'Life', title: 'Maths in Life: Packing with the Least Material', feature: true },
+      { id: 'p5L4', n: 'Life', title: 'Maths in Life: Harvest on the Terraces', feature: true },
     ] },
   { id: 4, part: 'A', title: 'Logical Thinking', icon: 'logic', color: '#f2a516',
     topics: [
@@ -49,6 +50,7 @@ export const UNITS = [
     topics: [
       { id: 'p5t18', n: 18, title: 'Taking the Whole Job as 1' },
       { id: 'p5t19', n: 19, title: 'Grass That Keeps Growing' },
+      { id: 'p5S5', n: 'Story', title: 'Maths Story: A Hundred Buffaloes, a Hundred Bundles', feature: true },
     ] },
   { id: 8, part: 'B', title: 'Use an Equation', icon: 'suppose', color: '#7b61ff',
     topics: [
