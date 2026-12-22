@@ -13,7 +13,7 @@ const P = {
   jalong: { name: 'Páo', skin: '#e9bf9a', hair: 'short', hairC: '#1d1716' },
   hafiz: { name: 'Huy', skin: '#c9946c', hair: 'short', hairC: '#231a17' },
   junjie: { name: 'Gia Hào', skin: '#f6d6b6', hair: 'short', hairC: '#2b2321' },
-  kumar: { name: 'Danh Út', skin: '#b07850', hair: 'curly', hairC: '#1d1716' },
+  kumar: { name: 'Danh Út', skin: '#d3a077', hair: 'fringe', hairC: '#1d1716' },
   nurul: { name: 'Hoa', skin: '#e9bf9a', hair: 'ponytail', hairC: '#1f1714' },
   farah: { name: 'Lan', skin: '#e9bf9a', hair: 'bob', hairC: '#1f1714' },
   siti: { name: "H'Nhi", skin: '#c99a72', hair: 'ponytail', hairC: '#1d1716' },

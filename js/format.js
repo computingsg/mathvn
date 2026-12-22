@@ -22,11 +22,15 @@ export function fmt(str) {
     .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
 }
 
+// Vietnamese counting words a child may add after a number, with the noun: "7 quả táo", "3 cách".
+const COUNT_WORD = /(\d)\s*(?:quả|trái|cách|con|cây|chiếc|cái|lá|tờ|túi|hộp|gói|hình|khối|que|lần|trận|chữ số|số|ô|đoạn|chậu|điểm|đỉnh|cạnh|nhãn|miếng|mảnh|thẻ|lọ|chai|cốc|ghế|bàn|bậc|hàng|cột|vòng|đường|loại|vé|suất|chuyến|nhóm|thùng|cm³|m³|dm²|đơn vị|cháu|khách|xe|tầng|căn|bánh|viên|bạn|cuốn|quyển)(?:\s[^\d]{1,20})?$/;
+
 // Parse what a child types: "0.625", ".5", "7/4", "1 3/4", "1,200", "$12", "12 cm"
 export function parseNum(raw) {
   if (raw == null) return NaN;
   let s = String(raw).trim().toLowerCase()
-    .replace(/^rm\s*/, '').replace(/\s*(nghìn đồng|đồng|vnđ|vnd|đ|₫)$/, '').replace(/[$,]/g, '').replace(/(\d) (?=\d{3}\b)/g, '$1').replace(/\s*(km\/h|km\/j|m\/s|cm²|m²|cm2|m2|hours?|hrs?|jam|seconds?|secs?|saat|pages?|halaman|muka surat|cents?|sen|¢|cm|m|km|kg|g|l|ml|years?|tahun|min|mins|minutes|minit|s|h|°|degrees?|darjah|km\/giờ|giờ|phút|giây|trang|tuổi|năm|ngày|tuần|tháng|độ|lít|cái|quyển|viên|bạn|người|học sinh)$/, '')
+    .replace(/^rm\s*/, '').replace(/\s*(nghìn đồng|đồng|vnđ|vnd|đ|₫)$/, '').replace(/\$/g, '').replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/(\d) (?=\d{3}\b)/g, '$1')
+    .replace(COUNT_WORD, '$1').replace(/\s*(km\/h|km\/j|m\/s|cm²|m²|cm2|m2|hours?|hrs?|jam|seconds?|secs?|saat|pages?|halaman|muka surat|cents?|sen|¢|cm|m|km|kg|g|l|ml|years?|tahun|min|mins|minutes|minit|s|h|°|degrees?|darjah|km\/giờ|giờ|phút|giây|trang|tuổi|năm|ngày|tuần|tháng|độ|lít|cái|quyển|viên|bạn|người|học sinh)$/, '')
     .replace(/[−–]/g, '-').replace(/÷/g, '/').trim();
   if (s === '') return NaN;
   let m = s.match(/^(-?\d+)\s+(\d+)\s*\/\s*(\d+)$/);
@@ -42,7 +46,14 @@ export function parseNumVi(raw) {
   const s = String(raw).trim().replace(/(\d)[.\u00a0\u202f](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(?=\d)/g, '$1.');
   return s === String(raw).trim() ? NaN : parseNum(s);
 }
-export const numReadings = raw => [parseNum(raw), parseNumVi(raw)].filter(isFinite);
+// "30 nghìn", "35k" and "2 triệu" as full amounts in đồng. (Answers counted in thousand đồng still match "30 nghìn đồng" as 30.)
+function parseShortMoney(raw) {
+  const m = String(raw ?? '').trim().toLowerCase().match(/^(.*\d)\s*(nghìn|ngàn|k|triệu)(?:\s*(?:đồng|vnđ|vnd|đ|₫))?$/);
+  if (!m) return [];
+  const by = m[2] === 'triệu' ? 1e6 : 1e3;
+  return [parseNum(m[1]), parseNumVi(m[1])].filter(isFinite).flatMap(n => [n * by, n]);
+}
+export const numReadings = raw => [parseNum(raw), parseNumVi(raw), ...parseShortMoney(raw)].filter(isFinite);
 export function sameNum(a, b) {
   if (!isFinite(a) || !isFinite(b)) return false;
   return Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a), Math.abs(b));

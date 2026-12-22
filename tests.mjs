@@ -53,7 +53,12 @@ pc.push([{ kind: 'set', answer: [3, 5] }, '5 or 3', true], [{ kind: 'set', answe
   [{ kind: 'pair', answer: [2, -1] }, '(2, −1)', true], [{ kind: 'pair', answer: [2, -1] }, '(-1, 2)', false],
   [{ kind: 'ineq', answer: 'm<2' }, '2>m', true], [{ kind: 'ineq', answer: 'm<2' }, 'm<=2', false], [{ kind: 'ineq', answer: '-1<=x<3' }, '-1 ≤ x < 3', true],
   [{ kind: 'expr', answer: '3x-4' }, '-(4-3x)', true], [{ kind: 'expr', answer: '3x-4', simplified: true }, '-(4-3x)', false], [{ kind: 'expr', answer: '3x-4' }, '3x+4', false]);
-pc.push([{ answer: 2.5 }, '2,5', true], [{ answer: 125000 }, '125.000', true], [{ answer: 125000 }, '125 000 đồng', true], [{ answer: 125000 }, '125,000đ', true], [{ answer: 1.25 }, '1,25', true], [{ answer: 1200 }, '1,200', true], [{ answer: 45 }, '45 phút', true], [{ answer: 3.5 }, '3,5 km', true], [{ kind: 'set', answer: [3, 5] }, '3 và 5', true]);
+pc.push([{ answer: 2.5 }, '2,5', true], [{ answer: 125000 }, '125.000', true], [{ answer: 125000 }, '125 000 đồng', true], [{ answer: 125000 }, '125,000đ', true], [{ answer: 1.25 }, '1,25', true], [{ answer: 1200 }, '1,200', true], [{ answer: 45 }, '45 phút', true], [{ answer: 3.5 }, '3,5 km', true], [{ kind: 'set', answer: [3, 5] }, '3 và 5', true],
+  // A decimal comma is not a thousands comma: "2,5" is never 25.
+  [{ answer: 25 }, '2,5', false], [{ answer: 125 }, '1,25', false], [{ answer: 1250000 }, '1,250,000', true], [{ answer: 1250000 }, '1.250.000', true],
+  // Counting words, and short ways to write đồng.
+  [{ answer: 7 }, '7 quả', true], [{ answer: 7 }, '7 quả táo', true], [{ answer: 3 }, '3 cách', true], [{ answer: 24 }, '24 cm³', true],
+  [{ answer: 30000 }, '30 nghìn', true], [{ answer: 30 }, '30 nghìn đồng', true], [{ answer: 35000 }, '35k', true], [{ answer: 1500000 }, '1,5 triệu', true], [{ answer: 7 }, '8 quả', false]);
 for (const [b, v, exp] of pc) if (checkBlank(b, v) !== exp) { bad++; console.log('PARSER FAIL', b, v); }
 console.log(`${n} questions checked, ${bad} problems`);
 process.exit(bad ? 1 : 0);

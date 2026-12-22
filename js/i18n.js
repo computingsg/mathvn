@@ -4,6 +4,7 @@
 //  - Catalog titles and blurbs: i18n/vi/catalog.json (English → Vietnamese), applied once at startup.
 //  - Topic content: js/i18n/vi/<level>.json (built by tools/i18n/build.mjs), applied to a topic just before it is shown.
 //    Each entry is "<topicId>|<path>": [hash of the English, Vietnamese]; a stale or missing entry leaves the English in place.
+import { labelTopic } from './labels.js';
 import { walk, hash } from './walk.js';
 
 const KEY = 'vnmt-lang';
@@ -65,6 +66,8 @@ const files = {};
 const done = new Set();
 const loadLevel = level => (files[level] ||= fetch(`js/i18n/vi/${level}.json`)
   .then(r => (r.ok ? r.json() : {})).catch(() => ({})));
+const loadLabels = () => (files.labels ||= fetch('js/i18n/vi/labels.json')
+  .then(r => (r.ok ? r.json() : {})).catch(() => ({})));
 export const isTranslated = id => !isVi || done.has(id);
 function setAt(obj, path, val) {
   const ks = path.split('.');
@@ -77,11 +80,13 @@ export async function translateTopic(id, topic, level) {
   if (!isVi || !topic || done.has(id)) return;
   let map = {};
   try { map = (await loadLevel(level)) || {}; } catch { map = {}; }
+  const labels = await loadLabels();
   if (done.has(id)) return;
   for (const [p, s] of walk(topic, '', [])) {
     const e = map[id + '|' + p];
     if (Array.isArray(e) && e[0] === hash(s) && typeof e[1] === 'string' && e[1].trim()) setAt(topic, p, e[1]);
   }
+  labelTopic(topic, labels);
   done.add(id);
 }
 

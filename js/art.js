@@ -68,14 +68,14 @@ export const KIDS = {
   // keys kept from the original site: weiming = Minh, aisyah = Mai, arjun = Y Đăm, chloe = Mỷ
   weiming: { name: 'Minh', skin: '#f3cfae', hair: 'short', hairC: '#1f1a18', shirt: '#4aa8ff', bottom: '#2f4a7a' },
   aisyah: { name: 'Mai', skin: '#efc6a2', hair: 'bob', hairC: '#1f1714', shirt: '#ffc94a', bottom: '#7b61ff' },
-  arjun: { name: 'Y Đăm', skin: '#b98258', hair: 'curly', hairC: '#1d1716', shirt: '#3dbb6b', bottom: '#3b3f58' },
+  arjun: { name: 'Y Đăm', skin: '#dcaa7e', hair: 'fringe', hairC: '#1d1716', shirt: '#3dbb6b', bottom: '#3b3f58' },
   chloe: { name: 'Mỷ', skin: '#e6b38a', hair: 'ponytail', hairC: '#1f1714', shirt: '#ff6b5b', bottom: '#0f9d94', band: '#d6336c' },
 };
 function kidHead(k, mood = 'happy') {
   const { skin, hair, hairC } = k;
   let back = '', front = '';
   if (hair === 'short') front = `<path d="M-30 -6 q-2 -34 30 -34 q32 0 30 34 q-8 -16 -22 -18 q-10 8 -26 4 q-8 4 -12 14z" fill="${hairC}" ${S}/>`;
-  if (hair === 'curly') front = `<path d="M-31 -2 q-10 -14 0 -24 q2 -16 18 -16 q10 -10 24 -2 q16 -2 20 12 q12 8 0 30 q-6 -14 -16 -16 q-14 6 -30 0 q-10 4 -16 16z" fill="${hairC}" ${S}/>`;
+  if (hair === 'fringe') front = `<path d="M-31 0 q-5 -42 31 -42 q36 0 31 42 l-5 -13 l-9 5 l-7 -9 l-10 9 l-10 -9 l-7 9 l-9 -6 z" fill="${hairC}" ${S}/>`;
   if (hair === 'ponytail') {
     back = `<path d="M24 -24 q30 -6 26 30 q-4 16 -14 18 q8 -20 -10 -32z" fill="${hairC}" ${S}/>`;
     front = `<path d="M-31 2 q-4 -40 31 -40 q34 0 31 38 q-10 -24 -30 -26 q-18 6 -32 28z" fill="${hairC}" ${S}/><circle cx="25" cy="-24" r="5" fill="#ffc94a" ${S}/>${k.band ? `<path d="M-30 -10 q30 -22 60 0" fill="none" stroke="${k.band}" stroke-width="5"/>` : ''}`;

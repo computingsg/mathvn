@@ -1,7 +1,8 @@
-// Checks the Bahasa Melayu layer. Usage: node tools/i18n/test.mjs
+// Checks the Vietnamese layer. Usage: node tools/i18n/test.mjs
 //  1. js/walk.js (browser) and tools/i18n/walk.mjs (build) find the same strings and hashes.
 //  2. i18n/vi/catalog.json has a Vietnamese entry for every catalog title and blurb, and no stale ones.
 //  3. Every js/i18n/vi/<level>.json (if built) parses, and each key names a real string of a topic in that level.
+//  5. Every word inside a drawing has a Vietnamese entry in js/i18n/vi/labels.json.
 //  4. Every UI string the shell passes to t('…') has a Vietnamese entry in js/i18n.js.
 import fs from 'fs';
 import path from 'path';
@@ -39,7 +40,7 @@ for (const k of Object.keys(cat)) if (!want.has(k)) console.log(`note: catalog.j
 // 3. built content files
 const dir = ROOT + '/js/i18n/vi';
 let files = 0, keys = 0, stale = 0;
-if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) {
+if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json') && f !== 'labels.json')) {
   files++;
   const lv = f.replace(/\.json$/, '');
   let d;
@@ -68,9 +69,31 @@ for (const f of ['js/app.js', 'js/engine.js', 'js/explorer.js']) {
     }
   }
 }
+
+// 5. words inside drawings
+const { labelKey } = await import(ROOT + '/js/labels.js');
+const labels = JSON.parse(fs.readFileSync(dir + '/labels.json', 'utf8'));
+const NAMES = /^(An|Bảo|Hùng|Hoa|Huy|Khang|Lan|Linh|Nam|Ngọc|Phương|Thảo|Tuấn|Vy|Minh|Mai|Mỷ|Y Đăm|Nghé|Hào|Gia Hào|Sa Ri|Y Khoa|Thuận|Bình|Chi|H'Nhi|H'Linh|H'Hen|Pọm|Ánh|Y Tâm|Đức|Phong|Danh Út|Sóc|Bắc|cm|km|kg|ml|mm)$/;
+const seenLabels = new Set();
+const drawn = (id, html) => {
+  for (const m of ('>' + html.replace(/<(title|desc|style)[\s\S]*?<\/\1>/g, '') + '<').matchAll(/>([^<>]+)(?=<)/g)) {
+    const k = labelKey(m[1]);
+    if (!/[A-Za-z]{2}/.test(k) || NAMES.test(k) || seenLabels.has(k)) continue;
+    seenLabels.add(k);
+    if (!(k in labels)) fail(`labels.json has no Vietnamese for "${k}" (${id})`);
+    else if ((labels[k].match(/#/g) || []).length !== (k.match(/#/g) || []).length) fail(`labels.json: "${k}" has a different number of # in Vietnamese`);
+  }
+};
+const drawings = (id, v, key) => {
+  if (typeof v === 'function') { if (key === 'art' && !v.length) drawn(id, v()); }
+  else if (typeof v === 'string') { for (const s of v.match(/<svg[\s\S]*?<\/svg>/g) || []) drawn(id, s); }
+  else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) drawings(id, x, k);
+};
+for (const [id, t] of Object.entries(TOPICS)) drawings(id, t, '');
+
 const { THINK } = await import(ROOT + '/js/engine.js');
 for (const [, label] of Object.values(THINK)) used.add(label);
 for (const s of used) if (!(s in VI)) fail(`js/i18n.js has no Vietnamese for t('${s}')`);
 
-console.log(`i18n: ${want.size} catalog strings, ${used.size} UI strings, ${files} content files (${keys} keys, ${stale} stale), ${bad} problems`);
+console.log(`i18n: ${want.size} catalog strings, ${used.size} UI strings, ${files} content files (${keys} keys, ${stale} stale), ${seenLabels.size} drawing labels, ${bad} problems`);
 process.exit(bad ? 1 : 0);

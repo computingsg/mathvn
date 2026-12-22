@@ -186,3 +186,10 @@ probability (Thống kê và xác suất, from Grade 2). Vietnamese primary scho
   Vietnamese enrichment, "giả thiết tạm"), clock-hand angles, work-rate problems (common in enrichment), defined
   operations. Many classic Vietnamese enrichment books (e.g. "Toán nâng cao", Violympic, Trạng Nguyên Tiếng Việt)
   cover these as olympiad practice; say so where it helps.
+
+## Words inside drawings
+
+The content files draw pictures with `art()` functions, so their labels are not part of `i18n/vi/*.json`. They are in
+`js/i18n/vi/labels.json` (edit it by hand, there is no build step): the English label with every number written as `#`,
+then the Vietnamese with the same number of `#`, for example `"Tap A: # h": "Vòi A: # giờ"`. Keep labels short, because
+they sit in small boxes. `node tools/i18n/test.mjs` lists any label without a Vietnamese entry.

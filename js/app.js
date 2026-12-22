@@ -107,7 +107,7 @@ function topicLink(t) {
 }
 
 // A feature page shows its kind in the kicker, so the heading drops a repeated "Maths Story:" prefix (English or Vietnamese).
-const bareTitle = s => String(s).replace(/^(Maths Story|Maths in Life|Method|Investigation|Kisah Matematik|Matematik dalam Kehidupan|Kaedah|Penyiasatan): /, '');
+const bareTitle = s => String(s).replace(/^(Maths Story|Maths in Life|Method|Investigation|Kisah Matematik|Matematik dalam Kehidupan|Kaedah|Penyiasatan|Chuyện toán học|Câu chuyện toán học|Chuyện kể toán học|Toán học quanh em|Toán trong cuộc sống|Phương pháp|Tìm tòi): /i, '');
 const topicLabel = t => (t.feature ? (FEAT_LABEL[t.n] || t.n) + ': ' : tr('Topic {0}', t.n) + ': ') + bareTitle(t.title);
 const btnAdults = (style = '') => `<a class="btn alt" href="#/about"${style ? ` style="${style}"` : ''}>${tr('For parents & teachers')}</a>`;
 
