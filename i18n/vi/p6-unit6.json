@@ -4,7 +4,7 @@
  "p6t19|skills.0": "Nhận ra phần lặp lại",
  "p6t19|skills.1": "Các số gần bằng nhau",
  "p6t19|skills.2": "Phân số lồng trong phân số",
- "p6t19|img.alt": "Học sinh trong lớp nhìn lên bảng trắng đầy những phép tính dài, có vài nhóm chữ số được khoanh màu; một bạn nam cầm máy tính bỏ túi.",
+ "p6t19|img.alt": "Học sinh trong lớp nhìn lên bảng trắng có nhiều nhóm chấm màu, những nhóm giống nhau được khoanh lại; một bạn nam cầm máy tính bỏ túi.",
  "p6t19|explore.setup": "Máy tính bỏ túi của Minh báo \"Error\" khi bạn ấy muốn so sánh<br><b>A</b> = 123 456 789 × 987 654 322 và <b>B</b> = 123 456 790 × 987 654 321.<br>Số nào lớn hơn, và lớn hơn bao nhiêu?",
  "p6t19|explore.steps.0.text": "Các số dài quá, máy tính của tớ không tính nổi. Mà trông chúng gần giống hệt nhau!",
  "p6t19|explore.steps.1.text": "Đó chính là manh mối. Đặt <b>a</b> = 123 456 789 và <b>b</b> = 987 654 321. Khi đó 123 456 790 là a + 1, và 987 654 322 là b + 1.",

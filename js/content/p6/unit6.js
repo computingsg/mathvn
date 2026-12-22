@@ -39,7 +39,7 @@ const t19 = {
   title: 'Give the Repeated Part a Name',
   intro: 'Some sums look scary because the numbers are huge or the same chunk keeps appearing. Give that chunk a <b>letter</b>, let the algebra tidy itself up, and the answer often falls out with almost no calculating.',
   skills: ['Spot the repeated part', 'Nearly equal numbers', 'Fractions inside fractions'],
-  img: { src: 'img/p6/t19-banner.webp', alt: 'Pupils in a classroom look at a whiteboard covered in long sums, with some groups of digits circled in colour; one boy holds a calculator.' },
+  img: { src: 'img/p6/t19-banner.webp', alt: 'Pupils in a classroom look at a whiteboard covered in groups of coloured dots, with the groups that match circled; one boy holds a calculator.' },
   explore: {
     setup: 'Minh\'s calculator shows "Error" when he tries to compare<br><b>A</b> = 123 456 789 × 987 654 322 and <b>B</b> = 123 456 790 × 987 654 321.<br>Which is bigger, and by how much?',
     art: () => svg('0 0 340 200', `<rect x="8" y="8" width="324" height="184" rx="16" fill="#fff8e6" stroke="${INK}" stroke-width="2.5"/>`
