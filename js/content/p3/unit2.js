@@ -113,10 +113,10 @@ const t04 = {
   title: 'Units of Volume and Capacity',
   intro: '<b>Volume</b> is how much space a solid takes up. <b>Capacity</b> is how much a container can hold. We measure liquids in <b>litres (L)</b> and <b>millilitres (mL)</b>: <b>1 L = 1000 mL</b>. A 1 cm cube has a volume of <b>1 cm³</b>, and 1 cm³ of water is exactly 1 mL.',
   skills: ['Litres and millilitres', 'Unit cubes', 'Changing units'],
-  img: { src: 'img/p3/t04-banner.webp', alt: 'A smiling drinks-stall uncle at a food court handing a cup of pink hibiscus (atiso đỏ) drink to a girl, with packet drinks and bottles of water on the counter' },
+  img: { src: 'img/p3/t04-banner.webp', alt: 'A smiling man at a street drinks stall hands a cup of red hibiscus (atiso đỏ) drink to a girl, with big jars of the drink, limes and a sugarcane press on the counter' },
   explore: {
     setup: 'Minh is making a jug of pink hibiscus (atiso đỏ) drink for his family. The recipe needs <b>1 L</b> of water. His measuring jug shows <b>650 mL</b>. How much more water does he need?',
-    img: { src: 'img/p3/t04-explore.webp', alt: 'Minh pouring water from a jug into a measuring jug beside a glass of pink hibiscus drink and a bottle of syrup' },
+    img: { src: 'img/p3/t04-explore.webp', alt: 'Minh pouring water from a jug into a measuring jug beside a glass of red hibiscus drink and a bottle of syrup' },
     art: () => jug(650, 1000),
     steps: [
       { who: 'weiming', mood: 'think', text: '1 L and 650 mL use different units. How do I subtract?' },

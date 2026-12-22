@@ -57,7 +57,7 @@ const t14 = {
   title: 'Meeting Problems',
   intro: 'When two people walk <b>towards each other</b>, the gap between them shrinks by <b>both</b> their distances every minute. So: time to meet = distance apart ÷ (what they cover together each minute).',
   skills: ['Add the two distances per minute', 'Time to meet', 'How far each one walks'],
-  img: { src: 'img/p3/t14-banner.webp', alt: 'A riverside park path in Đà Nẵng, with two schoolchildren waving to each other from opposite ends while joggers and cyclists pass' },
+  img: { src: 'img/p3/t14-banner.webp', alt: 'The riverside path in Đà Nẵng with the Dragon Bridge behind, and two schoolchildren waving to each other from opposite ends while joggers and cyclists pass' },
   explore: {
     setup: 'Mai and Y Đăm stand at opposite ends of an <b>800 m</b> path in a riverside park beside the Hàn River in Đà Nẵng. They start walking towards each other at the same time. Mai walks <b>45 m</b> each minute and Y Đăm walks <b>55 m</b> each minute. When do they meet?',
     art: () => path({ ends: ['Mai', 'Y Đăm'], walkers: [{ at: 0.06, dir: 1, text: '45 m each min' }, { at: 0.94, dir: -1, text: '55 m each min', color: BLUE }], spans: [{ from: 0, to: 1, text: '800 m' }], label: 'An 800 m path with Mai at the left end walking right at 45 m a minute and Y Đăm at the right end walking left at 55 m a minute' }),
@@ -117,7 +117,7 @@ const t15 = {
   img: { src: 'img/p3/t15-banner.webp', alt: 'A boy in a yellow vest pulls ahead of a girl in blue on the school running track at the Phù Đổng sports festival, while classmates in red scarves cheer with pom-poms.' },
   explore: {
     setup: 'Minh leaves home for school, walking <b>60 m</b> each minute. <b>5 minutes</b> later, his sister sees his water bottle on the table. She cycles after him at <b>160 m</b> each minute. How long does she take to catch him?',
-    img: { src: 'img/p3/t15-explore.webp', alt: 'Minh\'s sister cycling along a covered walkway between apartment blocks holding out his water bottle, as Minh walks ahead with his school bag' },
+    img: { src: 'img/p3/t15-explore.webp', alt: 'Minh\'s sister cycling along a leafy lane of old houses, holding out his water bottle to Minh, who has his school bag on his back' },
     art: () => path({ ends: ['home', 'school'], walkers: [{ at: 0.04, dir: 1, text: 'sister 160 m/min', color: BLUE }, { at: 0.42, dir: 1, text: 'Minh 60 m/min' }], spans: [{ from: 0, to: 0.4, text: '300 m head start' }], label: 'A path from home to school: Minh is 300 m ahead walking at 60 m a minute, and his sister starts from home cycling at 160 m a minute' }),
     steps: [
       { who: 'weiming', mood: 'think', text: 'I had a 5-minute head start. How far ahead was I?' },

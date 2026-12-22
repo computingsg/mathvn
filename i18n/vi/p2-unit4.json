@@ -100,7 +100,7 @@
  "p2t08|skills.2": "Thử lại bằng phép nhân",
  "p2t08|img.alt": "Các bạn học sinh mặc áo thể dục nhảy dây trên sân trường, thầy giáo thể dục đứng quan sát.",
  "p2t08|explore.setup": "<b>2</b> lớp chia đều <b>48</b> sợi dây nhảy cho giờ thể dục. Mỗi lớp được bao nhiêu sợi dây?",
- "p2t08|explore.img.alt": "Trong nhà thể chất của trường, Mỷ phát dây nhảy từ một chiếc giỏ lớn cho Minh và Y Đăm, các bạn khác bắt đầu nhảy dây.",
+ "p2t08|explore.img.alt": "Trong nhà thể chất của trường, Mỷ lấy dây nhảy từ chiếc giỏ lớn phát cho Minh và Y Đăm, phía sau các bạn đang nhảy dây.",
  "p2t08|explore.steps.0.text": "48 ÷ 2 vượt quá bảng chia của tớ rồi. Hừm.",
  "p2t08|explore.steps.1.text": "Tách 48 thành <b>40</b> và <b>8</b>. Cả hai số đều dễ chia cho 2.",
  "p2t08|explore.steps.2.text": "40 ÷ 2 = 20 (4 chục chia cho 2 được 2 chục). 8 ÷ 2 = 4.",

@@ -391,7 +391,7 @@ const S2 = {
   title: 'The Knotted Rope at the Community Garden',
   intro: 'How do you mark a perfect square corner with no set square? Uncle Ba\'s community garden needs one, and a simple knotted rope holds the secret of one of the most famous facts in maths.',
   skills: ['Right angles', 'Squares on the sides', 'a² + b² = c²'],
-  img: { src: 'img/p6/s2-banner.webp', alt: 'Residents of all ages tend chilli, vegetables and climbing gourds in raised planter beds at the foot of an apartment block' },
+  img: { src: 'img/p6/s2-banner.webp', alt: 'Neighbours of all ages tend chilli, vegetables and climbing plants in a raised bed at the foot of an old apartment block' },
   explore: {
     setup: 'Uncle Ba is building a new rectangular planter bed at the community garden of their apartment block in Đà Nẵng. Its corners must be perfect right angles, but no set square is big enough. Nghé hands Mai and Minh a rope with knots tied at <b>12 equal gaps</b>.',
     img: { src: 'img/p6/s2-explore.webp', alt: 'Uncle Ba, Mai and Minh stretch a knotted rope into a triangle beside a new planter bed in the community garden' },

@@ -6,7 +6,7 @@
  "p2t09|skills.2": "Dời cạnh để được hình chữ nhật",
  "p2t09|img.alt": "Ba bạn học sinh tô màu sơ đồ một khu vườn vẽ trên tờ giấy kẻ ô vuông lớn, có luống hoa, lối đi và một cái ao.",
  "p2t09|explore.setup": "Y Đăm và Minh mỗi bạn vẽ một sơ đồ khu vườn chung của chung cư trên giấy kẻ ô vuông. Mỗi cạnh ô vuông dài <b>1 m</b>. Vườn của Y Đăm là hình chữ nhật 4 × 3. Vườn của Minh có dạng bậc thang, nằm vừa trong cùng khung 4 × 3 đó. Vườn của ai cần hàng rào dài hơn? Vườn của ai có nhiều chỗ trồng cây hơn?",
- "p2t09|explore.img.alt": "Y Đăm chỉ cho Minh những luống rau xây cao trong khu vườn chung bên cạnh các tòa chung cư nơi hai bạn sống, giống khu vườn hai bạn đang lên kế hoạch.",
+ "p2t09|explore.img.alt": "Y Đăm chỉ cho Minh xem những luống rau của khu vườn chung gần dãy nhà nhiều màu, đúng kiểu vườn mà các bạn đang định làm.",
  "p2t09|explore.steps.0.text": "Hình chữ nhật của tớ cần 4 + 3 + 4 + 3 = <b>14 m</b> hàng rào và có 4 × 3 = <b>12</b> ô vuông.",
  "p2t09|explore.steps.1.text": "Hình bậc thang của tớ có nhiều bậc nhỏ. Chắc chắn phải cần nhiều hàng rào hơn chứ?",
  "p2t09|explore.steps.2.text": "Có một mẹo nhé. Em hãy <b>dời</b> từng cạnh bậc nhỏ ra sát cạnh của khung 4 × 3. Các bậc lấp vừa khít các cạnh của khung. Vậy hình bậc thang cũng cần <b>14 m</b> hàng rào!",

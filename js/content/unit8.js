@@ -393,7 +393,7 @@ const S3 = {
   title: 'Two Numbers, One Place',
   intro: 'Y Đăm\'s family lives in an apartment block in Buôn Ma Thuột: Block B, flat <b>B-05.12</b>. His cousin went to <b>B-12.05</b> instead and knocked on a stranger\'s door! Find out why one place needs <b>two numbers</b>, and why their <b>order</b> matters so much.',
   skills: ['Order matters', 'Grids and coordinates', 'Area on a grid'],
-  img: { src: 'img/p4/s3-banner.webp', alt: 'A tall apartment block with many floors of corridors and a playground' },
+  img: { src: 'img/p4/s3-banner.webp', alt: 'A tall apartment block with many floors of balconies and a playground at sunset' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#dff1ff"/>
     ${A.cloud(250, 70, .55)}${A.cloud(150, 2, .45)}
     <path d="M0 196 h360 v4 q0 20 -20 20 h-320 q-20 0 -20 -20z" fill="#9edcaa"/>

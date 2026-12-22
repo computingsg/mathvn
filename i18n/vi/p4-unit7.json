@@ -6,7 +6,7 @@
  "t20|skills.2": "Bảng tính ngược",
  "t20|img.alt": "Một khu ẩm thực đông vui buổi trưa, có quầy cơm gà và quầy nước mía",
  "t20|explore.setup": "Trưa thứ Bảy ở khu ẩm thực dưới chung cư nhà Y Đăm tại Buôn Ma Thuột. Y Đăm đang đếm tiền trong ví, còn Minh và Mỷ đổi hình dán Tết Trung Thu ở bàn bên cạnh.",
- "t20|explore.img.alt": "Y Đăm đếm tiền, còn Minh và Mỷ đổi hình dán ở khu ẩm thực",
+ "t20|explore.img.alt": "Y Đăm đếm tiền ở quán ăn vỉa hè, còn Minh và Mỷ trao đổi nhãn dán ở bàn bên cạnh",
  "t20|explore.steps.0.text": "Tớ mang theo một ít tiền. Tớ tiêu <b>một nửa</b> số tiền cho một suất cơm gà, rồi tiêu <b>20 000 đồng</b> mua nước mía. Bây giờ tớ còn <b>40 000 đồng</b>. Lúc đầu tớ mang theo bao nhiêu tiền nhỉ? Tớ quên mất rồi!",
  "t20|explore.steps.1.text": "Mỷ thử đoán 100 000 đồng: một nửa là 50 000, và 50 000 − 20 000 = 30 000. Không phải 40 000! Đoán như vậy có thể rất lâu. Thay vào đó, hãy <b>tính ngược từ cuối</b>. Bắt đầu từ <b>cuối</b>, 40 000 đồng, rồi làm ngược từng bước theo <b>thứ tự ngược lại</b>. Việc cuối cùng Y Đăm làm là trả 20 000 đồng, nên em làm ngược bước đó <b>trước tiên</b> bằng cách cộng lại 20 000 đồng. Tiêu một nửa thì làm ngược bằng cách <b>gấp đôi</b>.",
  "t20|explore.steps.2.text": "40 000 + 20 000 = 60 000 đồng, và 60 000 × 2 = <b>120 000 đồng</b>. Thử lại theo chiều xuôi: một nửa của 120 000 là 60 000, và 60 000 − 20 000 = 40 000 ✓. Tớ đã mang theo 120 000 đồng!",

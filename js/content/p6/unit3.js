@@ -427,7 +427,7 @@ const t10 = {
   img: { src: 'img/p6/t10-banner.webp', alt: 'A curved lawn with two trees beside a rectangular flower bed in the garden of an apartment complex, with residents walking on the path' },
   explore: {
     setup: 'Y Đăm is planning the community garden. A quarter-circle lawn of radius <b>20 m</b> and a rectangular flower bed <b>20 m</b> long share one corner. The part of the lawn outside the bed has the <b>same area</b> as the part of the bed outside the lawn. How wide is the bed? (π = 3.14)',
-    img: { src: 'img/p6/t10-explore.webp', alt: 'Y Đăm kneels with a clipboard plan beside a curved lawn and a roped-off rectangular flower bed while an elderly neighbour waters plants' },
+    img: { src: 'img/p6/t10-explore.webp', alt: 'Y Đăm kneels with a clipboard plan beside a curved lawn and a roped-off rectangular flower bed while an elderly neighbour waters plants near a row of houses' },
     art: () => quarterRect(20, 15.7),
     steps: [
       { who: 'arjun', mood: 'think', text: 'Neither of those two odd-shaped parts has a formula. How can I compare them?' },
@@ -624,7 +624,7 @@ const L1 = {
   title: 'Sprinklers on the Rooftop Farm',
   intro: 'In Vietnamese cities, some vegetables now grow on rooftops, even on top of car parks! Each sprinkler waters a circle. Where should they go, and how much ground stays dry?',
   skills: ['Circle areas in real life', 'Overlaps and gaps', 'Quarter circles at corners'],
-  img: { src: 'img/p6/l1-banner.webp', alt: 'Rows of raised vegetable beds with spinning sprinklers on top of a multi-storey car park among apartment blocks' },
+  img: { src: 'img/p6/l1-banner.webp', alt: 'Raised vegetable beds with sprinklers on a rooftop above a motorbike park, among houses with city towers behind' },
   explore: {
     setup: 'A rooftop farm on top of a multi-storey car park is a <b>20 m</b> by <b>10 m</b> rectangle. Uncle Hùng has two sprinklers that each water a circle of radius <b>5 m</b>. (π = 3.14)',
     img: { src: 'img/p6/l1-explore.webp', alt: 'Uncle Hùng in a conical hat adjusts a sprinkler between vegetable beds on a rooftop farm while Minh and Mai watch' },

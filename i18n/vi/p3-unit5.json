@@ -151,7 +151,7 @@
  "p3t12|skills.0": "Tìm bước nhảy",
  "p3t12|skills.1": "Cách một số lấy một số",
  "p3t12|skills.2": "Cộng hai số đứng trước",
- "p3t12|img.alt": "Ba bạn học sinh nhảy dọc theo lối đi uốn lượn bằng những phiến đá tròn nhiều màu, to nhỏ khác nhau trong vườn trường, phía sau là một cây lớn tỏa bóng mát và các tòa chung cư",
+ "p3t12|img.alt": "Ba bạn học sinh nhảy trên lối đi uốn lượn gồm những phiến đá tròn nhiều màu, to nhỏ khác nhau trong vườn trường, có cây phượng và ao sen",
  "p3t12|explore.setup": "Nghé viết một đoàn tàu số lên bảng: <b>3, 8, 4, 10, 5, 12, ?, ?</b>. Các số lúc lên lúc xuống. Số tiếp theo là gì?",
  "p3t12|explore.steps.0.text": "3 đến 8 là +5, 8 đến 4 là −4, 4 đến 10 là +6… Các bước nhảy chẳng theo quy luật nào cả.",
  "p3t12|explore.steps.1.text": "Khi các số nhảy lên nhảy xuống, hãy xem <b>cách một số lấy một số</b>. Số thứ 1, 3, 5: <b>3, 4, 5</b>. Số thứ 2, 4, 6: <b>8, 10, 12</b>.",

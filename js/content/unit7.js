@@ -192,7 +192,7 @@ const t20 = {
   'A story in three pictures: a purse with an unknown amount, a market basket bought with half the money, and 90,000 đồng left; a rewind arrow goes back from the end to the start'),
   explore: {
     setup: 'Saturday lunch at the food court below Y Đăm\'s apartment block in Buôn Ma Thuột. Y Đăm is counting the money in his wallet, while Minh and Mỷ swap Mid-Autumn Festival stickers at the next table.',
-    img: { src: 'img/p4/t20-explore.webp', alt: 'Y Đăm counting his money while Minh and Mỷ swap stickers at the food court' },
+    img: { src: 'img/p4/t20-explore.webp', alt: 'Y Đăm counting his money at a street-food stall while Minh and Mỷ swap stickers at the next table' },
     art: () => svg('0 0 340 300', panel(340, 300, `
       <rect width="340" height="22" fill="#cfd8e6"/>${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<path d="M${i * 44 + 10} 0 v22" stroke="#b3bfd2" stroke-width="3"/>`).join('')}
       <g transform="translate(110 30)"><path d="M0 0 v8" ${S} stroke-width="2"/><circle cy="10" r="4" fill="${INK}"/><path d="M-22 10 h44" stroke="${INK}" stroke-width="3" stroke-linecap="round"/></g>

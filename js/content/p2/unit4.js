@@ -166,7 +166,7 @@ const t08 = {
   skills: ['Split into easy parts', 'Divide each part', 'Check by multiplying'],
   img: { src: 'img/p2/t08-banner.webp', alt: 'Pupils in PE shirts skip with ropes on the school field while their PE teacher watches.' },
   explore: {
-    img: { src: 'img/p2/t08-explore.webp', alt: 'In the school sports hall, Mỷ hands out skipping ropes from a big basket to Minh and Y Đăm while classmates start skipping.' },
+    img: { src: 'img/p2/t08-explore.webp', alt: 'In the school sports hall, Mỷ hands out skipping ropes from a big basket to Minh and Y Đăm while classmates skip behind them.' },
     setup: '<b>2</b> classes share <b>48</b> skipping ropes equally for PE. How many ropes does each class get?',
     art: () => split(48, ['40', '8'], { label: '48 split into 40 and 8' }),
     steps: [

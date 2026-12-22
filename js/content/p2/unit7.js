@@ -55,7 +55,7 @@ const t17 = {
   title: 'Planting Trees in a Row',
   intro: 'When things are placed along a line at equal distances, count the <b>gaps</b> first: gaps = length ÷ distance. If there is a tree at <b>both ends</b>, trees = gaps + 1. If there are <b>no</b> trees at the ends, trees = gaps − 1. Around a <b>circle</b>, trees = gaps.',
   skills: ['Count the gaps', 'Both ends: + 1', 'No ends: − 1'],
-  img: { src: 'img/p2/t17-banner.webp', alt: 'Park workers in green shirts and sun hats plant a row of young trees along a path in a park in Đà Nẵng beside apartment blocks, staking and watering them.' },
+  img: { src: 'img/p2/t17-banner.webp', alt: 'Park workers in green shirts and conical hats plant a row of young trees beside the Hàn River in Đà Nẵng, with the Dragon Bridge behind.' },
   explore: {
     setup: 'Park workers plant trees along one side of a <b>20 m</b> path in a park in Đà Nẵng. There is a tree at <b>both ends</b>, and the trees are <b>5 m</b> apart. How many trees do they plant?',
     img: { src: 'img/p2/t17-explore.webp', alt: 'A park worker digs a hole for a young tree while Y Đăm and Mỷ watch beside a measuring tape laid along the path, with three trees waiting to be planted.' },
@@ -105,7 +105,7 @@ const t18 = {
   title: 'Climbing Stairs',
   intro: 'From level 1 to level 3, you climb <b>2</b> flights of stairs, not 3! The number of flights = top level − bottom level. Like the gaps between trees, the <b>flights</b> are what take time and steps.',
   skills: ['Flights = top − bottom', 'Time per flight', 'Work it out for any level'],
-  img: { src: 'img/p2/t18-banner.webp', alt: 'A cut-away apartment block (chung cư): the lift in the ground-floor lobby is closed off with a barrier and cones, so residents climb the stairs carrying shopping and a pot of orchids.' },
+  img: { src: 'img/p2/t18-banner.webp', alt: 'A cut-away apartment block (chung cư): the lift on the ground floor is closed off with a barrier and cones, so residents climb the stairs carrying shopping and a pot of orchids.' },
   explore: {
     setup: 'The lift in Minh\'s apartment block in Hà Nội is being repaired. He walks up from level <b>1</b> to level <b>4</b> in <b>6</b> minutes. He is bringing Grandma, who lives on level 7, a packet of xôi (sticky rice) for lunch. At the same speed, how long will it take him to walk from level 1 to level <b>7</b>?',
     img: { src: 'img/p2/t18-explore.webp', alt: 'Minh, hot and tired in his school uniform, checks his watch on the stair landing of his apartment block while sparrows sit on the ledge.' },
@@ -201,7 +201,7 @@ const S2 = {
   title: 'Counting Oranges in 3s, 5s and 7s',
   intro: 'Nearly 1700 years ago, a Chinese maths book asked: "There are some things. Counting in 3s leaves 2. Counting in 5s leaves 3. Counting in 7s leaves 2. How many things?" You can solve it by <b>listing</b> the numbers that fit each clue and finding the <b>first</b> number on every list.',
   skills: ['Left over when grouping', 'List the numbers that fit', 'Find the number on every list'],
-  img: { src: 'img/p2/s2-banner.webp', alt: 'Lâm Gia Hào\'s family visits the grandparents at Tết in TP. Hồ Chí Minh: the children offer mandarin oranges and receive lì xì (red envelopes), beside a kumquat tree, with a bowl of oranges and Tết snacks on the table.' },
+  img: { src: 'img/p2/s2-banner.webp', alt: 'Lâm Gia Hào\'s family visits the grandparents at Tết in TP. Hồ Chí Minh: the children offer mandarin oranges while the grandparents hold lì xì (red envelopes), beside yellow apricot blossom and a kumquat tree, with bánh chưng and oranges on the table.' },
   explore: {
     setup: 'Before Tết, Minh\'s grandmother packs mandarin oranges. "If I pack them in <b>3s</b>, <b>2</b> are left over. In <b>5s</b>, <b>3</b> are left over. In <b>7s</b>, <b>2</b> are left over. I have fewer than 50." How many oranges does she have?',
     img: { src: 'img/p2/s2-explore.webp', alt: 'Minh and his grandmother pack mandarin oranges from a big basket into red net bags, with small groups of oranges left on the table.' },

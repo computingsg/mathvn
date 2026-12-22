@@ -119,7 +119,7 @@ const t18 = {
   title: 'Sum, Difference and Times',
   intro: 'When one amount is a number of <b>times</b> another, draw the smaller amount as <b>1 unit</b> and the bigger one as that many units. If you know the <b>total</b>, divide by the number of units altogether. If you know the <b>difference</b>, divide by the difference in units.',
   skills: ['Smaller = 1 unit', 'Total ÷ units altogether', 'Difference ÷ units more'],
-  img: { src: 'img/p3/t18-banner.webp', alt: 'A recycling corner on the ground floor of an apartment block: an auntie holds up a hanging scale while children bring bags of cans and bundles of newspapers to the blue recycling bins' },
+  img: { src: 'img/p3/t18-banner.webp', alt: 'Recycling day in a schoolyard: a woman holds up a hanging scale while children bring bags of cans and bundles of newspapers beside blue bins' },
   explore: {
     img: { src: 'img/p3/t18-explore.webp', alt: 'Beside a blue recycling bin in the schoolyard, Mai and Minh hold their bags of cans and Mỷ gives a thumbs-up.' },
     setup: 'Mai and Minh collect <b>96</b> cans for recycling altogether. Minh collects <b>3 times</b> as many as Mai. How many cans does each of them collect?',
@@ -296,7 +296,7 @@ const t21 = {
   title: 'Gaps and Intervals',
   intro: 'Trees along a path, posts in a fence, floors in a block: count the <b>gaps</b>, not just the things. In a line with things at <b>both ends</b>, there is <b>one more thing than gaps</b>. In a <b>ring</b>, things and gaps are equal.',
   skills: ['Things = gaps + 1 (both ends)', 'Things = gaps (a ring)', 'Floors and clock chimes'],
-  img: { src: 'img/p3/t21-banner.webp', alt: 'Park workers in green uniforms plant and water young staked trees beside a path while pupils with school bags watch and point' },
+  img: { src: 'img/p3/t21-banner.webp', alt: 'Park workers in green uniforms plant and water young trees beside Hoàn Kiếm Lake, with the Turtle Tower behind, while pupils with school bags watch and point' },
   explore: {
     setup: 'For the Tết tree-planting festival (Tết trồng cây), the Huế city workers plant trees along one side of a <b>60 m</b> path in a park. There is a tree at <b>both ends</b>, and the trees are <b>10 m</b> apart. How many trees are planted?',
     art: () => trees(7, { gap: '10 m', label: '7 trees along a path with a 10 m gap between each pair' }),

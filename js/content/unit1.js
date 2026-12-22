@@ -343,7 +343,7 @@ const L1 = {
   art: L1art,
   explore: {
     setup: 'After a cake-making class at the community hall (nhà văn hóa), Minh, Mai and Y Đăm have made <b>12 bánh trôi</b> (sticky rice balls), <b>12 pieces of bánh da lợn</b> (layer cake) and <b>12 bánh pía</b> (round filled cakes). They will share them equally among their <b>3 families</b>. It has just rained (it is the rainy season), and the path home is slippery!',
-    img: { src: 'img/p4/l1-explore.webp', alt: 'Minh, Mai and Y Đăm carry cake boxes along a wet path between apartment blocks just after the rain' },
+    img: { src: 'img/p4/l1-explore.webp', alt: 'Minh, Mai and Y Đăm carry cake boxes along a wet lane between houses just after the rain' },
     art: () => svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#e2f3ff"/>
       ${A.cloud(30, 20, .9)}${A.cloud(220, 34, .7)}
       <path d="M0 200 q170 -30 340 0 v100 h-340z" fill="#9edcaa"/><path d="M60 300 q60 -80 140 -100 q60 -10 140 -4 v104z" fill="#e9d8b8"/>

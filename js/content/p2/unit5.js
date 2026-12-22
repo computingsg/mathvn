@@ -68,7 +68,7 @@ const t09 = {
   img: { src: 'img/p2/t09-banner.webp', alt: 'Three pupils colour a garden plan drawn on a big sheet of squared paper, with flower beds, a path and a pond.' },
   explore: {
     setup: 'Y Đăm and Minh each make a plan for the community garden of their apartment block (chung cư), on squared paper. Each square side is <b>1 m</b>. Y Đăm\'s is a 4 × 3 rectangle. Minh\'s is a staircase that fits in the same 4 × 3 space. Whose garden needs the longer fence? Whose has more space for plants?',
-    img: { src: 'img/p2/t09-explore.webp', alt: 'Y Đăm shows Minh the raised vegetable beds of a community garden beside the apartment blocks where they live, the kind of garden they are planning.' },
+    img: { src: 'img/p2/t09-explore.webp', alt: 'Y Đăm shows Minh the raised vegetable beds of a community garden near colourful houses, the kind of garden they are planning.' },
     art: () => gridShape([[0, 0], [1, 0], [2, 0], [3, 0], [0, 1], [1, 1], [2, 1], [3, 1], [0, 2], [1, 2], [2, 2], [3, 2]], 4, 3, { label: 'A 4 by 3 rectangle on squared paper' }) + gridShape([[0, 0], [0, 1], [1, 1], [0, 2], [1, 2], [2, 2], [3, 2]], 4, 3, { label: 'A staircase shape: 1 square in the top row, 2 in the middle row, 4 in the bottom row, all lined up on the left' }),
     steps: [
       { who: 'arjun', text: 'My rectangle has 4 + 3 + 4 + 3 = <b>14 m</b> of fence and 4 × 3 = <b>12</b> squares.' },

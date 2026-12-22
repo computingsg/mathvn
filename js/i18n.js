@@ -162,8 +162,8 @@ export const VI = {
     'Lớp 5 đây rồi! Chú nghé Nghé trở lại với những câu đố mới về ước số, diện tích, chuyển động, cách đếm thông minh và nhiều điều thú vị nữa, tất cả đều ở Việt Nam.',
   'Grade 6 is here! Nghé the buffalo calf brings numbers below zero, clever circle shortcuts, arrangements, clock hands, teamwork problems and more, all set around Vietnam.':
     'Lớp 6 đây rồi! Chú nghé Nghé mang đến số nhỏ hơn 0, mẹo tính nhanh với hình tròn, bài toán sắp xếp, kim đồng hồ, bài toán làm chung công việc và nhiều điều thú vị nữa, tất cả đều ở Việt Nam.',
-  'Minh, Mai, Y Đăm and Mỷ sort colourful shape blocks on a mat beside Hoàn Kiếm Lake, with the red Thê Húc Bridge behind.':
-    'Minh, Mai, Y Đăm và Mỷ phân loại những khối hình nhiều màu trên tấm thảm bên hồ Hoàn Kiếm, phía sau là cầu Thê Húc đỏ.',
+  'Minh, Mai, Y Đăm and Mỷ build with wooden blocks on a mat beside Hoàn Kiếm Lake, with the Turtle Tower behind.':
+    'Minh, Mai, Y Đăm và Mỷ xếp hình bằng những khối gỗ trên tấm chiếu bên hồ Hoàn Kiếm, phía sau là Tháp Rùa.',
   'Minh, Mai, Y Đăm and Mỷ spot the colour pattern in the rows of lanterns along a street in Hội An.':
     'Minh, Mai, Y Đăm và Mỷ tìm quy luật màu sắc của những dãy đèn lồng trên một con phố ở Hội An.',
   'Minh, Mai, Y Đăm and Mỷ sort fruit into baskets on a little boat at the Cái Răng floating market in Cần Thơ.':

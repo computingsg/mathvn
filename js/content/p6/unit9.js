@@ -20,7 +20,7 @@ const cz = {
   intro: 'You have a full Grade 6 toolbox now: clever calculation, numbers below zero, circles and solids, counting arrangements, work and clock problems, letters for unknowns, equations and extremes. These problems don\'t tell you which tool to use. Choose wisely!',
   skills: ['Choosing a strategy', 'Build up from small cases', 'Checking'],
   explore: {
-    img: { src: 'img/p6/cz-explore.webp', alt: 'Two workers lay a long, narrow path of small white tiles and longer red and blue tiles at the foot of an apartment block while two pupils point at the pattern.' },
+    img: { src: 'img/p6/cz-explore.webp', alt: 'Two workers lay a long, narrow path of white, red and blue tiles in the courtyard of an old apartment block while two pupils point at the pattern.' },
     title: 'Build Up from Small Cases',
     setup: 'The managers of an apartment block in Hải Phòng are tiling a path <b>5 squares long</b> beside the playground. It has <b>white</b> 1 × 1 tiles, and 1 × 2 tiles in <b>two colours</b>: blue and red. In how many different ways can the path be tiled?',
     art: () => tilePath([1, 2, { n: 2, c: '#ff6b5b' }], { label: 'One way to tile a path 5 squares long: a white 1 by 1 tile, a blue 1 by 2 tile, then a red 1 by 2 tile' }),

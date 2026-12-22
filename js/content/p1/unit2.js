@@ -253,7 +253,7 @@ const S2 = {
   title: 'Maths Story: Breakfast in Record Time',
   intro: 'When you have many jobs to do, look for jobs that can happen <b>at the same time</b>. While the kettle is boiling, your hands are free for other jobs. Planning the order can save lots of time!',
   skills: ['Do jobs at the same time', 'Find the longest job', 'Draw a time line'],
-  img: { src: 'img/p1/s2-banner.webp', alt: 'A kitchen counter with toast, two cups of tea, a tea tin, a kettle on the stove and some oranges.' },
+  img: { src: 'img/p1/s2-banner.webp', alt: 'A kitchen counter with a loaf of bread, two cups of tea, a tea tin, a kettle on the stove and a bowl of oranges.' },
   explore: {
     title: 'Making Tea for Grandpa',
     setup: 'On Saturday morning, Mỷ wants to make green tea for Grandpa. The jobs are: fill the kettle (<b>1</b> min), boil the water (<b>8</b> min), wash the cup (<b>2</b> min), find the tea tin (<b>1</b> min), pour hot water on the tea (<b>1</b> min). Doing them one by one takes 13 minutes. Can she be faster?',

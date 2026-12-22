@@ -42,7 +42,7 @@ const t15 = {
   skills: ['Line graphs', 'Speed from a graph', 'Two journeys'],
   img: { src: 'img/p5/t15-banner.webp', alt: 'A boy cycling along the riverside path by the Hàn River in Đà Nẵng, with the Dragon Bridge behind' },
   explore: {
-    img: { src: 'img/p5/t15-explore.webp', alt: 'Huy cycling along a riverside park path in Đà Nẵng with his father jogging behind' },
+    img: { src: 'img/p5/t15-explore.webp', alt: 'Huy cycling along the riverside path in Đà Nẵng with his father jogging behind and the Dragon Bridge in the distance' },
     setup: 'Huy cycles along the riverside park path by the Hàn River in Đà Nẵng from home to the city library to return a book, then cycles home. The graph shows his <b>distance from home</b> during the trip.',
     steps: [
       { who: 'arjun', mood: 'think', text: 'The line goes up, then flat, then down. What does each part mean?', art: hGraph },
@@ -111,9 +111,9 @@ const t16 = {
   title: 'Catching Up',
   intro: 'Someone has a head start, but you are faster. When will you catch up? On a running track, how often will a fast runner lap a slower one? One simple idea solves them all.',
   skills: ['Head start', 'Difference in speed', 'Laps on a track'],
-  img: { src: 'img/p5/t16-banner.webp', alt: 'A boy on a bicycle catching up with his sister as she walks to school past a covered walkway in a park' },
+  img: { src: 'img/p5/t16-banner.webp', alt: 'A boy on a bicycle catching up with his sister as she walks to school beside a lotus pond' },
   explore: {
-    img: { src: 'img/p5/t16-explore.webp', alt: 'Y Đăm\'s father running ahead of him on a stadium track near apartment blocks' },
+    img: { src: 'img/p5/t16-explore.webp', alt: 'Y Đăm\'s father running ahead of him on a stadium track, with green hills and a longhouse behind' },
     setup: 'Y Đăm and his dad run on the <b>400 m</b> track at the stadium in Buôn Ma Thuột. They start together at the same spot, running the same way. Dad runs at <b>250 m/min</b> and Y Đăm at <b>200 m/min</b>. When does Dad first lap Y Đăm (catch him from behind)?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'We start together… so how can he "catch" me?' },

@@ -364,7 +364,7 @@ const t15 = {
   title: 'Trains Crossing Bridges',
   intro: 'A train is long! So when it crosses a bridge, it has to travel further than the bridge itself. Learn to follow the front of the train and you\'ll never be fooled.',
   skills: ['Speed', 'Length and distance', 'Diagrams'],
-  img: { src: 'img/p4/t15-banner.webp', alt: 'A metro train crossing a long viaduct over a lake, near a park and apartment blocks' },
+  img: { src: 'img/p4/t15-banner.webp', alt: 'A metro train crossing a long viaduct over a lake, near a park and rows of houses' },
   art: () => svg('0 0 360 220', panel(360, 220, `
     <circle cx="300" cy="36" r="18" fill="#ffd45c"/>${A.cloud(30, 16, .7)}${A.cloud(170, 30, .5)}
     <path d="M0 132 V96 q30 -14 70 -4 V132z" fill="#8edb9f" ${S} stroke-width="2.4"/>
@@ -380,7 +380,7 @@ const t15 = {
     ${tx(180, 200, 'the long bridge', { size: 16, fill: '#fff', b: true })}`, '#e3f4ff'), 'A train crossing a long railway bridge over a river'),
   explore: {
     setup: 'Y Đăm and Mỷ are at a park beside a river. A train <b>140 m</b> long is about to cross a bridge <b>160 m</b> long. It travels at <b>20 m/s</b>, which means 20 metres every second. Y Đăm has his stopwatch ready!',
-    img: { src: 'img/p4/t15-explore.webp', alt: 'Y Đăm with a stopwatch and Mỷ watching a train cross a bridge over a river' },
+    img: { src: 'img/p4/t15-explore.webp', alt: 'Y Đăm with a stopwatch and Mỷ watching a train cross a long steel bridge over the Red River' },
     svgArt: () => svg('0 0 340 300', panel(340, 300, `
       ${A.cloud(16, 14, .6)}${A.cloud(200, 8, .5)}
       ${A.hdb(14, 40, 54, 80, '#ffd2cc', 5)}${A.hdb(270, 30, 56, 90, '#cdeee0', 6)}

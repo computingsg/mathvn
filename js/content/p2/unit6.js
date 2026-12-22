@@ -219,7 +219,7 @@ const t15 = {
   title: 'Number and Shape Patterns',
   intro: 'A <b>pattern</b> follows a rule. To find the rule, look at how each number <b>changes</b> from one step to the next: does it go up by the same amount, double, or go up by more each time? In a shape puzzle, look at how the numbers in each shape <b>relate</b> to one another.',
   skills: ['Find the step', 'Check the rule', 'Use it to find the missing number'],
-  img: { src: 'img/p2/t15-banner.webp', alt: 'Two children climb the staircase of an apartment block beside a wall mural of repeating coloured half-circles and triangles; the boy points at the pattern.' },
+  img: { src: 'img/p2/t15-banner.webp', alt: 'Two children climb the staircase of an old apartment block beside a wall mural of coloured half-circles and triangles; the boy points at the pattern.' },
   explore: {
     setup: 'Mỷ sees these numbers on the steps of a staircase mural at her aunt\'s apartment block in Hà Nội: <b>2, 5, 8, 11, 14, ?</b> What comes next? Then she sees another: <b>1, 2, 4, 7, 11, ?</b>',
     img: { src: 'img/p2/t15-explore.webp', alt: 'Mỷ stands on the staircase of an apartment block, finger on her chin, studying a wall mural of painted steps, arches and spotted balls.' },
@@ -325,7 +325,7 @@ const L3 = {
   title: 'Footprint Detectives',
   intro: 'Detectives sometimes use <b>footprints</b> to guess how tall someone is. For most people, their <b>height</b> is about <b>7 times</b> the length of their foot. It is only an estimate, but it is a useful clue!',
   skills: ['Height ≈ foot × 7', 'Estimate and check', 'Work backwards'],
-  img: { src: 'img/p2/l3-banner.webp', alt: 'Three young detectives with magnifying glasses study a trail of paw prints in the sand on a beach, with a bucket of shells and a hermit crab nearby.' },
+  img: { src: 'img/p2/l3-banner.webp', alt: 'Three young detectives study a trail of footprints in the sand on a beach, with two round basket boats nearby.' },
   explore: {
     img: { src: 'img/p2/l3-explore.webp', alt: 'On the beach at Vũng Tàu, Mai points ahead as she, Minh and Mỷ follow a trail of footprints towards a treasure chest under the coconut palms.' },
     setup: 'On a class trip to the beach at Vũng Tàu, Mai\'s group plays a detective game. A trail of footprints in the sand leads to a hidden treasure box. Each footprint is <b>23 cm</b> long. About how tall is the person who hid the box?',

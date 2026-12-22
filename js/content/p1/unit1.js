@@ -63,7 +63,7 @@ const t01 = {
   img: { src: 'img/p1/t01-banner.webp', alt: 'In a Grade 1 classroom, children bundle counting sticks into tens with rubber bands while their teacher, Ms Hạnh, smiles.' },
   explore: {
     setup: 'Mỷ visits her aunt in Hà Nội. Her aunt\'s apartment block is Block <b>66</b>. "The two 6s look the same," she says. "Do they mean the same thing?"',
-    img: { src: 'img/p1/t01-explore.webp', alt: 'Mỷ, in a yellow dress, points up at her aunt\'s apartment block in Hà Nội. Bicycles and a stone table stand on the ground floor.' },
+    img: { src: 'img/p1/t01-explore.webp', alt: 'Mỷ, in a yellow dress, points up at her aunt\'s old apartment block in Hà Nội, with plants on the balconies. Bicycles and a stone table stand below.' },
     art: () => blocks(0, 6, 6, { label: '66 in base-ten blocks: 6 tens rods and 6 ones cubes' }),
     steps: [
       { who: 'chloe', mood: 'think', text: 'They are both 6. So they must be the same… right?' },

@@ -64,7 +64,7 @@ const t22 = {
   title: 'Counting Shortest Routes',
   intro: 'How many different shortest ways are there to walk from home to school on a grid of streets? Too many to draw one by one, but a clever <b>adding trick</b> counts them all.',
   skills: ['Addition principle', 'Labelling points', 'Grids'],
-  img: { src: 'img/p5/t22-banner.webp', alt: 'A grid of streets between colourful apartment blocks, a school and small parks in a city neighbourhood, seen from above' },
+  img: { src: 'img/p5/t22-banner.webp', alt: 'A grid of streets between blocks of colourful houses, a school and small parks, seen from above' },
   explore: {
     setup: 'Mai walks from her apartment block <b>A</b> to the metro station <b>B</b> in Hồ Chí Minh City. The paths make a grid, 4 blocks across and 2 blocks up. She always walks <b>right</b> or <b>up</b>, so every route is a shortest route. How many different shortest routes are there?',
     img: { src: 'img/p5/t22-explore.webp', alt: 'Mai walks along tree-lined streets from her apartment block towards a metro station in Ho Chi Minh City' },
@@ -132,7 +132,7 @@ const t23 = {
   title: 'Shortest Routes on Tricky Maps',
   intro: 'Real maps are not perfect rectangles. There are ponds, staircases, closed roads and shortcuts. The adding trick still works: you just have to be careful at the tricky corners.',
   skills: ['Irregular grids', 'Closed roads', 'Shortcuts'],
-  img: { src: 'img/p5/t23-banner.webp', alt: 'Children walking along a path around a park pond with a wooden bridge and apartment blocks behind' },
+  img: { src: 'img/p5/t23-banner.webp', alt: 'Children walking along a path around a lotus pond in a park, with a red wooden bridge and houses behind' },
   explore: {
     img: { src: 'img/p5/t23-explore.webp', alt: 'A boy climbing wide stone steps in a park' },
     setup: 'The wide stone steps in the park have tiles that make a grid shaped like a staircase. Minh starts at the bottom-left corner <b>A</b> and climbs to the top-right corner <b>B</b>, always moving <b>right</b> or <b>up</b> along the lines. How many shortest routes are there?',

@@ -262,7 +262,7 @@ const t10 = {
   title: 'Choosing the Best Meeting Point',
   intro: 'Where should a bus stop go so that everyone walks the least? Not always in the middle of the road! Discover the surprising "middle person" rule.',
   skills: ['Number lines', 'Distance', 'Reasoning'],
-  img: { src: 'img/p4/t10-banner.webp', alt: 'A straight, leafy street between apartment blocks leading to the ward library' },
+  img: { src: 'img/p4/t10-banner.webp', alt: 'A straight, leafy street of colourful houses leading to the ward library' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#e9f7ff"/>
     ${A.cloud(20, 18, .8)}${A.cloud(250, 12, .65)}
     <path d="M0 130 h360 v70 q0 20 -20 20 h-320 q-20 0 -20 -20z" fill="#9edcaa"/>

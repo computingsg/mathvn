@@ -91,7 +91,7 @@
  "p6t16|skills.1": "Năng suất = 1 ÷ thời gian",
  "p6t16|skills.2": "Biến \"lần lượt\" thành \"làm chung\"",
  "p6t16|explore.setup": "Trong ngày dọn dẹp và trang trí khu phố, hai đội tình nguyện vẽ một bức tranh tường lớn ở tầng trệt chung cư. <b>Nếu làm chung</b>, họ sẽ xong trong <b>12 ngày</b>. Nhưng thực tế, Đội Xanh vẽ một mình <b>8 ngày</b>, rồi Đội Đỏ làm tiếp một mình và xong sau <b>18 ngày</b>. Nếu làm một mình thì Đội Đỏ cần bao nhiêu ngày?",
- "p6t16|explore.img.alt": "Các tình nguyện viên áo xanh đã vẽ xong nửa bên trái bức tranh tường dòng sông và rái cá ở tầng trệt một chung cư, còn các tình nguyện viên áo đỏ vẫn đang vẽ những bông sen ở nửa bên phải.",
+ "p6t16|explore.img.alt": "Các bạn tình nguyện áo xanh đã vẽ xong nửa bên trái bức tranh tường có ruộng bậc thang và con trâu, còn các bạn áo đỏ vẫn đang tô những bông sen ở nửa bên phải.",
  "p6t16|explore.steps.0.text": "Mình chưa biết mỗi đội làm một mình nhanh thế nào. Bắt đầu từ đâu đây?",
  "p6t16|explore.steps.1.text": "Coi cả bức tranh là <b>1</b>. Làm chung, mỗi ngày họ vẽ được 1/12 bức tranh. Bây giờ tách 18 ngày của Đội Đỏ thành 8 + 10, và tưởng tượng 8 ngày của Đội Xanh với 8 ngày đầu của Đội Đỏ diễn ra <b>cùng lúc</b>.",
  "p6t16|explore.steps.2.text": "8 ngày của Đội Xanh + 8 ngày của Đội Đỏ = 8 ngày làm chung = 8 × 1/12 = <b>2/3</b> bức tranh.",

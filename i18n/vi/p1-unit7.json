@@ -63,7 +63,7 @@
  "p1t20|skills.0": "Bắt đầu từ từng điểm",
  "p1t20|skills.1": "Đếm theo thứ tự",
  "p1t20|skills.2": "Tìm quy luật 1 + 2 + 3 …",
- "p1t20|img.alt": "Một chiếc xe buýt nhỏ màu vàng chở đầy các bạn nhỏ đang vẫy tay chạy trên đường, qua các nhà chờ xe buýt và những tòa chung cư cao tầng.",
+ "p1t20|img.alt": "Chiếc xe buýt nhỏ màu vàng chở đầy trẻ em chạy qua nhà chờ xe buýt, dãy nhà nhiều màu và hai người đi xe máy.",
  "p1t20|explore.setup": "Một chiếc xe buýt đưa đón chạy trên con đường thẳng ven biển ở Đà Nẵng, có <b>4</b> điểm dừng: A, B, C và D. Bác tài cần một loại thẻ vé cho mỗi chặng đi <b>giữa hai điểm dừng</b> (từ A đến B cũng như từ B đến A). Có bao nhiêu chặng khác nhau?",
  "p1t20|explore.img.alt": "Y Đăm và Mỷ đứng chờ ở nhà chờ xe buýt bên một con đường dài, thẳng tắp, hai bên trồng cây.",
  "p1t20|explore.steps.0.text": "A đến B, B đến C, C đến D… chỉ có 3 chặng thôi à?",
