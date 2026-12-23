@@ -259,7 +259,7 @@ const CZ = {
   explore: {
     title: 'How to Tackle a Tough Problem',
     setup: 'It is <b>Mathematics Week</b>! The "Problem of the Week" board outside the school hall is about the school\'s trip to the <b>National Day concert and fireworks</b> (2 September) at Hoàn Kiếm Lake, which the Grade 5 pupils go to watch:<br><i>"Our Grade 5 pupils and teachers went to the concert in <b>9</b> buses: coaches with <b>45</b> seats and mini-buses with <b>30</b> seats. There were <b>345</b> people, and every seat was taken. The concert started at 18:30. A coach cost <b>3,200,000 đồng</b> to hire and a mini-bus cost <b>2,400,000 đồng</b>. How many coaches were there? How much did all the buses cost?"</i>',
-    img: { src: 'img/p4/cz-explore.webp', alt: 'Pupils boarding a coach and a mini-bus at the school gate for the National Day concert in Hà Nội, with fireworks above' },
+    img: { src: 'img/p4/cz-explore.webp', alt: 'Pupils and two teachers waiting beside a coach and a mini-bus before the National Day concert in Hà Nội, with fireworks above' },
     art: exploreScene,
     steps: [
       { who: 'leo', mood: 'teach', text: 'A long problem can look scary. Don\'t panic! Good problem solvers use the same <b>4 steps</b> every time. Let\'s try them on this bus problem.', art: fourSteps },

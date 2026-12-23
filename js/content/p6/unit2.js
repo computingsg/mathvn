@@ -86,7 +86,7 @@ const t03 = {
   title: 'Recurring Decimals to Fractions',
   intro: 'Some decimals never end: 0.272727… goes on forever. Yet every recurring decimal is secretly a fraction. Learn the multiply-and-subtract trick that makes the endless tail vanish.',
   skills: ['Recurring decimals', 'Multiply and subtract', 'Simplest form'],
-  img: { src: 'img/p6/t03-banner.webp', alt: 'Mai at a table in the ground-floor lobby of her apartment block, delighted as a never-ending ribbon streams out of her calculator' },
+  img: { src: 'img/p6/t03-banner.webp', alt: 'Mai at a window ledge with green shutters, delighted as a long ribbon of dots streams out of her calculator' },
   explore: {
     setup: 'Mai is doing homework at the study corner in the ground-floor lobby of her apartment block in TP. Hồ Chí Minh. She works out 3 ÷ 11 on her calculator and the screen shows <b>0.27272727…</b> The 27 repeats forever. We write it as ' + R('0.(27)') + ', with dots over the first and last digit of the repeating block.',
     img: { src: 'img/p6/t03-explore.webp', alt: 'Mai and Y Đăm doing homework with a calculator at the study corner in the lobby of her apartment block' },

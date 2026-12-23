@@ -76,7 +76,7 @@ const t21 = {
   title: 'Chickens and Rabbits',
   intro: 'Count the heads, count the legs… then work out how many of each animal there are! The <b>supposition method</b> cracks these puzzles without endless guessing.',
   skills: ['Supposition', 'Reasoning', 'Checking'],
-  img: { src: 'img/p4/t21-banner.webp', alt: 'Chickens and rabbits in a pen at a farm near Đà Lạt' },
+  img: { src: 'img/p4/t21-banner.webp', alt: 'Chickens and rabbits around a hay bale on a farm near Đà Lạt' },
   art: () => svg('0 0 360 220', `<rect width="360" height="220" rx="20" fill="#fff6e4"/>
     <path d="M0 168 q180 -22 360 0 v32 q0 20 -20 20 h-320 q-20 0 -20 -20z" fill="#bde6a8"/>
     <rect x="66" y="14" width="228" height="50" rx="12" fill="#fff" ${S}/>
@@ -408,7 +408,7 @@ const S3 = {
   explore: {
     title: 'The Story: The Wrong Door',
     setup: 'Y Đăm\'s cousin <b>H\'Linh</b> comes to wish the family a happy Tết for the first time. Y Đăm texts her the address: Block B, flat <b>B-05.12</b>. A few minutes later, she calls him… from <b>floor 12</b>!',
-    img: { src: 'img/p4/s3-explore.webp', alt: 'H\'Linh in a pink áo dài holds a Tết gift and her phone, looking puzzled, as a kind neighbour opens the door' },
+    img: { src: 'img/p4/s3-explore.webp', alt: 'H\'Linh in a pink áo dài holds a Tết gift, looking puzzled, as a kind neighbour with a phone opens the door' },
     art: corridorScene,
     steps: [
       { who: 'arjun', mood: 'think', text: 'H\'Linh remembered the numbers 5 and 12, but she went to <b>B-12.05</b> and rang a stranger\'s doorbell! The auntie there was very kind and sent her down to floor 5.' },

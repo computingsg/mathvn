@@ -194,7 +194,7 @@ const L1 = {
   intro: 'Computers, phones and even the metro signals in Hà Nội store everything using just two signals: <b>off (0)</b> and <b>on (1)</b>. Counting with only 0 and 1 is called <b>binary</b>. Instead of "full at ten", binary is <b>full at two</b>.',
   skills: ['On and off', 'Place values 1, 2, 4, 8, 16', 'Change to and from binary'],
   art: () => bulbs('10110', { label: 'Five light bulbs worth 16, 8, 4, 2 and 1: the 16, 4 and 2 bulbs are on, showing 22' }),
-  img: { src: 'img/p3/l1-banner.webp', alt: 'At a science museum, a guide flips a switch on a row of light bulbs, some lit and some off, as pupils gather round.' },
+  img: { src: 'img/p3/l1-banner.webp', alt: 'At a science museum, a guide and five pupils stand below a row of eight light bulbs, some lit and some off.' },
   explore: {
     setup: 'At a science museum in Hà Nội, Minh sees a row of <b>4</b> light bulbs. A sign says: "Each bulb is worth a number: <b>8, 4, 2, 1</b>. Add the bulbs that are ON." Which number do the bulbs show?',
     art: () => bulbs('1101', { label: 'Four bulbs worth 8, 4, 2 and 1: the 8, 4 and 1 bulbs are on, the 2 bulb is off' }),

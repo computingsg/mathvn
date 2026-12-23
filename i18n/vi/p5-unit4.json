@@ -79,7 +79,7 @@
  "p5t13|skills.1": "Số dư",
  "p5t13|skills.2": "Vị trí then chốt",
  "p5t13|img.alt": "Hai bạn học sinh chơi trò bốc que kem ở gian hàng hội chợ trường, quyên góp giúp các bạn vùng lũ",
- "p5t13|explore.img.alt": "Hai bạn nhỏ chơi trò bốc kẹo ở một gian trò chơi trong hội chợ của trường",
+ "p5t13|explore.img.alt": "Hai bạn học sinh chơi trò bốc que kem từ một đống que",
  "p5t13|explore.setup": "Ở hội chợ của trường, Bảo mở một gian trò chơi để quyên tiền giúp các bạn nhỏ vùng lũ. Có <b>30 que kem</b>. Hai người chơi lần lượt bốc <b>1, 2 hoặc 3</b> que. Ai bốc được <b>que cuối cùng</b> thì thắng một phần quà. Bảo dường như luôn thắng… bí quyết của bạn ấy là gì?",
  "p5t13|explore.steps.0.text": "Mình tính ngược từ cuối nhé. Nếu đến lượt tớ mà còn 1, 2 hoặc 3 que, tớ bốc hết và thắng. Nhưng nếu còn <b>4</b> que, tớ bốc bao nhiêu (1, 2 hay 3) thì đối thủ cũng bốc được phần còn lại. 4 là số <b>thua</b> cho người phải đi!",
  "p5t13|explore.steps.1.text": "Mẹo đây. Đối thủ bốc bao nhiêu, em bốc sao cho tổng cả lượt bằng <b>4</b>: họ bốc 1, em bốc 3; họ bốc 2, em bốc 2; họ bốc 3, em bốc 1. Mỗi lượt bớt đúng 4 que.",

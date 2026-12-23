@@ -57,7 +57,7 @@ const t14 = {
   title: 'Meeting Problems',
   intro: 'When two people walk <b>towards each other</b>, the gap between them shrinks by <b>both</b> their distances every minute. So: time to meet = distance apart ÷ (what they cover together each minute).',
   skills: ['Add the two distances per minute', 'Time to meet', 'How far each one walks'],
-  img: { src: 'img/p3/t14-banner.webp', alt: 'The riverside path in Đà Nẵng with the Dragon Bridge behind, and two schoolchildren waving to each other from opposite ends while joggers and cyclists pass' },
+  img: { src: 'img/p3/t14-banner.webp', alt: 'A riverside path in Đà Nẵng with a yellow bridge behind, and two schoolchildren waving to each other from opposite sides while a jogger and a cyclist pass' },
   explore: {
     setup: 'Mai and Y Đăm stand at opposite ends of an <b>800 m</b> path in a riverside park beside the Hàn River in Đà Nẵng. They start walking towards each other at the same time. Mai walks <b>45 m</b> each minute and Y Đăm walks <b>55 m</b> each minute. When do they meet?',
     art: () => path({ ends: ['Mai', 'Y Đăm'], walkers: [{ at: 0.06, dir: 1, text: '45 m each min' }, { at: 0.94, dir: -1, text: '55 m each min', color: BLUE }], spans: [{ from: 0, to: 1, text: '800 m' }], label: 'An 800 m path with Mai at the left end walking right at 45 m a minute and Y Đăm at the right end walking left at 55 m a minute' }),
@@ -231,7 +231,7 @@ const L3 = {
   title: 'The Counting-Off Game',
   intro: 'Children sit in a ring and count off "1, 2, 1, 2, …" round and round. Whoever says <b>2</b> leaves the ring. The last one left wins. Where should you sit to win? Try small rings first and look for a pattern.',
   skills: ['Try small cases', 'Spot the pattern', 'Use the pattern for a big ring'],
-  img: { src: 'img/p3/l3-banner.webp', alt: 'Children sitting in a ring on a play mat at a birthday party in an apartment, with balloons and a cake, as some children get up and leave the ring laughing' },
+  img: { src: 'img/p3/l3-banner.webp', alt: 'Five children sitting in a ring on a round play mat at a birthday party with balloons, while three children who have left the ring stand beside it laughing' },
   explore: {
     setup: 'At Mỷ\'s birthday party, <b>10</b> children sit in a ring with name cards <b>1 to 10</b>. Starting from child 1, they count "1, 2, 1, 2, …" round and round. Everyone who says "2" leaves. Which card wins?',
     art: () => ring(10, { out: [2, 4, 6, 8, 10, 3, 7, 1, 9], win: 5, label: '10 children in a ring numbered 1 to 10. Children 1, 2, 3, 4, 6, 7, 8, 9 and 10 are crossed out and child 5 is the winner' }),

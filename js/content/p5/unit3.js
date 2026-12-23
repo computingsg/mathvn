@@ -28,7 +28,7 @@ const t09 = {
   intro: 'Strange shapes are easy when you <b>cut</b> them into pieces you know, or <b>fill</b> them up into a bigger shape and take away the extra. Become a shape surgeon!',
   skills: ['Cutting', 'Filling up', 'Composite figures'],
   explore: {
-    img: { src: 'img/p5/t09-explore.webp', alt: 'A grandfather and two children building a rectangular planter in a corner of a community garden between two paths' },
+    img: { src: 'img/p5/t09-explore.webp', alt: 'A grandfather and two children beside a rectangular planter in a community garden with a slanted fence' },
     setup: 'At the community garden of their apartment block in Hà Nội, Grandpa Tư has a plot shaped like a <b>right-angled triangle</b>. He builds a rectangular planter in the right-angled corner so that its far corner just touches the slanted fence. The fence leaves a gap of <b>3 m</b> above the planter and <b>5 m</b> beside it. What is the area of the planter?',
     steps: [
       { who: 'arjun', mood: 'think', text: 'We don\'t know the length or the width of the planter at all! How can we find its area?', art: () => triRect(3, 5) },

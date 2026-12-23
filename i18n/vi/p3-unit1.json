@@ -162,7 +162,7 @@
  "p3L1|skills.0": "Bật và tắt",
  "p3L1|skills.1": "Giá trị các hàng 1, 2, 4, 8, 16",
  "p3L1|skills.2": "Đổi sang và đổi từ hệ nhị phân",
- "p3L1|img.alt": "Ở bảo tàng khoa học, cô hướng dẫn viên bật công tắc của một dãy bóng đèn, có bóng sáng có bóng tắt, các bạn học sinh xúm lại xem.",
+ "p3L1|img.alt": "Ở bảo tàng khoa học, cô hướng dẫn viên và năm bạn học sinh đứng dưới một dãy tám bóng đèn, có bóng sáng, có bóng tắt.",
  "p3L1|explore.setup": "Ở một bảo tàng khoa học tại Hà Nội, Minh thấy một hàng <b>4</b> bóng đèn. Tấm biển ghi: \"Mỗi bóng đèn có một giá trị: <b>8, 4, 2, 1</b>. Hãy cộng các bóng đang SÁNG.\" Các bóng đèn đang chỉ số nào?",
  "p3L1|explore.steps.0.text": "Bóng 8, bóng 4 và bóng 1 đang sáng. 8 + 4 + 1 = <b>13</b>!",
  "p3L1|explore.steps.1.text": "Đúng rồi! Ta viết các bóng đèn thành <b>1101</b> trong hệ nhị phân: 1 là sáng, 0 là tắt. Trong cách viết số thông thường, mỗi hàng gấp 10 lần hàng ngay trước nó (1, 10, 100…). Trong hệ nhị phân, mỗi hàng gấp <b>2 lần</b> hàng ngay trước nó (1, 2, 4, 8, 16…).",

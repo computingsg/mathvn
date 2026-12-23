@@ -21,7 +21,7 @@ const cz = {
   explore: {
     title: 'How to Tackle a Tough Problem',
     setup: 'Mai climbs the <b>5</b> steps up to the lift lobby of her apartment block in Hồ Chí Minh City. Each time she climbs <b>1</b> step or <b>2</b> steps. In how many different ways can she reach the top?',
-    img: { src: 'img/p5/cz-explore.webp', alt: 'Mai in her school uniform climbs the steps up to the lift lobby of her apartment block' },
+    img: { src: 'img/p5/cz-explore.webp', alt: 'Mai in her school uniform walks towards the steps up to the lift lobby of her apartment block' },
     art: () => stairs(5),
     steps: [
       { who: 'leo', text: '<b>1. Understand.</b> "1, 2, 2" and "2, 2, 1" are different ways (the order matters). We need every possible order.' },

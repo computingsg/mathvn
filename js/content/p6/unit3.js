@@ -356,7 +356,7 @@ const t09 = {
   title: 'Clever Circle Areas I',
   intro: 'Many curvy shapes are just circles, semicircles or quarter circles with pieces added or taken away. Find the simple shapes hiding inside, then add or subtract.',
   skills: ['Area of a circle', 'Add and subtract shapes', 'The leaf shape'],
-  img: { src: 'img/p6/t09-banner.webp', alt: 'Four patterned cloths with circle, petal, ring and leaf patterns hang on a line in a school art room' },
+  img: { src: 'img/p6/t09-banner.webp', alt: 'Four patterned cloths with circle, petal, ring and leaf patterns lie below a window with green shutters' },
   explore: {
     setup: 'For Vietnamese Teachers\' Day (20 November), Mỷ is designing a tile inspired by the beeswax batik patterns of her H\'Mông village in Hà Giang. It is a <b>10 cm</b> square with two quarter circles, centred at opposite corners. Where they overlap is a leaf shape, which she will paint green. What is the area of the leaf? (π = 3.14)',
     img: { src: 'img/p6/t09-explore.webp', alt: 'Mỷ paints a green leaf shape on a square tile at an art lesson, with H\'Mông batik cloth beside her' },
