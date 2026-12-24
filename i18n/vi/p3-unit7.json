@@ -258,7 +258,7 @@
  "p3t21|skills.0": "Số đồ vật = số khoảng + 1 (hai đầu)",
  "p3t21|skills.1": "Số đồ vật = số khoảng (vòng khép kín)",
  "p3t21|skills.2": "Tầng nhà và tiếng chuông đồng hồ",
- "p3t21|img.alt": "Các cô chú công nhân áo xanh trồng và tưới cây non bên hồ Hoàn Kiếm, phía sau là Tháp Rùa, còn các bạn học sinh đeo cặp đứng xem và chỉ trỏ",
+ "p3t21|img.alt": "Ba cô chú công nhân công viên mặc đồng phục xanh trồng và tưới một hàng cây non bên hồ Hoàn Kiếm, phía sau có ngọn tháp cổ trên đảo nhỏ, hai bạn học sinh đeo cặp đứng xem",
  "p3t21|explore.setup": "Nhân dịp Tết trồng cây, các công nhân thành phố Huế trồng cây dọc một bên con đường dài <b>60 m</b> trong công viên. Có cây ở <b>cả hai đầu</b>, hai cây liền nhau cách nhau <b>10 m</b>. Có bao nhiêu cây được trồng?",
  "p3t21|explore.steps.0.text": "60 ÷ 10 = 6. Vậy là 6 cây?",
  "p3t21|explore.steps.1.text": "60 ÷ 10 = 6 là số <b>khoảng cách</b>. Em nhìn hình nhé: 6 khoảng cần <b>7</b> cây, vì có cây ở cả hai đầu.",

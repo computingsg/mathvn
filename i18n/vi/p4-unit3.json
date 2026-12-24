@@ -88,7 +88,7 @@
  "t08|skills.2": "Hình tam giác",
  "t08|img.alt": "Học sinh dùng thước đo góc và thước kẻ tại bàn trong giờ học toán",
  "t08|explore.setup": "Trong giờ học toán, Nghé vẽ hai đường thẳng cắt nhau trên bảng. Mỷ dùng thước đo góc đo <b>một</b> trong bốn góc. Góc đó là <b>40°</b>.",
- "t08|explore.img.alt": "Mỷ dùng thước đo góc đo một góc trên bảng lớp",
+ "t08|explore.img.alt": "Mỷ chỉ vào hai đường thẳng cắt nhau trên bảng trắng của lớp, có thước đo góc đặt trên một góc",
  "t08|explore.steps.0.text": "Tớ đo được một góc: 40°. Có phải tớ đo cả ba góc còn lại không?",
  "t08|explore.steps.1.text": "Không cần! Góc <i>a</i> và góc 40° nằm cạnh nhau trên một <b>đường thẳng</b>, mà các góc trên một đường thẳng có tổng là <b>180°</b>. Vậy <i>a</i> = 180° − 40° = <b>140°</b>.",
  "t08|explore.steps.2.text": "Bây giờ em nhìn góc <i>b</i>, nằm đối diện góc 40°. Hai góc nằm đối diện nhau ở chỗ hai đường thẳng cắt nhau gọi là <b>hai góc đối đỉnh</b>, và chúng luôn <b>bằng nhau</b>. Vậy <i>b</i> = 40°, và tương tự <i>c</i> = <i>a</i> = 140°.",

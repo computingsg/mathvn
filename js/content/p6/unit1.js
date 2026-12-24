@@ -30,7 +30,7 @@ const t01 = {
   img: { src: 'img/p6/t01-banner.webp', alt: 'A cut-away view: two pupils walk along a tree-lined street, and deep below the soil a metro train waits at an underground platform in Hồ Chí Minh City' },
   explore: {
     setup: 'Mai and Mỷ are helping Mai\'s mum at a supermarket in Hồ Chí Minh City. The chiller for milk and tofu shows <b>4 °C</b>. The ice-cream freezer shows <b>−18 °C</b> (we say "negative eighteen" or "minus eighteen").',
-    img: { src: 'img/p6/t01-explore.webp', alt: 'Mỷ points at the frosty ice-cream freezer while Mai and her mum, pushing a trolley, stand by the milk chiller in a supermarket' },
+    img: { src: 'img/p6/t01-explore.webp', alt: 'Mỷ points at the ice-cream freezer while Mai and her mum stand with a trolley by the milk chiller in a supermarket' },
     steps: [
       { who: 'chloe', mood: 'think', text: '18 is bigger than 4, so is −18 bigger than 4?' },
       { who: 'leo', mood: 'think', text: 'Which one is <b>colder</b>? The freezer! So −18 °C is the <b>lower</b> temperature. On a number line, numbers get bigger as you go <b>right</b>. Numbers below zero sit to the <b>left</b> of 0.',

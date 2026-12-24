@@ -376,7 +376,7 @@ const t08 = {
   art: t08banner,
   explore: {
     setup: 'During a maths lesson, Nghé draws two straight lines crossing on the whiteboard. Mỷ measures <b>one</b> of the four angles with her protractor. It is <b>40°</b>.',
-    img: { src: 'img/p4/t08-explore.webp', alt: 'Mỷ measuring an angle with a protractor at the classroom whiteboard' },
+    img: { src: 'img/p4/t08-explore.webp', alt: 'Mỷ points at two straight lines crossing on the classroom whiteboard, with a protractor over one of the angles' },
     art: () => {
       const O = [170, 95];
       return svg('0 0 340 300', `<rect width="340" height="300" rx="20" fill="#eafaf0"/>
