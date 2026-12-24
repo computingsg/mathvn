@@ -181,3 +181,10 @@ The site is styled after Đông Hồ folk woodblock prints: flat natural pigment
 - Colours are the variables at the top of `css/style.css` (lotus pink and leaf green lead; hòe yellow, sỏi red and indigo support). Unit colours in the catalogs use the same pigments.
 - Phudu has capitals only, so it is used for names, `h1` and `h2`. Everything else, including any text with units or variables, is in Signika. Both cover all Vietnamese accents.
 - Scene pictures in the print style: "Original Vietnamese Đông Hồ folk woodblock print", thick black carved outlines, flat pigments, cream paper, no text. Do not copy a historical print.
+
+## Marking, saved progress and lesson links (December 2026)
+Shared with the Singapore site (its AUTHORING.md, sections 17a and 17b), adapted here:
+- `js/marking.js` decides what a wrong answer is told; `js/units.js` reads the unit printed beside each box, in English and Vietnamese. A typed unit must agree with it. Set `unit` on a blank when the text doesn't show it. Money may be typed as `30 nghìn đồng`, `30k` or `30 000 đồng`.
+- Only a wrong value uses up a try. Opening a solution earns no star. The storage key `vnctmath:v1` must not change.
+- `js/lesson.js` draws the links that stay in view on a lesson page. `js/datatable.js` adds the table under a chart: put in only what the chart shows, never the answer.
+- After changing a file imported with `?v=`, raise that value everywhere at once, including `index.html`. After a deploy, wait a minute before opening the site, or a "missing file" reply may be cached.

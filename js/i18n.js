@@ -4,7 +4,7 @@
 //  - Catalog titles and blurbs: i18n/vi/catalog.json (English → Vietnamese), applied once at startup.
 //  - Topic content: js/i18n/vi/<level>.json (built by tools/i18n/build.mjs), applied to a topic just before it is shown.
 //    Each entry is "<topicId>|<path>": [hash of the English, Vietnamese]; a stale or missing entry leaves the English in place.
-import { labelTopic } from './labels.js';
+import { labelTopic } from './labels.js?v=20261224d';
 import { walk, hash } from './walk.js';
 
 const KEY = 'vnmt-lang';
@@ -195,6 +195,8 @@ export const VI = {
   'Back to all grades': 'Quay lại tất cả các lớp',
   "Let's Explore": 'Cùng khám phá',
   'Remember': 'Ghi nhớ',
+  'Example': 'Ví dụ',
+  'On this page': 'Trong trang này',
   'Practise': 'Luyện tập',
   'Next step ▶': 'Bước tiếp theo ▶',
   'Show all': 'Hiện tất cả',
@@ -202,24 +204,18 @@ export const VI = {
   'All done ✓': 'Xong rồi ✓',
   'Notes for parents & teachers': 'Ghi chú cho phụ huynh & thầy cô',
   'Back to all topics': 'Quay lại tất cả các bài',
-  '{0} of {1} questions done': 'Đã làm {0} / {1} câu',
-  'Get it right on your first try to earn the most stars. ★★★ = 90% or more.':
-    'Làm đúng ngay lần đầu để nhận nhiều sao nhất. ★★★ = từ 90% trở lên.',
   'Start again': 'Làm lại từ đầu',
   'Clear your answers for this topic?': 'Xóa các câu trả lời của em ở bài này?',
   // progress page
   'My Stars · VN Maths Thinkers': 'Sao của em · VN Maths Thinkers',
   'You have collected {0} star so far. Keep going!': 'Em đã thu được {0} sao. Cố lên nhé!',
   'You have collected {0} stars so far. Keep going!': 'Em đã thu được {0} sao. Cố lên nhé!',
-  'Done': 'Đã làm',
   'Stars': 'Sao',
   'Clear all my progress': 'Xóa toàn bộ tiến độ của em',
   'Clear ALL progress on this device?': 'Xóa TOÀN BỘ tiến độ trên thiết bị này?',
   // about page title
   'For Parents & Teachers · VN Maths Thinkers': 'Dành cho phụ huynh & thầy cô · VN Maths Thinkers',
   // engine.js: questions
-  'Difficulty {0} of 3': 'Độ khó {0} / 3',
-  'answer {0}': 'đáp án {0}',
   '<b>Choose all</b> that are correct.': '<b>Chọn tất cả</b> các đáp án đúng.',
   'is less than': 'bé hơn',
   'is equal to': 'bằng',
@@ -256,8 +252,63 @@ export const VI = {
   'Not tried': 'Chưa làm',
   '✓ Self-checked': '✓ Đã tự kiểm tra',
   '✓ First try!': '✓ Đúng ngay lần đầu!',
-  '✓ Solved': '✓ Đã giải',
-  'Solution seen': 'Đã xem lời giải',
+  // solving, stars and difficulty
+  '{0} of {1} questions solved': 'Đã giải đúng {0} / {1} câu',
+  'Solve questions to earn stars. Your own first tries count most, and opening a solution earns none. ★★★ = 90% or more.':
+    'Giải đúng để nhận sao. Câu em tự làm đúng ngay lần đầu được tính nhiều nhất, còn mở lời giải thì không được sao. ★★★ = từ 90% trở lên.',
+  'Solved': 'Giải đúng',
+  '{0} on your own': '{0} câu tự làm',
+  '{0} with help': '{0} câu có trợ giúp',
+  '{0} solution opened': '{0} câu đã mở lời giải',
+  '{0} solutions opened': '{0} câu đã mở lời giải',
+  '{0} left': 'còn {0} câu',
+  'This is the work saved in this browser. If several children share this device, their work is mixed together here, so please do not use the stars as a report of what one child can do.':
+    'Đây là bài làm được lưu trong trình duyệt này. Nếu nhiều bạn dùng chung một thiết bị thì bài làm của các bạn lẫn vào nhau, vì vậy xin đừng dùng số sao để đánh giá khả năng của một bạn.',
+  'Question {0}': 'Câu {0}',
+  'Question {0}, choices': 'Câu {0}, các lựa chọn',
+  'answer': 'đáp án',
+  'answer {0} of {1}': 'đáp án {0} trên {1}',
+  'in {0}': 'tính bằng {0}',
+  'whole number': 'phần nguyên',
+  'numerator': 'tử số',
+  'denominator': 'mẫu số',
+  'Warm-up': 'Khởi động',
+  'Practice': 'Luyện tập',
+  'Check what you typed': 'Em xem lại chỗ vừa gõ nhé',
+  'That is the same answer as before': 'Đáp án này giống lần trước',
+  'It has not used up your second try. What would you like to do?': 'Em vẫn còn lượt thử thứ hai. Em muốn làm gì tiếp?',
+  'Try a different answer': 'Thử đáp án khác',
+  'See the working': 'Xem cách làm',
+  'Have another go': 'Em thử lại nhé',
+  '✓ Solved with help': '✓ Giải đúng, có trợ giúp',
+  'Solution opened': 'Đã mở lời giải',
+  'Not solved yet': 'Chưa giải được',
+  // marking.js: what is wrong with an answer ({box}, {typed}, {unit} and {n} are filled in there)
+  '{box} is not right yet.': '{box} chưa đúng.',
+  '{typed} does not have the right value.': '{typed} chưa đúng giá trị.',
+  '{box}: {typed} does not have the right value.': '{box}: {typed} chưa đúng giá trị.',
+  '{box} has the right value, but it is not in its <b>simplest form</b>.': '{box} có giá trị đúng, nhưng chưa <b>tối giản</b>.',
+  'Your fraction is equal to the answer, but the question asks for it in another form. Read the question again.': 'Phân số của em bằng đáp án, nhưng đề bài yêu cầu viết ở dạng khác. Em đọc lại đề nhé.',
+  '{box} is equal to the answer, but the question asks for another form.': '{box} bằng đáp án, nhưng đề bài yêu cầu viết ở dạng khác.',
+  'Your expression is equal to the answer, but it still has brackets. Expand and simplify it.': 'Biểu thức của em bằng đáp án, nhưng vẫn còn dấu ngoặc. Em hãy bỏ ngoặc và rút gọn.',
+  '{box} is equal to the answer, but it still has brackets.': '{box} bằng đáp án, nhưng vẫn còn dấu ngoặc.',
+  'Check the <b>unit</b>. This answer is in <b>{unit}</b>.': 'Em xem lại <b>đơn vị</b>. Đáp án này tính bằng <b>{unit}</b>.',
+  'Check the <b>unit</b> of {box}. It is in <b>{unit}</b>.': 'Em xem lại <b>đơn vị</b> của {box}. Đáp án đó tính bằng <b>{unit}</b>.',
+  'Check the <b>unit</b>. This answer does not use the one you typed.': 'Em xem lại <b>đơn vị</b>. Đáp án này không dùng đơn vị em vừa gõ.',
+  'Check the <b>unit</b> of {box}. It does not use the one you typed.': 'Em xem lại <b>đơn vị</b> của {box}. Đáp án đó không dùng đơn vị em vừa gõ.',
+  'The denominator cannot be <b>0</b>: nothing can be shared into zero equal parts.': 'Mẫu số không thể bằng <b>0</b>: không thể chia một vật thành 0 phần bằng nhau.',
+  '{box}: the denominator cannot be <b>0</b>, because nothing can be shared into zero equal parts.': '{box}: mẫu số không thể bằng <b>0</b>, vì không thể chia một vật thành 0 phần bằng nhau.',
+  'I cannot read that answer. Type just the number, like <b>12</b>, <b>0.5</b> or <b>3/4</b>.': 'Tớ chưa đọc được đáp án này. Em chỉ cần gõ số, ví dụ <b>12</b>, <b>0,5</b> hoặc <b>3/4</b>.',
+  'I cannot read {box}. Type just the number, like <b>12</b>, <b>0.5</b> or <b>3/4</b>.': 'Tớ chưa đọc được {box}. Em chỉ cần gõ số, ví dụ <b>12</b>, <b>0,5</b> hoặc <b>3/4</b>.',
+  'I cannot read that answer. Look at the example under the box.': 'Tớ chưa đọc được đáp án này. Em xem ví dụ dưới ô trả lời nhé.',
+  'I cannot read {box}. Look at the example under the boxes.': 'Tớ chưa đọc được {box}. Em xem ví dụ dưới các ô trả lời nhé.',
+  '{box} is right.': '{box} đúng rồi.',
+  'Answer {n}': 'Đáp án {n}',
+  // units.js: names of units
+  'đồng': 'đồng', 'thousand đồng': 'nghìn đồng', 'dollars': 'đô la', 'litres': 'lít', 'mL': 'ml', 'degrees': 'độ', '°C': '°C',
+  'seconds': 'giây', 'minutes': 'phút', 'hours': 'giờ', 'days': 'ngày', 'weeks': 'tuần', 'months': 'tháng', 'years': 'năm',
+  'tonnes': 'tấn', 'tạ': 'tạ', 'yến': 'yến', 'sào': 'sào',
+  'km/h': 'km/giờ', 'm/s': 'm/giây', 'm/min': 'm/phút', 'cm/s': 'cm/giây', 'km/min': 'km/phút',
   // engine.js: thinking-skill labels
   'Spot the error': 'Tìm chỗ sai',
   'Explain your thinking': 'Giải thích cách nghĩ',

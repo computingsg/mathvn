@@ -41,7 +41,7 @@ export function labelTopic(o, dict) {
   for (const k of Object.keys(o)) {
     const v = o[k];
     if (typeof v === 'function') { if (k === 'art' && !v.length) o[k] = () => labelDrawing(v(), dict); }
-    else if (typeof v === 'string') { if (v.includes('<svg')) o[k] = v.replace(/<svg[\s\S]*?<\/svg>/g, s => labelDrawing(s, dict)); }
+    else if (typeof v === 'string') { if (v.includes('<svg')) o[k] = v.replace(/<svg[\s\S]*?<\/svg>|<details class="data-table">[\s\S]*?<\/details>/g, s => labelDrawing(s, dict)); }
     else if (v && typeof v === 'object') labelTopic(v, dict);
   }
 }

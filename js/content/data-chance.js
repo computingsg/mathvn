@@ -1,6 +1,7 @@
 // Data and chance (thống kê và xác suất), one page each for Grades 1, 2, 4, 5 and 6. The Grade 3 page is p3L5 in vietnam.js.
 // All survey numbers are made up for the lessons. Answers are recomputed in tools/verify/data_chance.py.
 import { T, INK, svg } from './p5/draw.js';
+import { dataTable } from '../datatable.js';
 import { tally, columns, wide } from './vietnam.js';
 
 const S = `stroke="${INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"`;
@@ -21,7 +22,8 @@ function pictures(rows, key) {
   const n = Math.max(...rows.map(r => r[2])), W = Math.max(130 + n * 32, 260);
   const g = rows.map(([name, icon, k], r) => `<g transform="translate(0 ${24 + r * 36})">${T(100, 6, name, { size: 15, anchor: 'end' })}${Array.from({ length: k }, (_, i) => `<g transform="translate(${126 + i * 32} 0)">${ICON[icon]}</g>`).join('')}</g>`).join('')
     + (key ? `<path d="M20 ${8 + rows.length * 36} H${W - 12}" stroke="#c9d2de" stroke-width="2"/>${T(114, 36 + rows.length * 36, key, { size: 15, anchor: 'start' })}` : '');
-  return svg(`0 0 ${W} ${rows.length * 36 + (key ? 54 : 10)}`, g, `Picture chart: ${rows.map(([name, , k]) => `${name} ${k}`).join(', ')} pictures`, wide(W));
+  return svg(`0 0 ${W} ${rows.length * 36 + (key ? 54 : 10)}`, g, `Picture chart: ${rows.map(([name, , k]) => `${name} ${k}`).join(', ')} pictures`, wide(W))
+    + (key ? dataTable(['', 'Pictures'], rows.map(([name, , k]) => [name, k]), key) : ''); // without a key, counting the pictures is the task
 }
 // Pie chart with a legend. parts: [name, percent, colour, text shown in the sector].
 function pie(parts) {
@@ -33,7 +35,8 @@ function pie(parts) {
     const [x, y] = pt(at + v / 2, v < 8 ? 84 : 68).split(' ').map(Number); at += v;
     g += T(x, y + 6, show, { size: v < 8 ? 14 : 18 }) + `<rect x="250" y="${50 + i * 36}" width="22" height="22" rx="5" fill="${c}" ${S2}/>${T(282, 67 + i * 36, name, { size: 15, anchor: 'start' })}`;
   });
-  return svg('0 0 400 240', g, `Pie chart: ${parts.map(([name, v, , show = `${v}%`]) => `${name} ${show}`).join(', ')}`, wide(420));
+  return svg('0 0 400 240', g, `Pie chart: ${parts.map(([name, v, , show = `${v}%`]) => `${name} ${show}`).join(', ')}`, wide(420))
+    + dataTable(['', 'Percentage'], parts.map(([name, v, , show = `${v}%`]) => [name, show]));
 }
 // Double column chart: two columns side by side for each round.
 function doubles(rows, names, colors, max, step) {
@@ -44,7 +47,8 @@ function doubles(rows, names, colors, max, step) {
     g += T(83 + i * w, 199, `Round ${i + 1}`, { size: 13 });
   });
   names.forEach((n, k) => { g += `<rect x="${90 + k * 110}" y="214" width="16" height="16" rx="4" fill="${colors[k]}" ${S2}/>${T(112 + k * 110, 227, n, { size: 14, anchor: 'start' })}`; });
-  return svg(`0 0 ${60 + rows.length * w} 238`, g + `<path d="M40 180 H${50 + rows.length * w}" ${S}/>`, `Double column chart of hits: ${rows.map(([a, b], i) => `round ${i + 1}, ${names[0]} ${a}, ${names[1]} ${b}`).join('; ')}`, wide(440));
+  return svg(`0 0 ${60 + rows.length * w} 238`, g + `<path d="M40 180 H${50 + rows.length * w}" ${S}/>`, `Double column chart of hits: ${rows.map(([a, b], i) => `round ${i + 1}, ${names[0]} ${a}, ${names[1]} ${b}`).join('; ')}`, wide(440))
+    + dataTable(['', ...names], rows.map((r, i) => [`Round ${i + 1}`, ...r]));
 }
 // Results of rolling a dice: a small two-row table.
 function diceTable(ns) {
@@ -134,7 +138,7 @@ const p2L7 = {
     { id: 'c', level: 1, type: 'mcq', prompt: 'Today is <b>Monday</b>. Minh says, "Tomorrow is Tuesday." What is the right word?',
       options: ['certain', 'possible, but not certain', 'impossible'], answer: 0, hint: 'Can the day after Monday be anything else?', solution: ['Tuesday always comes after Monday.', 'So it is <b>certain</b>.'] },
     { id: 'd', level: 2, type: 'blanks', prompt: 'Look at the chart for April. How many <b>more</b> sunny days than rainy days were there?', art: pictures(HANOI, '1 picture = 2 days'),
-      template: '{0} more', blanks: [{ answer: 2 }], hint: 'One picture is 2 days, not 1.', solution: ['Sunny: 2 × 5 = 10 days. Rainy: 2 × 4 = 8 days.', '10 − 8 = <b>2</b> more.'] },
+      template: '{0} more', blanks: [{ answer: 2, unit: 'days' }], hint: 'One picture is 2 days, not 1.', solution: ['Sunny: 2 × 5 = 10 days. Rainy: 2 × 4 = 8 days.', '10 − 8 = <b>2</b> more.'] },
     { id: 'e', level: 2, type: 'mcq', prompt: 'A box has <b>5 red</b> and <b>2 yellow</b> lucky-money envelopes. Y Đăm takes one without looking. Which is <b>impossible</b>?',
       options: ['He takes a yellow one.', 'He takes a red one.', 'He takes a blue one.'], answer: 2, hint: 'Which colour is not in the box?', solution: ['Red and yellow are both in the box, so both are possible.', 'There is no blue envelope, so <b>a blue one</b> is impossible.'] },
     { id: 'f', level: 2, type: 'blanks', prompt: 'In a new chart, one umbrella stands for <b>5 days</b>. How many umbrellas show <b>20</b> rainy days?',

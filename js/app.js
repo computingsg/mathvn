@@ -5,10 +5,12 @@ import { PARTS as P3_PARTS, UNITS as P3_UNITS } from './content/p3/catalog.js';
 import { PARTS as P1_PARTS, UNITS as P1_UNITS } from './content/p1/catalog.js';
 import { PARTS as P2_PARTS, UNITS as P2_UNITS } from './content/p2/catalog.js';
 import { TOPICS } from './content/index.js';
-import { fmt } from './format.js';
-import { renderQuestion } from './engine.js';
-import { topicScore, resetTopic, resetAll } from './store.js';
-import { t as tr, isVi, setLang, artLabel, translateCatalogs, translateTopic, isTranslated } from './i18n.js';
+import { fmt } from './format.js?v=20261224d';
+// The ?v= makes returning visitors load a matching set of files. Change it whenever engine.js, store.js or i18n.js changes.
+import { renderQuestion } from './engine.js?v=20261224d';
+import { getQ, topicScore, scoreLine, resetTopic, resetAll } from './store.js?v=20261224d';
+import { t as tr, isVi, setLang, artLabel, translateCatalogs, translateTopic, isTranslated } from './i18n.js?v=20261224d';
+import { sectionNav, clearSectionNav } from './lesson.js?v=20261224d';
 import * as A from './art.js';
 
 const main = document.getElementById('main');
@@ -69,6 +71,7 @@ const starStr = n => `${'★'.repeat(n)}<span class="off">${'★'.repeat(3 - n)}
 
 let routeNo = 0;
 async function route() {
+  clearSectionNav();
   const no = ++routeNo;
   const hash = location.hash || '#/';
   const [, page, arg] = hash.split('/');
@@ -280,13 +283,17 @@ function renderTopic(id) {
   const update = () => {
     const sc = topicScore(t);
     main.querySelector('#score').innerHTML = `<div class="bigstars" aria-label="${tr('{0} of 3 stars', sc.stars)}">${starStr(sc.stars)}</div>
-      <div style="flex:1;min-width:200px"><b>${tr('{0} of {1} questions done', sc.done, sc.total)}</b><div class="meter" style="margin-top:6px"><i style="width:${sc.total ? Math.round(100 * sc.done / sc.total) : 0}%"></i></div>
-      <small style="color:var(--ink-soft)">${tr('Get it right on your first try to earn the most stars. ★★★ = 90% or more.')}</small></div>
+      <div style="flex:1;min-width:200px"><b>${tr('{0} of {1} questions solved', sc.done, sc.total)}</b><div>${scoreLine(sc)}</div><div class="meter" style="margin-top:6px"><i style="width:${sc.total ? Math.round(100 * sc.done / sc.total) : 0}%"></i></div>
+      <small style="color:var(--ink-soft)">${tr('Solve questions to earn stars. Your own first tries count most, and opening a solution earns none. ★★★ = 90% or more.')}</small></div>
       <button class="btn alt small" id="resetT">${tr('Start again')}</button>`;
     main.querySelector('#resetT').onclick = () => { if (confirm(tr('Clear your answers for this topic?'))) { resetTopic(t.id); renderTopic(id); } };
   };
   t.practice.forEach((q, k) => ql.append(renderQuestion(q, k + 1, t.id, update)));
   update();
+  sectionNav(main, [
+    { label: tr('Example'), el: main.querySelector('#explore') },
+    { label: tr('Remember'), el: main.querySelector('#keys') },
+  ], el => !['first', 'later', 'proof'].includes(getQ(t.id, el.id.slice(2))?.status)); // does this question still need an answer?
 }
 
 // AI illustration: { src, alt, w, h }
@@ -299,15 +306,15 @@ function renderProgress() {
     if (!ts.length) return '';
     return `<tr class="lvl-row"><th colspan="3" style="text-align:left">${L.label}</th></tr>` + ts.map(t => {
       const sc = topicScore(TOPICS[t.id]);
-      return `<tr><td style="text-align:left"><a href="#/t/${t.id}">${t.feature ? t.title : tr('Topic {0}: {1}', t.n, t.title)}</a></td><td>${sc.done}/${sc.total}</td><td style="color:var(--yellow-d);font-size:22px">${starStr(sc.stars)}</td></tr>`;
+      return `<tr><td style="text-align:left"><a href="#/t/${t.id}">${t.feature ? t.title : tr('Topic {0}: {1}', t.n, t.title)}</a></td><td>${sc.done}/${sc.total}${sc.done ? `<br><small>${tr('{0} on your own', sc.independent)}</small>` : ''}</td><td style="color:var(--yellow-d);font-size:22px;white-space:nowrap" aria-label="${tr('{0} of 3 stars', sc.stars)}">${starStr(sc.stars)}</td></tr>`;
     }).join('');
   }).join('');
   const total = allTopics.filter(t => TOPICS[t.id]).reduce((a, t) => a + topicScore(TOPICS[t.id]).stars, 0);
   const big = `<b style="font-size:26px;color:var(--green)">${total}</b>`;
   main.innerHTML = `<div class="card" style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
     <div style="width:120px">${A.svg('-80 -70 160 200', A.leo({ pose: 'wave', mood: 'happy' }), tr('Nghé the buffalo calf'))}</div>
-    <div><h1 style="margin:0">${tr('My Stars')}</h1><p style="margin:0">${tr(total === 1 ? 'You have collected {0} star so far. Keep going!' : 'You have collected {0} stars so far. Keep going!', big)}</p></div></div>
-    <div class="card" style="margin-top:18px;overflow-x:auto"><table class="tbl" style="width:100%"><thead><tr><th style="text-align:left">${tr('Topic')}</th><th>${tr('Done')}</th><th>${tr('Stars')}</th></tr></thead><tbody>${rows}</tbody></table>
+    <div><h1 style="margin:0">${tr('My Stars')}</h1><p style="margin:0">${tr(total === 1 ? 'You have collected {0} star so far. Keep going!' : 'You have collected {0} stars so far. Keep going!', big)}</p><p style="margin:6px 0 0"><small>${tr('This is the work saved in this browser. If several children share this device, their work is mixed together here, so please do not use the stars as a report of what one child can do.')}</small></p></div></div>
+    <div class="card" style="margin-top:18px;overflow-x:auto"><table class="tbl" style="width:100%"><thead><tr><th style="text-align:left">${tr('Topic')}</th><th>${tr('Solved')}</th><th>${tr('Stars')}</th></tr></thead><tbody>${rows}</tbody></table>
     <p><button class="btn alt small" id="resetAll">${tr('Clear all my progress')}</button></p></div>`;
   main.querySelector('#resetAll').onclick = () => { if (confirm(tr('Clear ALL progress on this device?'))) { resetAll(); renderProgress(); } };
 }
@@ -327,14 +334,14 @@ const ABOUT_EN = `
   <ul>
     <li><b>Let's Explore</b>: a short worked example, revealed one step at a time, so children think before they see the next step.</li>
     <li><b>Remember</b>: the key ideas in a few sentences.</li>
-    <li><b>Practise</b>: questions rated ★ to ★★★. A wrong first try gives a <i>hint</i>; a second wrong try shows the <i>worked solution</i>, and the child can try again. Children can also press "Show me how" at any time.</li>
-    <li><b>Stars</b>: earned per topic (★★★ for 90% or more, with first-try answers counting most). Progress is stored only in this browser, so nothing is sent anywhere.</li>
+    <li><b>Practise</b>: questions marked Warm-up, Practice or Challenge. A wrong first try gives a <i>hint</i>; a second, different wrong try shows the <i>worked solution</i>, and the child can try again. Children can also press "Show me how" at any time.</li>
+    <li><b>Stars</b>: earned per topic for solved questions (★★★ for 90% or more, with first tries counting most). Opening a solution earns no star, and a question solved after a hint or a solution is counted separately as "with help". Stars are encouragement, not an assessment: to check understanding, ask your child to explain an answer or solve a similar question with new numbers. Progress is stored only in this browser, so nothing is sent anywhere, and children who share a device share one record.</li>
   </ul>
   <h3>Fit with the 2018 programme</h3>
   <p>The topics are mapped to the <b>2018 General Education Programme for Mathematics</b> (Chương trình GDPT 2018, Thông tư 32/2018/TT-BGDĐT): numbers and operations, geometry and measurement, and statistics and probability. Primary school in Vietnam is Grades 1 to 5; <b>Grade 6 here matches the first year of lower secondary</b> (lớp 6, THCS).</p>
   <p>Many pages are <b>enrichment</b>: they use the grade's content in non-routine problems, like the "toán nâng cao" practice many Vietnamese families know. Some go <b>beyond the grade</b> on purpose for curious pupils, for example recurring decimals, negative numbers, the volume of cylinders and cones, arrangements, the pigeonhole principle and clock-hand problems. Each topic has a "Notes for parents &amp; teachers" box saying where it fits in the programme, common mistakes and a tip. The full topic-by-topic map is in <a href="${GDPT_DOC}" rel="noopener">docs/GDPT-ALIGNMENT.md</a>.</p>
   <h3>Typing answers</h3>
-  <p>Answer boxes accept whole numbers, decimals (<code>0.625</code> or <code>0,625</code>), large numbers (<code>125000</code>, <code>125 000</code>, <code>125.000</code>), fractions (<code>7/4</code>), mixed numbers (<code>1 3/4</code>) and negative numbers (<code>-5</code>). Fractions must be in their <b>simplest form</b>: an equal but unsimplified fraction such as <code>10/24</code> gets a gentle "simplify it" nudge. Units such as <code>cm</code>, <code>đồng</code>, <code>đ</code>, <code>giờ</code> or <code>phút</code> are ignored, so answers work the same in English and in Vietnamese.</p>
+  <p>Answer boxes accept whole numbers, decimals (<code>0.625</code> or <code>0,625</code>), large numbers (<code>125000</code>, <code>125 000</code>, <code>125.000</code>), fractions (<code>7/4</code>), mixed numbers (<code>1 3/4</code>) and negative numbers (<code>-5</code>). Fractions must be in their <b>simplest form</b>: an equal but unsimplified fraction such as <code>10/24</code> gets a gentle "simplify it" nudge. You can leave the unit out. If your child types one, in English or in Vietnamese, it must be the unit the question asks for, so <code>80 kg</code> is not accepted for a length in centimetres. For money, <code>30 nghìn đồng</code> and <code>30 000 đồng</code> are read as the same amount.</p>
   <h3>Credits and licence</h3>
   <p>VN Maths Thinkers is adapted from <a href="${ORIGINAL}" rel="noopener">SG Maths Thinkers</a> by ComputingSG, a Singapore site for Primary 1 to Secondary 1, by way of its Malaysian edition <a href="${MY_SITE}" rel="noopener">MY Maths Thinkers</a>. Its Primary 1 to 6 pages were localised for Vietnam and translated into Vietnamese. Money is in đồng, with amounts rescaled and every changed answer re-checked by a script. Each level's topic sequence follows the contents list of a maths-thinking workbook; no text or images from those books are reproduced. The <b>scene illustrations are AI-generated</b>; Nghé the buffalo calf and all maths diagrams are hand-coded SVG, and every diagram is drawn to match the numbers in its question. Content and illustrations are shared under <a href="${LICENCE}" rel="noopener">CC BY-NC-SA 4.0</a>; the code is MIT.</p>
   <p class="note">Spotted a mistake or have an idea? Let us know via the <a href="${ISSUES}" rel="noopener">GitHub project page</a>.</p>`;
@@ -347,14 +354,14 @@ const ABOUT_VI = `
   <ul>
     <li><b>Cùng khám phá</b>: một ví dụ giải mẫu ngắn, mở ra từng bước một, để các em suy nghĩ trước khi xem bước tiếp theo.</li>
     <li><b>Ghi nhớ</b>: những ý chính trong vài câu.</li>
-    <li><b>Luyện tập</b>: các câu hỏi được xếp mức ★ đến ★★★. Trả lời sai lần đầu sẽ có <i>gợi ý</i>; sai lần thứ hai sẽ hiện <i>lời giải</i>, và các em có thể làm lại. Các em cũng có thể bấm "Chỉ cho em cách làm" bất cứ lúc nào.</li>
-    <li><b>Sao</b>: nhận theo từng chủ đề (★★★ khi đúng từ 90% trở lên, câu đúng ngay lần đầu được tính nhiều nhất). Tiến độ chỉ lưu trong trình duyệt này, không gửi đi đâu cả.</li>
+    <li><b>Luyện tập</b>: các câu hỏi được ghi Khởi động, Luyện tập hoặc Thử thách. Trả lời sai lần đầu sẽ có <i>gợi ý</i>; sai lần thứ hai với một đáp án khác sẽ hiện <i>lời giải</i>, và các em có thể làm lại. Các em cũng có thể bấm "Chỉ cho em cách làm" bất cứ lúc nào.</li>
+    <li><b>Sao</b>: nhận theo từng chủ đề cho các câu đã giải đúng (★★★ khi đạt từ 90% trở lên, câu đúng ngay lần đầu được tính nhiều nhất). Mở lời giải thì không được sao, còn câu giải đúng sau khi xem gợi ý hoặc lời giải được đếm riêng là "có trợ giúp". Sao là để khích lệ, không phải để đánh giá: muốn biết con đã hiểu chưa, hãy nhờ con giải thích một đáp án hoặc làm một câu tương tự với số khác. Tiến độ chỉ lưu trong trình duyệt này, không gửi đi đâu cả, và các em dùng chung một thiết bị thì dùng chung một bản ghi.</li>
   </ul>
   <h3>Đối chiếu với chương trình 2018</h3>
   <p>Các chủ đề được đối chiếu với <b>Chương trình giáo dục phổ thông 2018 môn Toán</b> (Thông tư 32/2018/TT-BGDĐT): số và phép tính, hình học và đo lường, thống kê và xác suất. Ở Việt Nam, tiểu học gồm lớp 1 đến lớp 5; <b>lớp 6 ở đây tương ứng với năm đầu của trung học cơ sở</b>.</p>
   <p>Nhiều trang là bài <b>nâng cao</b>: dùng kiến thức của lớp trong những bài toán không quen thuộc, giống như phần "toán nâng cao" mà nhiều gia đình đã biết. Một số trang cố ý <b>vượt chương trình của lớp</b> dành cho các em ham tìm tòi, ví dụ số thập phân vô hạn tuần hoàn, số âm, thể tích hình trụ và hình nón, bài toán sắp xếp, nguyên lí Dirichlet và bài toán kim đồng hồ. Mỗi chủ đề có mục "Ghi chú cho phụ huynh &amp; thầy cô" cho biết chủ đề nằm ở đâu trong chương trình, những lỗi thường gặp và một mẹo nhỏ. Bảng đối chiếu đầy đủ theo từng chủ đề có trong <a href="${GDPT_DOC}" rel="noopener">docs/GDPT-ALIGNMENT.md</a>.</p>
   <h3>Cách gõ đáp án</h3>
-  <p>Ô trả lời nhận số tự nhiên, số thập phân (<code>0,625</code> hoặc <code>0.625</code>), số lớn (<code>125000</code>, <code>125 000</code>, <code>125.000</code>), phân số (<code>7/4</code>), hỗn số (<code>1 3/4</code>) và số âm (<code>-5</code>). Phân số phải ở dạng <b>tối giản</b>: một phân số bằng đáp án nhưng chưa rút gọn như <code>10/24</code> sẽ nhận được lời nhắc "hãy rút gọn". Các đơn vị như <code>cm</code>, <code>đồng</code>, <code>đ</code>, <code>giờ</code> hay <code>phút</code> được bỏ qua, nên đáp án dùng được như nhau ở cả tiếng Anh và tiếng Việt.</p>
+  <p>Ô trả lời nhận số tự nhiên, số thập phân (<code>0,625</code> hoặc <code>0.625</code>), số lớn (<code>125000</code>, <code>125 000</code>, <code>125.000</code>), phân số (<code>7/4</code>), hỗn số (<code>1 3/4</code>) và số âm (<code>-5</code>). Phân số phải ở dạng <b>tối giản</b>: một phân số bằng đáp án nhưng chưa rút gọn như <code>10/24</code> sẽ nhận được lời nhắc "hãy rút gọn". Không cần gõ đơn vị. Nếu gõ, bằng tiếng Việt hay tiếng Anh, thì phải đúng đơn vị đề bài hỏi, vì vậy <code>80 kg</code> không được chấp nhận cho một độ dài tính bằng xăng-ti-mét. Với tiền, <code>30 nghìn đồng</code> và <code>30 000 đồng</code> được hiểu là cùng một số tiền.</p>
   <h3>Nguồn và giấy phép</h3>
   <p>VN Maths Thinkers được chuyển thể từ <a href="${ORIGINAL}" rel="noopener">SG Maths Thinkers</a> của ComputingSG, một trang của Singapore cho lớp 1 đến năm đầu trung học, qua phiên bản Malaysia <a href="${MY_SITE}" rel="noopener">MY Maths Thinkers</a>. Các trang lớp 1 đến lớp 6 đã được bản địa hóa cho Việt Nam và dịch sang tiếng Việt. Tiền dùng đơn vị đồng; các số tiền đã được quy đổi và mọi đáp án thay đổi đều được kiểm tra lại bằng chương trình. Trình tự chủ đề của mỗi lớp theo mục lục của một cuốn sách luyện tư duy toán; không sao chép chữ hay hình nào từ các sách đó. <b>Tranh minh họa cảnh vật được tạo bằng AI</b>; chú nghé Nghé và mọi hình vẽ toán học được vẽ bằng mã SVG, và mỗi hình đều khớp với số liệu trong câu hỏi. Nội dung và tranh minh họa được chia sẻ theo giấy phép <a href="${LICENCE}" rel="noopener">CC BY-NC-SA 4.0</a>; mã nguồn theo giấy phép MIT.</p>
   <p class="note">Phát hiện lỗi hay có ý tưởng? Hãy cho chúng tôi biết qua <a href="${ISSUES}" rel="noopener">trang dự án trên GitHub</a>.</p>`;

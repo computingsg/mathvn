@@ -1,6 +1,7 @@
 // Pages that grow out of Vietnamese life and folk maths, one or two for each of Grades 1 to 5.
 // Listed in the grade catalogs next to the topics they practise. Answers are recomputed in tools/verify/vietnam.py.
 import { T, INK, svg } from './p5/draw.js';
+import { dataTable } from '../datatable.js';
 
 const S = `stroke="${INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"`;
 export const wide = px => `style="max-width:${px}px"`;
@@ -51,7 +52,8 @@ export function columns(data, max, step) {
   const H = 150, y = v => 170 - v / max * H, w = 74; let g = '';
   for (let v = 0; v <= max; v += step) g += `<path d="M44 ${y(v)} H${52 + data.length * w}" stroke="#c9d2de" stroke-width="1.5"/>${T(38, y(v) + 5, v, { size: 13, anchor: 'end' })}`;
   data.forEach(([n, v, c], i) => { g += `<rect x="${60 + i * w}" y="${y(v)}" width="48" height="${170 - y(v)}" fill="${c}" ${S}/>${T(84 + i * w, 190, n, { size: 13 })}`; });
-  return svg(`0 0 ${60 + data.length * w} 200`, g + `<path d="M44 170 H${52 + data.length * w}" ${S}/>`, `Column chart: ${data.map(([n, v]) => `${n} ${v}`).join(', ')}`, wide(420));
+  return svg(`0 0 ${60 + data.length * w} 200`, g + `<path d="M44 170 H${52 + data.length * w}" ${S}/>`, `Column chart: ${data.map(([n, v]) => `${n} ${v}`).join(', ')}`, wide(420))
+    + dataTable(['', 'Number'], data.map(([n, v]) => [n, v]));
 }
 const ANIMALS = ['Rat', 'Buffalo', 'Tiger', 'Cat', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig'];
 function zodiac() {

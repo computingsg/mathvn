@@ -12,7 +12,7 @@ const en = {};
 for (const [tid, t] of Object.entries(TOPICS)) for (const [p, s] of walk(t, '', [])) en[tid + '|' + p] = s;
 const levelOf = tid => (tid.match(/^(p[1-6])/) || [, 'p4'])[1];
 const tokens = s => [
-  ...(s.match(/\{[^}]*\}/g) || []),
+  ...(s.match(/\{[^}]*\}/g) || []).map(x => x.replace(/(\d)[.,](?=\d)/g, '$1')), // {9.86} = {9,86}
   ...(s.match(/\[\[[^\]]*\]\]/g) || []),
   ...(s.match(/<\/?([a-z0-9]+)/gi) || []).map(x => x.toLowerCase()),
   ...(s.match(/\*\*/g) || []),

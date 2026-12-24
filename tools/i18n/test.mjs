@@ -57,7 +57,7 @@ if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir).filter(f => f.endsWi
 
 // 4. UI strings
 const used = new Set();
-for (const f of ['js/app.js', 'js/engine.js', 'js/explorer.js']) {
+for (const f of ['js/app.js', 'js/engine.js', 'js/store.js', 'js/explorer.js', 'js/lesson.js']) {
   const src = fs.readFileSync(path.join(ROOT, f), 'utf8');
   // every quoted string inside t( … ) or tr( … ), including both sides of a ternary
   for (const m of src.matchAll(/\b(?:tr|t)\(/g)) {
@@ -91,8 +91,12 @@ const drawings = (id, v, key) => {
 };
 for (const [id, t] of Object.entries(TOPICS)) drawings(id, t, '');
 
-const { THINK } = await import(ROOT + '/js/engine.js');
+const { THINK, LEVEL } = await import(ROOT + '/js/engine.js');
+const { SAY } = await import(ROOT + '/js/marking.js');
+const { UNITS, SHOW } = await import(ROOT + '/js/units.js');
 for (const [, label] of Object.values(THINK)) used.add(label);
+for (const s of [...LEVEL, ...Object.values(SAY).flat(), ...Object.values(SHOW)]) if (s) used.add(s);
+for (const u of Object.keys(UNITS)) if (/\p{L}{3}|\//u.test(u) && !SHOW[u]) fail(`js/units.js: SHOW has no name for ${u}`);
 for (const s of used) if (!(s in VI)) fail(`js/i18n.js has no Vietnamese for t('${s}')`);
 
 console.log(`i18n: ${want.size} catalog strings, ${used.size} UI strings, ${files} content files (${keys} keys, ${stale} stale), ${seenLabels.size} drawing labels, ${bad} problems`);

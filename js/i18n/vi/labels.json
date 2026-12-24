@@ -862,5 +862,9 @@
 "walking": "đi bộ",
 "bus": "buýt",
 "Round #": "Lượt #",
-"Times": "Số lần"
+"Times": "Số lần",
+".": ",",
+"Read this graph as a table": "Xem biểu đồ này dưới dạng bảng",
+"Pictures": "Số hình",
+"Percentage": "Tỉ số phần trăm"
 }

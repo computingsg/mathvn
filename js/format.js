@@ -3,11 +3,12 @@
 //   [[m:2 3/4]]      mixed number
 //   [[r:0.1(6)]]     recurring decimal: dots over first and last digit inside ( )
 //   **bold**
+import { isVi } from './i18n.js?v=20261224d';
 export function rec(s) {
   // "0.1(6)" -> 0.1 6̇ ; "0.(27)" -> 0.2̇7̇ ; "0.(142857)" -> dots on 1 and 7
   const m = s.match(/^([^()]*)\(([^()]+)\)$/);
   if (!m) return s;
-  const [, pre, blk] = m;
+  const pre = isVi ? m[1].replace('.', ',') : m[1], blk = m[2];
   const d = [...blk];
   const inner = d.map((c, i) => (i === 0 || i === d.length - 1) ? `<span class="rd">${c}</span>` : c).join('');
   return `<span class="num-txt">${pre}${inner}</span>`;
@@ -22,16 +23,38 @@ export function fmt(str) {
     .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
 }
 
-// Vietnamese counting words a child may add after a number, with the noun: "7 quả táo", "3 cách".
-const COUNT_WORD = /(\d)\s*(?:quả|trái|cách|con|cây|chiếc|cái|lá|tờ|túi|hộp|gói|hình|khối|que|lần|trận|chữ số|số|ô|đoạn|chậu|điểm|đỉnh|cạnh|nhãn|miếng|mảnh|thẻ|lọ|chai|cốc|ghế|bàn|bậc|hàng|cột|vòng|đường|loại|vé|suất|chuyến|nhóm|thùng|cm³|m³|dm²|đơn vị|cháu|khách|xe|tầng|căn|bánh|viên|bạn|cuốn|quyển)(?:\s[^\d]{1,20})?$/;
-
-// Parse what a child types: "0.625", ".5", "7/4", "1 3/4", "1,200", "$12", "12 cm"
-export function parseNum(raw) {
-  if (raw == null) return NaN;
-  let s = String(raw).trim().toLowerCase()
-    .replace(/^rm\s*/, '').replace(/\s*(nghìn đồng|đồng|vnđ|vnd|đ|₫)$/, '').replace(/\$/g, '').replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/(\d) (?=\d{3}\b)/g, '$1')
-    .replace(COUNT_WORD, '$1').replace(/\s*(km\/h|km\/j|m\/s|cm²|m²|cm2|m2|hours?|hrs?|jam|seconds?|secs?|saat|pages?|halaman|muka surat|cents?|sen|¢|cm|m|km|kg|g|l|ml|years?|tahun|min|mins|minutes|minit|s|h|°|degrees?|darjah|km\/giờ|giờ|phút|giây|trang|tuổi|năm|ngày|tuần|tháng|độ|lít|cái|quyển|viên|bạn|người|học sinh)$/, '')
-    .replace(/[−–]/g, '-').replace(/÷/g, '/').trim();
+// How the dots and commas in one typed number can be read. Both styles are welcome in both languages:
+// "2.5" and "2,5" are 2.5; "125,000", "125.000" and "125 000" are 125000. A single mark followed by exactly three digits
+// can be either ("1,125" is 1125 or 1.125), so it gives both. Any other mark has one reading: "2,5" is never 25.
+function readSeps(x) {
+  const marks = x.match(/[.,]/g) || [];
+  if (!marks.length) return [x];
+  const last = marks[marks.length - 1];
+  if (new Set(marks).size === 2) { // 1,234.5 or 1.234,5
+    const other = last === '.' ? ',' : '.', [w, d, ...rest] = x.split(last);
+    const g = w.split(other);
+    return rest.length || !/^\d{1,3}$/.test(g[0]) || !g.slice(1).every(p => /^\d{3}$/.test(p)) ? [] : [g.join('') + '.' + d];
+  }
+  const p = x.split(last);
+  const grouped = /^[1-9]\d{0,2}$/.test(p[0]) && p.slice(1).every(y => /^\d{3}$/.test(y));
+  if (marks.length > 1) return grouped ? [p.join('')] : [];
+  const dec = p[0] + '.' + p[1];
+  return !grouped ? [dec] : p[1] === '000' ? [p.join('')] : [p.join(''), dec];
+}
+// Every number a typed answer can mean: "0.625", ".5", "7/4", "1 3/4", "1,200", "125 000". Units are taken off first, in units.js.
+// whole: the number counts single đồng, which have no decimals, so "12.500" is only 12500.
+export function readNums(raw, whole = false) {
+  if (raw == null) return [];
+  const s = String(raw).trim().toLowerCase().replace(/(\d)[ \u00a0\u202f](?=\d{3}(?!\d|\s*\/))/g, '$1').replace(/[−–]/g, '-').replace(/÷/g, '/').trim();
+  let forms = [''];
+  for (const part of s.split(/([\d.,]*\d[\d.,]*)/)) {
+    let r = /\d/.test(part) ? readSeps(part) : [part];
+    if (whole) r = r.slice(0, 1);
+    forms = forms.flatMap(f => r.map(x => f + x));
+  }
+  return [...new Set(forms.map(plainNum).filter(x => isFinite(x)))];
+}
+function plainNum(s) {
   if (s === '') return NaN;
   let m = s.match(/^(-?\d+)\s+(\d+)\s*\/\s*(\d+)$/);
   if (m) { const w = +m[1], n = +m[2], d = +m[3]; if (!d) return NaN; return w < 0 ? w - n / d : w + n / d; }
@@ -40,20 +63,10 @@ export function parseNum(raw) {
   if (/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
   return NaN;
 }
-// The same, read the Vietnamese way: "2,5" is 2.5 and "125.000" is 125000. Returns every reading that differs.
-export function parseNumVi(raw) {
-  if (raw == null) return NaN;
-  const s = String(raw).trim().replace(/(\d)[.\u00a0\u202f](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(?=\d)/g, '$1.');
-  return s === String(raw).trim() ? NaN : parseNum(s);
-}
-// "30 nghìn", "35k" and "2 triệu" as full amounts in đồng. (Answers counted in thousand đồng still match "30 nghìn đồng" as 30.)
-function parseShortMoney(raw) {
-  const m = String(raw ?? '').trim().toLowerCase().match(/^(.*\d)\s*(nghìn|ngàn|k|triệu)(?:\s*(?:đồng|vnđ|vnd|đ|₫))?$/);
-  if (!m) return [];
-  const by = m[2] === 'triệu' ? 1e6 : 1e3;
-  return [parseNum(m[1]), parseNumVi(m[1])].filter(isFinite).flatMap(n => [n * by, n]);
-}
-export const numReadings = raw => [parseNum(raw), parseNumVi(raw), ...parseShortMoney(raw)].filter(isFinite);
+// The first reading only (thousands before decimals), for one part of a set, pair or inequality.
+export const parseNum = raw => { const v = readNums(raw); return v.length ? v[0] : NaN; };
+// An answer printed in Vietnamese mode: 2.5 → "2,5".
+export const numVi = s => String(s).replace(/(\d)\.(?=\d)/g, '$1,');
 export function sameNum(a, b) {
   if (!isFinite(a) || !isFinite(b)) return false;
   return Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a), Math.abs(b));
@@ -68,7 +81,7 @@ export function parseSet(raw) {
   const s = clean(raw).toLowerCase().replace(/\b[a-z]\s*=\s*/g, '');
   if (!s) return null;
   const parts = s.split(/\s*(?:,|;|\bor\b|\band\b|\s(?:và|hoặc|hay)\s)\s*/).filter(Boolean);
-  const v = parts.map(parseNum);
+  const v = parts.map(x => parseNum(x));
   return v.some(x => !isFinite(x)) ? null : v.sort((a, b) => a - b);
 }
 export function sameSet(a, b) {
@@ -82,7 +95,7 @@ export function parsePair(raw) {
   const s = clean(raw).toLowerCase().replace(/[()（）\[\]]/g, '').replace(/\b[a-z]\s*=\s*/g, '');
   const parts = s.split(/\s*[,;]\s*|\s+and\s+|\s+/).filter(Boolean);
   if (parts.length !== 2) return null;
-  const v = parts.map(parseNum);
+  const v = parts.map(x => parseNum(x));
   return v.every(isFinite) ? v : null;
 }
 
