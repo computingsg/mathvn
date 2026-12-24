@@ -1,4 +1,4 @@
-import { t } from './i18n.js?v=20261224d';
+import { t } from './i18n.js?v=20261224e';
 // Progress kept on this device (localStorage, falls back to memory).
 const KEY = 'vnctmath:v1'; // own key: the country editions share one web address
 let mem = {};

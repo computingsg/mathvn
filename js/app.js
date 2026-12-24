@@ -5,12 +5,12 @@ import { PARTS as P3_PARTS, UNITS as P3_UNITS } from './content/p3/catalog.js';
 import { PARTS as P1_PARTS, UNITS as P1_UNITS } from './content/p1/catalog.js';
 import { PARTS as P2_PARTS, UNITS as P2_UNITS } from './content/p2/catalog.js';
 import { TOPICS } from './content/index.js';
-import { fmt } from './format.js?v=20261224d';
+import { fmt } from './format.js?v=20261224e';
 // The ?v= makes returning visitors load a matching set of files. Change it whenever engine.js, store.js or i18n.js changes.
-import { renderQuestion } from './engine.js?v=20261224d';
-import { getQ, topicScore, scoreLine, resetTopic, resetAll } from './store.js?v=20261224d';
-import { t as tr, isVi, setLang, artLabel, translateCatalogs, translateTopic, isTranslated } from './i18n.js?v=20261224d';
-import { sectionNav, clearSectionNav } from './lesson.js?v=20261224d';
+import { renderQuestion } from './engine.js?v=20261224e';
+import { getQ, topicScore, scoreLine, resetTopic, resetAll } from './store.js?v=20261224e';
+import { t as tr, isVi, setLang, artLabel, translateCatalogs, translateTopic, isTranslated } from './i18n.js?v=20261224e';
+import { sectionNav, clearSectionNav } from './lesson.js?v=20261224e';
 import * as A from './art.js';
 
 const main = document.getElementById('main');
@@ -293,6 +293,7 @@ function renderTopic(id) {
   sectionNav(main, [
     { label: tr('Example'), el: main.querySelector('#explore') },
     { label: tr('Remember'), el: main.querySelector('#keys') },
+    { el: main.querySelector('#practice') },
   ], el => !['first', 'later', 'proof'].includes(getQ(t.id, el.id.slice(2))?.status)); // does this question still need an answer?
 }
 

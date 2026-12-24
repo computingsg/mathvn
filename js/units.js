@@ -1,4 +1,4 @@
-import { t } from './i18n.js?v=20261224d';
+import { t } from './i18n.js?v=20261224e';
 // Units a pupil may type after (or, for money, before) a number.
 // A bare number is always fine. A typed unit must be the one the answer box asks for:
 // the unit is read from the text printed next to the box, or from `unit` on the blank.

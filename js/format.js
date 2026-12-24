@@ -3,7 +3,7 @@
 //   [[m:2 3/4]]      mixed number
 //   [[r:0.1(6)]]     recurring decimal: dots over first and last digit inside ( )
 //   **bold**
-import { isVi } from './i18n.js?v=20261224d';
+import { isVi } from './i18n.js?v=20261224e';
 export function rec(s) {
   // "0.1(6)" -> 0.1 6̇ ; "0.(27)" -> 0.2̇7̇ ; "0.(142857)" -> dots on 1 and 7
   const m = s.match(/^([^()]*)\(([^()]+)\)$/);

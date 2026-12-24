@@ -437,11 +437,12 @@ input.blank.wide{width:12em}
 .lesson-nav button:hover{background:var(--green-l)}
 .lesson-nav button[aria-current]{background:var(--green-l);color:var(--green-d);border-color:var(--green)}
 .lesson-nav .now{position:sticky;right:0;margin-left:auto;background:var(--green);color:#fff}
+.lesson-nav .now[aria-current]{background:var(--green-d);color:#fff;border-color:var(--yellow)}
 .lesson-nav .now:hover{background:var(--green-d)}
 .in-lesson .q,.in-lesson .section{scroll-margin-top:80px}
 .q:focus,.section-title h2:focus{outline:3px solid var(--indigo);outline-offset:4px}
 .data-table{margin-top:8px;font-size:16px;text-align:left}
-.data-table summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--green-d)}
+.data-table summary{cursor:pointer;font-weight:600;padding:10px 0;color:var(--green-d)}
 
 /* Very narrow screens: long words wrap, and wide tables scroll inside their own box */
 .opt>span:last-child{min-width:0;overflow-wrap:break-word}

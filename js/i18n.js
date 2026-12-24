@@ -4,7 +4,7 @@
 //  - Catalog titles and blurbs: i18n/vi/catalog.json (English → Vietnamese), applied once at startup.
 //  - Topic content: js/i18n/vi/<level>.json (built by tools/i18n/build.mjs), applied to a topic just before it is shown.
 //    Each entry is "<topicId>|<path>": [hash of the English, Vietnamese]; a stale or missing entry leaves the English in place.
-import { labelTopic } from './labels.js?v=20261224d';
+import { labelTopic } from './labels.js?v=20261224e';
 import { walk, hash } from './walk.js';
 
 const KEY = 'vnmt-lang';
