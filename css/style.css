@@ -286,7 +286,10 @@ details.adult summary{cursor:pointer;font-weight:700;color:var(--ink-soft)}
   .cmp-row{font-size:18px;gap:6px}.cmp-btn{width:40px;height:40px;font-size:20px}
   .blank{width:4.4em}
 }
-@media (max-width:560px){.topnav{flex-wrap:nowrap}.topnav a[href="#/"]{display:none}}
+/* small phones: long menu labels (Vietnamese) break onto a second line, so the language button stays on screen */
+@media (max-width:560px){.topnav{flex-wrap:nowrap;min-width:0}.topnav a[href="#/"]{display:none}.topnav a{white-space:normal;text-align:center;text-wrap:balance;line-height:1.2}.lang-toggle{flex:none}}
+@media (max-width:560px){.tbl.tight th,.tbl.tight td{padding:6px 5px;font-size:15px}}
+@media (max-width:340px){.opts{grid-template-columns:1fr}}
 .ov{text-decoration:overline;text-decoration-thickness:2px}
 @media (max-width:560px){.step{gap:8px}.step .who,.step .who svg{width:36px;height:36px}.step .bubble{padding:10px 12px}.steps{margin-right:-6px}}
 .solution li svg,.solution li table{display:block;margin:6px 0}

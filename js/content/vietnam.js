@@ -389,10 +389,15 @@ const p5L4 = {
 };
 
 /* ---------- Grade 5 · A hundred buffaloes ---------- */
+// Every way to make both totals; the first row is ruled out because no buffalo is standing.
+const herdTable = () => `<table class="tbl tight"><thead><tr><th>Standing</th><th>Lying</th><th>Old</th><th>All 3?</th></tr></thead><tbody>${
+  [[0, 25, 75], [4, 18, 78], [8, 11, 81], [12, 4, 84]].map(([s, l, o]) =>
+    `<tr><td>${s}</td><td>${l}</td><td>${o}</td><td${s ? ' class="hl"' : ''}>${s ? '✓' : '✗'}</td></tr>`).join('')}</tbody></table>`;
+
 const p5S5 = {
   id: 'p5S5',
   title: 'Maths Story: A Hundred Buffaloes, a Hundred Bundles',
-  intro: 'Nghé\'s favourite puzzle is an old Vietnamese verse: <i>"Trăm trâu trăm cỏ / Trâu đứng ăn năm / Trâu nằm ăn ba / Lụ khụ trâu già / Ba con một bó."</i> A hundred buffaloes share a hundred bundles of grass. Each <b>standing</b> buffalo eats <b>5</b>, each <b>lying</b> one eats <b>3</b>, and <b>3 old</b> ones share <b>1</b>. How many are there of each kind?',
+  intro: 'Nghé\'s favourite puzzle is an old Vietnamese verse: <i>"Trăm trâu trăm cỏ / Trâu đứng ăn năm / Trâu nằm ăn ba / Lụ khụ trâu già / Ba con một bó."</i> A hundred buffaloes share a hundred bundles of grass. Each <b>standing</b> buffalo eats <b>5</b>, each <b>lying</b> one eats <b>3</b>, and <b>3 old</b> ones share <b>1</b>. Each buffalo belongs to just one kind, and there is <b>at least one of every kind</b>. How many of each kind could there be?',
   skills: ['Suppose, then swap', 'Two totals at once', 'Find every answer'],
   img: { src: 'img/p5/s5-banner.webp', alt: 'A boy plays a bamboo flute on the back of a resting water buffalo while a herd eats bundles of grass by the river.' },
   explore: {
@@ -402,9 +407,9 @@ const p5S5 = {
     steps: [
       { who: 'leo', mood: 'teach', text: 'Forget the standing ones at first. Old buffaloes come in threes. Suppose <b>99</b> are old and <b>1</b> is lying: 33 + 3 = <b>36</b> bundles.' },
       { who: 'weiming', text: 'We need 100, so we are <b>64</b> short. If 3 old ones become 3 lying ones, they eat 9 instead of 1: <b>8</b> more. 64 ÷ 8 = <b>8</b> swaps.' },
-      { who: 'aisyah', text: '8 swaps move 24 buffaloes: <b>25</b> lying and <b>75</b> old. 75 + 25 = 100 bundles. It works, but nobody is standing!' },
+      { who: 'aisyah', text: '8 swaps move 24 buffaloes: <b>25</b> lying and <b>75</b> old. 75 + 25 = 100 bundles. Both totals are right, but nobody is standing, and we need <b>at least one</b> of every kind!' },
       { who: 'chloe', mood: 'think', text: 'Look: <b>7 lying</b> buffaloes eat 21. And <b>4 standing + 3 old</b> are also 7 buffaloes, and eat 20 + 1 = 21. So we can swap them!' },
-      { who: 'arjun', mood: 'happy', text: 'One swap: 4 standing, 18 lying, 78 old. Two: 8, 11, 81. Three: 12, 4, 84. The verse has <b>three</b> answers!' },
+      { who: 'arjun', mood: 'happy', text: 'One swap: 4 standing, 18 lying, 78 old. Two: 8, 11, 81. Three: 12, 4, 84. With at least one of every kind, there are <b>three</b> answers!', art: () => herdTable() },
     ],
   },
   keys: [
@@ -428,10 +433,10 @@ const p5S5 = {
       template: '{0}', blanks: [{ answer: 12 }], hint: 'Keep swapping. How many lying ones are left?', solution: ['4, 18, 78 → 8, 11, 81 → 12, 4, 84.', 'Only 4 lying ones are left, too few for another swap: <b>12</b>.'] },
     { id: 'g', level: 3, type: 'blanks', prompt: 'A small herd: <b>20</b> buffaloes share <b>20</b> bundles in the same way, but <b>none</b> are standing. How many are lying and how many are old?',
       template: 'lying {0}, old {1}', blanks: [{ answer: 5 }, { answer: 15 }], hint: 'Suppose 18 are old and 2 are lying: 6 + 6 = 12 bundles.', solution: ['18 old and 2 lying eat 6 + 6 = 12, which is 8 short. One swap of 3 adds 8.', '<b>5</b> lying and <b>15</b> old. Check: 15 + 5 = 20 ✓'] },
-    { id: 'h', level: 3, type: 'blanks', prompt: '<b>40</b> buffaloes share <b>40</b> bundles in the same way, and <b>some are standing</b>. How many are there of each kind?',
+    { id: 'h', level: 3, type: 'blanks', prompt: '<b>40</b> buffaloes share <b>40</b> bundles in the same way, with <b>at least one of every kind</b>. How many are there of each kind?',
       template: 'standing {0}, lying {1}, old {2}', blanks: [{ answer: 4 }, { answer: 3 }, { answer: 33 }], hint: 'With none standing it is 10 lying and 30 old. Now make a fair swap.', solution: ['10 lying and 30 old eat 30 + 10 = 40 bundles.', 'Swap 7 lying for 4 standing and 3 old: <b>4</b> standing, <b>3</b> lying, <b>33</b> old. Check: 20 + 9 + 11 = 40 ✓'] },
   ],
-  adult: '<b>Syllabus link:</b> enrichment for strong Grade 5 pupils. It uses only the four operations and divisibility by 3. In secondary school the same verse appears as a system of equations.<br><b>All the answers:</b> with x standing, y lying and z old, x + y + z = 100 and 5x + 3y + z ÷ 3 = 100 give 7x + 4y = 100. So (x, y, z) is (4, 18, 78), (8, 11, 81) or (12, 4, 84), plus (0, 25, 75) if nobody is standing.<br><b>Tip:</b> try it with counters for the herd of 20 first.',
+  adult: '<b>Syllabus link:</b> enrichment for strong Grade 5 pupils. It uses only the four operations and divisibility by 3. In secondary school the same verse appears as a system of equations.<br><b>All the answers:</b> with x standing, y lying and z old, x + y + z = 100 and 5x + 3y + z ÷ 3 = 100 give 7x + 4y = 100. So (x, y, z) is (4, 18, 78), (8, 11, 81) or (12, 4, 84). The old verse does not say whether a kind may be missing. If it may, (0, 25, 75) is a fourth answer, so our question asks for at least one of every kind. Old buffaloes are counted apart from standing and lying ones.<br><b>Tip:</b> for smaller numbers, start with the herd of 20 in question 7, using counters. Let your child try the verse before opening the last step, which shows a table of all the answers.',
 };
 
 export default { p1L5, p2L6, p3L5, p3L6, L3, L4, p5L4, p5S5 };

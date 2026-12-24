@@ -414,7 +414,7 @@
  "p5L4|practice.7.solution.1": "650 ÷ 2 = <b>325</b> ngày.",
  "p5L4|adult": "<b>Liên hệ chương trình:</b> GDPT 2018: yến, tạ, tấn (lớp 4); héc-ta, số thập phân và tỉ số phần trăm (lớp 5).<br><b>Đơn vị địa phương:</b> một sào bằng 360 m² ở miền Bắc, khoảng 500 m² ở miền Trung và 1000 m² (còn gọi là một công) ở miền Nam. Đó là lí do nên có đơn vị đo chung.<br><b>Năng suất</b> đã được làm tròn cho bài học. Ruộng bậc thang thật thường cho ít thóc hơn ruộng đồng bằng.",
  "p5S5|title": "Chuyện toán học: Trăm trâu trăm cỏ",
- "p5S5|intro": "Câu đố Nghé thích nhất là một bài vè cổ của Việt Nam: <i>\"Trăm trâu trăm cỏ / Trâu đứng ăn năm / Trâu nằm ăn ba / Lụ khụ trâu già / Ba con một bó.\"</i> Một trăm con trâu ăn một trăm bó cỏ. Mỗi con trâu <b>đứng</b> ăn <b>5</b> bó, mỗi con trâu <b>nằm</b> ăn <b>3</b> bó, và <b>3 con trâu già</b> ăn chung <b>1</b> bó. Mỗi loại có bao nhiêu con?",
+ "p5S5|intro": "Câu đố Nghé thích nhất là một bài vè cổ của Việt Nam: <i>\"Trăm trâu trăm cỏ / Trâu đứng ăn năm / Trâu nằm ăn ba / Lụ khụ trâu già / Ba con một bó.\"</i> Một trăm con trâu ăn một trăm bó cỏ. Mỗi con trâu <b>đứng</b> ăn <b>5</b> bó, mỗi con trâu <b>nằm</b> ăn <b>3</b> bó, và <b>3 con trâu già</b> ăn chung <b>1</b> bó. Mỗi con trâu chỉ thuộc một loại, và loại nào cũng có <b>ít nhất một con</b>. Mỗi loại có thể có bao nhiêu con?",
  "p5S5|skills.0": "Giả sử rồi đổi",
  "p5S5|skills.1": "Đúng cả hai tổng",
  "p5S5|skills.2": "Tìm mọi đáp án",
@@ -423,9 +423,9 @@
  "p5S5|explore.img.alt": "Bốn bạn nhỏ ngồi trên cỏ bên một chú nghé, xếp những viên sỏi nhỏ thành ba nhóm để giải câu đố.",
  "p5S5|explore.steps.0.text": "Lúc đầu hãy quên trâu đứng đi. Trâu già đi theo nhóm ba con. Giả sử có <b>99</b> con già và <b>1</b> con nằm: 33 + 3 = <b>36</b> bó.",
  "p5S5|explore.steps.1.text": "Cần 100 bó, nên còn thiếu <b>64</b>. Nếu đổi 3 con già thành 3 con nằm thì chúng ăn 9 bó chứ không phải 1: thêm <b>8</b> bó. 64 ÷ 8 = <b>8</b> lần đổi.",
- "p5S5|explore.steps.2.text": "8 lần đổi là 24 con trâu: <b>25</b> con nằm và <b>75</b> con già. 75 + 25 = 100 bó. Đúng rồi, nhưng chẳng có con nào đứng!",
+ "p5S5|explore.steps.2.text": "8 lần đổi là 24 con trâu: <b>25</b> con nằm và <b>75</b> con già. 75 + 25 = 100 bó. Đúng cả hai tổng, nhưng chẳng có con nào đứng, mà loại nào cũng phải có <b>ít nhất một con</b>!",
  "p5S5|explore.steps.3.text": "Nhìn này: <b>7 con nằm</b> ăn 21 bó. Còn <b>4 con đứng + 3 con già</b> cũng là 7 con, và ăn 20 + 1 = 21 bó. Vậy là đổi cho nhau được!",
- "p5S5|explore.steps.4.text": "Đổi một lần: 4 đứng, 18 nằm, 78 già. Hai lần: 8, 11, 81. Ba lần: 12, 4, 84. Bài vè có <b>ba</b> đáp án!",
+ "p5S5|explore.steps.4.text": "Đổi một lần: 4 đứng, 18 nằm, 78 già. Hai lần: 8, 11, 81. Ba lần: 12, 4, 84. Khi loại nào cũng có ít nhất một con thì có <b>ba</b> đáp án!",
  "p5S5|keys.0.title": "Hai tổng",
  "p5S5|keys.0.text": "Lần nào cũng thử lại cả số trâu <b>và</b> số bó cỏ.",
  "p5S5|keys.1.title": "Nghĩ theo nhóm ba",
@@ -465,10 +465,10 @@
  "p5S5|practice.6.hint": "Giả sử có 18 con già và 2 con nằm: 6 + 6 = 12 bó.",
  "p5S5|practice.6.solution.0": "18 con già và 2 con nằm ăn 6 + 6 = 12 bó, còn thiếu 8. Đổi 3 con một lần thì thêm 8 bó.",
  "p5S5|practice.6.solution.1": "<b>5</b> con nằm và <b>15</b> con già. Thử lại: 15 + 5 = 20 ✓",
- "p5S5|practice.7.prompt": "<b>40</b> con trâu ăn <b>40</b> bó cỏ theo cách như trên, và <b>có con đứng</b>. Mỗi loại có bao nhiêu con?",
+ "p5S5|practice.7.prompt": "<b>40</b> con trâu ăn <b>40</b> bó cỏ theo cách như trên, và <b>loại nào cũng có ít nhất một con</b>. Mỗi loại có bao nhiêu con?",
  "p5S5|practice.7.template": "đứng {0}, nằm {1}, già {2}",
  "p5S5|practice.7.hint": "Nếu không có con đứng thì có 10 con nằm và 30 con già. Bây giờ hãy đổi ngang.",
  "p5S5|practice.7.solution.0": "10 con nằm và 30 con già ăn 30 + 10 = 40 bó.",
  "p5S5|practice.7.solution.1": "Đổi 7 con nằm lấy 4 con đứng và 3 con già: <b>4</b> đứng, <b>3</b> nằm, <b>33</b> già. Thử lại: 20 + 9 + 11 = 40 ✓",
- "p5S5|adult": "<b>Liên hệ chương trình:</b> phần nâng cao cho học sinh khá giỏi lớp 5. Chỉ dùng bốn phép tính và dấu hiệu chia hết cho 3. Ở cấp trung học, bài vè này xuất hiện dưới dạng hệ phương trình.<br><b>Mọi đáp án:</b> với x con đứng, y con nằm và z con già, x + y + z = 100 và 5x + 3y + z ÷ 3 = 100 cho ta 7x + 4y = 100. Vậy (x, y, z) là (4, 18, 78), (8, 11, 81) hoặc (12, 4, 84), thêm (0, 25, 75) nếu không có con nào đứng.<br><b>Gợi ý:</b> trước hết hãy thử với đàn 20 con bằng các viên sỏi."
+ "p5S5|adult": "<b>Liên hệ chương trình:</b> phần nâng cao cho học sinh khá giỏi lớp 5. Chỉ dùng bốn phép tính và dấu hiệu chia hết cho 3. Ở cấp trung học, bài vè này xuất hiện dưới dạng hệ phương trình.<br><b>Mọi đáp án:</b> với x con đứng, y con nằm và z con già, x + y + z = 100 và 5x + 3y + z ÷ 3 = 100 cho ta 7x + 4y = 100. Vậy (x, y, z) là (4, 18, 78), (8, 11, 81) hoặc (12, 4, 84). Bài vè cổ không nói rõ có được thiếu một loại hay không. Nếu được thì (0, 25, 75) là đáp án thứ tư, vì vậy câu hỏi ở đây yêu cầu loại nào cũng có ít nhất một con. Trâu già được tính riêng, không tính vào trâu đứng hay trâu nằm.<br><b>Gợi ý:</b> nếu muốn số nhỏ hơn, hãy bắt đầu với đàn 20 con ở câu 7, dùng các viên sỏi. Hãy để con tự thử bài vè trước khi mở bước cuối, vì bước đó có bảng tất cả các đáp án."
 }
